@@ -43,10 +43,12 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - **Entrega editorial do dia:** simulado #141 e 14 flashcards novos. A entrega não presume que a usuária tenha estudado ou respondido o material.
 
 ### 22/11 — Comunicação Pública e cidadania
-- Interesse público × comunicação governamental × comunicação institucional.
-- Transparência ativa/passiva, LAI, negativas, classificação, dados abertos.
-- Comunicação como direito, participação e cidadania comunicativa.
-- Prática: casos de divulgação de serviço e resposta a pedidos de informação.
+- Distinguir comunicação pública, governamental, institucional, política e de interesse público; compreender que o campo é plural e não definido apenas pelo emissor.
+- Informação/divulgação × diálogo; informar, consultar, engajar, colaborar e co-construir; transparência × participação.
+- Cidadania comunicativa, acessibilidade, inclusão, ouvidoria × SIC, accountability e ciclo de devolutiva.
+- Indicadores: output, acesso, outcome e impacto; limites de causalidade e representatividade de redes sociais.
+- Estudar [[3 - Materias/Comunicacao/142 - comunicacao publica cidadania participacao e accountability|nota + 20 questões de Comunicação Pública e cidadania (#142)]]; revisar [[3 - Materias/Comunicacao/138 - simulado LAI transparencia e comunicacao publica|Simulado 138 de LAI]] para separar acesso, transparência e participação.
+- Prática: recuperar 10 distinções sem consulta, resolver o #142 e registrar erros.
 
 ### 23/11 — LGPD, ética e redes oficiais
 - Princípios, bases legais, direitos, agentes, segurança e ANPD.
