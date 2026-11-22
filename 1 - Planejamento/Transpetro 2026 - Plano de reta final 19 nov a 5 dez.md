@@ -3,7 +3,7 @@ title: "Transpetro 2026 — plano de reta final de 19/11 a 05/12"
 type: "planejamento"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-21
+updated: 2026-11-22
 ---
 
 # Transpetro 2026 — plano de reta final
