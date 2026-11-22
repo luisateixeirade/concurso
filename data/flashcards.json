@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-21",
+  "updated": "2026-11-22",
   "exams": [
     {
       "id": "cgu-2026",
@@ -14473,6 +14473,726 @@
       "contrast": {
         "prompt": "Qual é a distinção ou limite mais importante para recuperar?",
         "answer": "Não fundir conceitos, usar métrica isolada como causalidade ou presumir efeitos universais."
+      }
+    },
+    {
+      "id": "tr-public-communication-concept",
+      "term": "Comunicação pública — núcleo",
+      "definition": "Campo plural de comunicação sobre questões de interesse coletivo, orientado ao direito à informação, interlocução, participação e relação entre cidadãos e instituições/sociedade. O emissor não é o único critério.",
+      "example": "Uma comunidade, órgão, universidade e empresa podem participar de debate público sobre risco, serviço ou política.",
+      "confusion": "Não reduza comunicação pública a mensagens oficiais ou publicidade institucional.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "1. Conceito: campo de interesse público, não rótulo do emissor"
+      },
+      "source": {
+        "title": "Jorge Duarte — emergência dos conceitos",
+        "url": "https://abcpublica.org.br/biblioteca/sobre-a-emergencia-dos-conceitos-de-comunicacao-publica/",
+        "locator": "Premissas sobre cidadão, interesse público, diálogo e participação"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "public-communication-concept"
+      ],
+      "contrast": {
+        "prompt": "Comunicação pública é definida somente por quem emite?",
+        "answer": "Não. É campo plural; propósito, tema, direitos e processos relacionais importam, além do ator."
+      }
+    },
+    {
+      "id": "tr-public-communication-actors",
+      "term": "Atores da comunicação pública",
+      "definition": "A comunicação pública pode envolver Estado, governos, sociedade civil, imprensa, universidades, organizações e cidadãos em temas coletivos; diferentes perspectivas podem coexistir e disputar sentidos.",
+      "example": "Movimento de moradores e companhia discutem impactos de infraestrutura; o debate não se limita ao comunicado oficial.",
+      "confusion": "Atores diversos não tornam automaticamente toda mensagem ética, dialógica ou representativa.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "1. Conceito: campo de interesse público, não rótulo do emissor"
+      },
+      "source": {
+        "title": "Jorge Duarte — emergência dos conceitos",
+        "url": "https://abcpublica.org.br/biblioteca/sobre-a-emergencia-dos-conceitos-de-comunicacao-publica/",
+        "locator": "Conceito plural e atores em temas de interesse público"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "public-communication-actors"
+      ],
+      "contrast": {
+        "prompt": "O tema coletivo e a pluralidade de atores bastam para qualificar toda ação como boa comunicação pública?",
+        "answer": "Não. É preciso avaliar finalidade, direitos, transparência, inclusão, diálogo e accountability."
+      }
+    },
+    {
+      "id": "tr-governmental-v-public",
+      "term": "Comunicação governamental × pública",
+      "definition": "Comunicação governamental diz respeito a fluxos e ações comunicacionais de governos/gestões e instituições ligadas à atuação governamental. Comunicação pública é mais ampla, centrada em questões coletivas e direitos, e pode incluir esses fluxos.",
+      "example": "Um órgão divulga serviço; uma organização civil organiza debate público sobre o mesmo serviço.",
+      "confusion": "As categorias se sobrepõem; não são sinônimos nem caixas rígidas.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "2. Distinções que não podem ser confundidas"
+      },
+      "source": {
+        "title": "Heringer — comunicação pública e governamental",
+        "url": "https://doi.org/10.1590/1809-58442026127pt",
+        "locator": "Resumo e referencial teórico; distinção entre conceitos"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "governmental-public"
+      ],
+      "contrast": {
+        "prompt": "Toda comunicação governamental é automaticamente comunicação pública em sentido pleno?",
+        "answer": "Não. Pode cumprir dever informativo, mas também ser unilateral, promocional ou pouco participativa; analise finalidade e prática."
+      }
+    },
+    {
+      "id": "tr-interest-public-v-communication-public",
+      "term": "Interesse público × comunicação pública",
+      "definition": "Uma questão pode ter relevância coletiva e ser objeto de comunicação de interesse público. Comunicação pública, em sentido relacional, também envolve finalidade, acesso, diálogo, participação e prestação de contas; o tema não basta sozinho.",
+      "example": "Campanha sobre segurança pode ser útil, mas se omite limitações e só exalta gestores, não realiza plenamente esses princípios.",
+      "confusion": "Não confunda relevância do assunto com qualidade democrática do processo.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "2. Distinções que não podem ser confundidas"
+      },
+      "source": {
+        "title": "Jorge Duarte — instrumentos de comunicação pública",
+        "url": "https://abcpublica.org.br/biblioteca/instrumentos-de-comunicacao-publica/",
+        "locator": "Compromisso com interesse público e cidadão"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "public-interest-public-communication"
+      ],
+      "contrast": {
+        "prompt": "Assunto relevante à coletividade garante que a ação seja dialógica e responsável?",
+        "answer": "Não. O tema é relevante, mas a finalidade, transparência, acessibilidade, escuta e retorno também devem ser examinados."
+      }
+    },
+    {
+      "id": "tr-info-v-dialogue",
+      "term": "Informação × diálogo",
+      "definition": "Informação torna conteúdo disponível e compreensível; diálogo inclui interlocução, escuta, resposta e potencial de ajuste. Informação é componente necessário, mas não esgota a comunicação pública.",
+      "example": "Portal publica dados; uma consulta estruturada reúne contribuições e devolve análise/encaminhamentos.",
+      "confusion": "Diálogo não significa consenso nem que toda decisão seja delegada.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "3. Informação, divulgação e comunicação"
+      },
+      "source": {
+        "title": "Jorge Duarte — instrumentos de comunicação pública",
+        "url": "https://abcpublica.org.br/biblioteca/instrumentos-de-comunicacao-publica/",
+        "locator": "Comunicação além da informação; objetivo informativo ou de interlocução"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "information-dialogue"
+      ],
+      "contrast": {
+        "prompt": "Publicar informação e estabelecer diálogo são atividades equivalentes?",
+        "answer": "Não. Publicação pode ser unidirecional; diálogo exige interlocução e retorno, sem necessariamente gerar consenso."
+      }
+    },
+    {
+      "id": "tr-participation-consultation",
+      "term": "Consulta × participação",
+      "definition": "Consulta recolhe contribuições e pode influenciar decisões, mas a autoridade mantém competência, salvo regras específicas. Participação é mais ampla e pode incluir diagnóstico, formulação, deliberação, acompanhamento ou co-construção.",
+      "example": "Uma consulta pede comentários sobre alternativas, explicita critérios e explica como serão considerados.",
+      "confusion": "Não presuma que consulta é votação vinculante ou que participantes têm veto.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "4. Níveis de relação com públicos — esquema didático, não classificação legal"
+      },
+      "source": {
+        "title": "Heloiza Matos — Comunicação pública",
+        "url": "https://abcpublica.org.br/wp-content/uploads/2023/02/MATOS_comunicacao_publica_interlocucoes_interlocutores_e_perspectivas.pdf",
+        "locator": "Comunicação pública, interlocuções, interlocutores e perspectivas"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "consultation-participation"
+      ],
+      "contrast": {
+        "prompt": "Consulta pública necessariamente transfere poder decisório aos participantes?",
+        "answer": "Não. O escopo e a autoridade decisória precisam ser explícitos; consulta é oportunidade de contribuição, não automaticamente decisão vinculante."
+      }
+    },
+    {
+      "id": "tr-consultation-feedback",
+      "term": "Devolutiva de consulta",
+      "definition": "Uma consulta responsável registra contribuições, analisa-as e comunica o que foi incorporado, rejeitado, encaminhado e por quê, dentro do escopo e com proteção de dados.",
+      "example": "Após consulta de projeto, publicar síntese temática e justificativas para alterações e itens não acolhidos.",
+      "confusion": "Receber comentários ou contar respostas não fecha o ciclo de participação.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "8. Accountability e ciclo de retorno"
+      },
+      "source": {
+        "title": "Jorge Duarte — instrumentos de comunicação pública",
+        "url": "https://abcpublica.org.br/biblioteca/instrumentos-de-comunicacao-publica/",
+        "locator": "Interlocução e adaptação de instrumentos ao público"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "consultation-feedback"
+      ],
+      "contrast": {
+        "prompt": "O número de comentários recebidos é evidência suficiente de participação efetiva?",
+        "answer": "Não. É output; é preciso transparência sobre análise, resposta e influência/encaminhamento."
+      }
+    },
+    {
+      "id": "tr-transparency-v-participation",
+      "term": "Transparência × participação",
+      "definition": "Transparência torna informação, critérios, decisões e resultados acessíveis/escrutináveis; participação oferece interlocução ou influência. São dimensões complementares, não sinônimas.",
+      "example": "Relatório aberto pode permitir controle; consulta anterior à decisão permite contribuição.",
+      "confusion": "Transparência sem canais de interlocução não comprova participação; diálogo sem informação adequada é assimétrico.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "6. Transparência e participação: complementares, não sinônimas"
+      },
+      "source": {
+        "title": "Lei 12.527/2011 — LAI",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+        "locator": "Direito de acesso à informação e procedimentos"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "transparency-participation"
+      ],
+      "contrast": {
+        "prompt": "Publicar dados é o mesmo que envolver cidadãos em decisões?",
+        "answer": "Não. Publicação facilita acesso e escrutínio; participação exige mecanismos próprios de manifestação/influência."
+      }
+    },
+    {
+      "id": "tr-ombudsman-v-sic",
+      "term": "Ouvidoria × SIC",
+      "definition": "Ouvidoria recebe e trata manifestações (reclamações, denúncias, sugestões, elogios e outras, conforme competência) e pode identificar padrões; SIC processa pedidos de acesso à informação. Os canais devem coordenar-se sem confundir finalidades.",
+      "example": "Dificuldade de serviço gera manifestação na ouvidoria; pedido de cópia de contrato é demanda de acesso LAI.",
+      "confusion": "Não encaminhe automaticamente todo contato para um único canal nem ignore a natureza da demanda.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "7. Instrumentos e o que cada um permite"
+      },
+      "source": {
+        "title": "CGU — aplicação da LAI",
+        "url": "https://www.gov.br/acessoainformacao/pt-br/lai-para-sic/transparencia-passiva/guias-e-orientacoes/aplicacao-lai-3a-ed-web-002.pdf",
+        "locator": "Seções sobre canais de atendimento e pedidos de acesso"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "ombudsman-sic"
+      ],
+      "contrast": {
+        "prompt": "Ouvidoria e SIC são equivalentes?",
+        "answer": "Não. Ouvidoria trata manifestações e melhoria de serviço; SIC atende pedidos de informação conforme a LAI."
+      }
+    },
+    {
+      "id": "tr-citizen-communication-rights",
+      "term": "Cidadania comunicativa",
+      "definition": "Condições de acessar, compreender, expressar, participar e acompanhar informação/decisões coletivas. Não se reduz a receber mensagens.",
+      "example": "Pessoa consegue localizar serviço, compreender critérios, formular demanda e acompanhar resposta.",
+      "confusion": "Acesso informacional e influência participativa são dimensões relacionadas, mas distintas.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "5. Cidadania comunicativa: acesso, expressão e participação"
+      },
+      "source": {
+        "title": "Heloiza Matos — Comunicação pública",
+        "url": "https://abcpublica.org.br/wp-content/uploads/2023/02/MATOS_comunicacao_publica_interlocucoes_interlocutores_e_perspectivas.pdf",
+        "locator": "Direitos de cidadania, interlocutores e perspectivas"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "citizenship-communication-rights"
+      ],
+      "contrast": {
+        "prompt": "Cidadania comunicativa significa apenas acesso a conteúdo publicado?",
+        "answer": "Não. Inclui condições para expressão, interlocução, participação e acompanhamento."
+      }
+    },
+    {
+      "id": "tr-accessibility-public-communication",
+      "term": "Acessibilidade comunicacional",
+      "definition": "Reduz barreiras de compreensão e uso por meio de linguagem simples, formatos acessíveis, legendas, descrição, alternativas de canal e testes com usuários.",
+      "example": "Aviso operacional disponibilizado em texto, áudio, vídeo legendado e canal presencial/telefone, com orientação clara.",
+      "confusion": "Uma postagem ou formulário aberto não garante acesso real para todos.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "9. Inclusão, acessibilidade e pluralidade"
+      },
+      "source": {
+        "title": "Heloiza Matos — Comunicação pública",
+        "url": "https://abcpublica.org.br/wp-content/uploads/2023/02/MATOS_comunicacao_publica_interlocucoes_interlocutores_e_perspectivas.pdf",
+        "locator": "Direitos de cidadania e interlocução"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "accessibility-public-communication"
+      ],
+      "contrast": {
+        "prompt": "Abrir um canal digital garante participação inclusiva?",
+        "answer": "Não. É preciso considerar barreiras, formatos, conectividade, linguagem, horários, deslocamento e diversidade."
+      }
+    },
+    {
+      "id": "tr-digital-divide-representativeness",
+      "term": "Comentários digitais × representatividade",
+      "definition": "Comentários espontâneos são autoselecionados e condicionados a conectividade, plataforma, exposição e motivação; podem indicar temas, mas não representam automaticamente uma população.",
+      "example": "Muitos comentários de usuários ativos não provam que toda comunidade concorda ou discorda.",
+      "confusion": "Não confunda interação digital com amostra representativa; use método apropriado e explicite limitações.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "9. Inclusão, acessibilidade e pluralidade"
+      },
+      "source": {
+        "title": "Heringer — comunicação pública e governamental",
+        "url": "https://doi.org/10.1590/1809-58442026127pt",
+        "locator": "Modelos de e-participação e comunicação relacional"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "digital-divide-representativeness"
+      ],
+      "contrast": {
+        "prompt": "Curtidas e comentários podem ser usados como estimativa representativa sem método?",
+        "answer": "Não. Autoseleção e exclusão digital geram vieses; combine métodos e não extrapole."
+      }
+    },
+    {
+      "id": "tr-stakeholder-map-public",
+      "term": "Mapeamento de públicos afetados",
+      "definition": "Identifique públicos por impacto, direitos, vulnerabilidade, legitimidade, conhecimento local, barreiras, interesse e capacidade de influência; poder/interesse é apenas uma ferramenta entre várias.",
+      "example": "Moradores, trabalhadores, usuários, autoridades, comunidades tradicionais, comércio local e especialistas podem ter impactos e necessidades distintos.",
+      "confusion": "Não trate todos como público homogêneo nem selecione somente interlocutores convenientes.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "10. Caso aplicado hipotético — terminal e comunidade"
+      },
+      "source": {
+        "title": "Jorge Duarte — instrumentos de comunicação pública",
+        "url": "https://abcpublica.org.br/biblioteca/instrumentos-de-comunicacao-publica/",
+        "locator": "Centralidade do cidadão e adaptação dos instrumentos"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "stakeholder-mapping-public"
+      ],
+      "contrast": {
+        "prompt": "Mapear públicos deve considerar apenas influência e interesse?",
+        "answer": "Não. Impactos, direitos, vulnerabilidade, barreiras, conhecimento local e pluralidade são essenciais."
+      }
+    },
+    {
+      "id": "tr-public-risk-communication",
+      "term": "Comunicação pública de risco",
+      "definition": "Prioriza informação verificada, acionável, tempestiva e coordenada; informa área, orientação, canais e incertezas, com atualização. Protege dados e evita expor detalhes operacionais sensíveis desnecessários.",
+      "example": "Aviso de risco fornece instrução segura, fonte, horário de atualização e canal de dúvidas; não promete ausência de risco sem evidência.",
+      "confusion": "Não confunda comunicação de risco com promoção reputacional nem publique especulação.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "10. Caso aplicado hipotético — terminal e comunidade"
+      },
+      "source": {
+        "title": "Heloiza Matos — Comunicação pública",
+        "url": "https://abcpublica.org.br/wp-content/uploads/2023/02/MATOS_comunicacao_publica_interlocucoes_interlocutores_e_perspectivas.pdf",
+        "locator": "Comunicação e cidadania em temas coletivos"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "public-risk-communication"
+      ],
+      "contrast": {
+        "prompt": "Em crise, é melhor esperar certeza total para comunicar qualquer informação?",
+        "answer": "Não. Divulgue fatos verificados e orientações urgentes, explicite o que está sendo apurado e atualize; não invente nem especule."
+      }
+    },
+    {
+      "id": "tr-output-outcome-public-comm",
+      "term": "Output × outcome",
+      "definition": "Output é entrega/atividade (posts, reuniões, respostas, materiais); outcome é resultado nos públicos (compreensão, capacidade de usar serviço, qualidade de participação, dúvidas resolvidas).",
+      "example": "Contar duas reuniões é output; medir se participantes entenderam alternativas e conseguiram contribuir é outcome.",
+      "confusion": "Alcance e atividade não demonstram automaticamente mudança ou impacto.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "11. Indicadores: atividade, resultado e efeito"
+      },
+      "source": {
+        "title": "Heringer — comunicação pública e governamental",
+        "url": "https://doi.org/10.1590/1809-58442026127pt",
+        "locator": "Princípios de comunicação pública e avaliação de maturidade"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "output-outcome-public-comm"
+      ],
+      "contrast": {
+        "prompt": "Quantidade de materiais publicados mede compreensão?",
+        "answer": "Não. É indicador de entrega; compreensão deve ser avaliada com instrumento apropriado."
+      }
+    },
+    {
+      "id": "tr-impact-attribution-public-comm",
+      "term": "Impacto × atribuição causal",
+      "definition": "Impacto é efeito mais amplo. Atribuir causalidade exige desenho, medidas, comparação ou controle de explicações alternativas e cautela; uma avaliação pós-campanha isolada não basta.",
+      "example": "Visitas aumentam após campanha, mas outros fatores podem explicar mudança de comportamento.",
+      "confusion": "Não inferir impacto causal só de métricas digitais ou pesquisa pós-exposição.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "11. Indicadores: atividade, resultado e efeito"
+      },
+      "source": {
+        "title": "Heringer — comunicação pública e governamental",
+        "url": "https://doi.org/10.1590/1809-58442026127pt",
+        "locator": "Proposta de avaliação de maturidade e análise de conteúdo"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "impact-attribution-public-comm"
+      ],
+      "contrast": {
+        "prompt": "Aumento de acessos prova que a campanha causou impacto social?",
+        "answer": "Não. Pode indicar alcance; causalidade exige evidência e desenho que enfrentem explicações alternativas."
+      }
+    },
+    {
+      "id": "tr-impersonal-publicity",
+      "term": "Publicidade institucional × promoção pessoal",
+      "definition": "Art. 37, §1º, da CF determina caráter educativo, informativo ou de orientação social para publicidade de atos/programas/obras/serviços/campanhas de órgãos públicos e veda elementos que caracterizem promoção pessoal.",
+      "example": "Material informa serviço e evita destaque personalista a autoridade, slogan pessoal ou imagem que transforme comunicação em autopromoção.",
+      "confusion": "Factualidade ou ausência de pagamento não afasta, por si, o problema de promoção pessoal.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "12. “Não posso confundir” — recuperação rápida"
+      },
+      "source": {
+        "title": "Constituição Federal — art. 37, §1º",
+        "url": "https://www.gov.br/conarq/pt-br/legislacao-arquivistica/excertos-da-constituicao",
+        "locator": "Art. 37, §1º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "impersonal-publicity"
+      ],
+      "contrast": {
+        "prompt": "Informação correta pode tornar lícita uma campanha com promoção pessoal?",
+        "answer": "Não. Conteúdo factual não afasta a finalidade impessoal e a vedação constitucional de promoção pessoal."
+      }
+    },
+    {
+      "id": "tr-public-comm-governance",
+      "term": "Política de comunicação pública",
+      "definition": "Governança articula princípios, objetivos, públicos, responsabilidades, canais, acessibilidade, escuta, resposta, registro, avaliação, aprendizagem e coordenação com áreas técnicas e decisórias.",
+      "example": "Política define quem valida informação de serviço, quem responde manifestações, como devolutivas são publicadas e como indicadores orientam melhoria.",
+      "confusion": "Não é apenas calendário editorial, identidade visual ou lista de canais.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "8. Accountability e ciclo de retorno"
+      },
+      "source": {
+        "title": "Jorge Duarte — instrumentos de comunicação pública",
+        "url": "https://abcpublica.org.br/biblioteca/instrumentos-de-comunicacao-publica/",
+        "locator": "Complexidade e adaptação dos instrumentos"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "public-comm-governance"
+      ],
+      "contrast": {
+        "prompt": "Uma política de comunicação pública se resume ao plano de posts?",
+        "answer": "Não. É governança estratégica e relacional, ligada a direitos, serviço, interlocução, responsabilidade e avaliação."
+      }
+    },
+    {
+      "id": "tr-public-comm-accountability",
+      "term": "Accountability comunicacional",
+      "definition": "Prestação de contas, explicação/justificação e possibilidade de controle/responsabilização. Comunicação ajuda a tornar decisões e resultados escrutináveis, mas não substitui mecanismos de controle ou reparação.",
+      "example": "Publicar contribuição, decisão, razões, responsáveis e próximos passos cria rastreabilidade; auditoria e instâncias de controle continuam necessárias.",
+      "confusion": "Não confunda divulgação de relatório com accountability completa.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "8. Accountability e ciclo de retorno"
+      },
+      "source": {
+        "title": "Heloiza Matos — Comunicação pública",
+        "url": "https://abcpublica.org.br/wp-content/uploads/2023/02/MATOS_comunicacao_publica_interlocucoes_interlocutores_e_perspectivas.pdf",
+        "locator": "Comunicação pública, direitos e interlocuções"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "public-comm-accountability"
+      ],
+      "contrast": {
+        "prompt": "Comunicação, sozinha, substitui auditoria, controle ou responsabilização?",
+        "answer": "Não. Ela viabiliza informação e prestação de contas, mas não substitui competência, controles e mecanismos de responsabilização."
+      }
+    },
+    {
+      "id": "tr-public-hearing-no-consensus",
+      "term": "Audiência pública × consenso",
+      "definition": "Audiência é espaço de informação, manifestação e debate segundo regras; divergência é legítima. Não garante consenso, representatividade perfeita nem poder de veto automático.",
+      "example": "Uma audiência apresenta alternativas, ouve grupos distintos e registra encaminhamentos sem afirmar unanimidade.",
+      "confusion": "Não transforme presença ou aplauso em prova de consentimento.",
+      "topic": "Comunicação Pública, cidadania e participação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-142-public-communication-citizenship-transpetro-2026",
+        "section": "7. Instrumentos e o que cada um permite"
+      },
+      "source": {
+        "title": "Constituição Federal — art. 37 e participação do usuário",
+        "url": "https://www.gov.br/conarq/pt-br/legislacao-arquivistica/excertos-da-constituicao",
+        "locator": "Art. 37, §3º e §1º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-22",
+      "revision": 1,
+      "conceptIds": [
+        "public-hearing-no-consensus"
+      ],
+      "contrast": {
+        "prompt": "Audiência pública significa que todos concordaram ou podem vetar?",
+        "answer": "Não. É espaço de participação; alcance decisório depende das regras e competência, e divergência não invalida o processo."
       }
     }
   ]
