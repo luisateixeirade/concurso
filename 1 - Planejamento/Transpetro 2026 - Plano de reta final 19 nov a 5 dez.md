@@ -51,10 +51,12 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Prática: recuperar 10 distinções sem consulta, resolver o #142 e registrar erros.
 
 ### 23/11 — LGPD, ética e redes oficiais
-- Princípios, bases legais, direitos, agentes, segurança e ANPD.
-- Dado pessoal, sensível, anonimização e minimização.
-- Ética, interesse público, impessoalidade, acessibilidade e guia de redes oficiais.
-- Resolver casos de publicação indevida e conflito entre transparência e privacidade.
+- Distinguir tratamento exclusivamente jornalístico (art. 4º, II, “a”) de comunicação institucional, cadastros, marketing, atendimento e analytics; a exceção não é imunidade nem licença para exposição.
+- Revisar dados pessoais/sensíveis/públicos, pseudonimização × anonimização, bases dos arts. 7º/11, minimização e finalidade.
+- Aplicar arts. 23/24 a Poder Público e estatais sem presumir regime apenas pela forma societária; harmonizar LAI × LGPD, acesso parcial, imagem e melhor interesse de crianças/adolescentes.
+- Estudar [[3 - Materias/Comunicacao/143 - LGPD etica e redes oficiais casos aplicados|Material 143 — 20 casos/questões + 20 flashcards]]; refazer erros de [[3 - Materias/Comunicacao/137 - simulado etica responsabilidade e direitos jornalisticos|Simulado 137]] e [[3 - Materias/Comunicacao/138 - simulado LAI transparencia e comunicacao publica|Simulado 138]].
+- Incidente: contenção, evidência, acionamento interno imediato, comunicação pelo controlador quando exigida (regra geral 3 dias úteis) e registro mínimo de 5 anos; revisar atualização da ANPD (Lei 15.352/2026).
+- Recuperação ativa: 10 distinções sem consulta; registrar erros, não presumir que o material entregue foi estudado.
 
 ### 24/11 — Produção noticiosa I
 - Pauta, recorte, hipótese, perguntas e planejamento.
