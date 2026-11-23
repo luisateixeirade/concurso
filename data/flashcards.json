@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-11-23",
   "exams": [
     {
       "id": "cgu-2026",
@@ -15194,6 +15194,726 @@
         "prompt": "Audiência pública significa que todos concordaram ou podem vetar?",
         "answer": "Não. É espaço de participação; alcance decisório depende das regras e competência, e divergência não invalida o processo."
       }
+    },
+    {
+      "id": "tr-lgpd-journalistic-exception",
+      "term": "Exceção jornalística na LGPD",
+      "definition": "O art. 4º, II, “a”, exclui da LGPD o tratamento de dados realizado para fins exclusivamente jornalísticos e artísticos. A exceção depende da finalidade do tratamento; não abrange automaticamente toda atividade de uma organização de mídia.",
+      "example": "Apuração de reportagem exclusivamente jornalística pode estar excluída; mailing, cadastro de evento, publicidade ou atendimento institucional exigem análise própria.",
+      "confusion": "Não é imunidade do jornalista nem licença para violar direitos de personalidade, ética ou outras normas.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "2. LGPD: alcance e exceção jornalística"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 4º, II, a"
+      },
+      "contrast": {
+        "prompt": "Uma empresa publica releases e mantém cadastro de usuários. Todo tratamento é jornalístico?",
+        "answer": "Não. O regime depende da finalidade de cada operação; comunicação institucional, cadastro e marketing não se tornam jornalísticos só porque divulgam informação."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "lgpd-journalistic-exception"
+      ]
+    },
+    {
+      "id": "tr-institutional-purpose-data",
+      "term": "Comunicação institucional e finalidade",
+      "definition": "Post, release, newsletter, inscrição e atendimento institucionais não são automaticamente fins exclusivamente jornalísticos. Se há tratamento de dados pessoais, deve-se analisar finalidade, base legal, transparência, necessidade, segurança e retenção.",
+      "example": "Cadastro de interessados em alertas de obra exige finalidade e base legal próprias, mesmo quando o perfil publica notícias.",
+      "confusion": "A exceção jornalística não se estende por rótulo, canal ou vínculo organizacional.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "2. LGPD: alcance e exceção jornalística"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 4º, II, a; arts. 6º e 7º"
+      },
+      "contrast": {
+        "prompt": "Um comunicado de assessoria é automaticamente exceção jornalística?",
+        "answer": "Não. É comunicação institucional; a finalidade de cada tratamento de dados precisa ser analisada sob a LGPD."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "institutional-purpose-data"
+      ]
+    },
+    {
+      "id": "tr-public-data-lgpd",
+      "term": "Dados públicos continuam protegidos",
+      "definition": "A LGPD também se aplica a dados pessoais de acesso público e manifestamente públicos (art. 7º, §4º), respeitados princípios, direitos e finalidade. Disponibilidade não autoriza reutilização irrestrita.",
+      "example": "Fotos públicas de empregados não devem ser raspadas para montar perfis de campanha sem análise da finalidade e base legal.",
+      "confusion": "“Está no site” não equivale a “pode usar para qualquer finalidade”.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "3. Dados pessoais, sensíveis, públicos, pseudonimizados e anonimizados"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 7º, §4º"
+      },
+      "contrast": {
+        "prompt": "Dados manifestamente públicos podem ser usados livremente?",
+        "answer": "Não. A LGPD continua aplicável e exige observância dos princípios e direitos; finalidade e base legal devem ser avaliadas."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "public-data-lgpd"
+      ]
+    },
+    {
+      "id": "tr-pseudonymization",
+      "term": "Pseudonimização × anonimização",
+      "definition": "Pseudonimização substitui identificadores, mas mantém possibilidade de reidentificação com informação adicional. Anonimização exige que a associação não seja possível por meios razoáveis e disponíveis; art. 12 prevê reidentificação como exceção.",
+      "example": "Codificar empregado com número e manter chave de correspondência é pseudonimização; retirar nomes sem avaliar turno, cargo e local pode permitir reidentificação.",
+      "confusion": "Remover nome ou CPF não prova anonimização.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "3. Dados pessoais, sensíveis, públicos, pseudonimizados e anonimizados"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Arts. 5º, XI, e 12"
+      },
+      "contrast": {
+        "prompt": "Um código que pode ser ligado à pessoa por uma tabela é anônimo?",
+        "answer": "Não. Se reidentificável, é pseudonimizado e permanece dado pessoal."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "pseudonymization"
+      ]
+    },
+    {
+      "id": "tr-sensitive-data-base",
+      "term": "Base legal para dado sensível",
+      "definition": "Dados sensíveis têm bases legais específicas no art. 11. Legítimo interesse do art. 7º não é base para dados sensíveis. Consentimento, quando usado, deve ser específico e destacado para finalidades específicas.",
+      "example": "Publicar diagnóstico identificável de trabalhador exige análise rigorosa da hipótese legal, necessidade e direitos; comunicação institucional não autoriza exposição automática.",
+      "confusion": "Não aplique o rol de bases do art. 7º indistintamente ao art. 11.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "4. Bases legais: consentimento não é sinônimo de autorização universal"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 11"
+      },
+      "contrast": {
+        "prompt": "Legítimo interesse autoriza tratar dado de saúde?",
+        "answer": "Não. O art. 11 prevê bases próprias para dados sensíveis; legítimo interesse do art. 7º não é uma delas."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "sensitive-data-base"
+      ]
+    },
+    {
+      "id": "tr-consent-legal-bases",
+      "term": "Consentimento × outras bases",
+      "definition": "Consentimento é uma base legal, não requisito universal. A base precisa corresponder à finalidade, ao tipo de dado e à situação, com transparência, necessidade e direitos; não se presume consentimento amplo de um clique.",
+      "example": "Cadastro de serviço pode se apoiar em base legal adequada diferente de consentimento, conforme a finalidade e a lei aplicável.",
+      "confusion": "Consentimento genérico não autoriza finalidades ilimitadas ou incompatíveis.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "4. Bases legais: consentimento não é sinônimo de autorização universal"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Arts. 7º e 8º"
+      },
+      "contrast": {
+        "prompt": "Consentimento é sempre a única base legal?",
+        "answer": "Não. Há várias bases no art. 7º; a escolha depende da finalidade, contexto e dados tratados."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "consent-legal-bases"
+      ]
+    },
+    {
+      "id": "tr-public-sector-lgpd",
+      "term": "Art. 23 — tratamento pelo Poder Público",
+      "definition": "O art. 23 exige finalidade pública, interesse público e execução de competências/atribuições legais, além de transparência sobre hipóteses, previsão legal, finalidade, procedimentos e práticas.",
+      "example": "Cadastro para serviço público deve ter finalidade e fundamento informados e limitar dados ao necessário.",
+      "confusion": "“Interesse institucional” não substitui finalidade pública e competência legal.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "5. Poder Público e empresa estatal: não inferir o regime apenas pelo nome"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 23"
+      },
+      "contrast": {
+        "prompt": "O Poder Público pode coletar dados apenas para melhorar seu marketing?",
+        "answer": "Não. O tratamento deve atender finalidade pública e executar competência ou atribuição legal, respeitando princípios."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "public-sector-lgpd"
+      ]
+    },
+    {
+      "id": "tr-state-owned-company-lgpd",
+      "term": "Art. 24 — empresa estatal e regime LGPD",
+      "definition": "Estatais em regime de concorrência, sujeitas ao art. 173 da CF, recebem tratamento de privadas pela LGPD; quando operacionalizam políticas públicas, no âmbito de execução, o parágrafo único prevê tratamento como Poder Público.",
+      "example": "Uma questão descreve uma operação específica: analise atividade e finalidade antes de determinar o regime.",
+      "confusion": "Forma societária, isoladamente, não resolve a base legal de toda operação.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "5. Poder Público e empresa estatal: não inferir o regime apenas pelo nome"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 24 e parágrafo único"
+      },
+      "contrast": {
+        "prompt": "Toda estatal usa o regime do Poder Público em qualquer atividade?",
+        "answer": "Não. O art. 24 distingue regime concorrencial e operacionalização de políticas públicas; analise atividade e hipótese concreta."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "state-owned-company-lgpd"
+      ]
+    },
+    {
+      "id": "tr-lai-personal-info",
+      "term": "LAI e informação pessoal",
+      "definition": "O art. 31 da LAI disciplina restrição de acesso a informações pessoais relativas à intimidade, vida privada, honra e imagem, com hipóteses e exceções; isso não torna todo dado pessoal segredo absoluto ou informação classificada.",
+      "example": "Um relatório pode ter dados de saúde restritos e conter informações operacionais ou despesas acessíveis.",
+      "confusion": "Informação pessoal restrita e informação formalmente classificada são regimes distintos.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "6. LAI × LGPD: coexistência, não cancelamento recíproco"
+      },
+      "source": {
+        "title": "Lei nº 12.527/2011 — LAI",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+        "locator": "Art. 31"
+      },
+      "contrast": {
+        "prompt": "Todo dado pessoal solicitado pela LAI é sigiloso sem exceção?",
+        "answer": "Não. O art. 31 estabelece restrições e exceções; a análise é contextual e deve considerar o interesse público e as hipóteses legais."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "lai-personal-info"
+      ]
+    },
+    {
+      "id": "tr-partial-access-data",
+      "term": "Acesso parcial e redação",
+      "definition": "Quando um documento reúne conteúdo acessível e trecho protegido, avalie separar, tarjear ou fornecer extrato, fundamentando a restrição específica. Não negue automaticamente o documento inteiro.",
+      "example": "Fornecer o relatório de ocorrência com telefones privados e diagnósticos removidos, se o restante for acessível.",
+      "confusion": "A presença de um dado protegido não torna todos os demais trechos inacessíveis.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "6. LAI × LGPD: coexistência, não cancelamento recíproco"
+      },
+      "source": {
+        "title": "Lei nº 12.527/2011 — LAI",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+        "locator": "Art. 7º, §2º"
+      },
+      "contrast": {
+        "prompt": "Documento contém dados pessoais. A LAI exige negativa integral?",
+        "answer": "Não necessariamente. Se houver separabilidade, avalie acesso parcial com ocultação do trecho protegido."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "partial-access-data"
+      ]
+    },
+    {
+      "id": "tr-social-media-data",
+      "term": "Perfil oficial também trata dados",
+      "definition": "Perfis institucionais tratam dados ao receber, registrar, consultar, moderar, compartilhar, armazenar ou eliminar mensagens, imagens, identificadores e métricas; finalidade, base, transparência, necessidade e segurança devem ser analisadas.",
+      "example": "DM com solicitação de serviço é encaminhada a canal seguro, com acesso limitado e retenção conforme finalidade.",
+      "confusion": "Publicar conteúdo não é a única operação de tratamento; analytics e moderação também podem tratar dados.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "7. Redes oficiais: publicação também é tratamento de dados"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 5º, X, e art. 6º"
+      },
+      "contrast": {
+        "prompt": "Um perfil oficial só trata dados quando publica?",
+        "answer": "Não. Receber, consultar, armazenar, moderar, compartilhar e eliminar também são operações de tratamento."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "social-media-data"
+      ]
+    },
+    {
+      "id": "tr-image-reuse",
+      "term": "Imagem: uso original × reutilização",
+      "definition": "Imagem e voz podem ser dados pessoais. Consentimento não é a única base em todos os casos, mas espaço público ou uso anterior não autoriza reutilização irrestrita; finalidade, direitos de personalidade, necessidade, contexto e risco devem ser ponderados.",
+      "example": "Foto de evento pode ter autorização/justificativa para registro, mas nova campanha promocional exige avaliar finalidade e condições de uso.",
+      "confusion": "Ausência de consentimento não significa automaticamente ilicitude; presença de consentimento não elimina toda responsabilidade.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "8. Imagem, voz e contexto"
+      },
+      "source": {
+        "title": "Constituição Federal — art. 5º, X; Lei nº 13.709/2018",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+        "locator": "Art. 5º, X; LGPD arts. 5º e 6º"
+      },
+      "contrast": {
+        "prompt": "Foto em espaço público pode ser reutilizada em campanha sem análise?",
+        "answer": "Não. Avalie direitos, finalidade, base legal, contexto, risco e expectativas; uso em nova finalidade não é automático."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "image-reuse"
+      ]
+    },
+    {
+      "id": "tr-legitimate-interest-profile",
+      "term": "Legítimo interesse e perfilamento",
+      "definition": "Para dados comuns, legítimo interesse exige finalidade legítima, necessidade, ponderação de direitos/liberdades, transparência e salvaguardas; não é autorização automática para perfilamento ou retargeting e não serve a dados sensíveis.",
+      "example": "Não exportar interações do perfil oficial para construir perfil de campanha sem avaliar base, finalidade, necessidade e riscos.",
+      "confusion": "Interação com canal oficial não é consentimento irrestrito nem prova de interesse legítimo.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "4. Bases legais: consentimento não é sinônimo de autorização universal"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 7º, IX, e art. 10"
+      },
+      "contrast": {
+        "prompt": "Engajamento de usuários autoriza automaticamente retargeting?",
+        "answer": "Não. Avalie finalidade, necessidade, ponderação, transparência, salvaguardas e bases; não use legítimo interesse para dados sensíveis."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "legitimate-interest-profile"
+      ]
+    },
+    {
+      "id": "tr-safe-dm",
+      "term": "DM com dado sensível: canal seguro",
+      "definition": "Não amplifique dados pessoais enviados em comentário ou DM. Redirecione para canal seguro autorizado, limite acesso, registre/encaminhe conforme política e trate apenas o necessário para a finalidade.",
+      "example": "Ocultar comentário com telefone e diagnóstico, orientar canal seguro e acionar equipe responsável sem copiar dados em planilha aberta.",
+      "confusion": "Envio voluntário não é autorização para publicar, compartilhar ou reutilizar.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "7. Redes oficiais: publicação também é tratamento de dados"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Arts. 6º e 46"
+      },
+      "contrast": {
+        "prompt": "Pessoa envia CPF e diagnóstico em DM. Pode repassar para a equipe inteira?",
+        "answer": "Não. Use canal seguro, limite acesso e compartilhe apenas o necessário com responsáveis autorizados."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "safe-dm"
+      ]
+    },
+    {
+      "id": "tr-incident-controller",
+      "term": "Controlador e incidente",
+      "definition": "O controlador é responsável pela comunicação de incidente à ANPD e titulares, quando exigida; operador deve alertar o controlador sem demora, cooperar e apoiar contenção e documentação.",
+      "example": "Social media identifica planilha exposta: interrompe exposição, preserva evidência e aciona imediatamente controlador, segurança e encarregado.",
+      "confusion": "A equipe de comunicação não assume automaticamente a função legal de controlador nem notifica por conta própria sem coordenação.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "9. Incidente de segurança: quem comunica e quando?"
+      },
+      "source": {
+        "title": "ANPD — Comunicação de incidente de segurança",
+        "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+        "locator": "Resolução CD/ANPD nº 15/2024; comunicação pelo controlador"
+      },
+      "contrast": {
+        "prompt": "Operador deve notificar ANPD/titulares diretamente em todos os casos?",
+        "answer": "A obrigação regulatória de comunicação é do controlador; operador deve informar, cooperar e seguir o fluxo."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "incident-controller"
+      ]
+    },
+    {
+      "id": "tr-incident-three-days",
+      "term": "Incidente relevante: prazo de 3 dias úteis",
+      "definition": "Incidente que possa acarretar risco ou dano relevante deve ser comunicado pelo controlador à ANPD e titulares, em regra, em três dias úteis contados do conhecimento de que afetou dados pessoais, ressalvado prazo específico.",
+      "example": "Exposição de cadastro com dados financeiros ou de saúde exige avaliação rápida, contenção e comunicação pelo responsável conforme norma.",
+      "confusion": "Nem todo incidente exige notificação externa; não espere para acionar internamente e avaliar risco.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "9. Incidente de segurança: quem comunica e quando?"
+      },
+      "source": {
+        "title": "ANPD — Comunicação de incidente de segurança",
+        "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+        "locator": "Resolução CD/ANPD nº 15/2024, arts. 6º e 9º"
+      },
+      "contrast": {
+        "prompt": "Todo incidente deve ser comunicado? Qual prazo geral para incidente relevante?",
+        "answer": "Não todos. Para risco/dano relevante, controlador comunica em regra em 3 dias úteis, com ressalvas legais; acione internamente imediatamente."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "incident-three-days"
+      ]
+    },
+    {
+      "id": "tr-incident-retention",
+      "term": "Registro de incidente: 5 anos",
+      "definition": "A Resolução CD/ANPD nº 15/2024 exige manter registro dos incidentes de segurança com dados pessoais por pelo menos cinco anos, inclusive os que não precisam ser comunicados.",
+      "example": "Documentar causa, dados afetados, decisão sobre risco, medidas de contenção e prevenção, mesmo quando não houver notificação externa.",
+      "confusion": "Ausência de comunicação não significa ausência de registro ou de medidas.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "9. Incidente de segurança: quem comunica e quando?"
+      },
+      "source": {
+        "title": "ANPD — Comunicação de incidente de segurança",
+        "url": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+        "locator": "Resolução CD/ANPD nº 15/2024 — registro de incidentes"
+      },
+      "contrast": {
+        "prompt": "Se incidente não é notificável, deve ser descartado?",
+        "answer": "Não. Registre e mantenha por pelo menos cinco anos, avaliando e documentando medidas."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "incident-retention"
+      ]
+    },
+    {
+      "id": "tr-anpd-agency-2026",
+      "term": "ANPD — Agência em 2026",
+      "definition": "A Lei nº 15.352/2026 criou a Agência Nacional de Proteção de Dados (ANPD) como autarquia de natureza especial, com autonomia; atualizou a definição do encarregado e a nomenclatura da autoridade nacional.",
+      "example": "Em enunciado sobre legislação vigente de 2026, reconhecer Agência Nacional de Proteção de Dados, sem confundir mudança institucional com alteração de princípios e direitos.",
+      "confusion": "A mudança institucional não elimina LGPD nem muda automaticamente todas as bases legais.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "10. Atualização normativa de 2026"
+      },
+      "source": {
+        "title": "Lei nº 15.352/2026 — Senado",
+        "url": "https://legis.senado.gov.br/norma/42835651/publicacao/42841343",
+        "locator": "Arts. 1º e 21; alteração do art. 5º e art. 55-A da LGPD"
+      },
+      "contrast": {
+        "prompt": "Lei 15.352/2026 mudou o nome e aboliu direitos da LGPD?",
+        "answer": "Não. Criou a Agência como autarquia especial e atualizou a nomenclatura; princípios e direitos continuam vigentes."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "anpd-agency-2026"
+      ]
+    },
+    {
+      "id": "tr-children-data",
+      "term": "Dados de crianças e adolescentes",
+      "definition": "Tratamento deve observar o melhor interesse e requisitos específicos do art. 14 da LGPD, além de direitos de personalidade e necessidade. A exposição deve ser especialmente cuidadosa e adequada à finalidade.",
+      "example": "Evitar identificar adolescente em relato de saúde ou acidente; considerar riscos de estigma e reidentificação por contexto.",
+      "confusion": "Retirar apenas o primeiro nome pode não anonimizar; autorização de responsável não torna qualquer uso apropriado.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "8. Imagem, voz e contexto"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD (texto compilado)",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm",
+        "locator": "Art. 14"
+      },
+      "contrast": {
+        "prompt": "Autorização de responsável permite toda publicação de dados de criança?",
+        "answer": "Não. Observe melhor interesse, requisitos do art. 14, direitos, finalidade, necessidade e riscos."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "children-data"
+      ]
+    },
+    {
+      "id": "tr-journalism-ethics-revision",
+      "term": "Código FENAJ — status editorial",
+      "definition": "A página FENAJ acessível apresenta o texto do Código datado de 2007 e nota sobre redação aprovada em 2025; documento FENAJ de maio de 2026 diz que revisão está em curso para publicação em 2027. Há inconsistência documental a verificar.",
+      "example": "Para prova, conferir texto integral e indicação oficial vigente; não afirmar que uma revisão está publicada sem documento acessível.",
+      "confusion": "Não confunda nota de rodapé da página com texto integral efetivamente disponibilizado.",
+      "topic": "LGPD, ética e redes oficiais",
+      "note": {
+        "articleId": "art-143-lgpd-ethics-institutional-social-transpetro-2026",
+        "section": "11. Situação do Código de Ética da FENAJ — nota de cautela editorial"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Página oficial do Código; corpo datado de 04/08/2007"
+      },
+      "contrast": {
+        "prompt": "Há certeza de que um novo Código FENAJ integral está publicado em 2026?",
+        "answer": "As fontes oficiais consultadas são inconsistentes: página exibe texto 2007 e nota 2025; documento de maio 2026 fala em revisão até 2027. Verifique publicação integral."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-23",
+      "revision": 1,
+      "conceptIds": [
+        "journalism-ethics-revision"
+      ]
     }
   ]
 }
