@@ -153,12 +153,12 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 | 19/11 | Fundamentos | Modelos, processo e teorias de massa; simulado 136 |
 | 20/11 | Efeitos e opinião | Agenda-setting, priming, framing, recepção e sondagens; simulado 140 |
 | 21/11 | Teoria crítica e contemporaneidade | Frankfurt, Estudos Culturais, Williams, McLuhan, midiatização, plataformas; simulado 141 |
-| 22/11 | Comunicação pública | Interesse público, cidadania, tipos e instrumentos |
-| 23/11 | LAI | Transparência ativa/passiva, pedidos, recursos, classificação e dados abertos |
-| 24/11 | LGPD e ética | Bases, direitos, minimização, privacidade, ética e redes oficiais |
-| 25/11 | Produção noticiosa I | Pauta, recorte, fontes, verificação, triangulação e contraditório |
-| 26/11 | Produção noticiosa II | Entrevista, reportagem, lide, títulos, edição, gêneros e dados |
-| 27/11 | Assessoria | Release, press kit, coletiva, exclusiva, relacionamento e mensuração |
+| 22/11 | Comunicação pública | Interesse público, cidadania, tipos e instrumentos; [[3 - Materias/Comunicacao/142 - comunicacao publica cidadania participacao e accountability|Material 142]] e revisão do 138 |
+| 23/11 | LGPD, ética e redes oficiais | Exceção jornalística, bases legais, dados sensíveis/públicos, LAI × LGPD, imagens, DMs e incidentes; [[3 - Materias/Comunicacao/143 - LGPD etica e redes oficiais casos aplicados|Material 143]] |
+| 24/11 | Produção noticiosa I | Pauta, recorte, fontes, verificação, triangulação e contraditório; 125–127 |
+| 25/11 | Produção noticiosa II | Entrevista, reportagem, lide, títulos, edição, gêneros e dados; 128–130 |
+| 26/11 | Assessoria | Release, press kit, coletiva, exclusiva, relacionamento e mensuração; 139 |
+| 27/11 | Jornalismo digital, UX e visualização | Arquitetura, usabilidade, acessibilidade, infografia e dados; 132 |
 | 28/11 | Sustentabilidade I | RSC, ODS, gestão ambiental, materialidade, indicadores e circularidade |
 | 29/11 | Sustentabilidade II | ESG, relatos, certificações, greenwashing e simulado integrado |
 | 30/11 | Planejamento | Diagnóstico, objetivos, públicos, estratégia, canais, indicadores e comunicação integrada |
