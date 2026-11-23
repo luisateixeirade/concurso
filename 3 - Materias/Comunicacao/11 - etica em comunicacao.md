@@ -5,14 +5,14 @@ title: "Ética em comunicação"
 type: "conceito"
 status: "ativo"
 created: 2026-07-15
-updated: 2026-11-11
+updated: 2026-11-23
 ---
 # Ética em comunicação
 
 Ética em comunicação não é uma lista genérica de comportamentos desejáveis. Em prova, é necessário identificar **qual regime normativo ou deontológico está sendo mobilizado**. Para jornalismo, a referência central desta nota é o **Código de Ética dos Jornalistas Brasileiros**, mantido pela FENAJ. Para comunicação pública, publicidade, proteção de dados e transparência, existem normas próprias que devem ser consultadas nas notas correspondentes.
 
 > [!IMPORTANT]
-> A página da FENAJ consultada em 2026 apresenta o Código em vigor e registra nova redação aprovada no 40º Congresso Nacional dos Jornalistas, em 13 de dezembro de 2025. Para concurso, priorize a redação disponibilizada como vigente pela própria FENAJ e a literalidade cobrada pela banca.
+> **Cautela de versão (checagem em 23/11/2026):** a página oficial da FENAJ apresenta o corpo do Código datado de Vitória, 04/08/2007, e contém uma nota que menciona “nova redação aprovada” no 40º Congresso (13/12/2025). Entretanto, documento oficial da FENAJ de 13/05/2026 informa que a revisão está em curso e culminará na publicação de novo texto em 2027. As fontes disponíveis são inconsistentes sobre o status/publicação da revisão; não afirmar que uma versão integral revisada está disponível sem localizar o documento. Para prova, confira o texto integral acessível e o edital/banca.
 
 ## Núcleo do Código de Ética dos Jornalistas
 
@@ -149,7 +149,8 @@ Este treinamento separa ética profissional, autorregulamentação publicitária
 
 ## Fontes
 
-- Federação Nacional dos Jornalistas (FENAJ). *Código de Ética dos Jornalistas Brasileiros*, versão indicada como vigente em 2026.
+- Federação Nacional dos Jornalistas (FENAJ). *Código de Ética dos Jornalistas Brasileiros*. A página acessível apresenta corpo datado de 04/08/2007; status de revisão conferido em 23/11/2026, com fontes oficiais inconsistentes. [Página do Código](https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/).
+- FENAJ. *Jornalismo sem princípios éticos é negócio de balcão* (13/05/2026), documento que informa revisão em curso para publicação em 2027. [PDF oficial](https://fenaj.org.br/wp-content/uploads/2026/05/Jornalismo-sem-principios-eticos-e-negocio-de-balcao-13.05.2026.pdf).
 - FGV, AgSUS, Comunicação Social, 2025: métodos ocultos de apuração.
 - FGV, ALERJ, Comunicação Social, 2026: incompatibilidade entre assessoria de imprensa e cobertura jornalística da organização assessorada.
 - FGV, MPU, Comunicação Social, 2025: sigilo da fonte e princípios de ética jornalística.
