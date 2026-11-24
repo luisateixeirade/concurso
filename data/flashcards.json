@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-11-24",
   "exams": [
     {
       "id": "cgu-2026",
@@ -15913,6 +15913,618 @@
       "revision": 1,
       "conceptIds": [
         "journalism-ethics-revision"
+      ]
+    },
+    {
+      "id": "tr-reporting-event-time",
+      "term": "Tempo do evento × tempo da publicação",
+      "definition": "Tempo do evento é quando o fato ocorreu; captura, primeira postagem, recebimento e publicação são marcas diferentes. A distinção evita atribuir ao fato o horário de circulação do conteúdo.",
+      "example": "Um vídeo aparece às 07h58 e chega à redação às 08h15; sem confirmar a captura, nenhum dos dois horários prova quando ocorreu a cena.",
+      "confusion": "Horário da postagem não é automaticamente horário da gravação ou do evento.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "3. Cronologia: quatro relógios e um quinto momento editorial"
+      },
+      "source": {
+        "title": "UNESCO — Journalism, Fake News & Disinformation (2018)",
+        "url": "https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf",
+        "locator": "Módulo 6 — verificação de conteúdo visual"
+      },
+      "contrast": {
+        "prompt": "Vídeo postado às 07h58 comprova que o evento ocorreu nesse horário?",
+        "answer": "Não. Postagem, captura, recebimento e evento são tempos distintos."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "event-time-vs-publication-time"
+      ]
+    },
+    {
+      "id": "tr-reporting-source-independence",
+      "term": "Independência entre fontes",
+      "definition": "Fontes são independentes quando suas informações não derivam simplesmente da mesma origem. O critério avalia corroboração, não a quantidade de veículos, perfis ou mensagens.",
+      "example": "Três portais que reproduzem uma captura sindical representam três publicações, mas podem compartilhar uma única origem.",
+      "confusion": "Diversidade de canais não garante independência da evidência.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "4. Mapa de origem e independência entre fontes"
+      },
+      "source": {
+        "title": "UNESCO — Journalism, Fake News & Disinformation (2018)",
+        "url": "https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf",
+        "locator": "Módulos sobre verificação e fontes"
+      },
+      "contrast": {
+        "prompt": "Três veículos que republicam a mesma mensagem são três confirmações?",
+        "answer": "Não necessariamente. Rastreie a origem e busque evidências independentes."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "source-independence"
+      ]
+    },
+    {
+      "id": "tr-reporting-provenance",
+      "term": "Proveniência de conteúdo",
+      "definition": "Proveniência é o histórico de origem, obtenção e circulação de um material. Serve para reconstruir de onde veio, quem o transferiu e quais transformações podem ter ocorrido.",
+      "example": "Registrar perfil de origem, URL, horário de recebimento, remetente e conversões feitas em vídeo encaminhado.",
+      "confusion": "Proveniência documentada não prova, sozinha, que a cena retrata o fato alegado.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "5. Proveniência, autenticidade, integridade e cadeia de custódia"
+      },
+      "source": {
+        "title": "European Journalism Centre — Verification Handbook",
+        "url": "https://verificationhandbook.com/book_br/chapter3.php",
+        "locator": "Capítulo 3 — verificação de conteúdo gerado por usuário"
+      },
+      "contrast": {
+        "prompt": "Conhecer a origem de um vídeo prova que o evento mostrado ocorreu?",
+        "answer": "Não. Proveniência descreve a trajetória; conteúdo e contexto ainda precisam ser verificados."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "content-provenance"
+      ]
+    },
+    {
+      "id": "tr-reporting-hash-limit",
+      "term": "Hash: limite probatório",
+      "definition": "Hash criptográfico ajuda a detectar se os bytes mudaram depois do cálculo. Serve para controle de integridade posterior, mas não autentica autor, captura, local, horário ou veracidade.",
+      "example": "Hash do vídeo recebido permanece igual; isso não demonstra que foi gravado no terminal ou naquela manhã.",
+      "confusion": "Integridade posterior não equivale à autenticidade da origem.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "5. Proveniência, autenticidade, integridade e cadeia de custódia"
+      },
+      "source": {
+        "title": "NIST — FIPS 180-4, Secure Hash Standard",
+        "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+        "locator": "Resumo criptográfico usado para detectar alteração desde a geração do digest"
+      },
+      "contrast": {
+        "prompt": "Hash igual prova que o vídeo é autêntico?",
+        "answer": "Não. Indica que os bytes comparados não mudaram desde o hash; origem e conteúdo exigem outras verificações."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "hash-integrity-limit"
+      ]
+    },
+    {
+      "id": "tr-reporting-source-scope",
+      "term": "Alcance do testemunho",
+      "definition": "O relato sustenta aquilo que a fonte percebeu diretamente, dentro de seu campo de observação. É evidência situada, a confrontar com outras fontes e registros.",
+      "example": "Quem ouviu um estrondo pode relatar o som, mas não afirmar que viu uma explosão ou conhece sua causa.",
+      "confusion": "Testemunho direto de um detalhe não comprova toda a interpretação do fato.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "6. Avaliar fontes: acesso, competência, interesse e alcance"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Arts. 8º, 9º e 12"
+      },
+      "contrast": {
+        "prompt": "Quem ouviu um estrondo confirma que houve explosão?",
+        "answer": "Não. Pode confirmar o que ouviu, não a origem ou causa que não presenciou."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "witness-scope"
+      ]
+    },
+    {
+      "id": "tr-reporting-attributed-vs-confirmed",
+      "term": "Informação atribuída × corroborada",
+      "definition": "Informação atribuída registra que uma fonte declarou; informação corroborada tem sustentação adicional adequada. A distinção evita apresentar a versão de uma parte como fato independente.",
+      "example": "A empresa afirma que uma unidade foi isolada; a redação atribui a informação enquanto busca registro ou confirmação adicional.",
+      "confusion": "Publicar declaração com atribuição não significa que a redação confirmou seu conteúdo.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "7. Matriz de alegações e estados de confirmação"
+      },
+      "source": {
+        "title": "UNESCO — Journalism, Fake News & Disinformation (2018)",
+        "url": "https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf",
+        "locator": "Módulos de verificação e avaliação de fontes"
+      },
+      "contrast": {
+        "prompt": "Declaração oficial entre aspas está automaticamente verificada?",
+        "answer": "Não. A atribuição confirma quem declarou; o conteúdo pode exigir evidência independente."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "attribution-vs-corroboration"
+      ]
+    },
+    {
+      "id": "tr-reporting-negative-evidence",
+      "term": "Negativa limitada ao escopo",
+      "definition": "Uma negativa deve ser formulada no alcance real da busca, método e período. Evita converter ausência de registro ou confirmação em prova geral de inexistência.",
+      "example": "“Não havia ordem de evacuação até 09h05” não prova ausência de risco, impacto ambiental ou ocorrência.",
+      "confusion": "Ausência de evidência não é automaticamente evidência de ausência.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "7. Matriz de alegações e estados de confirmação"
+      },
+      "source": {
+        "title": "UNESCO — Journalism, Fake News & Disinformation (2018)",
+        "url": "https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf",
+        "locator": "Módulos sobre verificação e limites da evidência"
+      },
+      "contrast": {
+        "prompt": "A inexistência de ordem de evacuação prova que não havia risco?",
+        "answer": "Não. Só permite afirmar que a ordem não havia sido emitida no escopo temporal informado."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "negative-evidence-scope"
+      ]
+    },
+    {
+      "id": "tr-reporting-environmental-sample",
+      "term": "Amostra ambiental: metadados essenciais",
+      "definition": "A interpretação exige identificar meio, unidade, local, horário, método, laboratório, limite de detecção, representatividade e cadeia de custódia.",
+      "example": "Medição pontual de água não representa automaticamente toda a costa nem demonstra causalidade sem método e contexto.",
+      "confusion": "Número sem unidade, método e local não sustenta conclusão ambiental abrangente.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "8. Dados técnicos e ambientais: método antes da manchete"
+      },
+      "source": {
+        "title": "UNESCO — Journalism, Fake News & Disinformation (2018)",
+        "url": "https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf",
+        "locator": "Fact-checking e verificação de evidências"
+      },
+      "contrast": {
+        "prompt": "Uma amostra perto do terminal prova contaminação de toda a região?",
+        "answer": "Não. Representatividade depende do plano de amostragem, local, tempo, método e comparação."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "environmental-sample-scope"
+      ]
+    },
+    {
+      "id": "tr-reporting-denominator-context",
+      "term": "Denominador e comparabilidade",
+      "definition": "O denominador informa a base de uma taxa ou proporção. Permite comparar períodos sem confundir crescimento de contagens com mudança de risco, exposição ou cobertura do registro.",
+      "example": "Mais ocorrências podem decorrer de maior atividade, cobertura de notificações ou aumento real da taxa; compare bases equivalentes.",
+      "confusion": "Número absoluto e taxa não respondem à mesma pergunta.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "8. Dados técnicos e ambientais: método antes da manchete"
+      },
+      "source": {
+        "title": "UNESCO — Journalism, Fake News & Disinformation (2018)",
+        "url": "https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf",
+        "locator": "Fact-checking 101 — contextualização de afirmações"
+      },
+      "contrast": {
+        "prompt": "Aumento de contagens prova aumento proporcional do risco?",
+        "answer": "Não. Verifique denominador, exposição, definição, período e comparabilidade."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "denominator-comparability"
+      ]
+    },
+    {
+      "id": "tr-reporting-right-of-reply",
+      "term": "Contraditório: pergunta específica",
+      "definition": "Ouvir a parte exige apresentar alegações e elementos concretos, formular perguntas claras, registrar contato e conceder prazo razoável. Busca obter versão sem transferir controle editorial.",
+      "example": "Enviar a alegação de três feridos, origem da mensagem e perguntas sobre registros de atendimento e medidas adotadas.",
+      "confusion": "Direito de resposta não significa aprovação prévia nem prova automática da versão recebida.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "9. Contraditório: ouvir não é endossar"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Art. 12, inciso I"
+      },
+      "contrast": {
+        "prompt": "Perguntar apenas “comente” basta para ouvir a parte acusada?",
+        "answer": "Não. Apresente alegação e elementos relevantes, com perguntas claras e prazo proporcional."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "right-of-reply-specificity"
+      ]
+    },
+    {
+      "id": "tr-reporting-correction-update",
+      "term": "Correção × atualização",
+      "definition": "Atualização acrescenta informação nova; correção reconhece erro factual ou inexatidão anterior. A distinção mantém histórico transparente e evita ocultar falhas em mudança silenciosa.",
+      "example": "Trocar “três feridos” por “uma pessoa avaliada” porque a primeira informação estava errada exige correção clara.",
+      "confusion": "Uma correção não deve ser disfarçada como atualização.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "10. Publicação, atualização e correção"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Arts. 8º e 12, inciso VI"
+      },
+      "contrast": {
+        "prompt": "Se o título factual estava errado, basta atualizá-lo sem explicar?",
+        "answer": "Não. Corrija com clareza e destaque proporcional, registrando a alteração."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "correction-vs-update"
+      ]
+    },
+    {
+      "id": "tr-reporting-source-confidentiality",
+      "term": "Sigilo da fonte e identificação indireta",
+      "definition": "Proteger fonte confidencial exige controlar acesso e evitar detalhes que permitam reconhecê-la. Reduz risco de retaliação e preserva confiança, sem dispensar a verificação.",
+      "example": "Omitir nome, turno e setor quando a combinação desses dados identificaria a trabalhadora que forneceu documento.",
+      "confusion": "Retirar o nome não garante anonimato se o contexto reidentifica a pessoa.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "11. Proteção de fontes e segurança operacional"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Arts. 5º, 6º, VI, e 7º, IV — sigilo e proteção contra identificação de fontes/pessoas sob risco"
+      },
+      "contrast": {
+        "prompt": "Omitir o nome basta para proteger uma fonte?",
+        "answer": "Não. Cargo, turno, setor e contexto podem permitir identificação indireta."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "source-confidentiality-context"
+      ]
+    },
+    {
+      "id": "tr-reporting-chain-of-custody",
+      "term": "Cadeia de custódia editorial",
+      "definition": "Registro de recebimento, preservação, acesso, cópias e transferências. Permite rastrear a trajetória do arquivo e detectar alterações no processo de apuração.",
+      "example": "Guardar o vídeo, registrar remetente e horário, gerar cópia de trabalho e anotar quem acessou ou converteu o arquivo.",
+      "confusion": "Registro editorial não equivale automaticamente a perícia ou certificação judicial.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "5. Proveniência, autenticidade, integridade e cadeia de custódia"
+      },
+      "source": {
+        "title": "European Journalism Centre — Verification Handbook",
+        "url": "https://verificationhandbook.com/book_br/chapter9.php",
+        "locator": "Capítulo 9 — processo e checklist de verificação"
+      },
+      "contrast": {
+        "prompt": "Preservar e registrar vídeo torna a redação uma perícia oficial?",
+        "answer": "Não. Melhora rastreabilidade editorial, mas não substitui perícia formal."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "editorial-chain-of-custody"
+      ]
+    },
+    {
+      "id": "tr-reporting-official-source-scope",
+      "term": "Fonte oficial: competência e limite",
+      "definition": "Fonte oficial é relevante para atos e posições dentro de sua competência. A atribuição institucional não autoriza extrapolar para áreas técnicas, períodos ou conclusões que não avaliou.",
+      "example": "Defesa Civil confirma que não emitiu ordem de evacuação até 09h05; isso não comprova ausência de risco ambiental.",
+      "confusion": "Autoridade institucional não significa competência universal nem confirmação independente de todas as alegações.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "6. Avaliar fontes: acesso, competência, interesse e alcance"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Arts. 8º e 12"
+      },
+      "contrast": {
+        "prompt": "A Defesa Civil pode confirmar sozinha que não houve impacto ambiental?",
+        "answer": "Não necessariamente. Limite a informação à competência e ao escopo efetivamente avaliados."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "official-source-scope"
+      ]
+    },
+    {
+      "id": "tr-reporting-operational-risk",
+      "term": "Segurança operacional na publicação",
+      "definition": "Detalhes operacionais devem ser avaliados pelo risco concreto de facilitar invasão, sabotagem ou dano. Isso não autoriza ocultar genericamente fatos de interesse público que possam ser divulgados com segurança.",
+      "example": "Informar medidas gerais e efeitos comunitários sem publicar mapas de acesso ou rotinas de proteção.",
+      "confusion": "Segurança operacional não significa sigilo automático de toda informação sobre uma instalação.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "12. Decidir publicar: urgência, dano e interesse público"
+      },
+      "source": {
+        "title": "UNESCO — Journalism, Fake News & Disinformation (2018)",
+        "url": "https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf",
+        "locator": "Ética e avaliação do impacto da informação"
+      },
+      "contrast": {
+        "prompt": "Qualquer informação sobre instalação energética deve ser omitida?",
+        "answer": "Não. Avalie o risco de cada detalhe e preserve divulgação segura de fatos de interesse público."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "operational-risk-publication"
+      ]
+    },
+    {
+      "id": "tr-reporting-lai-document-lead",
+      "term": "Pedido pela LAI como pista documental",
+      "definition": "Quando dirigido a entidade sujeita à LAI, o pedido pode localizar registros existentes. A resposta é fonte a verificar, não prova automática de todas as interpretações do documento.",
+      "example": "Solicitar relatório com período, pontos de coleta e método; depois conferir autoria, versão, unidade e contexto.",
+      "confusion": "Pedido de acesso não comprova o fato; a LAI não se aplica automaticamente a qualquer empresa ou documento.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "13. Pedidos de informação: pista documental, não prova"
+      },
+      "source": {
+        "title": "Lei nº 12.527/2011 — texto atualizado",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html",
+        "locator": "Arts. 7º, 10 e 11"
+      },
+      "contrast": {
+        "prompt": "Receber documento via LAI prova todas as afirmações dele?",
+        "answer": "Não. Examine autoria, integridade, método e contexto."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "lai-document-as-lead"
+      ]
+    },
+    {
+      "id": "tr-reporting-publish-threshold",
+      "term": "Limiar de publicação proporcional",
+      "definition": "A decisão considera força da evidência, gravidade da afirmação, urgência, interesse público e dano potencial. Permite publicar fatos sustentados enquanto outras alegações seguem em apuração.",
+      "example": "Publicar isolamento informado pela empresa e avaliação de uma pessoa confirmada, mas não afirmar vazamento ou três feridos sem evidência.",
+      "confusion": "Cautela não exige silêncio total; urgência não transforma rumor em fato.",
+      "topic": "Produção noticiosa e apuração",
+      "note": {
+        "articleId": "art-144-reporting-lab-operational-incident-transpetro-2026",
+        "section": "12. Decidir publicar: urgência, dano e interesse público"
+      },
+      "source": {
+        "title": "FENAJ — Princípios Éticos que regem o Jornalismo (2026)",
+        "url": "https://fenaj.org.br/principios-eticos-que-regem-o-jornalismo-comissao-nacional-de-etica-da-fenaj/",
+        "locator": "Publicação de 12/05/2026; arts. 8º, 11 e 12 citados"
+      },
+      "contrast": {
+        "prompt": "É preciso esperar a apuração inteira terminar antes de publicar qualquer fato?",
+        "answer": "Não. Publique fatos sustentados, atribua versões e explicite o que segue em apuração."
+      },
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "publication-threshold"
       ]
     }
   ]

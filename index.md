@@ -93,6 +93,7 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 - [[3 - Materias/Comunicacao/127 - fontes jornalisticas classificacao credibilidade sigilo e diversidade|Fontes: tipos, credibilidade, sigilo e pluralidade]]
 - [[3 - Materias/Comunicacao/128 - reportagem jornalistica estrutura narrativa dados e contexto|Reportagem: estrutura, narrativa, dados e contexto]]
 - [[3 - Materias/Comunicacao/129 - simulado inedito pauta apuracao fontes e reportagem|Simulado inédito: pauta, apuração, fontes e reportagem (15 questões)]]
+- [[3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia|Oficina integrada de apuração jornalística — incidente operacional, evidências e decisão editorial (15 questões difíceis)]]
 - [[3 - Materias/Comunicacao/130 - linguagem jornalistica titulos subtitulos e hierarquia editorial|Linguagem jornalística: títulos, subtítulos e hierarquia editorial]]
 - [[3 - Materias/Comunicacao/131 - agencias de noticias distribuicao e modelos de circulacao|Agências de notícias: distribuição, produção e circulação]]
 - [[3 - Materias/Comunicacao/132 - arquitetura da informacao usabilidade e infografia jornalistica|Arquitetura da informação, usabilidade e infografia jornalística]]
