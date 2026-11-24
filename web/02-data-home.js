@@ -486,6 +486,36 @@ function abrirDisciplina(categoria, atualizarRota = true) {
             "art-73b824d09ac16e25", "art-b6e9314c28d7f05a"
         ].includes(artigo.articleId))
         : artigos;
+    // Checklist de acompanhamento por tópico: o estado é salvo localmente por
+    // concurso e matéria, sem alterar o conteúdo editorial dos artigos.
+    const chaveChecklist = "concurso-topicos-concluidos-v1";
+    const lerChecklist = () => {
+        try {
+            const valor = JSON.parse(localStorage.getItem(chaveChecklist) || "{}");
+            return valor && typeof valor === "object" ? valor : {};
+        } catch (_) { return {}; }
+    };
+    const progressoChecklist = lerChecklist();
+    const escopoChecklist = concursoSelecionadoId + "::" + categoria;
+    const concluidosChecklist = new Set(Array.isArray(progressoChecklist[escopoChecklist])
+        ? progressoChecklist[escopoChecklist] : []);
+    const atualizarProgressoChecklist = (id, marcado) => {
+        const atual = lerChecklist();
+        const itens = new Set(Array.isArray(atual[escopoChecklist]) ? atual[escopoChecklist] : []);
+        if (marcado) itens.add(id); else itens.delete(id);
+        atual[escopoChecklist] = [...itens];
+        try { localStorage.setItem(chaveChecklist, JSON.stringify(atual)); }
+        catch (_) { console.warn("Não foi possível salvar o checklist de tópicos."); }
+    };
+    const statusChecklist = document.createElement("p");
+    statusChecklist.className = "mensagem-busca";
+    statusChecklist.setAttribute("aria-live", "polite");
+    const atualizarRotuloChecklist = () => {
+        statusChecklist.textContent = concluidosChecklist.size + " de " + artigosNaLista.length + " tópicos concluídos";
+    };
+    atualizarRotuloChecklist();
+    if (artigosNaLista.length) disciplinaAcoes.appendChild(statusChecklist);
+
     artigosNaLista.forEach((artigo, idx) => {
         const acao = document.createElement("a");
         acao.className = "disciplina-acao";
@@ -508,11 +538,32 @@ function abrirDisciplina(categoria, atualizarRota = true) {
         `;
 
         acao.addEventListener("click", (e) => {
+            if (e.target.closest(".topico-check")) { e.preventDefault(); e.stopPropagation(); return; }
             if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
             e.preventDefault();
             abrirArtigo(artigo, true, "", origem);
         });
 
+        const idTopico = artigo.articleId || artigo.sourcePath || artigo.titulo;
+        const checkWrap = document.createElement("label");
+        checkWrap.className = "topico-check";
+        checkWrap.title = "Marcar tópico como concluído";
+        checkWrap.style.cssText = "display:flex;align-items:center;justify-content:center;flex:0 0 42px;min-height:42px;cursor:pointer;margin-left:auto;";
+        const check = document.createElement("input");
+        check.type = "checkbox";
+        check.checked = concluidosChecklist.has(idTopico);
+        check.setAttribute("aria-label", "Marcar como concluído: " + tituloFormatado);
+        check.style.cssText = "width:19px;height:19px;accent-color:var(--accent-blue,#d49a24);cursor:pointer;";
+        check.addEventListener("click", event => event.stopPropagation());
+        check.addEventListener("change", event => {
+            event.stopPropagation();
+            if (check.checked) concluidosChecklist.add(idTopico);
+            else concluidosChecklist.delete(idTopico);
+            atualizarProgressoChecklist(idTopico, check.checked);
+            atualizarRotuloChecklist();
+        });
+        checkWrap.appendChild(check);
+        acao.appendChild(checkWrap);
         disciplinaAcoes.appendChild(acao);
     });
 
