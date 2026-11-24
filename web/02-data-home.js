@@ -248,6 +248,25 @@ function renderizarPainelConcursoHome() {
         </div>
     `;
 
+    // A biblioteca da Transpetro tem uma trilha própria: oferecer o guia do edital
+    // diretamente no painel, sem exigir que a pessoa procure o hub na lista de matérias.
+    if (concursoAtivo.id === "transpetro-2026-jornalismo") {
+        const guia = todosOsArtigos.find(artigo => artigo.articleId === "art-8d2f5a6c9b1e4730");
+        if (guia) {
+            const acessoGuia = document.createElement("a");
+            acessoGuia.className = "concurso-btn-opcao";
+            acessoGuia.href = rotaDoArtigo(guia);
+            acessoGuia.textContent = "abrir guia da Ênfase 11 — Jornalismo";
+            acessoGuia.setAttribute("aria-label", "Abrir guia e mapa do edital da Transpetro, Ênfase 11 — Jornalismo");
+            acessoGuia.addEventListener("click", (event) => {
+                if (event.metaKey || event.ctrlKey || event.shiftKey || event.button === 1) return;
+                event.preventDefault();
+                abrirArtigo(guia, true);
+            });
+            conteudo.appendChild(acessoGuia);
+        }
+    }
+
     // Um único registro por controle: evita callbacks sobrescritos em renderizações e DOMs simplificados.
     conteudo.querySelectorAll(".concurso-btn-opcao").forEach(botao => {
         if (botao.dataset?.concursoId) {
