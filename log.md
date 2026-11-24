@@ -1,3 +1,13 @@
+## [2026-11-24] Transpetro 2026.4 | publicação e auditoria do material #145 confirmadas
+
+- PR #20 integrado: oficina de entrevista, reportagem e edição (#145), 18 flashcards, plano, guia, índice e catálogo atualizados.
+- PR #21 integrado: actions/deploy-pages atualizado para v5.
+- PR #22 integrado: workflow aguarda a indexação do artefato antes de executar o deploy, evitando a corrida observada entre upload e consulta da API.
+- CI de conteúdo, catálogo, identidade dos artigos, privacidade, busca e build aprovados; verificação visual do lote 02 aprovada.
+- Publicação própria concluída com sucesso no run 45405521344; auditoria pós-publicação concluída com sucesso no run 45405781632.
+- Auditoria ao vivo confirmou 541 artigos no manifesto, 48 corpos Markdown selecionados sincronizados (incluindo o #145), catálogo, índice de busca, glossário e coleção/interface de flashcards correspondentes ao build.
+- O material #145 está confirmado no site público; a publicação foi verificada após a integração na branch principal.
+
 ## [2026-11-24] infraestrutura | robustez da publicação do Pages
 
 - O build e os testes do conteúdo #145 passaram. A publicação automática do Pages para o commit principal foi confirmada pelo workflow de implantação do GitHub, mas o workflow próprio falhou ao consultar o artefato imediatamente após o upload: a API retornou zero artefatos por uma janela de indexação, embora o artefato aparecesse logo depois.
