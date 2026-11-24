@@ -384,9 +384,13 @@ Sem consultar:
 ## 19. Referências e limites
 
 - **UNESCO.** Ireton, Cherilyn; Posetti, Julie (eds.). *Journalism, “Fake News” & Disinformation: Handbook for Journalism Education and Training* (2018), especialmente Módulo 6, avaliação de fontes e verificação visual. [PDF da UNESCO](https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf).
-- **European Journalism Centre.** *Verification Handbook*, versão em português brasileiro. [Manual](https://verificationhandbook.com/book_br/about.php) · [Capítulo sobre geolocalização](https://verificationhandbook.com/book_br/chapter9.php).
+- **European Journalism Centre.** *Verification Handbook*, versão em português brasileiro. [Manual](https://verificationhandbook.com/book_br/about.php) · [UGC](https://verificationhandbook.com/book_br/chapter3.php) · [Imagens](https://verificationhandbook.com/book_br/chapter4.php) · [Vídeos](https://verificationhandbook.com/book_br/chapter5.php) · [Processo e checklist](https://verificationhandbook.com/book_br/chapter9.php).
 - **FENAJ.** *Código de Ética dos Jornalistas Brasileiros*, arts. 8º, 9º, 11 e 12. [Página oficial](https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/).
 - **FENAJ.** *Princípios Éticos que regem o Jornalismo* (12/05/2026). [Publicação oficial](https://fenaj.org.br/principios-eticos-que-regem-o-jornalismo-comissao-nacional-de-etica-da-fenaj/).
 - **Lei nº 12.527/2011 (LAI)**, texto atualizado, arts. 7º, 10 e 11. [Câmara dos Deputados](https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html).
+
+A FENAJ informa que o Código atualmente disponibilizado está em processo de revisão e que a publicação atualizada de um novo texto está prevista para 2027; esta oficina utiliza os dispositivos do Código atualmente apresentado pela entidade e não antecipa versão futura.
+
+O NIST descreve o padrão de hash como método para gerar resumos usados a fim de detectar se mensagens foram alteradas desde a geração do resumo. Isso sustenta o uso limitado do hash descrito nesta nota, não a autenticação da origem. [NIST FIPS 180-4 — Secure Hash Standard](https://csrc.nist.gov/pubs/fips/180-4/upd1/final).
 
 Matriz de alegações, estados editoriais e cadeia de custódia são instrumentos didáticos; não substituem perícia, orientação jurídica, protocolos de segurança ou política editorial do veículo.

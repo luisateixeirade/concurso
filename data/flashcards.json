@@ -16000,8 +16000,8 @@
       },
       "source": {
         "title": "European Journalism Centre — Verification Handbook",
-        "url": "https://verificationhandbook.com/book_br/about.php",
-        "locator": "Manual brasileiro de verificação de conteúdo gerado por usuários"
+        "url": "https://verificationhandbook.com/book_br/chapter3.php",
+        "locator": "Capítulo 3 — verificação de conteúdo gerado por usuário"
       },
       "contrast": {
         "prompt": "Conhecer a origem de um vídeo prova que o evento mostrado ocorreu?",
@@ -16035,9 +16035,9 @@
         "section": "5. Proveniência, autenticidade, integridade e cadeia de custódia"
       },
       "source": {
-        "title": "European Journalism Centre — Verification Handbook",
-        "url": "https://verificationhandbook.com/book_br/about.php",
-        "locator": "Princípios de preservação e verificação"
+        "title": "NIST — FIPS 180-4, Secure Hash Standard",
+        "url": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+        "locator": "Resumo criptográfico usado para detectar alteração desde a geração do digest"
       },
       "contrast": {
         "prompt": "Hash igual prova que o vídeo é autêntico?",
@@ -16323,9 +16323,9 @@
         "section": "11. Proteção de fontes e segurança operacional"
       },
       "source": {
-        "title": "UNESCO — Journalism, Fake News & Disinformation (2018)",
-        "url": "https://www.unesco.org/sites/default/files/journalism_fake_news_disinformation_print_friendly_0.pdf",
-        "locator": "Princípios éticos, confidencialidade e trabalho com fontes"
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Arts. 5º, 6º, VI, e 7º, IV — sigilo e proteção contra identificação de fontes/pessoas sob risco"
       },
       "contrast": {
         "prompt": "Omitir o nome basta para proteger uma fonte?",
@@ -16360,8 +16360,8 @@
       },
       "source": {
         "title": "European Journalism Centre — Verification Handbook",
-        "url": "https://verificationhandbook.com/book_br/about.php",
-        "locator": "Manual de verificação de conteúdo gerado por usuários"
+        "url": "https://verificationhandbook.com/book_br/chapter9.php",
+        "locator": "Capítulo 9 — processo e checklist de verificação"
       },
       "contrast": {
         "prompt": "Preservar e registrar vídeo torna a redação uma perícia oficial?",
