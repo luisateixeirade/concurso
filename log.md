@@ -1,3 +1,9 @@
+## [2026-11-24] infraestrutura | robustez da publicação do Pages
+
+- O build e os testes do conteúdo #145 passaram. A publicação automática do Pages para o commit principal foi confirmada pelo workflow de implantação do GitHub, mas o workflow próprio falhou ao consultar o artefato imediatamente após o upload: a API retornou zero artefatos por uma janela de indexação, embora o artefato aparecesse logo depois.
+- Atualizado o deploy para actions/deploy-pages v5 (PR #21); a falha persistiu porque a consulta era feita poucos décimos de segundo após o upload.
+- PR #22 adiciona permissão actions:read e uma espera ativa de até 60 segundos, consultando a API do próprio run até que o artefato com nome correspondente à tentativa esteja visível. A auditoria pós-publicação permanece obrigatória; não declarar o corpo do artigo publicado antes da comparação ao vivo.
+
 ## [2026-11-24] Transpetro 2026.4 | oficina de entrevista, reportagem e edição (#145)
 
 - Examinado o estado da branch principal: a oficina #144 e a auditoria de corpo do Pages (#19) já estavam integradas; o calendário aponta Produção Noticiosa II para 25/11.
