@@ -16526,6 +16526,654 @@
       "conceptIds": [
         "publication-threshold"
       ]
+    },
+    {
+      "id": "tr145-open-question",
+      "term": "Pergunta aberta",
+      "definition": "Formulação que convida a fonte a descrever, explicar ou narrar, sem restringir previamente a resposta.",
+      "example": "“Como a mudança alterará a rotina de carregamento?”",
+      "confusion": "Não substitui perguntas fechadas de confirmação; ambas têm funções diferentes.",
+      "topic": "Produção noticiosa e entrevista",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "3. Perguntas: da pauta ao roteiro"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Sourcing e verificação"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-open-question"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar pergunta aberta em uma pauta de energia?",
+        "answer": "Não substitui perguntas fechadas de confirmação; ambas têm funções diferentes."
+      }
+    },
+    {
+      "id": "tr145-probing-question",
+      "term": "Pergunta de aprofundamento",
+      "definition": "Follow-up que solicita fundamento, exemplo, documento, unidade, período ou precisão para testar uma declaração.",
+      "example": "“Qual linha de base sustenta o percentual e onde está a memória de cálculo?”",
+      "confusion": "Não é repetição da pergunta inicial; busca tornar a resposta verificável.",
+      "topic": "Produção noticiosa e entrevista",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "3. Perguntas: da pauta ao roteiro"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Arts. 7º e 12º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-probing-question"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar pergunta de aprofundamento em uma pauta de energia?",
+        "answer": "Não é repetição da pergunta inicial; busca tornar a resposta verificável."
+      }
+    },
+    {
+      "id": "tr145-leading-question",
+      "term": "Pergunta indutiva",
+      "definition": "Pergunta que embute uma premissa ou direciona a resposta para uma conclusão não demonstrada.",
+      "example": "“Por que a empresa escondeu as demissões?”",
+      "confusion": "Pergunta firme não precisa pressupor culpa; apresente a evidência e peça explicação.",
+      "topic": "Produção noticiosa e entrevista",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "3. Perguntas: da pauta ao roteiro"
+      },
+      "source": {
+        "title": "BBC — Editorial Guidelines",
+        "url": "https://downloads.bbc.co.uk/guidelines/editorialguidelines/pdfs/bbc-editorial-guidelines-whole-document.pdf",
+        "locator": "Seção 3 — Accuracy"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-leading-question"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar pergunta indutiva em uma pauta de energia?",
+        "answer": "Pergunta firme não precisa pressupor culpa; apresente a evidência e peça explicação."
+      }
+    },
+    {
+      "id": "tr145-double-barrelled-question",
+      "term": "Pergunta dupla",
+      "definition": "Pergunta que reúne duas ou mais questões independentes, dificultando identificar a qual delas a fonte respondeu.",
+      "example": "“O sistema é seguro e reduzirá as emissões?”",
+      "confusion": "Dividir segurança operacional e desempenho ambiental em perguntas separadas melhora a precisão.",
+      "topic": "Produção noticiosa e entrevista",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "3. Perguntas: da pauta ao roteiro"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Accuracy e sourcing"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-double-barrelled-question"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar pergunta dupla em uma pauta de energia?",
+        "answer": "Dividir segurança operacional e desempenho ambiental em perguntas separadas melhora a precisão."
+      }
+    },
+    {
+      "id": "tr145-funnel-interview",
+      "term": "Sequência em funil na entrevista",
+      "definition": "Organização que parte de pergunta ampla, aprofunda detalhes e termina com checagem, documentos e pontos pendentes.",
+      "example": "Começar com “o que mudou?” e depois perguntar método, período, unidade e registro.",
+      "confusion": "Não é roteiro rígido; o repórter deve acompanhar respostas e novas pistas.",
+      "topic": "Produção noticiosa e entrevista",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "4. Condução: escuta, registro e verificação"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Art. 12, I e II"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-funnel-interview"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar sequência em funil na entrevista em uma pauta de energia?",
+        "answer": "Não é roteiro rígido; o repórter deve acompanhar respostas e novas pistas."
+      }
+    },
+    {
+      "id": "tr145-on-record",
+      "term": "On the record",
+      "definition": "Condição em que a informação pode ser publicada com identificação e atribuição previamente acordadas.",
+      "example": "Declaração atribuída nominalmente à porta-voz, com cargo confirmado.",
+      "confusion": "Não significa que a declaração esteja automaticamente comprovada; continua sujeita a verificação.",
+      "topic": "Produção noticiosa e fontes",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "5. Acordos de atribuição, sigilo e embargo"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Sourcing e ground rules"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-on-record"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar on the record em uma pauta de energia?",
+        "answer": "Não significa que a declaração esteja automaticamente comprovada; continua sujeita a verificação."
+      }
+    },
+    {
+      "id": "tr145-off-record-terms",
+      "term": "Off the record",
+      "definition": "Acordo de não publicação da informação nos termos definidos previamente entre fonte e jornalista.",
+      "example": "Antes da conversa, as partes delimitam que determinado trecho não será publicado.",
+      "confusion": "A expressão varia entre redações; esclarecer alcance e uso como pista antes de receber a informação.",
+      "topic": "Produção noticiosa e fontes",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "5. Acordos de atribuição, sigilo e embargo"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Sourcing e ground rules"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-off-record-terms"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar off the record em uma pauta de energia?",
+        "answer": "A expressão varia entre redações; esclarecer alcance e uso como pista antes de receber a informação."
+      }
+    },
+    {
+      "id": "tr145-background-attribution",
+      "term": "Background e atribuição indireta",
+      "definition": "Condição em que a fonte aceita publicação com forma de identificação limitada, definida de modo explícito.",
+      "example": "Atribuição à função ou ao setor, se essa forma foi combinada e não expõe a pessoa.",
+      "confusion": "Não há significado universal; a redação deve registrar exatamente o que pode ser atribuído.",
+      "topic": "Produção noticiosa e fontes",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "5. Acordos de atribuição, sigilo e embargo"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Sourcing e anonimato"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-background-attribution"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar background e atribuição indireta em uma pauta de energia?",
+        "answer": "Não há significado universal; a redação deve registrar exatamente o que pode ser atribuído."
+      }
+    },
+    {
+      "id": "tr145-embargo",
+      "term": "Embargo jornalístico",
+      "definition": "Acordo de publicação a partir de data e hora determinadas; não equivale, por si só, a sigilo ou off the record.",
+      "example": "Relatório pode ser publicado depois das 10h de uma data acordada.",
+      "confusion": "Embargo não transforma automaticamente o conteúdo em confidencial e exige clareza sobre o acordo.",
+      "topic": "Produção noticiosa e fontes",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "5. Acordos de atribuição, sigilo e embargo"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Sourcing e ground rules"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-embargo"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar embargo jornalístico em uma pauta de energia?",
+        "answer": "Embargo não transforma automaticamente o conteúdo em confidencial e exige clareza sobre o acordo."
+      }
+    },
+    {
+      "id": "tr145-direct-quote-fidelity",
+      "term": "Fidelidade da citação direta",
+      "definition": "Aspas devem reproduzir fala efetiva sem alterar sentido, ênfase ou contexto; cortes não podem distorcer.",
+      "example": "Manter a ressalva “nos equipamentos substituídos” ao citar a estimativa de emissões.",
+      "confusion": "Não reescrever a fala para torná-la elegante; se necessário, usar paráfrase fiel.",
+      "topic": "Produção noticiosa e edição",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "6. Citação direta, paráfrase e fidelidade"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Quotes"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-direct-quote-fidelity"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar fidelidade da citação direta em uma pauta de energia?",
+        "answer": "Não reescrever a fala para torná-la elegante; se necessário, usar paráfrase fiel."
+      }
+    },
+    {
+      "id": "tr145-paraphrase",
+      "term": "Paráfrase jornalística",
+      "definition": "Reprodução indireta do sentido de uma fala em palavras do repórter, sem aspas e com atribuição.",
+      "example": "A empresa disse que o percentual é uma projeção restrita aos equipamentos substituídos.",
+      "confusion": "Paráfrase não autoriza acrescentar conclusões que a fonte não expressou.",
+      "topic": "Produção noticiosa e edição",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "6. Citação direta, paráfrase e fidelidade"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Quotes e attribution"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-paraphrase"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar paráfrase jornalística em uma pauta de energia?",
+        "answer": "Paráfrase não autoriza acrescentar conclusões que a fonte não expressou."
+      }
+    },
+    {
+      "id": "tr145-quote-mining",
+      "term": "Quote mining",
+      "definition": "Seleção de trecho literal que, retirado do contexto, produz interpretação enganosa da fala.",
+      "example": "Citar “redução de 30%” e omitir que o percentual se refere apenas aos equipamentos substituídos.",
+      "confusion": "A literalidade das palavras não garante fidelidade ao sentido global.",
+      "topic": "Produção noticiosa e edição",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "6. Citação direta, paráfrase e fidelidade"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Quotes e context"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-quote-mining"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar quote mining em uma pauta de energia?",
+        "answer": "A literalidade das palavras não garante fidelidade ao sentido global."
+      }
+    },
+    {
+      "id": "tr145-right-of-reply",
+      "term": "Contraditório na apuração jornalística",
+      "definition": "Oportunidade concreta para pessoas ou instituições alvo de alegações responderem antes da publicação, com perguntas específicas e prazo razoável.",
+      "example": "Enviar à empresa a alegação de impacto e o documento que a sustenta, solicitando esclarecimentos.",
+      "confusion": "Não concede aprovação ou veto sobre a reportagem; silêncio não prova culpa.",
+      "topic": "Produção noticiosa e ética",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "9. Contraditório, atualização e correção"
+      },
+      "source": {
+        "title": "FENAJ — Código de Ética dos Jornalistas Brasileiros",
+        "url": "https://fenaj.org.br/codigo-de-etica-dos-jornalistas-brasileiros/",
+        "locator": "Art. 12, I"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-right-of-reply"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar contraditório na apuração jornalística em uma pauta de energia?",
+        "answer": "Não concede aprovação ou veto sobre a reportagem; silêncio não prova culpa."
+      }
+    },
+    {
+      "id": "tr145-source-scope",
+      "term": "Escopo de conhecimento da fonte",
+      "definition": "Limite do que a fonte observou, participou, documentou ou pode afirmar com competência.",
+      "example": "Trabalhador relata seu treinamento, mas não sabe se haverá desligamentos em outras áreas.",
+      "confusion": "Experiência direta é valiosa, mas não autoriza generalização para toda a organização.",
+      "topic": "Produção noticiosa e fontes",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "2. Da pauta ao objetivo de cada entrevista"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Sourcing e avaliação de fontes"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-source-scope"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar escopo de conhecimento da fonte em uma pauta de energia?",
+        "answer": "Experiência direta é valiosa, mas não autoriza generalização para toda a organização."
+      }
+    },
+    {
+      "id": "tr145-lead-vs-headline",
+      "term": "Lide e título: funções distintas",
+      "definition": "Lide apresenta o núcleo informativo; título sintetiza o foco e deve ser sustentado pelo conjunto da matéria.",
+      "example": "Lide atribui projeção e delimita escopo; título destaca a estimativa sem ampliar o objeto.",
+      "confusion": "Título não é licença para exagerar nem substitui a contextualização do lide.",
+      "topic": "Produção noticiosa e edição",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "7. Da entrevista à reportagem: seleção e hierarquia"
+      },
+      "source": {
+        "title": "BBC — Editorial Guidelines",
+        "url": "https://downloads.bbc.co.uk/guidelines/editorialguidelines/pdfs/bbc-editorial-guidelines-whole-document.pdf",
+        "locator": "Seção 3 — Accuracy"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-lead-vs-headline"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar lide e título: funções distintas em uma pauta de energia?",
+        "answer": "Título não é licença para exagerar nem substitui a contextualização do lide."
+      }
+    },
+    {
+      "id": "tr145-headline-proportionality",
+      "term": "Proporcionalidade do título",
+      "definition": "O título deve manter o mesmo escopo, grau de certeza e relação causal sustentados no texto.",
+      "example": "“Empresa estima corte nos equipamentos” em vez de “terminal reduzirá emissões em 30%”.",
+      "confusion": "Atribuir a declaração não corrige automaticamente um título que induz conclusão mais ampla.",
+      "topic": "Produção noticiosa e edição",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "8. Edição de título, linha fina e chamadas"
+      },
+      "source": {
+        "title": "Society of Professional Journalists — Code of Ethics",
+        "url": "https://www.spj.org/spj-code-of-ethics/",
+        "locator": "Seek Truth and Report It — contexto e precisão"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-headline-proportionality"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar proporcionalidade do título em uma pauta de energia?",
+        "answer": "Atribuir a declaração não corrige automaticamente um título que induz conclusão mais ampla."
+      }
+    },
+    {
+      "id": "tr145-update-vs-correction",
+      "term": "Atualização versus correção",
+      "definition": "Atualização acrescenta informação nova; correção reconhece e corrige erro ou inexatidão já publicado.",
+      "example": "Corrigir título que ampliou para todo o terminal um percentual restrito aos equipamentos.",
+      "confusion": "Acrescentar ressalva sem corrigir chamada enganosa não resolve o erro que continua circulando.",
+      "topic": "Produção noticiosa e edição",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "9. Contraditório, atualização e correção"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Corrections"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-update-vs-correction"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar atualização versus correção em uma pauta de energia?",
+        "answer": "Acrescentar ressalva sem corrigir chamada enganosa não resolve o erro que continua circulando."
+      }
+    },
+    {
+      "id": "tr145-mobilization-vs-job",
+      "term": "Mobilização de trabalhadores versus emprego",
+      "definition": "Mobilização é unidade que precisa ser definida; não equivale automaticamente a vaga, posto permanente ou pessoa distinta.",
+      "example": "180 mobilizações podem contar entradas, turnos ou pessoas repetidas, conforme o documento.",
+      "confusion": "Não converter número de mobilizações em empregos sem definição, período e denominador.",
+      "topic": "Produção noticiosa e dados",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-145-interview-reportage-editing-transpetro-2026",
+        "section": "1. Caso-base: modernização de um terminal costeiro fictício"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Accuracy, sourcing e contexto"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-24",
+      "revision": 1,
+      "conceptIds": [
+        "tr145-mobilization-vs-job"
+      ],
+      "contrast": {
+        "prompt": "Como aplicar mobilização de trabalhadores versus emprego em uma pauta de energia?",
+        "answer": "Não converter número de mobilizações em empregos sem definição, período e denominador."
+      }
     }
   ]
 }

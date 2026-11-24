@@ -104,6 +104,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 - [[3 - Materias/Comunicacao/128 - reportagem jornalistica estrutura narrativa dados e contexto|Reportagem: estrutura, narrativa, dados e contexto]]
 - [[3 - Materias/Comunicacao/129 - simulado inedito pauta apuracao fontes e reportagem|Simulado inédito: pauta, apuração, fontes e reportagem (15 questões)]]
 - [[3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia|Oficina integrada de apuração: incidente operacional, evidências e decisão editorial (15 questões difíceis)]] — laboratório de cronologia, proveniência, independência entre fontes, matriz de alegações, dados ambientais, contraditório e limiar de publicação.
+- [[3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica|Oficina #145 — entrevista, reportagem e edição: perguntas, atribuição, citações, lide e manchete (15 questões difíceis)]] — aplicação prática de escuta, follow-up, acordos com fontes, fidelidade de citações, hierarquia e correção; complementa #128/#130.
 - [[3 - Materias/Comunicacao/130 - linguagem jornalistica titulos subtitulos e hierarquia editorial|Linguagem jornalística: título, subtítulo, lide, intertítulos e edição]]
 - [[3 - Materias/Comunicacao/133 - jornalismo socioambiental complexidade transversalidade e cobertura|Jornalismo socioambiental: complexidade e transversalidade]]
 - [[3 - Materias/Comunicacao/134 - simulado arquitetura agencias titulos e socioambiental|Simulado: edição, agências, digital e socioambiental (12 questões)]]
@@ -157,7 +158,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 | 22/11 | Comunicação pública | Interesse público, cidadania, tipos e instrumentos; [[3 - Materias/Comunicacao/142 - comunicacao publica cidadania participacao e accountability|Material 142]] e revisão do 138 |
 | 23/11 | LGPD, ética e redes oficiais | Exceção jornalística, bases legais, dados sensíveis/públicos, LAI × LGPD, imagens, DMs e incidentes; [[3 - Materias/Comunicacao/143 - LGPD etica e redes oficiais casos aplicados|Material 143]] |
 | 24/11 | Produção noticiosa I | Revisar 125–127 e aplicar a [[3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia|oficina #144]]: cronologia, evidências, fontes independentes, dados ambientais, contraditório e decisão editorial; 15 questões difíceis |
-| 25/11 | Produção noticiosa II | Entrevista, reportagem, lide, títulos, edição, gêneros e dados; 128–130 |
+| 25/11 | Produção noticiosa II | Revisar 128–130 e aplicar a [[3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica|oficina #145]]: entrevista, escuta, atribuição, citações, lide/manchete e correção; 15 questões difíceis |
 | 26/11 | Assessoria | Release, press kit, coletiva, exclusiva, relacionamento e mensuração; 139 |
 | 27/11 | Jornalismo digital, UX e visualização | Arquitetura, usabilidade, acessibilidade, infografia e dados; 132 |
 | 28/11 | Sustentabilidade I | RSC, ODS, gestão ambiental, materialidade, indicadores e circularidade |

@@ -1,3 +1,13 @@
+## [2026-11-24] Transpetro 2026.4 | oficina de entrevista, reportagem e edição (#145)
+
+- Examinado o estado da branch principal: a oficina #144 e a auditoria de corpo do Pages (#19) já estavam integradas; o calendário aponta Produção Noticiosa II para 25/11.
+- Criada a oficina #145, sem repetir a teoria-base #128/#130: roteiro por tipo de fonte, perguntas abertas/fechadas/follow-up, atribuição e embargo, fidelidade de citações, edição de lide/manchete e correção.
+- Incluídas 15 questões autorais difíceis com gabarito comentado e distribuição equilibrada (3 por alternativa A–E), além de 18 flashcards.
+- Atualizados plano, guia verticalizado, índice geral, catálogo de matérias e banco de flashcards.
+- Incluída a nota #145 na auditoria de corpo do GitHub Pages para comparar o arquivo publicado com o build; mensagem da auditoria ajustada para descrever corretamente o conjunto de artigos.
+- O cenário é fictício; não atribui projeto, número, declaração ou ocorrência real à Transpetro. Fontes editoriais: FENAJ, Reuters, SPJ, BBC e edital oficial.
+- Banco após inclusão: 475 flashcards totais; 101 vinculados à Transpetro.
+
 ## [2026-10-13] estratégia | calibração mais rigorosa de Português
 
 - Registrado como **sinal provisório**, e não como nota oficial, o pós-prova de Português da Dataprev: reconstrução de memória + gabarito preliminar sugerem desempenho inferior ao observado nos simulados.

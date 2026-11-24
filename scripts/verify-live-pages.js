@@ -108,6 +108,7 @@ for (let tentativa = 1; tentativa <= 6; tentativa += 1) {
       const materiaisAuditoria = [
         '3 - Materias/Comunicacao/143 - LGPD etica e redes oficiais casos aplicados.md',
         '3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia.md',
+        '3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica.md',
         '3 - Materias/Direito Constitucional/06 - poder legislativo.md',
         '3 - Materias/Direito Constitucional/08 - poder judiciario e controle de constitucionalidade.md',
         '3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md',
@@ -168,7 +169,7 @@ for (let tentativa = 1; tentativa <= 6; tentativa += 1) {
         const local = fs.readFileSync(localPath, 'utf8');
         if (publicado !== local) throw new Error('Nota auditada diverge do build publicado: ' + recurso);
       }
-      console.log(`✓ ${materiaisAuditoria.length} artigos auditados com corpo Markdown sincronizado no Pages, incluindo os quinze artigos exclusivos da CGU, além dos artigos históricos de Orçamento Público.`);
+      console.log(`✓ ${materiaisAuditoria.length} artigos selecionados auditados com corpo Markdown sincronizado no Pages.`);
       console.log('✓ Glossário, interface e índice de busca sincronizados no Pages.');
       console.log('✓ Coleção e interface dos flashcards sincronizadas no Pages.');
       console.log('✓ Catálogo de matérias por concurso sincronizado no Pages.');
