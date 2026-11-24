@@ -26,7 +26,7 @@ const ctx={
   localStorage:{setItem:(k,v)=>saved.push([k,v])},
   dadosConcursosEstrategicos:concursos,dadosCatalogoMaterias:catalogo,
   concursoSelecionadoId:'cgu-2026',todasAsPastas,informacoesDisciplinas:{'Auditoria Governamental':{numero:'14'}},
-  todosOsArtigos:[{articleId:'art-e1d0a2026ca8f010',titulo:'Relatório de estudos da Câmara'}],
+  todosOsArtigos:[{articleId:'art-e1d0a2026ca8f010',titulo:'Relatório de estudos da Câmara'},{articleId:'art-8d2f5a6c9b1e4730',titulo:'Guia Transpetro Jornalismo'}],
   limparNomeCategoria:s=>s.toLowerCase(),obterRotaCategoria:s=>'#/disciplina/'+s,abrirDisciplina(){},
   rotaDoArtigo:()=> '#/artigo/art-e1d0a2026ca8f010',abrirArtigo(){}
 };
@@ -50,6 +50,9 @@ conferir('cgu-2026',15);
 assert.ok(!cards().some(x=>x.innerHTML.includes('língua portuguesa')));
 ctx.selecionarConcurso('dataprev-2026');conferir('dataprev-2026',6);
 assert.ok(!cards().some(x=>x.innerHTML.includes('auditoria governamental')));
+ctx.selecionarConcurso('transpetro-2026-jornalismo');conferir('transpetro-2026-jornalismo',1);
+assert.ok(cards()[0].innerHTML.includes('jornalismo'));
+assert.ok(nodes['concurso-home-conteudo'].children.some(x=>x.textContent==='abrir guia da Ênfase 11 — Jornalismo'), 'Transpetro deve oferecer acesso direto ao guia específico');
 ctx.selecionarConcurso('camara-2026');conferir('camara-2026',11);
 const botao=nodes['concurso-home-conteudo'].buttons.find(x=>x.dataset.concursoId==='cgu-2026');
 assert.ok(botao);botao.click();conferir('cgu-2026',15);
