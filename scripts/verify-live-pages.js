@@ -107,6 +107,7 @@ for (let tentativa = 1; tentativa <= 6; tentativa += 1) {
       // Verifique o corpo dos artigos PL11–15, PL17–22 e os materiais já monitorados.
       const materiaisAuditoria = [
         '3 - Materias/Comunicacao/143 - LGPD etica e redes oficiais casos aplicados.md',
+        '3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia.md',
         '3 - Materias/Direito Constitucional/06 - poder legislativo.md',
         '3 - Materias/Direito Constitucional/08 - poder judiciario e controle de constitucionalidade.md',
         '3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md',
