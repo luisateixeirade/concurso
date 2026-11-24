@@ -44,7 +44,7 @@ A pauta é relevante, mas as alegações têm graus diferentes de sustentação.
 | Unidade isolada após alarme | Nota da empresa às 08h40 | Atribuída | Registro ou confirmação adicional, se central |
 | Vídeo mostra T-7 naquela manhã | Cópia sem original/metadados | Não verificada | Origem, local e horário da captura |
 | Três trabalhadores feridos | Mensagem sindical encaminhada | Não confirmada | Origem, atendimento e número |
-| Uma pessoa foi avaliada | Serviço de saúde e empresa | Corroborada nesse escopo | Não inferir gravidade, causa ou internação |
+| Uma pessoa foi avaliada | Serviço de saúde e empresa | Convergente nesse escopo; independência das confirmações a testar | Não inferir gravidade, causa ou internação |
 | Produto atingiu manguezal | Captura sem origem/documento | Não verificada | Medição, local, horário, método e rastreabilidade |
 | Não houve evacuação | Defesa Civil: nenhuma ordem até 09h05 | Confirmada nesse escopo | Não prova ausência de risco/impacto |
 
