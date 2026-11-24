@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -103,6 +104,21 @@ jobs:
         with:
           path: ./_site
           name: github-pages-${{ github.run_attempt }}
+      - name: Aguardar visibilidade do artefato no GitHub Actions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: |
+          for tentativa in $(seq 1 12); do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --jq '.artifacts[].name' | grep -Fxq "$ARTIFACT_NAME"; then
+              echo "Artefato $ARTIFACT_NAME visível para a API do GitHub."
+              exit 0
+            fi
+            echo "Artefato $ARTIFACT_NAME ainda não indexado ($tentativa/12); aguardando 5 segundos."
+            sleep 5
+          done
+          echo "::error::O artefato $ARTIFACT_NAME não ficou visível após 60 segundos."
+          exit 1
       - id: deployment
         name: Publicar no Pages
         uses: actions/deploy-pages@v5
