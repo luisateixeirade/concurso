@@ -3,7 +3,7 @@ title: "Transpetro 2026 — plano de reta final de 19/11 a 05/12"
 type: "planejamento"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-22
+updated: 2026-11-24
 ---
 
 # Transpetro 2026 — plano de reta final
@@ -58,11 +58,13 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Incidente: contenção, evidência, acionamento interno imediato, comunicação pelo controlador quando exigida (regra geral 3 dias úteis) e registro mínimo de 5 anos; revisar atualização da ANPD (Lei 15.352/2026).
 - Recuperação ativa: 10 distinções sem consulta; registrar erros, não presumir que o material entregue foi estudado.
 
-### 24/11 — Produção noticiosa I
-- Pauta, recorte, hipótese, perguntas e planejamento.
-- Fontes primárias/secundárias, oficiais, testemunhais, documentais e especialistas.
-- Verificação, triangulação, independência, atribuição, sigilo e contraditório.
-- Treinar: decidir o que pode ser publicado e o que ainda não está comprovado.
+### 24/11 — Produção noticiosa I: laboratório de apuração
+- Recuperar sem consulta 125–127: pauta/hipótese, evidência, fonte direta/indireta, independência e triangulação.
+- Aplicar a [[3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia|Oficina integrada #144]] a um caso inteiramente fictício de ocorrência em terminal costeiro.
+- Construir cronologia separando evento, captura, postagem, recebimento e publicação; preservar proveniência/cadeia de custódia sem confundir hash com autenticidade.
+- Preencher matriz de alegações: corroborada no escopo, atribuída, em disputa, não verificada e contraditada; revisar dados técnicos/ambientais, contraditório, segurança operacional e correção.
+- Resolver as 15 questões difíceis sem consulta; corrigir distratores e registrar apenas dúvidas que efetivamente surgirem.
+- **Entrega editorial:** oficina #144 e 17 flashcards. Material publicado não equivale a estudo realizado nem a retenção.
 
 ### 25/11 — Produção noticiosa II
 - Entrevista, reportagem, lide, sublide, título, linha fina, antetítulo e intertítulo.

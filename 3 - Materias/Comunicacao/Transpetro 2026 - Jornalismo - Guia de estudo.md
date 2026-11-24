@@ -5,7 +5,7 @@ title: "Transpetro 2026 — Jornalismo: guia e mapa do edital"
 type: "hub"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-22
+updated: 2026-11-24
 ---
 
 # Transpetro 2026 — Comunicação Social: Jornalismo
@@ -103,6 +103,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 - [[3 - Materias/Comunicacao/127 - fontes jornalisticas classificacao credibilidade sigilo e diversidade|Fontes: tipos, credibilidade, sigilo e pluralidade]]
 - [[3 - Materias/Comunicacao/128 - reportagem jornalistica estrutura narrativa dados e contexto|Reportagem: estrutura, narrativa, dados e contexto]]
 - [[3 - Materias/Comunicacao/129 - simulado inedito pauta apuracao fontes e reportagem|Simulado inédito: pauta, apuração, fontes e reportagem (15 questões)]]
+- [[3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia|Oficina integrada de apuração: incidente operacional, evidências e decisão editorial (15 questões difíceis)]] — laboratório de cronologia, proveniência, independência entre fontes, matriz de alegações, dados ambientais, contraditório e limiar de publicação.
 - [[3 - Materias/Comunicacao/130 - linguagem jornalistica titulos subtitulos e hierarquia editorial|Linguagem jornalística: título, subtítulo, lide, intertítulos e edição]]
 - [[3 - Materias/Comunicacao/133 - jornalismo socioambiental complexidade transversalidade e cobertura|Jornalismo socioambiental: complexidade e transversalidade]]
 - [[3 - Materias/Comunicacao/134 - simulado arquitetura agencias titulos e socioambiental|Simulado: edição, agências, digital e socioambiental (12 questões)]]
@@ -155,7 +156,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 | 21/11 | Teoria crítica e contemporaneidade | Frankfurt, Estudos Culturais, Williams, McLuhan, midiatização, plataformas; simulado 141 |
 | 22/11 | Comunicação pública | Interesse público, cidadania, tipos e instrumentos; [[3 - Materias/Comunicacao/142 - comunicacao publica cidadania participacao e accountability|Material 142]] e revisão do 138 |
 | 23/11 | LGPD, ética e redes oficiais | Exceção jornalística, bases legais, dados sensíveis/públicos, LAI × LGPD, imagens, DMs e incidentes; [[3 - Materias/Comunicacao/143 - LGPD etica e redes oficiais casos aplicados|Material 143]] |
-| 24/11 | Produção noticiosa I | Pauta, recorte, fontes, verificação, triangulação e contraditório; 125–127 |
+| 24/11 | Produção noticiosa I | Revisar 125–127 e aplicar a [[3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia|oficina #144]]: cronologia, evidências, fontes independentes, dados ambientais, contraditório e decisão editorial; 15 questões difíceis |
 | 25/11 | Produção noticiosa II | Entrevista, reportagem, lide, títulos, edição, gêneros e dados; 128–130 |
 | 26/11 | Assessoria | Release, press kit, coletiva, exclusiva, relacionamento e mensuração; 139 |
 | 27/11 | Jornalismo digital, UX e visualização | Arquitetura, usabilidade, acessibilidade, infografia e dados; 132 |
