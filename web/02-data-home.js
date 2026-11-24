@@ -322,9 +322,13 @@ function renderizarPastas() {
     todasCategorias.forEach(categoria => {
         const registro = materiaPorCategoria.get(categoria);
         const infoBase = informacoesDisciplinas[categoria] || {};
+        const quantidadeVinculada = registro?.articleSourcePaths?.length;
+        const resumoDoCatalogo = Number.isInteger(quantidadeVinculada)
+            ? `${quantidadeVinculada} artigo${quantidadeVinculada === 1 ? "" : "s"} + guia principal`
+            : ((todasAsPastas[categoria]?.length || 0) + " artigos disponíveis");
         const info = {
             numero: registro ? String(registro.ordem).padStart(2, "0") : (infoBase.numero || numerosNovos.get(categoria)),
-            resumo: infoBase.resumo || ((todasAsPastas[categoria]?.length || 0) + " artigos disponíveis")
+            resumo: infoBase.resumo || resumoDoCatalogo
         };
         const nomeExibicao = registro?.rotulo?.toLowerCase() || limparNomeCategoria(categoria);
 
