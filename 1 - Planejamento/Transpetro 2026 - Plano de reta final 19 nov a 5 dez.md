@@ -66,10 +66,14 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Resolver as 15 questões difíceis sem consulta; corrigir distratores e registrar apenas dúvidas que efetivamente surgirem.
 - **Entrega editorial:** oficina #144 e 17 flashcards. Material publicado não equivale a estudo realizado nem a retenção.
 
-### 25/11 — Produção noticiosa II
-- Entrevista, reportagem, lide, sublide, título, linha fina, antetítulo e intertítulo.
-- Valores-notícia; gêneros; informação × opinião; narrativa, dados e multimídia.
-- Revisar erros do simulado 129 e fazer bateria de questões.
+### 25/11 — Produção noticiosa II: entrevista, reportagem e edição
+- Recuperar sem consulta 128–130: estrutura narrativa, lide/sublide, título, linha fina, antetítulo e intertítulo; não confundir função com nomenclatura variável.
+- Aplicar a [[3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica|Oficina #145]] ao caso fictício de modernização de terminal: preparar perguntas para porta-voz, engenheiro, sindicato, trabalhador, moradora e autoridade portuária.
+- Treinar perguntas abertas, fechadas, de aprofundamento, indutivas e duplas; praticar escuta, follow-up e teste de acesso da fonte.
+- Delimitar acordos de atribuição antes da conversa; distinguir on the record, background, off the record e embargo sem presumir definições universais.
+- Editar citações e paráfrases, construir lide e título proporcionais e revisar chamadas; separar projeção, medição, declaração e resultado.
+- Resolver as 15 questões difíceis sem consulta e registrar dúvidas reais; recuperar os erros de #128–130.
+- **Entrega editorial:** oficina #145 e 18 flashcards. Material publicado não equivale a estudo realizado nem a retenção.
 
 ### 26/11 — Assessoria de imprensa
 - Release, press kit, coletiva, exclusiva, media training e atendimento.
