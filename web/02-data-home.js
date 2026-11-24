@@ -324,7 +324,9 @@ function renderizarPastas() {
         const infoBase = informacoesDisciplinas[categoria] || {};
         const quantidadeVinculada = registro?.articleSourcePaths?.length;
         const resumoDoCatalogo = Number.isInteger(quantidadeVinculada)
-            ? `${quantidadeVinculada} artigo${quantidadeVinculada === 1 ? "" : "s"} + guia principal`
+            ? (concursoSelecionadoId === "transpetro-2026-jornalismo"
+                ? `6 blocos do edital · ${quantidadeVinculada} artigos + guia principal`
+                : `${quantidadeVinculada} artigo${quantidadeVinculada === 1 ? "" : "s"} + guia principal`)
             : ((todasAsPastas[categoria]?.length || 0) + " artigos disponíveis");
         const info = {
             numero: registro ? String(registro.ordem).padStart(2, "0") : (infoBase.numero || numerosNovos.get(categoria)),
