@@ -109,6 +109,8 @@ for (let tentativa = 1; tentativa <= 6; tentativa += 1) {
         '3 - Materias/Comunicacao/143 - LGPD etica e redes oficiais casos aplicados.md',
         '3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia.md',
         '3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica.md',
+        '3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability.md',
+        '3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability.md',
         '3 - Materias/Direito Constitucional/06 - poder legislativo.md',
         '3 - Materias/Direito Constitucional/08 - poder judiciario e controle de constitucionalidade.md',
         '3 - Materias/Direito Constitucional/10 - processo legislativo e poder constituinte.md',
