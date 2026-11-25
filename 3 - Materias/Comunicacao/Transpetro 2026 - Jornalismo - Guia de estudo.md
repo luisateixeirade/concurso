@@ -133,6 +133,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 - [[3 - Materias/Comunicacao/131 - agencias de noticias distribuicao e modelos de circulacao|Agências de notícias: distribuição e circulação]]
 - [[3 - Materias/Comunicacao/132 - arquitetura da informacao usabilidade e infografia jornalistica|Arquitetura da informação, usabilidade e infografia]]
 - [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|Oficina avançada de assessoria de imprensa — atendimento, sala de imprensa e accountability]] — triagem, ficha técnica, Q&A, LAI, acesso parcial, versionamento e limites editoriais.
+- [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|Simulado avançado de assessoria de imprensa — atendimento, newsroom e accountability (15 questões difíceis)]].
 
 **Foco:** diferenciar press release de notícia; press kit de material de divulgação isolado; coletiva de exclusiva; arquitetura da informação de design visual; usabilidade de estética; infografia de mera ilustração.
 
@@ -160,7 +161,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 | 23/11 | LGPD, ética e redes oficiais | Exceção jornalística, bases legais, dados sensíveis/públicos, LAI × LGPD, imagens, DMs e incidentes; [[3 - Materias/Comunicacao/143 - LGPD etica e redes oficiais casos aplicados|Material 143]] |
 | 24/11 | Produção noticiosa I | Revisar 125–127 e aplicar a [[3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia|oficina #144]]: cronologia, evidências, fontes independentes, dados ambientais, contraditório e decisão editorial; 15 questões difíceis |
 | 25/11 | Produção noticiosa II | Revisar 128–130 e aplicar a [[3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica|oficina #145]]: entrevista, escuta, atribuição, citações, lide/manchete e correção; 15 questões difíceis |
-| 26/11 | Assessoria | Revisar 08 e 139; aplicar a [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|oficina avançada]]: atendimento, fact sheet, newsroom, LAI, acesso parcial e accountability |
+| 26/11 | Assessoria | Revisar 08 e 139; estudar a [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|oficina teórica]] e resolver o [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|simulado avançado]]: atendimento, fact sheet, newsroom, LAI, acesso parcial e accountability |
 | 27/11 | Jornalismo digital, UX e visualização | Arquitetura, usabilidade, acessibilidade, infografia e dados; 132 |
 | 28/11 | Sustentabilidade I | RSC, ODS, gestão ambiental, materialidade, indicadores e circularidade |
 | 29/11 | Sustentabilidade II | ESG, relatos, certificações, greenwashing e simulado integrado |

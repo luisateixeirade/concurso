@@ -80,7 +80,7 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Aplicar a [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|Oficina avançada de assessoria de imprensa — sala de imprensa, fluxo de atendimento e accountability]]: triagem de demanda, fact sheet, Q&A, sala de imprensa digital, LAI, acesso parcial e correção rastreável.
 - Distinguir prazo interno de atendimento do prazo legal da LAI; separar consulta jornalística informal de pedido formal de acesso.
 - Revisar o enquadramento de contratação de comunicação institucional sem universalizar a IN SECOM/PR para entidades fora do SICOM.
-- Resolver as 15 questões sem consulta; registrar dúvidas reais. A publicação do material não comprova estudo, acerto ou retenção.
+- Resolver o [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|simulado avançado de atendimento, newsroom e accountability]] sem consulta; registrar dúvidas reais. A publicação do material não comprova estudo, acerto ou retenção. A publicação do material não comprova estudo, acerto ou retenção.
 
 ### 27/11 — Jornalismo digital, UX e visualização
 - Arquitetura da informação, taxonomia, rotulagem, navegação e busca.

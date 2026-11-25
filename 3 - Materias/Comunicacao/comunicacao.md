@@ -168,6 +168,7 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 - [[3 - Materias/Comunicacao/07 - gestao de crises|07 • Gestão de crises]]
 - [[3 - Materias/Comunicacao/08 - assessoria de imprensa|08 • Assessoria de imprensa]]
 - [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|Oficina avançada de assessoria de imprensa — sala de imprensa, atendimento e accountability]]
+- [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|Simulado avançado — atendimento, newsroom e accountability (15 questões)]]
 - [[3 - Materias/Comunicacao/11 - etica em comunicacao|11 • Ética em comunicação]]
 
 ## Marketing e Branding
