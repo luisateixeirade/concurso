@@ -75,11 +75,12 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Resolver as 15 questões difíceis sem consulta e registrar dúvidas reais; recuperar os erros de #128–130.
 - **Entrega editorial:** oficina #145 e 18 flashcards. Material publicado não equivale a estudo realizado nem a retenção.
 
-### 26/11 — Assessoria de imprensa
-- Release, press kit, coletiva, exclusiva, media training e atendimento.
-- Relacionamento com jornalistas, veículos e agências; distribuição e republicação.
-- Distinguir comunicação de interesse público de promoção institucional.
-- Exercício: transformar comunicado interessado em pauta jornalística verificável.
+### 26/11 — Assessoria de imprensa: atendimento, sala de imprensa e accountability
+- Recuperar sem consulta [[3 - Materias/Comunicacao/08 - assessoria de imprensa|Assessoria de imprensa]] e [[3 - Materias/Comunicacao/139 - simulado assessoria de imprensa produtos relacionamento e mensuracao|Simulado aplicado — assessoria de imprensa, produtos, relacionamento e mensuração]]: release, press kit, coletiva, exclusiva, media training, mailing, clipping e avaliação.
+- Aplicar a [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|Oficina avançada de assessoria de imprensa — sala de imprensa, fluxo de atendimento e accountability]]: triagem de demanda, fact sheet, Q&A, sala de imprensa digital, LAI, acesso parcial e correção rastreável.
+- Distinguir prazo interno de atendimento do prazo legal da LAI; separar consulta jornalística informal de pedido formal de acesso.
+- Revisar o enquadramento de contratação de comunicação institucional sem universalizar a IN SECOM/PR para entidades fora do SICOM.
+- Resolver as 15 questões sem consulta; registrar dúvidas reais. A publicação do material não comprova estudo, acerto ou retenção.
 
 ### 27/11 — Jornalismo digital, UX e visualização
 - Arquitetura da informação, taxonomia, rotulagem, navegação e busca.

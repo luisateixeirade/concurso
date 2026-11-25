@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-11-25",
   "exams": [
     {
       "id": "cgu-2026",
@@ -17173,6 +17173,438 @@
       "contrast": {
         "prompt": "Como aplicar mobilização de trabalhadores versus emprego em uma pauta de energia?",
         "answer": "Não converter número de mobilizações em empregos sem definição, período e denominador."
+      }
+    },
+    {
+      "id": "tr146-factsheet-release",
+      "term": "Fact sheet × release",
+      "definition": "O release apresenta uma pauta em forma narrativa; a ficha técnica organiza dados, unidades, período, método, fonte e limites para verificação.",
+      "example": "A ficha discrimina o percentual estimado apenas para os equipamentos substituídos; o release contextualiza a notícia.",
+      "confusion": "Não tratar a ficha como slogan nem usar o release para ampliar o escopo do indicador.",
+      "topic": "Assessoria de imprensa e governança da informação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "2. Produtos documentais: finalidade e limites"
+      },
+      "source": {
+        "title": "Jorge Duarte — Assessoria de imprensa",
+        "url": "https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/referencias/Assessoria%20de%20imprensa%20-%20Jorge%20Duarte.md",
+        "locator": "Produtos e relacionamento com a imprensa"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-factsheet-release"
+      ],
+      "contrast": {
+        "prompt": "O que diferencia fact sheet de release?",
+        "answer": "A ficha técnica estrutura dados e limites verificáveis; o release apresenta a pauta em forma narrativa."
+      }
+    },
+    {
+      "id": "tr146-qa-fact-sheet",
+      "term": "Q&A × fact sheet",
+      "definition": "O Q&A prepara respostas para perguntas previsíveis; a ficha técnica reúne dados e metadados verificáveis que sustentam respostas.",
+      "example": "O porta-voz usa o Q&A para organizar a entrevista e consulta a ficha para informar período, unidade e método.",
+      "confusion": "Q&A não é script de evasão nem substitui a validação da fonte primária.",
+      "topic": "Assessoria de imprensa e governança da informação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "2. Produtos documentais: finalidade e limites"
+      },
+      "source": {
+        "title": "Jorge Duarte — Assessoria de imprensa",
+        "url": "https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/referencias/Assessoria%20de%20imprensa%20-%20Jorge%20Duarte.md",
+        "locator": "Atendimento e preparação de porta-vozes"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-qa-fact-sheet"
+      ],
+      "contrast": {
+        "prompt": "Quando usar Q&A e quando usar ficha técnica?",
+        "answer": "Q&A prepara respostas; ficha técnica sustenta respostas com dados, método, período e limites."
+      }
+    },
+    {
+      "id": "tr146-press-query-vs-lai",
+      "term": "Consulta jornalística × pedido formal pela LAI",
+      "definition": "A consulta informal à assessoria segue o fluxo de atendimento; o pedido formal de acesso deve seguir o procedimento da LAI, independentemente da profissão do requerente.",
+      "example": "Uma ligação para a assessoria é triada como demanda de imprensa; um protocolo no SIC segue o rito legal.",
+      "confusion": "Não usar a diferença de canal para afastar pedido formal nem exigir motivo do jornalista.",
+      "topic": "Assessoria de imprensa e acesso à informação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "4. LAI: acesso integral, acesso parcial e canal correto"
+      },
+      "source": {
+        "title": "Lei nº 12.527/2011 — Senado Federal",
+        "url": "https://legis.senado.gov.br/norma/584383/publicacao/34951398",
+        "locator": "Arts. 10 e 11"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-press-query-vs-lai"
+      ],
+      "contrast": {
+        "prompt": "A profissão de jornalista altera o direito de pedir informação pela LAI?",
+        "answer": "Não; o pedido formal segue a LAI sem exigência de motivação."
+      }
+    },
+    {
+      "id": "tr146-sla-vs-lai-deadline",
+      "term": "Meta interna de atendimento × prazo da LAI",
+      "definition": "SLA é meta de serviço definida pela organização; o prazo legal da LAI é o previsto no art. 11 para pedido formal quando o acesso imediato não é possível.",
+      "example": "A meta de retorno em quatro horas não substitui o prazo legal de até 20 dias, prorrogável por mais 10 com justificativa expressa.",
+      "confusion": "Não apresentar meta interna como prazo criado pela lei nem aplicar automaticamente o prazo da LAI a toda pergunta informal.",
+      "topic": "Assessoria de imprensa e acesso à informação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "1. A assessoria como serviço de informação"
+      },
+      "source": {
+        "title": "Lei nº 12.527/2011 — Senado Federal",
+        "url": "https://legis.senado.gov.br/norma/584383/publicacao/34951398",
+        "locator": "Art. 11, §§ 1º e 2º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-sla-vs-lai-deadline"
+      ],
+      "contrast": {
+        "prompt": "Qual é a diferença entre SLA e prazo da LAI?",
+        "answer": "SLA é meta interna; a LAI prevê acesso imediato ou, quando impossível, até 20 dias mais 10 mediante justificativa."
+      }
+    },
+    {
+      "id": "tr146-partial-access",
+      "term": "Acesso parcial na LAI",
+      "definition": "Quando apenas parte do documento é protegida, a LAI assegura acesso ao trecho não sigiloso por certidão, extrato ou cópia com ocultação da parte restrita.",
+      "example": "Uma planilha pode ser fornecida com ocultação de telefones pessoais e de campo cuja restrição tenha fundamento específico.",
+      "confusion": "A presença de um campo protegido não autoriza negar automaticamente o documento inteiro.",
+      "topic": "Assessoria de imprensa e acesso à informação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "4. LAI: acesso integral, acesso parcial e canal correto"
+      },
+      "source": {
+        "title": "Lei nº 12.527/2011 — Senado Federal",
+        "url": "https://legis.senado.gov.br/norma/584383/publicacao/34951398",
+        "locator": "Art. 7º, § 2º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-partial-access"
+      ],
+      "contrast": {
+        "prompt": "Como responder a documento com apenas um trecho legitimamente restrito?",
+        "answer": "Fornecer a parte acessível com ocultação do trecho restrito e fundamento identificado."
+      }
+    },
+    {
+      "id": "tr146-newsroom-metadata",
+      "term": "Metadados da sala de imprensa",
+      "definition": "Metadados tornam documentos e dados localizáveis e interpretáveis: título, objeto, responsável, data, versão, período, método, unidade, fonte e limitações.",
+      "example": "Uma série operacional indica a área responsável, a unidade de contagem e a data da última atualização.",
+      "confusion": "Publicar um PDF sem contexto, versão ou origem não garante transparência utilizável.",
+      "topic": "Assessoria de imprensa e comunicação digital",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "3. Sala de imprensa digital: publicação, rastreabilidade e acesso"
+      },
+      "source": {
+        "title": "Lei nº 12.527/2011 — Senado Federal",
+        "url": "https://legis.senado.gov.br/norma/584383/publicacao/34951398",
+        "locator": "Arts. 3º, 5º e 7º"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-newsroom-metadata"
+      ],
+      "contrast": {
+        "prompt": "Por que metadados são essenciais na sala de imprensa?",
+        "answer": "Eles permitem localizar, interpretar, contextualizar e verificar a versão e a origem do documento."
+      }
+    },
+    {
+      "id": "tr146-version-control",
+      "term": "Versionamento e correção de documento público",
+      "definition": "A versão vigente deve ser identificável; mudanças relevantes precisam de data, registro do que mudou e comunicação aos destinatários que receberam a versão incorreta.",
+      "example": "Uma ficha técnica corrigida mantém indicação clara de versão superada e informa veículos que utilizaram o dado errado.",
+      "confusion": "Substituir silenciosamente um arquivo não corrige o conteúdo que já circulou.",
+      "topic": "Assessoria de imprensa e governança da informação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "3. Sala de imprensa digital: publicação, rastreabilidade e acesso"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Corrections e transparência"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-version-control"
+      ],
+      "contrast": {
+        "prompt": "Por que não basta substituir silenciosamente um PDF corrigido?",
+        "answer": "Porque veículos podem continuar reproduzindo a versão anterior; a correção precisa ser rastreável e comunicada."
+      }
+    },
+    {
+      "id": "tr146-indicator-provenance",
+      "term": "Proveniência de indicador institucional",
+      "definition": "A interpretação de um indicador depende de objeto, escopo, unidade, período, linha de base, método, fonte, status e limitações.",
+      "example": "Uma estimativa de redução em equipamentos substituídos não prova redução idêntica no terminal inteiro.",
+      "confusion": "Percentual sem denominador, escopo e período pode induzir comparação inválida.",
+      "topic": "Assessoria de imprensa e dados",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "6. Alegações, dados e limites de publicação"
+      },
+      "source": {
+        "title": "Lei nº 12.527/2011 — Senado Federal",
+        "url": "https://legis.senado.gov.br/norma/584383/publicacao/34951398",
+        "locator": "Art. 7º, IV — informação primária, íntegra, autêntica e atualizada"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-indicator-provenance"
+      ],
+      "contrast": {
+        "prompt": "O que impede ampliar uma estimativa localizada para toda a instalação?",
+        "answer": "O escopo, a unidade, a linha de base e as condições do cálculo delimitam o que o indicador permite afirmar."
+      }
+    },
+    {
+      "id": "tr146-press-office-workflow",
+      "term": "Fluxo de atendimento da assessoria",
+      "definition": "O atendimento registra, classifica, encaminha, valida, redige, disponibiliza e atualiza a informação conforme a natureza e o risco da demanda.",
+      "example": "Uma pergunta sobre indicador ambiental segue para a área técnica antes de a assessoria formular resposta pública.",
+      "confusion": "A assessoria coordena o fluxo, mas não substitui a fonte técnica nem exerce veto editorial.",
+      "topic": "Assessoria de imprensa e governança da informação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "1. A assessoria como serviço de informação"
+      },
+      "source": {
+        "title": "Jorge Duarte — Assessoria de imprensa",
+        "url": "https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/referencias/Assessoria%20de%20imprensa%20-%20Jorge%20Duarte.md",
+        "locator": "Relacionamento e atendimento à imprensa"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-press-office-workflow"
+      ],
+      "contrast": {
+        "prompt": "Qual é o papel da assessoria no fluxo de atendimento?",
+        "answer": "Coordenar a demanda e facilitar a informação, sem substituir a fonte técnica ou controlar a edição jornalística."
+      }
+    },
+    {
+      "id": "tr146-institutional-communication-law",
+      "term": "Comunicação institucional na Lei nº 12.232/2010",
+      "definition": "Os arts. 20-A e 20-B tratam de comunicação institucional e definem relações com a imprensa e relações públicas como serviços distintos da compra de espaço publicitário.",
+      "example": "A interação planejada com jornalistas é relação com a imprensa; a compra de anúncio é contratação de mídia.",
+      "confusion": "Não classificar toda relação com a imprensa como publicidade paga.",
+      "topic": "Assessoria de imprensa e legislação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "5. Contratação de comunicação institucional: fronteiras legais"
+      },
+      "source": {
+        "title": "Lei nº 12.232/2010 — Câmara dos Deputados",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/2010/lei-12232-29-abril-2010-606101-normaatualizada-pl.html",
+        "locator": "Arts. 20-A e 20-B"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-institutional-communication-law"
+      ],
+      "contrast": {
+        "prompt": "Relação com a imprensa é compra de espaço publicitário?",
+        "answer": "Não; é serviço de comunicação institucional definido nos arts. 20-A e 20-B."
+      }
+    },
+    {
+      "id": "tr146-sicom-state-enterprise",
+      "term": "Contratação de comunicação por estatal no SICOM",
+      "definition": "No escopo da IN SECOM/PR nº 9/2025, alterada pela IN nº 11/2026, empresas públicas, sociedades de economia mista e subsidiárias seguem a Lei nº 13.303/2016 e, subsidiariamente, a Lei nº 12.232/2010.",
+      "example": "Antes de aplicar o procedimento, é necessário verificar se a entidade e a contratação estão no âmbito do SICOM.",
+      "confusion": "Não universalizar a IN para toda estatal ou aplicar automaticamente o mesmo regime da administração direta.",
+      "topic": "Assessoria de imprensa e legislação",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "5. Contratação de comunicação institucional: fronteiras legais"
+      },
+      "source": {
+        "title": "IN SECOM/PR nº 9/2025, alterada pela IN nº 11/2026",
+        "url": "https://www.gov.br/secom/pt-br/acesso-a-informacao/legislacao/IN_92025_alteradapelaIN112026_v3.pdf",
+        "locator": "Arts. 1º e 2º, II"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-sicom-state-enterprise"
+      ],
+      "contrast": {
+        "prompt": "Qual é a ressalva ao aplicar a IN SECOM a uma empresa estatal?",
+        "answer": "A IN é delimitada ao SICOM; no art. 2º, II, indica Lei nº 13.303/2016 e, subsidiariamente, Lei nº 12.232/2010 para estatais abrangidas."
+      }
+    },
+    {
+      "id": "tr146-editorial-autonomy",
+      "term": "Autonomia editorial e correção factual",
+      "definition": "A assessoria pode oferecer documentos e apontar erro factual demonstrável, mas não aprova, veta ou determina o enquadramento editorial da reportagem.",
+      "example": "A organização envia a memória de cálculo para corrigir percentual atribuído ao objeto errado, sem exigir mudança de título favorável.",
+      "confusion": "Fornecer subsídios e solicitar correção fundamentada não equivale a controlar a edição do veículo.",
+      "topic": "Assessoria de imprensa e ética",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-6d4f9b2a81c7e305",
+        "section": "5. Contratação de comunicação institucional: fronteiras legais"
+      },
+      "source": {
+        "title": "Reuters — Standards and Values",
+        "url": "https://reutersagency.com/about/standards-values/",
+        "locator": "Independence, accuracy e corrections"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-25",
+      "revision": 1,
+      "conceptIds": [
+        "tr146-editorial-autonomy"
+      ],
+      "contrast": {
+        "prompt": "A assessoria pode exigir aprovação prévia da matéria?",
+        "answer": "Não; pode oferecer evidência e apontar erro factual, sem veto ou controle editorial."
       }
     }
   ]
