@@ -3,7 +3,7 @@ title: "Transpetro 2026 — plano de reta final de 19/11 a 05/12"
 type: "planejamento"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-24
+updated: 2026-11-26
 ---
 
 # Transpetro 2026 — plano de reta final
@@ -80,13 +80,14 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Aplicar a [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|Oficina avançada de assessoria de imprensa — sala de imprensa, fluxo de atendimento e accountability]]: triagem de demanda, fact sheet, Q&A, sala de imprensa digital, LAI, acesso parcial e correção rastreável.
 - Distinguir prazo interno de atendimento do prazo legal da LAI; separar consulta jornalística informal de pedido formal de acesso.
 - Revisar o enquadramento de contratação de comunicação institucional sem universalizar a IN SECOM/PR para entidades fora do SICOM.
-- Resolver o [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|simulado avançado de atendimento, newsroom e accountability]] sem consulta; registrar dúvidas reais. A publicação do material não comprova estudo, acerto ou retenção. A publicação do material não comprova estudo, acerto ou retenção.
+- Resolver o [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|simulado avançado de atendimento, newsroom e accountability]] sem consulta; registrar dúvidas reais. A publicação do material não comprova estudo, acerto ou retenção.
 
 ### 27/11 — Jornalismo digital, UX e visualização
-- Arquitetura da informação, taxonomia, rotulagem, navegação e busca.
-- Usabilidade × experiência do usuário; acessibilidade e mobile.
-- Infografia, mapas, gráficos, escalas, fontes, unidades e contexto.
-- Questões sobre interfaces e leitura crítica de visualizações.
+- Recuperar sem consulta a nota [[3 - Materias/Comunicacao/132 - arquitetura da informacao usabilidade e infografia jornalistica|#132]]: arquitetura da informação, taxonomia, rotulagem, navegação, usabilidade, UX e infografia.
+- Aplicar a [[3 - Materias/Comunicacao/148 - oficina jornalismo de dados visualizacao e acessibilidade|Oficina #148]]: proveniência, metadados, snapshots, limpeza, junções, ausências, denominadores, quebras de série, incerteza, causalidade, gráficos, mapas e acessibilidade.
+- Resolver o [[3 - Materias/Comunicacao/149 - simulado jornalismo de dados e visualizacao critica|Simulado #149]] com 15 questões autorais sem consulta; revisar cada distrator e registrar somente dúvidas reais.
+- Prática: explicar a origem, a transformação e o limite de um indicador hipotético de energia/infraestrutura.
+- **Entrega editorial:** oficina #148, simulado #149 e 18 flashcards. Publicação não comprova estudo, acerto ou retenção.
 
 ### 28/11 — Sustentabilidade e RSC I
 - ODS, desenvolvimento sustentável, gestão ambiental e circularidade.

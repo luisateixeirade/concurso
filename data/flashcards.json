@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-25",
+  "updated": "2026-11-26",
   "exams": [
     {
       "id": "cgu-2026",
@@ -17605,6 +17605,654 @@
       "contrast": {
         "prompt": "A assessoria pode exigir aprovação prévia da matéria?",
         "answer": "Não; pode oferecer evidência e apontar erro factual, sem veto ou controle editorial."
+      }
+    },
+    {
+      "id": "tr148-data-journalism-method",
+      "term": "Jornalismo de dados como método",
+      "definition": "Prática de reportagem que localiza, avalia, prepara, analisa, contextualiza e verifica dados; não se resume a produzir gráficos.",
+      "example": "Cruzar dados portuários com entrevistas e documentos para investigar uma variação.",
+      "confusion": "A visualização é uma etapa da apuração, não prova autônoma nem substituto de reportagem.",
+      "topic": "Jornalismo de dados",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "1. Jornalismo de dados: método e responsabilidade"
+      },
+      "source": {
+        "title": "Data Journalism Handbook 2 — Towards a Critical Data Practice",
+        "url": "https://datajournalism.com/read/handbook/two",
+        "locator": "Introdução: o que é e para que serve o jornalismo de dados"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-data-journalism-method"
+      ],
+      "contrast": {
+        "prompt": "O que diferencia jornalismo de dados de mera visualização?",
+        "answer": "A visualização é uma etapa; o método inclui origem, análise, contexto, verificação e limites."
+      }
+    },
+    {
+      "id": "tr148-data-provenance",
+      "term": "Proveniência de dados",
+      "definition": "Registro de quem produziu a base, por qual processo, em que período, com quais unidades, cobertura, versão e responsabilidades.",
+      "example": "Identificar se a série da ANP é declaratória mensal ou calculada a partir de volumes medidos diários.",
+      "confusion": "Fonte oficial não significa adequação automática a qualquer pergunta.",
+      "topic": "Fontes e metadados",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "2. Proveniência, metadados e cobertura"
+      },
+      "source": {
+        "title": "ANP — Dados abertos",
+        "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos",
+        "locator": "Inventário e descrição das bases abertas"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-data-provenance"
+      ],
+      "contrast": {
+        "prompt": "O que a proveniência permite verificar?",
+        "answer": "Origem, processo de produção, cobertura, unidade, versão e responsabilidade pelo dado."
+      }
+    },
+    {
+      "id": "tr148-declaratory-vs-measured",
+      "term": "Dado declarado × dado medido",
+      "definition": "Produtos estatísticos podem derivar de declarações de operadores ou de volumes medidos; a diferença de processo deve ser preservada na comparação.",
+      "example": "A ANP descreve painéis mensais consolidados com dados declaratórios e painel diário baseado em volumes medidos.",
+      "confusion": "Não fundir frequências e métodos diferentes como uma única série homogênea.",
+      "topic": "Fontes de energia",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "2. Proveniência, metadados e cobertura"
+      },
+      "source": {
+        "title": "ANP — Painéis dinâmicos de produção",
+        "url": "https://www.gov.br/anp/pt-br/assuntos/exploracao-e-producao-de-oleo-e-gas/paineis-dinamicos-de-producao-de-petroleo-e-gas-natural",
+        "locator": "Descrição dos painéis mensal e diário"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-declaratory-vs-measured"
+      ],
+      "contrast": {
+        "prompt": "Por que separar dados mensais e diários da ANP?",
+        "answer": "Porque origem, método e frequência diferem; a harmonização precisa ser demonstrada."
+      }
+    },
+    {
+      "id": "tr148-snapshot-reproducibility",
+      "term": "Snapshot e reprodutibilidade",
+      "definition": "Snapshot preserva a versão da base consultada; parâmetros, data, arquivo original e transformações permitem reproduzir a análise.",
+      "example": "Guardar a resposta de uma API com parâmetros, horário de consulta e metadados.",
+      "confusion": "O endereço de uma API dinâmica não identifica sozinho a versão efetivamente analisada.",
+      "topic": "Rastreabilidade",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "3. Ingestão, preservação e rastreabilidade"
+      },
+      "source": {
+        "title": "Data Journalism Handbook 2 — Towards a Critical Data Practice",
+        "url": "https://datajournalism.com/read/handbook/two",
+        "locator": "Prática crítica e documentação da investigação"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-snapshot-reproducibility"
+      ],
+      "contrast": {
+        "prompt": "Por que guardar um snapshot de uma base dinâmica?",
+        "answer": "Para identificar a versão analisada e permitir reproduzir ou explicar diferenças posteriores."
+      }
+    },
+    {
+      "id": "tr148-missing-vs-zero",
+      "term": "Ausência × zero",
+      "definition": "Zero é valor; campo ausente pode indicar não resposta, não aplicável, supressão, falha de coleta ou extração.",
+      "example": "Um mês sem registro não deve ser convertido em zero antes de consultar metadados.",
+      "confusion": "Substituir vazios por zero pode reduzir médias e fabricar uma queda.",
+      "topic": "Limpeza de dados",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "4. Limpeza, ausências e junções"
+      },
+      "source": {
+        "title": "IBGE — SIDRA e metadados",
+        "url": "https://www.ibge.gov.br/metadados/sidra",
+        "locator": "Consulta de tabelas, conceitos e documentação estatística"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-missing-vs-zero"
+      ],
+      "contrast": {
+        "prompt": "O que fazer com uma célula vazia?",
+        "answer": "Investigar seu significado nos metadados e com o produtor antes de calcular."
+      }
+    },
+    {
+      "id": "tr148-join-keys",
+      "term": "Chave de junção",
+      "definition": "Identificador usado para combinar bases; deve ser estável, compatível e ter cardinalidade conhecida em cada conjunto.",
+      "example": "Harmonizar códigos de município e períodos antes de relacionar dados portuários e socioeconômicos.",
+      "confusion": "Junção muitos-para-muitos pode duplicar linhas e inflar totais.",
+      "topic": "Preparação e integração",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "4. Limpeza, ausências e junções"
+      },
+      "source": {
+        "title": "IBGE — SIDRA e metadados",
+        "url": "https://www.ibge.gov.br/metadados/sidra",
+        "locator": "Unidades territoriais, tabelas e metadados"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-join-keys"
+      ],
+      "contrast": {
+        "prompt": "Por que conferir a cardinalidade de um join?",
+        "answer": "Para evitar multiplicação de registros e inflação de somas após a combinação."
+      }
+    },
+    {
+      "id": "tr148-denominator",
+      "term": "Denominador pertinente",
+      "definition": "Base de referência que transforma uma contagem em taxa ou intensidade e define a pergunta respondida pelo indicador.",
+      "example": "Ocorrências por trabalhador, por hora de operação ou por milhão de toneladas respondem a perguntas distintas.",
+      "confusion": "Não escolher o denominador apenas porque produz a variação mais favorável.",
+      "topic": "Comparabilidade",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "5. Comparabilidade: unidade, denominador e escala"
+      },
+      "source": {
+        "title": "ANTAQ — Manual de cálculo dos indicadores do Estatístico Aquaviário",
+        "url": "https://www.gov.br/antaq/pt-br/central-de-conteudos/noticias/2025/manual-com-calculo-dos-indicadores-do-estatistico-aquaviario-esta-disponivel-no-site-da-antaq",
+        "locator": "Metodologia de cálculo dos indicadores"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-denominator"
+      ],
+      "contrast": {
+        "prompt": "O que o denominador determina?",
+        "answer": "A unidade comparativa e o significado substantivo da taxa ou intensidade."
+      }
+    },
+    {
+      "id": "tr148-absolute-vs-intensity",
+      "term": "Total absoluto × intensidade",
+      "definition": "Total mede volume agregado; intensidade relaciona o volume a uma unidade de atividade. Ambos podem variar em direções diferentes.",
+      "example": "Emissões totais podem subir enquanto emissões por tonelada transportada caem.",
+      "confusion": "Queda de intensidade não prova queda do total nem impacto ambiental líquido menor.",
+      "topic": "Indicadores de energia e ambiente",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "5. Comparabilidade: unidade, denominador e escala"
+      },
+      "source": {
+        "title": "EPE — Dados abertos do Balanço Energético Nacional",
+        "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-abertos-do-balanco-energetico-nacional-ben",
+        "locator": "Unidades, séries e dicionário de dados"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-absolute-vs-intensity"
+      ],
+      "contrast": {
+        "prompt": "Como reportar total e intensidade em direções diferentes?",
+        "answer": "Apresentar ambos, com escopo, unidade, denominador, período e método."
+      }
+    },
+    {
+      "id": "tr148-series-break",
+      "term": "Quebra de série",
+      "definition": "Descontinuidade causada por mudança real ou alteração de definição, cobertura, unidade, coleta ou método.",
+      "example": "Uma série operacional passa a contar horas em vez de eventos a partir de certo ano.",
+      "confusion": "Não interpretar mudança metodológica como tendência do fenômeno.",
+      "topic": "Séries temporais",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "6. Incerteza, revisão e causalidade"
+      },
+      "source": {
+        "title": "ANP — Produção de petróleo e gás por estado e localização",
+        "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/producao-de-petroleo-e-gas-natural-por-estado-e-localizacao",
+        "locator": "Metadados, períodos e atualização das séries"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-series-break"
+      ],
+      "contrast": {
+        "prompt": "Como tratar uma quebra de série?",
+        "answer": "Identificar a mudança, segmentar períodos e só comparar após demonstrar compatibilidade."
+      }
+    },
+    {
+      "id": "tr148-outlier",
+      "term": "Outlier como sinal de investigação",
+      "definition": "Valor extremo que pode resultar de erro, duplicidade, unidade, evento extraordinário ou mudança real; não deve ser excluído automaticamente.",
+      "example": "Um valor dez vezes maior exige conferir fonte, período, unidade e ocorrência.",
+      "confusion": "Extremo estatístico não é sinônimo de erro.",
+      "topic": "Qualidade dos dados",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "4. Limpeza, ausências e junções"
+      },
+      "source": {
+        "title": "Data Journalism Handbook 2 — Towards a Critical Data Practice",
+        "url": "https://datajournalism.com/read/handbook/two",
+        "locator": "Verificação crítica e interpretação de dados"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-outlier"
+      ],
+      "contrast": {
+        "prompt": "Por que não excluir um outlier automaticamente?",
+        "answer": "Porque pode ser erro ou evento real; é preciso investigar e documentar a decisão."
+      }
+    },
+    {
+      "id": "tr148-correlation-causation",
+      "term": "Correlação × causalidade",
+      "definition": "Associação entre variáveis não demonstra que uma causou a outra; inferência causal requer mecanismo, temporalidade e desenho adequado.",
+      "example": "Movimentação portuária e arrecadação podem crescer juntas por fatores econômicos comuns.",
+      "confusion": "Linha de tendência ou correlação alta não identifica efeito causal.",
+      "topic": "Inferência e reportagem",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "6. Incerteza, revisão e causalidade"
+      },
+      "source": {
+        "title": "Data Journalism Handbook 2 — Towards a Critical Data Practice",
+        "url": "https://datajournalism.com/read/handbook/two",
+        "locator": "Prática crítica, interpretação e limites da evidência"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-correlation-causation"
+      ],
+      "contrast": {
+        "prompt": "O que uma correlação permite afirmar?",
+        "answer": "Associação observada; não permite, sozinha, atribuir causa."
+      }
+    },
+    {
+      "id": "tr148-chart-selection",
+      "term": "Escolha de gráfico pela pergunta",
+      "definition": "A representação deve corresponder à relação investigada: linha para tempo, barras para categorias, dispersão para associação e mapa para distribuição espacial.",
+      "example": "Uma série mensal de movimentação é melhor lida em linha com lacunas e quebras indicadas.",
+      "confusion": "Escolher gráfico pela estética pode ocultar a estrutura da comparação.",
+      "topic": "Visualização jornalística",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "7. Escolha do gráfico e integridade visual"
+      },
+      "source": {
+        "title": "Data Journalism Handbook 2 — Towards a Critical Data Practice",
+        "url": "https://datajournalism.com/read/handbook/two",
+        "locator": "Visualização de dados e prática crítica"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-chart-selection"
+      ],
+      "contrast": {
+        "prompt": "Como escolher uma visualização?",
+        "answer": "Definir a pergunta e a relação que o leitor precisa perceber antes de escolher a forma."
+      }
+    },
+    {
+      "id": "tr148-choropleth-rate",
+      "term": "Mapa coroplético e taxa",
+      "definition": "Mapa coroplético colore áreas por variável agregada; taxas e proporções exigem denominador e unidades territoriais comparáveis.",
+      "example": "Ocorrências por município podem ser normalizadas por população exposta ou atividade pertinente.",
+      "confusion": "Contagens absolutas em áreas populosas não representam automaticamente risco relativo.",
+      "topic": "Cartografia jornalística",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "8. Cartografia e leitura territorial"
+      },
+      "source": {
+        "title": "IBGE — SIDRA e metadados",
+        "url": "https://www.ibge.gov.br/metadados/sidra",
+        "locator": "Recortes territoriais e documentação estatística"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-choropleth-rate"
+      ],
+      "contrast": {
+        "prompt": "Por que um mapa de contagens pode induzir erro?",
+        "answer": "Porque áreas maiores ou mais populosas podem concentrar números absolutos sem maior taxa relativa."
+      }
+    },
+    {
+      "id": "tr148-axis-baseline",
+      "term": "Eixo e integridade visual",
+      "definition": "Escala, base e intervalos moldam a percepção; barras com eixo truncado podem exagerar diferenças.",
+      "example": "Uma barra que começa em 90 em vez de zero faz diferenças pequenas parecerem enormes.",
+      "confusion": "Truncamento não é sempre impossível, mas precisa ser justificado e sinalizado.",
+      "topic": "Gráficos e edição",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "7. Escolha do gráfico e integridade visual"
+      },
+      "source": {
+        "title": "Data Journalism Handbook 2 — Towards a Critical Data Practice",
+        "url": "https://datajournalism.com/read/handbook/two",
+        "locator": "Visualização crítica e escolhas de representação"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-axis-baseline"
+      ],
+      "contrast": {
+        "prompt": "Qual o risco de truncar o eixo de barras?",
+        "answer": "Exagerar visualmente diferenças de magnitude entre categorias."
+      }
+    },
+    {
+      "id": "tr148-accessible-chart",
+      "term": "Visualização acessível",
+      "definition": "Gráfico deve oferecer informação recuperável por texto/tabela, não depender apenas de cor, hover ou interação visual.",
+      "example": "Combinar descrição do achado, tabela de dados, rótulos e contraste suficiente.",
+      "confusion": "Texto alternativo breve pode não substituir descrição longa de infografia complexa.",
+      "topic": "Acessibilidade digital",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "9. Acessibilidade, UX e leitura multimodal"
+      },
+      "source": {
+        "title": "W3C — WCAG 2.2 Quick Reference",
+        "url": "https://www.w3.org/WAI/WCAG22/quickref/",
+        "locator": "Critério 1.1.1 — Non-text Content"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-accessible-chart"
+      ],
+      "contrast": {
+        "prompt": "O que torna um gráfico acessível além do texto alternativo?",
+        "answer": "Tabela ou descrição equivalente, rótulos, contraste, uso de teclado e não dependência exclusiva da cor."
+      }
+    },
+    {
+      "id": "tr148-revision-uncertainty",
+      "term": "Revisão e incerteza",
+      "definition": "Revisões podem substituir valores; incerteza inclui erros amostrais e não amostrais, medição, cobertura e processamento.",
+      "example": "Uma série estatística pode ser revisada após dado tardio ou correção do informante.",
+      "confusion": "Margem de erro amostral não resume toda a incerteza da base.",
+      "topic": "Metodologia estatística",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "6. Incerteza, revisão e causalidade"
+      },
+      "source": {
+        "title": "IBGE — SIDRA e metadados",
+        "url": "https://www.ibge.gov.br/metadados/sidra",
+        "locator": "Metadados e documentação das operações estatísticas"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-revision-uncertainty"
+      ],
+      "contrast": {
+        "prompt": "O que a margem de erro não cobre automaticamente?",
+        "answer": "Não resposta, cobertura, medição, processamento e outros erros não amostrais."
+      }
+    },
+    {
+      "id": "tr148-small-cell-privacy",
+      "term": "Células pequenas e risco de reidentificação",
+      "definition": "Combinações raras de atributos podem identificar pessoas mesmo sem nomes; a publicação exige avaliar finalidade, necessidade e risco.",
+      "example": "Cruzar função, turno e ocorrência em um grupo de poucos trabalhadores pode revelar identidades.",
+      "confusion": "Retirar nomes não garante anonimização nem elimina risco.",
+      "topic": "Ética e proteção de dados",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "10. Narrativa, título e prestação de contas"
+      },
+      "source": {
+        "title": "Lei nº 13.709/2018 — LGPD",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+        "locator": "Princípios, dados pessoais e segurança"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-small-cell-privacy"
+      ],
+      "contrast": {
+        "prompt": "Como preservar utilidade sem expor grupos pequenos?",
+        "answer": "Avaliar reidentificação e agregar ou suprimir detalhes quando necessário."
+      }
+    },
+    {
+      "id": "tr148-data-dictionary",
+      "term": "Dicionário de dados",
+      "definition": "Documento que define campos, categorias, códigos, unidades, valores permitidos, ausências e relações entre variáveis.",
+      "example": "Um campo de volume informa se representa m³, barris, toneladas ou conversão padronizada.",
+      "confusion": "Nome de coluna intuitivo não substitui definição técnica.",
+      "topic": "Metadados e transparência",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-8b4e2d7c1a9f6035",
+        "section": "2. Proveniência, metadados e cobertura"
+      },
+      "source": {
+        "title": "EPE — Dados abertos do Balanço Energético Nacional",
+        "url": "https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-abertos-do-balanco-energetico-nacional-ben",
+        "locator": "Dicionário de dados e tabelas em formato tabular"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-26",
+      "revision": 1,
+      "conceptIds": [
+        "tr148-data-dictionary"
+      ],
+      "contrast": {
+        "prompt": "Por que consultar o dicionário antes de somar uma coluna?",
+        "answer": "Para confirmar conceito, unidade, categoria, período e limites de cada valor."
       }
     }
   ]
