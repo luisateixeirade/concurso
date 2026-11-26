@@ -5,7 +5,7 @@ title: "Comunicação social"
 type: "hub"
 status: "ativo"
 created: 2026-05-25
-updated: 2026-11-25
+updated: 2026-11-26
 ---
 
 # Comunicação (Concursos)
@@ -169,6 +169,8 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 - [[3 - Materias/Comunicacao/08 - assessoria de imprensa|08 • Assessoria de imprensa]]
 - [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|Oficina avançada de assessoria de imprensa — sala de imprensa, atendimento e accountability]]
 - [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|Simulado avançado — atendimento, newsroom e accountability (15 questões)]]
+- [[3 - Materias/Comunicacao/148 - oficina jornalismo de dados visualizacao e acessibilidade|Oficina #148 — jornalismo de dados, visualização crítica, cartografia e acessibilidade (Transpetro 2026)]]
+- [[3 - Materias/Comunicacao/149 - simulado jornalismo de dados e visualizacao critica|Simulado #149 — 15 questões de jornalismo de dados e visualização crítica (Transpetro 2026)]]
 - [[3 - Materias/Comunicacao/11 - etica em comunicacao|11 • Ética em comunicação]]
 
 ## Marketing e Branding

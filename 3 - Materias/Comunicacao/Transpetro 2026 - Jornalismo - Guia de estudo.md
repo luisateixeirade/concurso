@@ -5,7 +5,7 @@ title: "Transpetro 2026 — Jornalismo: guia e mapa do edital"
 type: "hub"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-11-26
 ---
 
 # Transpetro 2026 — Comunicação Social: Jornalismo
@@ -132,10 +132,12 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 - [[3 - Materias/Comunicacao/119 - distribuicao e avaliacao de publicacoes|Distribuição e avaliação de publicações]]
 - [[3 - Materias/Comunicacao/131 - agencias de noticias distribuicao e modelos de circulacao|Agências de notícias: distribuição e circulação]]
 - [[3 - Materias/Comunicacao/132 - arquitetura da informacao usabilidade e infografia jornalistica|Arquitetura da informação, usabilidade e infografia]]
+- [[3 - Materias/Comunicacao/148 - oficina jornalismo de dados visualizacao e acessibilidade|Oficina #148 — jornalismo de dados, proveniência, comparabilidade, mapas e visualização acessível]]
+- [[3 - Materias/Comunicacao/149 - simulado jornalismo de dados e visualizacao critica|Simulado #149 — 15 questões difíceis de jornalismo de dados e visualização crítica]]
 - [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|Oficina avançada de assessoria de imprensa — atendimento, sala de imprensa e accountability]] — triagem, ficha técnica, Q&A, LAI, acesso parcial, versionamento e limites editoriais.
 - [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|Simulado avançado de assessoria de imprensa — atendimento, newsroom e accountability (15 questões difíceis)]].
 
-**Foco:** diferenciar press release de notícia; press kit de material de divulgação isolado; coletiva de exclusiva; arquitetura da informação de design visual; usabilidade de estética; infografia de mera ilustração.
+**Foco:** diferenciar press release de notícia; press kit de material de divulgação isolado; coletiva de exclusiva; arquitetura da informação de design visual; usabilidade de estética; infografia de mera ilustração. Na aplicação, conferir proveniência, metadados, unidades, denominadores, ausências, junções, quebras de série, causalidade, cartografia e acessibilidade; usar #148 e resolver #149.
 
 - [[3 - Materias/Comunicacao/139 - simulado assessoria de imprensa produtos relacionamento e mensuracao|Simulado aplicado — assessoria de imprensa, produtos, relacionamento e mensuração (15 questões)]] — pratique release/press kit/briefing, coletiva e exclusiva, media training, mailing, clipping, métricas, AVE, transparência e correção. Revise [[3 - Materias/Comunicacao/131 - agencias de noticias distribuicao e modelos de circulacao|agências de notícias]] e [[3 - Materias/Comunicacao/132 - arquitetura da informacao usabilidade e infografia jornalistica|arquitetura da informação e UX]].
 
@@ -162,7 +164,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 | 24/11 | Produção noticiosa I | Revisar 125–127 e aplicar a [[3 - Materias/Comunicacao/144 - oficina integrada de apuracao jornalistica incidente operacional energia|oficina #144]]: cronologia, evidências, fontes independentes, dados ambientais, contraditório e decisão editorial; 15 questões difíceis |
 | 25/11 | Produção noticiosa II | Revisar 128–130 e aplicar a [[3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica|oficina #145]]: entrevista, escuta, atribuição, citações, lide/manchete e correção; 15 questões difíceis |
 | 26/11 | Assessoria | Revisar 08 e 139; estudar a [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|oficina teórica]] e resolver o [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|simulado avançado]]: atendimento, fact sheet, newsroom, LAI, acesso parcial e accountability |
-| 27/11 | Jornalismo digital, UX e visualização | Arquitetura, usabilidade, acessibilidade, infografia e dados; 132 |
+| 27/11 | Jornalismo digital, UX e visualização | Arquitetura, usabilidade, acessibilidade e infografia; #132 + oficina #148 + simulado #149 |
 | 28/11 | Sustentabilidade I | RSC, ODS, gestão ambiental, materialidade, indicadores e circularidade |
 | 29/11 | Sustentabilidade II | ESG, relatos, certificações, greenwashing e simulado integrado |
 | 30/11 | Planejamento | Diagnóstico, objetivos, públicos, estratégia, canais, indicadores e comunicação integrada |

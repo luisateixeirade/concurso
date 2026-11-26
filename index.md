@@ -97,6 +97,8 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 - [[3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica|Oficina #145 — entrevista, reportagem e edição: perguntas, atribuição, citações, lide e manchete (15 questões difíceis)]]
 - [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|Oficina avançada de assessoria de imprensa — sala de imprensa, fluxo de atendimento e accountability]]
 - [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|Simulado avançado de assessoria de imprensa — atendimento, newsroom e accountability (15 questões difíceis)]]
+- [[3 - Materias/Comunicacao/148 - oficina jornalismo de dados visualizacao e acessibilidade|Oficina de jornalismo de dados e visualização crítica — proveniência, comparabilidade, mapas e acessibilidade]]
+- [[3 - Materias/Comunicacao/149 - simulado jornalismo de dados e visualizacao critica|Simulado de jornalismo de dados e visualização crítica — 15 questões autorais]]
 - [[3 - Materias/Comunicacao/130 - linguagem jornalistica titulos subtitulos e hierarquia editorial|Linguagem jornalística: títulos, subtítulos e hierarquia editorial]]
 - [[3 - Materias/Comunicacao/131 - agencias de noticias distribuicao e modelos de circulacao|Agências de notícias: distribuição, produção e circulação]]
 - [[3 - Materias/Comunicacao/132 - arquitetura da informacao usabilidade e infografia jornalistica|Arquitetura da informação, usabilidade e infografia jornalística]]
