@@ -5,7 +5,7 @@ title: "Transpetro 2026 — Jornalismo: guia e mapa do edital"
 type: "hub"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-26
+updated: 2026-11-27
 ---
 
 # Transpetro 2026 — Comunicação Social: Jornalismo
@@ -145,7 +145,13 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 
 **Programa:** ODS; gestão ambiental nas organizações; indicadores; negócios circulares e de impacto socioambiental; RSC (normas, modelos e ferramentas); certificações e selos; balanço socioambiental; práticas jornalísticas, complexidade e transversalidade da pauta socioambiental; desenvolvimento sustentável; responsabilidade social; marketing verde; consumo sustentável.
 
-**Nota nova e aprofundada:** [[3 - Materias/Comunicacao/Transpetro 2026 - Sustentabilidade e responsabilidade social corporativa|Sustentabilidade e Responsabilidade Social Corporativa — guia de prova]]. Para a prática jornalística, leia [[3 - Materias/Comunicacao/133 - jornalismo socioambiental complexidade transversalidade e cobertura|Jornalismo socioambiental: complexidade, transversalidade e cobertura]].
+**Nota-base:** [[3 - Materias/Comunicacao/Transpetro 2026 - Sustentabilidade e responsabilidade social corporativa|Sustentabilidade e Responsabilidade Social Corporativa — guia de prova]]. Para a prática jornalística, leia [[3 - Materias/Comunicacao/133 - jornalismo socioambiental complexidade transversalidade e cobertura|Jornalismo socioambiental: complexidade, transversalidade e cobertura]].
+
+**Aprofundamento de relato:** [[3 - Materias/Comunicacao/150 - materialidade e padroes de relato ESG GRI ISSB ESRS e asseguracao|Oficina #150 — materialidade, padrões de relato ESG e asseguração]]. Complementa a nota-base com GRI × ISSB × ESRS, atualização brasileira CVM/CFC e limites de certificações e asseguração.
+
+**Aprofundamento de alegações climáticas:** [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|Oficina #152 — inventários de GEE e verificação jornalística de alegações climáticas]]. Inclui escopos, fronteiras, emissões evitadas, créditos, intensidade e Anexo U do CONAR.
+
+**Prática:** [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado #151 — 15 questões de alegações ESG, inventários e greenwashing]].
 
 ### Simulado integrado de crise e cobertura socioambiental
 
@@ -165,8 +171,8 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 | 25/11 | Produção noticiosa II | Revisar 128–130 e aplicar a [[3 - Materias/Comunicacao/145 - oficina entrevista reportagem e edicao jornalistica|oficina #145]]: entrevista, escuta, atribuição, citações, lide/manchete e correção; 15 questões difíceis |
 | 26/11 | Assessoria | Revisar 08 e 139; estudar a [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|oficina teórica]] e resolver o [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|simulado avançado]]: atendimento, fact sheet, newsroom, LAI, acesso parcial e accountability |
 | 27/11 | Jornalismo digital, UX e visualização | Arquitetura, usabilidade, acessibilidade e infografia; #132 + oficina #148 + simulado #149 |
-| 28/11 | Sustentabilidade I | RSC, ODS, gestão ambiental, materialidade, indicadores e circularidade |
-| 29/11 | Sustentabilidade II | ESG, relatos, certificações, greenwashing e simulado integrado |
+| 28/11 | Sustentabilidade I | RSC, ODS, materialidade de impacto/financeira, GRI × ISSB × ESRS e asseguração; oficina #150 |
+| 29/11 | Sustentabilidade II | Escopos de GEE, inventário × projeto, créditos, greenwashing e simulado #151 + integrado #135 |
 | 30/11 | Planejamento | Diagnóstico, objetivos, públicos, estratégia, canais, indicadores e comunicação integrada |
 | 01/12 | Revisão dirigida | Erros, conceitos de alta incidência e 25 questões específicas |
 | 02/12 | Simulado completo | 70 questões em 4h30 (50 específicos + 10 Português + 10 Inglês) |

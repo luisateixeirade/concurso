@@ -5,7 +5,7 @@ title: "Comunicação social"
 type: "hub"
 status: "ativo"
 created: 2026-05-25
-updated: 2026-11-26
+updated: 2026-11-27
 ---
 
 # Comunicação (Concursos)
@@ -176,6 +176,11 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 ## Marketing e Branding
 - [[3 - Materias/Comunicacao/19 - marketing institucional e branding|19 • Marketing institucional e branding]]
 
+
+## Sustentabilidade, RSC e jornalismo socioambiental
+- [[3 - Materias/Comunicacao/150 - materialidade e padroes de relato ESG GRI ISSB ESRS e asseguracao|Oficina #150 — materialidade e padrões de relato ESG: GRI, ISSB, ESRS e asseguração (Transpetro 2026)]]
+- [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|Oficina #152 — inventários de GEE e verificação jornalística de alegações climáticas (Transpetro 2026)]]
+- [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado #151 — 15 questões de alegações ESG, inventários de GEE e greenwashing (Transpetro 2026)]]
 
 ## Referências e Fontes
 - [[3 - Materias/Comunicacao/referencias/Assessoria de imprensa - Jorge Duarte|Assessoria de imprensa — Jorge Duarte]]
