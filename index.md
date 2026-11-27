@@ -99,6 +99,9 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 - [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|Simulado avançado de assessoria de imprensa — atendimento, newsroom e accountability (15 questões difíceis)]]
 - [[3 - Materias/Comunicacao/148 - oficina jornalismo de dados visualizacao e acessibilidade|Oficina de jornalismo de dados e visualização crítica — proveniência, comparabilidade, mapas e acessibilidade]]
 - [[3 - Materias/Comunicacao/149 - simulado jornalismo de dados e visualizacao critica|Simulado de jornalismo de dados e visualização crítica — 15 questões autorais]]
+- [[3 - Materias/Comunicacao/150 - materialidade e padroes de relato ESG GRI ISSB ESRS e asseguracao|Oficina — materialidade e padrões de relato ESG: GRI, ISSB, ESRS e asseguração]]
+- [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|Oficina — inventários de GEE e verificação jornalística de alegações climáticas]]
+- [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado — alegações ESG, inventários de GEE e greenwashing (15 questões)]]
 - [[3 - Materias/Comunicacao/130 - linguagem jornalistica titulos subtitulos e hierarquia editorial|Linguagem jornalística: títulos, subtítulos e hierarquia editorial]]
 - [[3 - Materias/Comunicacao/131 - agencias de noticias distribuicao e modelos de circulacao|Agências de notícias: distribuição, produção e circulação]]
 - [[3 - Materias/Comunicacao/132 - arquitetura da informacao usabilidade e infografia jornalistica|Arquitetura da informação, usabilidade e infografia jornalística]]
@@ -633,4 +636,4 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
   - [[3 - Materias/Redacao/03 - estrategias de argumentacao|03 • Estratégias de argumentação]]
 
 ---
-*Última atualização: 2026-11-20*
+*Última atualização: 2026-11-27*

@@ -3,7 +3,7 @@ title: "Transpetro 2026 — plano de reta final de 19/11 a 05/12"
 type: "planejamento"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-26
+updated: 2026-11-27
 ---
 
 # Transpetro 2026 — plano de reta final
@@ -89,17 +89,17 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Prática: explicar a origem, a transformação e o limite de um indicador hipotético de energia/infraestrutura.
 - **Entrega editorial:** oficina #148, simulado #149 e 18 flashcards. Publicação não comprova estudo, acerto ou retenção.
 
-### 28/11 — Sustentabilidade e RSC I
-- ODS, desenvolvimento sustentável, gestão ambiental e circularidade.
-- Responsabilidade social corporativa, stakeholders e impactos.
-- Indicadores, materialidade, limites, séries temporais e comparabilidade.
-- Revisar a nota de sustentabilidade e responder questões sem consulta.
+### 28/11 — Sustentabilidade e RSC I: materialidade e padrões de relato
+- Recuperar sem consulta a nota-base de Sustentabilidade e RSC: desenvolvimento sustentável, ODS, gestão ambiental, ISO 26000, ISO 14001, circularidade e indicadores.
+- Estudar a [[3 - Materias/Comunicacao/150 - materialidade e padroes de relato ESG GRI ISSB ESRS e asseguracao|oficina #150]]: materialidade GRI × IFRS S1/S2 × ESRS; atualização brasileira CVM/CFC; vigência GRI 102/103 em 01/01/2027; certificação × relato × asseguração.
+- Prática: identificar o que é material sob a perspectiva de impacto e sob a perspectiva financeira em um caso hipotético de terminal.
 
-### 29/11 — Sustentabilidade e RSC II
-- Certificações, selos, balanço/relato socioambiental.
-- Greenwashing, marketing verde e consumo sustentável.
-- Complexidade e transversalidade da pauta socioambiental.
-- Resolver simulado 134 e integrado 135; registrar lacunas.
+### 29/11 — Sustentabilidade e RSC II: inventários, créditos e greenwashing
+- Aplicar a [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|oficina #152]]: escopos 1, 2 e 3; fronteira organizacional; métodos location-based e market-based; inventário × projeto; emissões evitadas; redução, remoção, créditos e compensação.
+- Resolver o [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado #151]] (15 questões) sem consulta; justificar cada escolha e revisar o melhor distrator.
+- Revisar os simulados 134 e 135 nos itens socioambientais.
+- Prática: auditar uma alegação hipotética de neutralidade, separando emissões absolutas, intensidade, escopos, créditos e asseguração.
+- Não registrar desempenho individual no repositório público; respostas e erros pertencem ao cofre privado.
 
 ### 30/11 — Planejamento e comunicação organizacional
 - Diagnóstico, objetivos SMART, públicos, estratégia, canais, cronograma, orçamento e avaliação.
