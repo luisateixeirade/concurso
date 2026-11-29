@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-29",
   "exams": [
     {
       "id": "cgu-2026",
@@ -18253,6 +18253,474 @@
       "contrast": {
         "prompt": "Por que consultar o dicionário antes de somar uma coluna?",
         "answer": "Para confirmar conceito, unidade, categoria, período e limites de cada valor."
+      }
+    },
+    {
+      "id": "tr153-gri-impact-materiality",
+      "term": "Materialidade de impacto na GRI",
+      "definition": "Prioriza os impactos mais significativos da organização sobre economia, meio ambiente e pessoas; não depende de perda financeira imediata.",
+      "example": "Impacto relevante sobre água e comunidades pode ser material sem custo contábil identificado no ano.",
+      "confusion": "Não confundir materialidade de impacto com materialidade financeira.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.1 Materialidade: impacto não é sinônimo de custo financeiro imediato"
+      },
+      "source": {
+        "title": "GRI 3: Material Topics 2021",
+        "url": "https://www.globalreporting.org/publications/documents/english/gri-3-material-topics-2021/",
+        "locator": "Processo de determinação de temas materiais"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-gri-impact-materiality"
+      ],
+      "contrast": {
+        "prompt": "A ausência de custo financeiro elimina um impacto material na GRI?",
+        "answer": "Não. A GRI prioriza impactos significativos sobre economia, meio ambiente e pessoas."
+      }
+    },
+    {
+      "id": "tr153-ifrs-financial-materiality",
+      "term": "Materialidade financeira na IFRS S1/S2",
+      "definition": "Avalia riscos e oportunidades de sustentabilidade que possam razoavelmente afetar as perspectivas da entidade e as decisões dos usuários primários.",
+      "example": "Risco climático pode afetar investimento, seguro, fluxo de caixa ou custo de capital no médio prazo.",
+      "confusion": "Não é avaliação completa de todos os impactos sobre pessoas e ambiente.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.1 Materialidade: impacto não é sinônimo de custo financeiro imediato"
+      },
+      "source": {
+        "title": "IFRS Foundation — Sustainability Disclosure Standards FAQs",
+        "url": "https://www.ifrs.org/sustainability/knowledge-hub/faqs/",
+        "locator": "IFRS S1/S2; materialidade e usuários primários"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-ifrs-financial-materiality"
+      ],
+      "contrast": {
+        "prompt": "Qual pergunta orienta a materialidade financeira da IFRS S1?",
+        "answer": "Se riscos e oportunidades podem razoavelmente afetar as perspectivas da entidade e as decisões dos usuários primários."
+      }
+    },
+    {
+      "id": "tr153-esrs-double-materiality",
+      "term": "Dupla materialidade nos ESRS revisados de 2026",
+      "definition": "Considera materialidade de impacto e financeira; um tema pode ser material por uma dimensão ou por ambas.",
+      "example": "Impacto sobre comunidades pode ser material mesmo sem risco financeiro demonstrado no momento.",
+      "confusion": "Não exigir que as duas dimensões atinjam simultaneamente o limiar.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.1 Materialidade: impacto não é sinônimo de custo financeiro imediato"
+      },
+      "source": {
+        "title": "Comissão Europeia — Regulamento Delegado (UE) 2026/1563",
+        "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1563/oj",
+        "locator": "ESRS 1, capítulo 3"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-esrs-double-materiality"
+      ],
+      "contrast": {
+        "prompt": "Um tema precisa ser material simultaneamente por impacto e finanças?",
+        "answer": "Não. Pode ser material por impacto, por finanças ou por ambas."
+      }
+    },
+    {
+      "id": "tr153-matrix-method",
+      "term": "Matriz de materialidade: limite probatório",
+      "definition": "A matriz representa o resultado de uma avaliação; não prova sozinha a qualidade do processo, dos limiares, da participação ou das justificativas.",
+      "example": "Solicitar critérios, método de pontuação, horizonte, grupos consultados e temas excluídos.",
+      "confusion": "Gráfico colorido não substitui documentação metodológica.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "4. Matriz de apuração antes de publicar"
+      },
+      "source": {
+        "title": "EFRAG — ESRS 1 revisado, versão do Jornal Oficial",
+        "url": "https://knowledgehub.efrag.org/eng/interactive/simplified-esrs/esrs-1/2026-09-21-official-journal/46",
+        "locator": "Capítulo 3 — dupla materialidade"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-matrix-method"
+      ],
+      "contrast": {
+        "prompt": "A publicação de uma matriz prova que houve dupla materialidade?",
+        "answer": "Não. É preciso examinar critérios, processo, cadeia de valor, consultas e justificativas."
+      }
+    },
+    {
+      "id": "tr153-esrs-2026-transition",
+      "term": "Vigência e aplicação dos ESRS revisados de 2026",
+      "definition": "O Regulamento Delegado (UE) 2026/1563 entrou em vigor em 10/11/2026 e aplica-se, como regra, a exercícios iniciados em ou após 01/01/2027; para 2026 há opções transitórias.",
+      "example": "A entidade abrangida deve identificar no relato de 2026 qual versão dos ESRS utilizou.",
+      "confusion": "Entrada em vigor não significa aplicação obrigatória a todos os relatórios publicados em 2026.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "Fontes primárias e institucionais"
+      },
+      "source": {
+        "title": "EUR-Lex — Regulamento Delegado (UE) 2026/1563",
+        "url": "https://eur-lex.europa.eu/eli/reg_del/2026/1563/oj",
+        "locator": "Artigos 2 e 3"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-esrs-2026-transition"
+      ],
+      "contrast": {
+        "prompt": "Os ESRS revisados são obrigatórios para todos os exercícios iniciados em 2026?",
+        "answer": "Não. Há opções transitórias para 2026; a aplicação geral começa nos exercícios iniciados a partir de 01/01/2027."
+      }
+    },
+    {
+      "id": "tr153-gri-102-103-effective",
+      "term": "Vigência das GRI 102 e 103 de 2025",
+      "definition": "GRI 102: Climate Change 2025 e GRI 103: Energy 2025 são efetivas para materiais publicados a partir de 01/01/2027.",
+      "example": "Em novembro de 2026, a data deve ser descrita como vigência futura.",
+      "confusion": "Data de publicação do padrão não é sua data de vigência.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "Fontes primárias e institucionais"
+      },
+      "source": {
+        "title": "GRI 102: Climate Change 2025",
+        "url": "https://www.globalreporting.org/publications/documents/english/gri-102-climate-change-2025/",
+        "locator": "Effective date: 1 January 2027"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-gri-102-103-effective"
+      ],
+      "contrast": {
+        "prompt": "GRI 102/103 de 2025 já têm vigência para materiais publicados em 2026?",
+        "answer": "Não. A vigência é para materiais publicados a partir de 01/01/2027."
+      }
+    },
+    {
+      "id": "tr153-scope2-methods-not-add",
+      "term": "Métodos de escopo 2 não se somam",
+      "definition": "Location-based e market-based são métodos alternativos de quantificação do mesmo escopo 2; não devem ser somados.",
+      "example": "O total de cada método substitui o valor de escopo 2 pelo método correspondente.",
+      "confusion": "Somar os métodos duplica a representação do escopo 2.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.2 Totais absolutos"
+      },
+      "source": {
+        "title": "GHG Protocol — Scope 2 Guidance",
+        "url": "https://ghgprotocol.org/scope-2-guidance",
+        "locator": "Location-based e market-based methods"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-scope2-methods-not-add"
+      ],
+      "contrast": {
+        "prompt": "Pode somar o escopo 2 location-based ao market-based?",
+        "answer": "Não. São métodos alternativos para o mesmo escopo 2."
+      }
+    },
+    {
+      "id": "tr153-scope2-update-nov2026",
+      "term": "Revisão do escopo 2: situação em 10/11/2026",
+      "definition": "O workshop do grupo técnico apresentou direção de trabalho ainda em desenvolvimento; não constitui padrão final nem requisito vigente.",
+      "example": "Correspondência horária, entregabilidade, medidas consequenciais e indicadores adicionais estão em elaboração.",
+      "confusion": "Resumo de workshop não equivale a norma final.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.6 Atualização do GHG Protocol: proposta em elaboração"
+      },
+      "source": {
+        "title": "GHG Protocol — Scope 2 TWG Workshop Outcomes Overview, 10/11/2026",
+        "url": "https://ghgprotocol.org/sites/default/files/2026-11/Scope2-Workshop-Outcomes-Overview-2026.11.10.pdf",
+        "locator": "Páginas 1–2; estágio do processo e questões em aberto"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-scope2-update-nov2026"
+      ],
+      "contrast": {
+        "prompt": "O workshop já substitui a orientação de 2015?",
+        "answer": "Não. É etapa intermediária; requisitos e transição seguem em discussão."
+      }
+    },
+    {
+      "id": "tr153-absolute-vs-intensity",
+      "term": "Emissões absolutas × intensidade",
+      "definition": "Emissões absolutas medem o total; intensidade divide emissões por unidade de atividade e depende de denominador pertinente e comparável.",
+      "example": "O total pode crescer 6% enquanto kgCO₂e por tonelada cai cerca de 12%.",
+      "confusion": "Queda de intensidade não significa necessariamente queda do impacto total.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.3 Intensidade: o denominador muda a leitura, não apaga o total"
+      },
+      "source": {
+        "title": "GHG Protocol — Corporate Standard",
+        "url": "https://ghgprotocol.org/corporate-standard",
+        "locator": "Contabilização e reporte corporativo de emissões"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-absolute-vs-intensity"
+      ],
+      "contrast": {
+        "prompt": "Se a intensidade cai, as emissões totais necessariamente caíram?",
+        "answer": "Não. O volume de atividade pode crescer mais que a intensidade diminui."
+      }
+    },
+    {
+      "id": "tr153-avoided-emissions",
+      "term": "Emissões evitadas × inventário corporativo",
+      "definition": "Emissões evitadas estimam diferença em relação a cenário contrafactual de projeto; não são automaticamente redução do inventário corporativo.",
+      "example": "Estimativa de projeto solar deve ser apresentada separadamente, com linha de base e método.",
+      "confusion": "Não subtrair emissões evitadas do inventário por simples aritmética.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.4 Neutralidade, créditos e emissões evitadas"
+      },
+      "source": {
+        "title": "GHG Protocol — FAQ sobre emissões evitadas",
+        "url": "https://ghgptechassistance.zendesk.com/hc/en-us/articles/47992104211732-How-should-avoided-emissions-from-the-use-of-sold-products-be-accounted-for",
+        "locator": "Reportar separadamente de escopos 1, 2 e 3"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-avoided-emissions"
+      ],
+      "contrast": {
+        "prompt": "Emissões evitadas podem ser abatidas diretamente do inventário?",
+        "answer": "Não. São estimativas de projeto baseadas em contrafactual e devem ser reportadas separadamente."
+      }
+    },
+    {
+      "id": "tr153-credits-not-gross-reduction",
+      "term": "Créditos de carbono × emissões brutas",
+      "definition": "Créditos cancelados podem ser relevantes para alegação de compensação, mas não reduzem retroativamente as emissões brutas do inventário.",
+      "example": "Publicar inventário bruto e, em separado, quantidade, padrão, ano de geração, registro e cancelamento dos créditos.",
+      "confusion": "Compra ou cancelamento não é redução direta na operação.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.4 Neutralidade, créditos e emissões evitadas"
+      },
+      "source": {
+        "title": "GHG Protocol — Corporate Standard",
+        "url": "https://ghgprotocol.org/corporate-standard",
+        "locator": "Inventário corporativo e fronteiras de reporte"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-credits-not-gross-reduction"
+      ],
+      "contrast": {
+        "prompt": "Créditos cancelados reduzem o total bruto dos escopos?",
+        "answer": "Não. Devem ser apresentados separadamente de emissões brutas e reduções próprias."
+      }
+    },
+    {
+      "id": "tr153-scope3-exclusions",
+      "term": "Exclusões no escopo 3",
+      "definition": "Exclusões devem ser avaliadas por relevância, categoria, fronteira, dados, estimativas, critérios e justificativa; falta de dado não equivale a emissão zero.",
+      "example": "Investigar se o transporte marítimo contratado é relevante e como foi classificado na cadeia de valor.",
+      "confusion": "Não presumir categoria única sem mapear relação e método.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.5 Escopo 3: exclusão precisa de método e justificativa"
+      },
+      "source": {
+        "title": "GHG Protocol — Corporate Standard",
+        "url": "https://ghgprotocol.org/corporate-standard",
+        "locator": "Fronteira e reporte corporativo"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-scope3-exclusions"
+      ],
+      "contrast": {
+        "prompt": "A falta de dados primários permite registrar emissões como zero?",
+        "answer": "Não. Avaliar relevância, estimativas, dados secundários, exclusões e limitações."
+      }
+    },
+    {
+      "id": "tr153-carbon-neutral-evidence",
+      "term": "Evidência para alegação de neutralidade",
+      "definition": "Exige delimitar entidade, atividade, período, fronteira, escopos, emissões brutas, reduções, créditos, método, critérios e evidências.",
+      "example": "Comparar créditos válidos e aplicáveis com a fronteira da alegação e apresentar emissões brutas separadamente.",
+      "confusion": "Não declarar fraude apenas porque o relatório é incompleto; afirmar o que não está demonstrado.",
+      "topic": "Sustentabilidade, relato ESG e jornalismo socioambiental",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-153-esg-reporting-case-lab-2026",
+        "section": "3.4 Neutralidade, créditos e emissões evitadas"
+      },
+      "source": {
+        "title": "CONAR — Seção 10 e Anexo U",
+        "url": "https://www.conar.org.br/noticias/conar-aprova-regras-eticas-para-coibir-i-greenwashing-i-na-publicidade/",
+        "locator": "Alegações ambientais e climáticas; clareza e comprovação"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-29",
+      "revision": 1,
+      "conceptIds": [
+        "tr153-carbon-neutral-evidence"
+      ],
+      "contrast": {
+        "prompt": "Como redigir quando a documentação não sustenta a neutralidade?",
+        "answer": "Dizer que a alegação não está demonstrada pelas informações disponíveis e especificar as lacunas, sem presumir fraude."
       }
     }
   ]
