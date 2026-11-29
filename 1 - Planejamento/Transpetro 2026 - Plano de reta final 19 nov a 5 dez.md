@@ -97,8 +97,9 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 ### 29/11 — Sustentabilidade e RSC II: inventários, créditos e greenwashing
 - Aplicar a [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|oficina #152]]: escopos 1, 2 e 3; fronteira organizacional; métodos location-based e market-based; inventário × projeto; emissões evitadas; redução, remoção, créditos e compensação.
 - Resolver o [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado #151]] (15 questões) sem consulta; justificar cada escolha e revisar o melhor distrator.
+- Fazer o [[3 - Materias/Comunicacao/153 - laboratorio de leitura critica de relato ESG materialidade inventario e alegacoes|Laboratório #153]]: oito tarefas aplicadas, conferir totais absolutos, intensidade, materialidade, fronteira do escopo 3 e redação jornalística; usar a rubrica de 20 pontos.
 - Revisar os simulados 134 e 135 nos itens socioambientais.
-- Prática: auditar uma alegação hipotética de neutralidade, separando emissões absolutas, intensidade, escopos, créditos e asseguração.
+- Atualização normativa: diferenciar os ESRS revisados de 2026 (entrada em vigor em 10/11/2026; aplicação geral a exercícios iniciados a partir de 01/01/2027; opções transitórias para 2026) e a proposta de revisão do escopo 2 do GHG Protocol (ainda não final).
 - Não registrar desempenho individual no repositório público; respostas e erros pertencem ao cofre privado.
 
 ### 30/11 — Planejamento e comunicação organizacional

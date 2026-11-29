@@ -102,6 +102,7 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 - [[3 - Materias/Comunicacao/150 - materialidade e padroes de relato ESG GRI ISSB ESRS e asseguracao|Oficina — materialidade e padrões de relato ESG: GRI, ISSB, ESRS e asseguração]]
 - [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|Oficina — inventários de GEE e verificação jornalística de alegações climáticas]]
 - [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado — alegações ESG, inventários de GEE e greenwashing (15 questões)]]
+- [[3 - Materias/Comunicacao/153 - laboratorio de leitura critica de relato ESG materialidade inventario e alegacoes|Laboratório de leitura crítica de relato ESG — materialidade, cálculos, créditos e redação jornalística]]
 - [[3 - Materias/Comunicacao/130 - linguagem jornalistica titulos subtitulos e hierarquia editorial|Linguagem jornalística: títulos, subtítulos e hierarquia editorial]]
 - [[3 - Materias/Comunicacao/131 - agencias de noticias distribuicao e modelos de circulacao|Agências de notícias: distribuição, produção e circulação]]
 - [[3 - Materias/Comunicacao/132 - arquitetura da informacao usabilidade e infografia jornalistica|Arquitetura da informação, usabilidade e infografia jornalística]]

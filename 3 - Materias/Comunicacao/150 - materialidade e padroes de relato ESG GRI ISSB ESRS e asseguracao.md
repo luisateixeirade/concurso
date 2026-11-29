@@ -5,7 +5,7 @@ title: "Materialidade e padrões de relato ESG: GRI, ISSB, ESRS e asseguração"
 type: "conceito"
 status: "ativo"
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-29
 ---
 
 # Materialidade e padrões de relato ESG: GRI, ISSB, ESRS e asseguração
@@ -53,6 +53,8 @@ Os European Sustainability Reporting Standards (ESRS) trabalham com duas dimens�
 - **Materialidade financeira:** riscos e oportunidades relacionados à sustentabilidade que podem afetar posição financeira, desempenho, fluxos de caixa, acesso a financiamento ou custo de capital.
 
 Um tema pode ser material pela dimensão de impacto, pela financeira ou por ambas. Não se deve exigir que as duas dimensões atinjam simultaneamente o limiar. As interdependências também precisam ser consideradas.
+
+**Atualização normativa — ESRS revisados de 2026.** O Regulamento Delegado (UE) 2026/1563 foi publicado no Jornal Oficial em 21/09/2026 e entrou em vigor em 10/11/2026. A aplicação obrigatória dos ESRS revisados alcança, como regra, exercícios financeiros iniciados em ou após 01/01/2027. Para exercícios iniciados entre 01/01 e 31/12/2026, entidades abrangidas podem escolher entre: (a) ESRS de 2023 conforme a última alteração de 2025; (b) os ESRS revisados de 2026; ou (c) os ESRS de 2023 com oito alívios especificados no novo regulamento. A demonstração de sustentabilidade deve indicar claramente a versão usada. Entrada em vigor, aplicação obrigatória e regime transitório são conceitos distintos. O enquadramento europeu não deve ser automaticamente atribuído a uma estatal brasileira sem análise de escopo e jurisdição.
 
 ### 2.4 Quadro comparativo
 
@@ -131,7 +133,9 @@ E) “A GRI certificou as operações e validou a neutralidade climática.”
 - [GRI 102: Climate Change 2025](https://www.globalreporting.org/publications/documents/english/gri-102-climate-change-2025/)
 - [GRI 103: Energy 2025](https://www.globalreporting.org/publications/documents/english/gri-103-energy-2025/)
 - [IFRS Foundation — FAQs sobre IFRS Sustainability Disclosure Standards](https://www.ifrs.org/sustainability/knowledge-hub/faqs/)
-- [EFRAG — ESRS 1, requisitos gerais e dupla materialidade](https://knowledgehub.efrag.org/eng/interactive/esrs-set-1/esrs-1-general-requirements/2023-12-22-amended-da/64)
+- [Comissão Europeia — Regulamento Delegado (UE) 2026/1563, ESRS revisados e regime transitório](https://eur-lex.europa.eu/eli/reg_del/2026/1563/oj)
+- [EFRAG — ESRS 1 revisado, versão do Jornal Oficial de 21/09/2026](https://knowledgehub.efrag.org/eng/interactive/simplified-esrs/esrs-1/2026-09-21-official-journal/46)
+- [ESMA — Sustainability Reporting: entrada em vigor e supervisão dos ESRS](https://www.esma.europa.eu/esmas-activities/sustainable-finance/sustainability-reporting)
 - [CVM — Resolução CVM 244, 29/05/2026](https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-altera-resolucao-193-para-revogar-obrigatoriedade-da-divulgacao-de-informacoes-financeiras-relacionadas-a-sustentabilidade)
 - [CFC — NBC TDS e NBC TAS de sustentabilidade](https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tds-de-sustentabilidade/)
 - [IAASB — ISSA 5000 e adoção jurisdicional](https://www.iaasb.org/focus-areas/understanding-international-standard-sustainability-assurance-5000)

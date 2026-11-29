@@ -5,7 +5,7 @@ title: "Inventários de GEE e verificação jornalística de alegações climát
 type: "conceito"
 status: "ativo"
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-11-29
 ---
 
 # Inventários de GEE e verificação jornalística de alegações climáticas
@@ -43,9 +43,11 @@ Um certificado de atributo renovável pode sustentar uma alegação contábil no
 
 ### Atualização de 2026: proposta não é requisito vigente
 
-A orientação de escopo 2 do GHG Protocol, publicada em 2015, trabalha com métodos location-based e market-based. Em 16 de outubro de 2026, o GHG Protocol informou que a revisão do método market-based ainda estava em processo. Correspondência horária e entregabilidade regional apareciam como propostas debatidas, não como requisitos finais já incorporados ao padrão vigente.
+A orientação de escopo 2 do GHG Protocol, publicada em 2015, continua sendo a referência publicada enquanto a revisão segue seu devido processo. Em 10/11/2026, o GHG Protocol publicou um resumo dos resultados do workshop do grupo técnico realizado em 20–22/10. A direção de trabalho inclui: (1) hierarquia de fatores para o método location-based; (2) método market-based com cálculo horário e critérios de entregabilidade; (3) medidas de impacto consequencial separadas; e (4) indicadores adicionais.
 
-Uma notícia sobre consulta, proposta ou grupo de trabalho não autoriza escrever que a regra foi aprovada. É preciso identificar o estágio do processo normativo.
+A proposta de cálculo horário **não equivale a exigir correspondência 24/7**. O resumo descreve comparação hora a hora entre compras e consumo, com metas definidas por empresas ou programas. O método só seria aplicado onde houvesse dados que atendessem a critérios de qualidade, ainda em definição. A incrementabilidade é recomendada na direção discutida, não apresentada como requisito final aprovado. Permanecem em aberto o caráter obrigatório ou opcional do método market-based, os limiares, a transição e o tratamento de contratos existentes. O GHG Protocol prevê novo workshop no início de 2027 e consulta pública do padrão consolidado GHG Protocol–ISO no segundo trimestre de 2027.
+
+Esses resultados são uma etapa intermediária, não um padrão final vigente. Uma notícia deve distinguir orientação publicada, discussão técnica, proposta, consulta e padrão final; não se deve escrever que “a nova regra exige” antes da conclusão do processo.
 
 ## 3. Inventário corporativo não é contabilidade de projeto
 
@@ -149,6 +151,7 @@ A frase não está suficientemente demonstrada. O jornalista deve delimitar se a
 - [GHG Protocol — Corporate Accounting and Reporting Standard](https://ghgprotocol.org/corporate-standard)
 - [GHG Protocol — Scope 2 Guidance](https://ghgprotocol.org/scope-2-guidance)
 - [GHG Protocol — atualização do método market-based de escopo 2, 16/10/2026](https://ghgprotocol.org/blog/scope-2-market-based-method-update-2025-2026-public-consultation-current-status)
+- [GHG Protocol — resultados do workshop do TWG de escopo 2, 10/11/2026](https://ghgprotocol.org/sites/default/files/2026-11/Scope2-Workshop-Outcomes-Overview-2026.11.10.pdf)
 - [GRI 102: Climate Change 2025](https://www.globalreporting.org/publications/documents/english/gri-102-climate-change-2025/)
 - [GRI 103: Energy 2025](https://www.globalreporting.org/publications/documents/english/gri-103-energy-2025/)
 - [CONAR — atualização da Seção 10 e do Anexo U, 27/10/2025](https://www.conar.org.br/noticias/conar-aprova-regras-eticas-para-coibir-i-greenwashing-i-na-publicidade)

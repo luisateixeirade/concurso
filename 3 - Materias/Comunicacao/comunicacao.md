@@ -181,6 +181,7 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 - [[3 - Materias/Comunicacao/150 - materialidade e padroes de relato ESG GRI ISSB ESRS e asseguracao|Oficina #150 — materialidade e padrões de relato ESG: GRI, ISSB, ESRS e asseguração (Transpetro 2026)]]
 - [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|Oficina #152 — inventários de GEE e verificação jornalística de alegações climáticas (Transpetro 2026)]]
 - [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado #151 — 15 questões de alegações ESG, inventários de GEE e greenwashing (Transpetro 2026)]]
+- [[3 - Materias/Comunicacao/153 - laboratorio de leitura critica de relato ESG materialidade inventario e alegacoes|Laboratório #153 — materialidade, cálculos de emissões, créditos, escopo 3 e edição jornalística (Transpetro 2026)]]
 
 ## Referências e Fontes
 - [[3 - Materias/Comunicacao/referencias/Assessoria de imprensa - Jorge Duarte|Assessoria de imprensa — Jorge Duarte]]
