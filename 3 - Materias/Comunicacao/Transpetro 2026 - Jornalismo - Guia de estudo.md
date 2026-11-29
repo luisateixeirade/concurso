@@ -147,11 +147,13 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 
 **Nota-base:** [[3 - Materias/Comunicacao/Transpetro 2026 - Sustentabilidade e responsabilidade social corporativa|Sustentabilidade e Responsabilidade Social Corporativa — guia de prova]]. Para a prática jornalística, leia [[3 - Materias/Comunicacao/133 - jornalismo socioambiental complexidade transversalidade e cobertura|Jornalismo socioambiental: complexidade, transversalidade e cobertura]].
 
-**Aprofundamento de relato:** [[3 - Materias/Comunicacao/150 - materialidade e padroes de relato ESG GRI ISSB ESRS e asseguracao|Oficina #150 — materialidade, padrões de relato ESG e asseguração]]. Complementa a nota-base com GRI × ISSB × ESRS, atualização brasileira CVM/CFC e limites de certificações e asseguração.
+**Aprofundamento de relato:** [[3 - Materias/Comunicacao/150 - materialidade e padroes de relato ESG GRI ISSB ESRS e asseguracao|Oficina #150 — materialidade, padrões de relato ESG e asseguração]]. Complementa a nota-base com GRI × ISSB × ESRS, atualização brasileira CVM/CFC e limites de certificações e asseguração. **Atualização:** inclui o Regulamento Delegado (UE) 2026/1563, em vigor desde 10/11/2026, com aplicação geral aos exercícios iniciados a partir de 01/01/2027 e opções transitórias para 2026.
 
-**Aprofundamento de alegações climáticas:** [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|Oficina #152 — inventários de GEE e verificação jornalística de alegações climáticas]]. Inclui escopos, fronteiras, emissões evitadas, créditos, intensidade e Anexo U do CONAR.
+**Aprofundamento de alegações climáticas:** [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|Oficina #152 — inventários de GEE e verificação jornalística de alegações climáticas]]. Inclui escopos, fronteiras, emissões evitadas, créditos, intensidade e Anexo U do CONAR. **Atualização de 10/11/2026:** a revisão do escopo 2 do GHG Protocol permanece em desenvolvimento; cálculo horário e entregabilidade ainda não são requisitos finais.
 
 **Prática:** [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado #151 — 15 questões de alegações ESG, inventários e greenwashing]].
+
+**Laboratório aplicado:** [[3 - Materias/Comunicacao/153 - laboratorio de leitura critica de relato ESG materialidade inventario e alegacoes|Laboratório #153 — oito tarefas de materialidade, cálculos de emissões, créditos, escopo 3, apuração e redação jornalística; solução comentada e rubrica de 20 pontos]].
 
 ### Simulado integrado de crise e cobertura socioambiental
 
@@ -172,7 +174,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 | 26/11 | Assessoria | Revisar 08 e 139; estudar a [[3 - Materias/Comunicacao/146 - oficina assessoria de imprensa sala de imprensa fluxo atendimento e accountability|oficina teórica]] e resolver o [[3 - Materias/Comunicacao/147 - simulado assessoria de imprensa newsroom atendimento e accountability|simulado avançado]]: atendimento, fact sheet, newsroom, LAI, acesso parcial e accountability |
 | 27/11 | Jornalismo digital, UX e visualização | Arquitetura, usabilidade, acessibilidade e infografia; #132 + oficina #148 + simulado #149 |
 | 28/11 | Sustentabilidade I | RSC, ODS, materialidade de impacto/financeira, GRI × ISSB × ESRS e asseguração; oficina #150 |
-| 29/11 | Sustentabilidade II | Escopos de GEE, inventário × projeto, créditos, greenwashing e simulado #151 + integrado #135 |
+| 29/11 | Sustentabilidade II | Escopos de GEE, inventário × projeto, créditos, greenwashing; simulado #151 + laboratório #153 + integrado #135 |
 | 30/11 | Planejamento | Diagnóstico, objetivos, públicos, estratégia, canais, indicadores e comunicação integrada |
 | 01/12 | Revisão dirigida | Erros, conceitos de alta incidência e 25 questões específicas |
 | 02/12 | Simulado completo | 70 questões em 4h30 (50 específicos + 10 Português + 10 Inglês) |
