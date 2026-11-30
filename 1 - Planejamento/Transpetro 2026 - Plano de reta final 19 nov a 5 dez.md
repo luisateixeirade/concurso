@@ -3,7 +3,7 @@ title: "Transpetro 2026 — plano de reta final de 19/11 a 05/12"
 type: "planejamento"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Transpetro 2026 — plano de reta final
@@ -102,11 +102,12 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Atualização normativa: diferenciar os ESRS revisados de 2026 (entrada em vigor em 10/11/2026; aplicação geral a exercícios iniciados a partir de 01/01/2027; opções transitórias para 2026) e a proposta de revisão do escopo 2 do GHG Protocol (ainda não final).
 - Não registrar desempenho individual no repositório público; respostas e erros pertencem ao cofre privado.
 
-### 30/11 — Planejamento e comunicação organizacional
-- Diagnóstico, objetivos SMART, públicos, estratégia, canais, cronograma, orçamento e avaliação.
-- Comunicação integrada, interna, cultura e stakeholders.
-- Indicadores de processo, produto, resultado e impacto.
-- Prática: selecionar estratégia e indicador para um caso.
+### 30/11 — Planejamento e comunicação organizacional: integração aplicada
+- Recuperar sem consulta as notas [[3 - Materias/Comunicacao/60 - mapeamento segmentacao e priorizacao de publicos institucionais|#60 públicos]], [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|#61 diagnóstico]], [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|#62 AMEC]], [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|#63 plano e orçamento]], [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|#64 projetos e RACI]], [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|#65 calendário editorial]] e [[3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens|#66 governança editorial]].
+- Aplicar a [[3 - Materias/Comunicacao/154 - oficina integrada de planejamento comunicacao organizacional e avaliacao|Oficina #154]]: caso hipotético de intervenção temporária em terminal logístico; separar sintoma/causa, mapear públicos, formular objetivos, escolher estratégia, canais, cronograma, recursos, RACI, riscos e avaliação.
+- Resolver o [[3 - Materias/Comunicacao/155 - simulado integrado planejamento comunicacao organizacional governanca e avaliacao|Simulado #155 — 15 questões]] sem consulta; justificar a correta e o distrator mais plausível.
+- Recuperar distinções: objetivo × output; estratégia × tática; calendário editorial × cronograma × plano de mídia; risco × issue; estimativa × autorização; contribuição × atribuição causal.
+- **Entrega editorial:** oficina #154, simulado #155 e 12 flashcards novos. A publicação não comprova estudo, acerto ou retenção individual.
 
 ### 01/12 — Revisão dirigida (pontos fracos)
 - Revisar apenas erros e conceitos de alta incidência.

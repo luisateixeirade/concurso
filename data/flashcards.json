@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "exams": [
     {
       "id": "cgu-2026",
@@ -18721,6 +18721,438 @@
       "contrast": {
         "prompt": "Como redigir quando a documentação não sustenta a neutralidade?",
         "answer": "Dizer que a alegação não está demonstrada pelas informações disponíveis e especificar as lacunas, sem presumir fraude."
+      }
+    },
+    {
+      "id": "tr154-diagnostico-sintoma-causa",
+      "term": "Sintoma, hipótese e causa no diagnóstico de comunicação",
+      "definition": "Sintoma é manifestação observada; hipótese é explicação a testar; causa é mecanismo sustentado por evidências. O diagnóstico deve investigar fatores comunicacionais, operacionais e de governança.",
+      "example": "Dúvidas sobre acesso podem decorrer de mapa divergente, procedimento alterado, sinalização inadequada ou falha de distribuição.",
+      "confusion": "Não concluir que todo aumento de dúvidas exige campanha.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "2. Diagnóstico: do sintoma à formulação do problema"
+      },
+      "source": {
+        "title": "AMEC — Integrated Evaluation Framework",
+        "url": "https://amecorg.com/amecframework/",
+        "locator": "Inputs, situação, objetivos e avaliação"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-diagnostico-sintoma-causa"
+      ],
+      "contrast": {
+        "prompt": "Aumento de dúvidas prova que falta divulgação?",
+        "answer": "Não. É sintoma; causas comunicacionais, operacionais e de governança precisam ser investigadas."
+      }
+    },
+    {
+      "id": "tr154-priorizacao-publicos-afetacao",
+      "term": "Priorização de públicos por impacto e necessidade",
+      "definition": "A priorização considera consequências, direitos, urgência, necessidades informacionais, barreiras e capacidade de relacionamento; influência é apenas uma dimensão gerencial.",
+      "example": "Moradores com baixo acesso digital podem exigir canais presenciais e impressos mesmo sem grande influência nas redes.",
+      "confusion": "Baixo poder ou baixa audiência não significa baixa relevância nem autoriza excluir acesso.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "3. Públicos: afetados, necessidades e barreiras"
+      },
+      "source": {
+        "title": "Transpetro — Nossas atividades",
+        "url": "https://transpetro.com.br/transpetro-institucional/nossas-atividades.htm",
+        "locator": "Contexto de logística, dutos, terminais e transporte marítimo"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-priorizacao-publicos-afetacao"
+      ],
+      "contrast": {
+        "prompt": "Um público com pouca influência pode ser despriorizado para receber informação relevante?",
+        "answer": "Não. Prioridade gerencial não elimina direitos, necessidades, urgência ou barreiras de acesso."
+      }
+    },
+    {
+      "id": "tr154-objetivo-vs-output",
+      "term": "Objetivo de comunicação × output",
+      "definition": "Objetivo descreve a mudança pretendida em público ou resultado; output é entrega/distribuição produzida e recebida. Uma meta de produção não prova compreensão.",
+      "example": "Elevar a proporção de motoristas que identifica corretamente rota e horário é objetivo de compreensão; publicar dez avisos é output.",
+      "confusion": "Não usar quantidade de peças como substituto automático de resultado.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "4. Objetivos e indicadores: medir a mudança pretendida"
+      },
+      "source": {
+        "title": "AMEC — Planning",
+        "url": "https://amecorg.com/amecframework/home/supporting-material/planning/",
+        "locator": "Formulação de objetivos e níveis de medição"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-objetivo-vs-output"
+      ],
+      "contrast": {
+        "prompt": "Produzir dez vídeos é objetivo de compreensão?",
+        "answer": "Não. É meta de entrega/output; compreensão exige medida própria no público."
+      }
+    },
+    {
+      "id": "tr154-estrategia-vs-tatica",
+      "term": "Estratégia × tática em comunicação",
+      "definition": "Estratégia é o caminho geral escolhido para alcançar objetivos; táticas são ações e instrumentos concretos que materializam esse caminho.",
+      "example": "Fonte única validada, mensagens segmentadas e ciclo de escuta são direção estratégica; placas, vídeos, reuniões e posts são táticas.",
+      "confusion": "Canal, peça ou calendário não substituem estratégia.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "5. Estratégia: uma fonte validada, conteúdos segmentados e escuta contínua"
+      },
+      "source": {
+        "title": "Government Communication Service — OASIS Campaign Planning",
+        "url": "https://gcs.civilservice.gov.uk/wp-content/uploads/2020/03/Guide-to-Campaign-Planning-OASIS-Framework.pdf",
+        "locator": "Strategy/Ideas versus Implementation"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-estrategia-vs-tatica"
+      ],
+      "contrast": {
+        "prompt": "Instagram é estratégia?",
+        "answer": "Não por si. É canal/tática; a estratégia define o caminho para alcançar o objetivo."
+      }
+    },
+    {
+      "id": "tr154-amec-output-outtake-outcome-impact",
+      "term": "Cadeia AMEC: output, out-take, outcome e impact",
+      "definition": "Outputs são distribuição/entregas recebidas; out-takes são respostas iniciais como atenção e compreensão; outcomes são efeitos no público; impacts são contribuições a objetivos organizacionais ou sociais.",
+      "example": "Avisos distribuídos → compreensão da rota → uso correto → contribuição para transição logística mais segura.",
+      "confusion": "Impressão não prova compreensão; comportamento observado não prova sozinho impacto causal.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "4. Objetivos e indicadores: medir a mudança pretendida"
+      },
+      "source": {
+        "title": "AMEC — Integrated Evaluation Framework",
+        "url": "https://amecorg.com/amecframework/",
+        "locator": "Inputs, activities, outputs, out-takes, outcomes e impact"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-amec-output-outtake-outcome-impact"
+      ],
+      "contrast": {
+        "prompt": "Lembrar corretamente uma rota é output?",
+        "answer": "Não. É out-take; a distribuição do aviso é output."
+      }
+    },
+    {
+      "id": "tr154-contribuicao-vs-atribuicao",
+      "term": "Contribuição × atribuição causal em avaliação",
+      "definition": "Contribuição reconhece participação plausível da comunicação em um resultado multicausal; atribuição causal exclusiva exige desenho e evidências capazes de sustentar essa inferência.",
+      "example": "Menos entradas pelo portão errado após campanha e reposicionamento de placas pode refletir contribuição conjunta.",
+      "confusion": "Sequência temporal ou correlação isolada não prova que a comunicação causou o resultado.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "4. Objetivos e indicadores: medir a mudança pretendida"
+      },
+      "source": {
+        "title": "AMEC — Integrated Evaluation Framework",
+        "url": "https://amecorg.com/amecframework/",
+        "locator": "Impact and contribution to organisational objectives"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-contribuicao-vs-atribuicao"
+      ],
+      "contrast": {
+        "prompt": "Uma melhora depois da campanha prova causalidade?",
+        "answer": "Não. É necessário examinar fatores simultâneos, comparação e evidências adicionais."
+      }
+    },
+    {
+      "id": "tr154-raci-nao-cria-competencia",
+      "term": "RACI não cria competência administrativa",
+      "definition": "RACI organiza execução, decisão, consulta e informação em um projeto; não cria atribuição legal ou interna nem substitui a autoridade competente.",
+      "example": "Comunicação redige mapa, operação valida rota e autoridade autorizada aprova conforme normas internas.",
+      "confusion": "Atribuir A na matriz não transfere competência jurídica.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "7. Governança: papéis, riscos e controle de mudanças"
+      },
+      "source": {
+        "title": "UK Government — GovS 011: Communications",
+        "url": "https://www.gov.uk/government/publications/government-functional-standard-govs-011-communication/government-functional-standard-govs-011-communications",
+        "locator": "Governance and management framework; referência comparativa"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-raci-nao-cria-competencia"
+      ],
+      "contrast": {
+        "prompt": "RACI pode autorizar alguém a validar mapa operacional sem competência?",
+        "answer": "Não. A matriz não substitui normas internas nem autoridade técnica."
+      }
+    },
+    {
+      "id": "tr154-risco-vs-issue",
+      "term": "Risco × issue na gestão de projetos",
+      "definition": "Risco é evento incerto futuro que pode afetar objetivos; issue é condição ou evento que já ocorreu e exige tratamento.",
+      "example": "A possibilidade de a placa atrasar é risco; a placa já instalada com horário incorreto é issue.",
+      "confusion": "Quando o risco se materializa, deixa de ser apenas hipótese futura.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "7. Governança: papéis, riscos e controle de mudanças"
+      },
+      "source": {
+        "title": "PMI — Project Management Institute",
+        "url": "https://www.pmi.org/",
+        "locator": "Fundamentos de gestão de projetos; classificação didática"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-risco-vs-issue"
+      ],
+      "contrast": {
+        "prompt": "Uma placa errada já instalada é risco ou issue?",
+        "answer": "Issue, porque a condição já ocorreu e exige correção."
+      }
+    },
+    {
+      "id": "tr154-calendario-cronograma-midia",
+      "term": "Calendário editorial × cronograma de projeto × plano de mídia",
+      "definition": "Calendário editorial programa pautas e publicações; cronograma de projeto organiza atividades, dependências e marcos; plano de mídia define distribuição, meios, cobertura e investimento.",
+      "example": "A data do post fica no calendário; pesquisa, validação e acessibilidade no cronograma; distribuição patrocinada no plano de mídia.",
+      "confusion": "Ter uma data de publicação não significa que o trabalho preparatório foi planejado.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "6. Plano de ação e cronograma"
+      },
+      "source": {
+        "title": "Government Communication Service — OASIS Campaign Planning",
+        "url": "https://gcs.civilservice.gov.uk/wp-content/uploads/2020/03/Guide-to-Campaign-Planning-OASIS-Framework.pdf",
+        "locator": "Implementation and campaign planning"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-calendario-cronograma-midia"
+      ],
+      "contrast": {
+        "prompt": "Calendário editorial substitui cronograma de projeto?",
+        "answer": "Não. O cronograma inclui preparação, dependências, revisão, aprovação e outras atividades."
+      }
+    },
+    {
+      "id": "tr154-estimativa-vs-autorizacao",
+      "term": "Estimativa de orçamento × autorização de despesa",
+      "definition": "Estimativa dimensiona recursos; autorização, disponibilidade, contratação e execução seguem processos e competências próprios.",
+      "example": "Uma planilha de custos de sinalização não autoriza automaticamente contratar fornecedor.",
+      "confusion": "Orçamento estimado não equivale a empenho, contratação ou autorização.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "6. Plano de ação e cronograma"
+      },
+      "source": {
+        "title": "UK Government — GovS 011: Communications",
+        "url": "https://www.gov.uk/government/publications/government-functional-standard-govs-011-communication/government-functional-standard-govs-011-communications",
+        "locator": "Governance, resources and accountability; referência comparativa"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-estimativa-vs-autorizacao"
+      ],
+      "contrast": {
+        "prompt": "Estimativa de custo no plano autoriza contratação?",
+        "answer": "Não. São etapas distintas, sujeitas a disponibilidade, competência e regras aplicáveis."
+      }
+    },
+    {
+      "id": "tr154-peso-classificacao-canais",
+      "term": "PESO como classificação de canais",
+      "definition": "PESO distingue paid, earned, shared e owned media como lente de planejamento da circulação; não é norma jurídica nem substitui diagnóstico e governança.",
+      "example": "Anúncio patrocinado é paid; cobertura espontânea é earned; compartilhamento por públicos é shared; página oficial é owned.",
+      "confusion": "A classificação não garante credibilidade, acesso ou resultado.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "5. Estratégia: uma fonte validada, conteúdos segmentados e escuta contínua"
+      },
+      "source": {
+        "title": "AMEC — Integrated Evaluation Framework",
+        "url": "https://amecorg.com/amecframework/",
+        "locator": "Inputs and activities; canais e distribuição"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-peso-classificacao-canais"
+      ],
+      "contrast": {
+        "prompt": "PESO define a legitimidade jurídica de um canal?",
+        "answer": "Não. É uma classificação de circulação e distribuição, não uma norma jurídica."
+      }
+    },
+    {
+      "id": "tr154-correcao-versao-rastreabilidade",
+      "term": "Correção editorial e rastreabilidade de versões",
+      "definition": "Correção responsável registra origem, horário, versão, validação, canais afetados e comunicação da mudança a quem pode agir com base na informação anterior.",
+      "example": "Atualizar o mapa, identificar nova versão, corrigir placas e mensagens e avisar motoristas que receberam a rota antiga.",
+      "confusion": "Substituir silenciosamente a página não garante que os públicos receberam a correção.",
+      "topic": "Planejamento estratégico e comunicação organizacional",
+      "subjectIds": [
+        "comunicacao-jornalismo"
+      ],
+      "examIds": [
+        "transpetro-2026-jornalismo"
+      ],
+      "editalRefs": [
+        "TR-ESP"
+      ],
+      "note": {
+        "articleId": "art-tr154-integrated-comms-case-2026",
+        "section": "7. Governança: papéis, riscos e controle de mudanças"
+      },
+      "source": {
+        "title": "UK Government — GovS 011: Communications",
+        "url": "https://www.gov.uk/government/publications/government-functional-standard-govs-011-communication/government-functional-standard-govs-011-communications",
+        "locator": "Governance, accountability and review"
+      },
+      "status": "validated",
+      "reviewedAt": "2026-11-30",
+      "revision": 1,
+      "conceptIds": [
+        "tr154-correcao-versao-rastreabilidade"
+      ],
+      "contrast": {
+        "prompt": "Atualizar apenas a página oficial conclui a correção?",
+        "answer": "Não. É preciso corrigir canais derivados e alcançar os públicos que receberam a versão antiga."
       }
     }
   ]
