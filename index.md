@@ -517,6 +517,8 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
   - [[3 - Materias/Comunicacao/64 - gestao de projetos de comunicacao papeis riscos mudancas e controle|Gestão de projetos de comunicação: papéis, riscos, mudanças e controle]]
   - [[3 - Materias/Comunicacao/65 - planejamento editorial para redes sociais oficiais pautas linhas e calendario|Planejamento editorial para redes sociais oficiais: pautas, linhas e calendário]]
   - [[3 - Materias/Comunicacao/66 - producao colaborativa governanca e aprovacao de postagens|Produção colaborativa e governança de postagens oficiais]]
+  - [[3 - Materias/Comunicacao/154 - oficina integrada de planejamento comunicacao organizacional e avaliacao|Oficina #154 — planejamento integrado, públicos, governança e avaliação (Transpetro 2026)]]
+  - [[3 - Materias/Comunicacao/155 - simulado integrado planejamento comunicacao organizacional governanca e avaliacao|Simulado #155 — planejamento, comunicação organizacional, governança e avaliação (15 questões)]]
   - [[3 - Materias/Comunicacao/67 - plataformas digitais publicos linguagens e proporcoes|Plataformas digitais: públicos, linguagens e proporções de imagem]]
   - [[3 - Materias/Comunicacao/68 - formatos editoriais cards carrosseis videos stories e lives|Formatos editoriais: cards, carrosséis, vídeos, stories e lives]]
   - [[3 - Materias/Comunicacao/69 - capa legenda marcacao palavras chave e chamada para acao|Capa, legenda, marcação, palavras-chave e chamada para ação]]
