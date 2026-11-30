@@ -5,7 +5,7 @@ title: "Transpetro 2026 — Jornalismo: guia e mapa do edital"
 type: "hub"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 
 # Transpetro 2026 — Comunicação Social: Jornalismo
@@ -89,6 +89,8 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 - [[3 - Materias/Comunicacao/61 - planejamento estrategico de comunicacao e diagnostico organizacional|Planejamento estratégico e diagnóstico]]
 - [[3 - Materias/Comunicacao/62 - objetivos indicadores e avaliacao de comunicacao amec|Objetivos, indicadores e avaliação]]
 - [[3 - Materias/Comunicacao/63 - plano de comunicacao estrutura acoes cronograma orcamento e execucao|Plano de comunicação]]
+- [[3 - Materias/Comunicacao/154 - oficina integrada de planejamento comunicacao organizacional e avaliacao|Oficina #154 — aplicação integrada de diagnóstico, públicos, estratégia, execução, governança e AMEC]]
+- [[3 - Materias/Comunicacao/155 - simulado integrado planejamento comunicacao organizacional governanca e avaliacao|Simulado #155 — 15 questões de planejamento, governança e avaliação]]
 - [[3 - Materias/Comunicacao/57 - comunicacao integrada modalidades articulacao e governanca|Comunicação integrada]]
 
 **Sequência para memorizar:** diagnóstico → objetivos → públicos → estratégia → mensagens → meios/veículos → ações e cronograma → recursos → execução → monitoramento e avaliação. Essa sequência é um esquema didático; os modelos de planejamento podem variar.
