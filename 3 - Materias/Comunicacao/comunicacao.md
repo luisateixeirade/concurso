@@ -162,6 +162,8 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 - [[3 - Materias/Comunicacao/16 - planejamento de comunicacao|16 • Planejamento de comunicação]]
 - [[3 - Materias/Comunicacao/20 - campanhas e planejamento de midia|20 • Campanhas e planejamento de mídia]]: objetivos, públicos, veículos e avaliação de campanhas.
 - [[3 - Materias/Comunicacao/17 - pesquisa em comunicacao|17 • Pesquisa em comunicação]]
+- [[3 - Materias/Comunicacao/154 - oficina integrada de planejamento comunicacao organizacional e avaliacao|Oficina #154 — caso integrado de planejamento, públicos, execução e avaliação (Transpetro 2026)]]
+- [[3 - Materias/Comunicacao/155 - simulado integrado planejamento comunicacao organizacional governanca e avaliacao|Simulado #155 — 15 questões integradas de planejamento e governança (Transpetro 2026)]]
 
 ## Comunicação Digital, Crise e Assessoria
 - [[3 - Materias/Comunicacao/06 - comunicacao digital|06 • Comunicação digital]]
