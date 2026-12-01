@@ -5,7 +5,7 @@ title: "Comunicação social"
 type: "hub"
 status: "ativo"
 created: 2026-05-25
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # Comunicação (Concursos)
@@ -184,6 +184,10 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 - [[3 - Materias/Comunicacao/152 - inventarios de GEE e verificacao jornalistica de alegacoes climaticas|Oficina #152 — inventários de GEE e verificação jornalística de alegações climáticas (Transpetro 2026)]]
 - [[3 - Materias/Comunicacao/151 - simulado alegacoes ESG inventarios de GEE e greenwashing|Simulado #151 — 15 questões de alegações ESG, inventários de GEE e greenwashing (Transpetro 2026)]]
 - [[3 - Materias/Comunicacao/153 - laboratorio de leitura critica de relato ESG materialidade inventario e alegacoes|Laboratório #153 — materialidade, cálculos de emissões, créditos, escopo 3 e edição jornalística (Transpetro 2026)]]
+
+
+## Revisão integrada — Transpetro 2026
+- [[3 - Materias/Comunicacao/156 - caderno revisao dirigida 25 questoes integradas transpetro|Caderno #156 — revisão dirigida com 25 questões integradas dos seis blocos da Ênfase 11 (01/12/2026)]]
 
 ## Referências e Fontes
 - [[3 - Materias/Comunicacao/referencias/Assessoria de imprensa - Jorge Duarte|Assessoria de imprensa — Jorge Duarte]]
