@@ -3,7 +3,7 @@ title: "Transpetro 2026 — plano de reta final de 19/11 a 05/12"
 type: "planejamento"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Transpetro 2026 — plano de reta final
@@ -109,12 +109,12 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Recuperar distinções: objetivo × output; estratégia × tática; calendário editorial × cronograma × plano de mídia; risco × issue; estimativa × autorização; contribuição × atribuição causal.
 - **Entrega editorial:** oficina #154, simulado #155 e 12 flashcards novos. A publicação não comprova estudo, acerto ou retenção individual.
 
-### 01/12 — Revisão dirigida (pontos fracos)
-- Revisar apenas erros e conceitos de alta incidência.
-- 25 questões específicas, cronometradas e misturadas.
-- Revisar flashcards de teorias, LAI/LGPD, notícia, assessoria e sustentabilidade.
-- Português: interpretação, coesão, pontuação e regência; Inglês: leitura e inferência.
-
+### 01/12 — Revisão dirigida: 25 questões integradas
+- Resolver o [[3 - Materias/Comunicacao/156 - caderno revisao dirigida 25 questoes integradas transpetro|Caderno #156]] em 50 minutos, sem consulta; marcar separadamente respostas seguras, respostas com dúvida e chutes.
+- Corrigir os 25 itens e revisar erros, acertos com dúvida e chutes corretos; usar o mapa por questão para retornar somente às seções necessárias.
+- **Limite metodológico:** o caderno é uma revisão geral do edital, não um diagnóstico individual. Não inferir pontos fracos pessoais sem respostas efetivamente registradas no cofre privado.
+- Fazer blocos breves de Português (interpretação, coesão, pontuação e regência) e Inglês (leitura, inferência e vocabulário em contexto), conforme a rotina disponível.
+- Registrar respostas e causas reais de erro apenas no cofre privado; não publicar desempenho individual no repositório público.
 ### 02/12 — Simulado completo
 - Simulado de 70 questões em **4h30**, com proporção de 50 específicos + 10 Português + 10 Inglês.
 - Reproduzir condições de prova, sem consulta e sem pausas longas.

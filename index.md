@@ -109,6 +109,7 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 - [[3 - Materias/Comunicacao/133 - jornalismo socioambiental complexidade transversalidade e cobertura|Jornalismo socioambiental: complexidade, transversalidade e cobertura]]
 - [[3 - Materias/Comunicacao/134 - simulado arquitetura agencias titulos e socioambiental|Simulado inédito: edição, agências, digital e socioambiental (12 questões)]]
 - [[3 - Materias/Comunicacao/135 - simulado integrado jornalismo energia crise e comunicacao publica|Simulado integrado: jornalismo, energia, crise e comunicação pública (18 questões)]]
+- [[3 - Materias/Comunicacao/156 - caderno revisao dirigida 25 questoes integradas transpetro|Caderno de revisão dirigida — 25 questões integradas para Transpetro 2026]]
 
 
 ### CGU 2026: matérias numeradas
