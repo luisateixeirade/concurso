@@ -3,7 +3,7 @@ title: "Transpetro 2026 — plano de reta final de 19/11 a 05/12"
 type: "planejamento"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Transpetro 2026 — plano de reta final
@@ -115,27 +115,30 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - **Limite metodológico:** o caderno é uma revisão geral do edital, não um diagnóstico individual. Não inferir pontos fracos pessoais sem respostas efetivamente registradas no cofre privado.
 - Fazer blocos breves de Português (interpretação, coesão, pontuação e regência) e Inglês (leitura, inferência e vocabulário em contexto), conforme a rotina disponível.
 - Registrar respostas e causas reais de erro apenas no cofre privado; não publicar desempenho individual no repositório público.
-### 02/12 — Simulado completo
-- Simulado de 70 questões em **4h30**, com proporção de 50 específicos + 10 Português + 10 Inglês.
-- Reproduzir condições de prova, sem consulta e sem pausas longas.
+### 02/12 — Simulado completo: 70 questões em 4h30
+- Resolver o [[3 - Materias/Comunicacao/157 - simulado completo 70 questoes transpetro 2026 jornalismo|Simulado completo #157 — 50 específicos + 10 Português + 10 Inglês]], sem consulta e sem pausas longas; reservar 4h30.
+- Usar folha separada e não consultar o gabarito antes de terminar. Marcar cada resposta como segura, com dúvida ou chute.
+- Corrigir em quatro subtotais: específicos (0–50), gerais (0–20), Português (0–10) e Inglês (0–10). Simular os mínimos eliminatórios do edital: 25/50 em específicos, 10/20 em gerais e ao menos 1 ponto em cada matéria de conhecimentos gerais.
+- A distribuição por bloco específico do #157 é editorial, não previsão da banca; o edital não fixa cotas por assunto.
+- Conferir o Cartão de Confirmação de Inscrição, disponível desde 01/12/2026: ênfase, polo, cidade, local, horário, nome e eventuais atendimentos/adaptações. Em caso de divergência, seguir os canais e prazos oficiais da Cesgranrio.
 - Não olhar gabarito durante a execução.
 
-### 03/12 — Correção do simulado
-- Classificar erros: desconhecimento, confusão entre conceitos, leitura, distração ou gestão de tempo.
-- Reestudar só as notas correspondentes.
-- Refazer as questões erradas sem ver as respostas.
-- Atualizar lista de “não posso confundir”.
+### 03/12 — Correção e diagnóstico do #157
+- Registrar os quatro subtotais e conferir separadamente os três critérios eliminatórios; a nota geral não compensa eventual descumprimento de mínimo por fase/matéria.
+- Classificar erros e acertos duvidosos: desconhecimento, confusão conceitual, leitura, distração, cálculo ou gestão de tempo.
+- Reestudar somente as notas correspondentes aos erros, acertos com dúvida e chutes corretos; refazer os itens sem consultar o comentário.
+- Atualizar privadamente a lista “não posso confundir”; não inferir domínio a partir de questões não respondidas.
 
 ### 04/12 — Revisão de alta retenção
-- Teorias em quadro comparativo; LAI × LGPD; fonte × evidência; release × notícia; UX × usabilidade; indicadores × alegações.
-- 30 questões curtas, priorizando os erros.
-- Revisar Português e Inglês em blocos breves.
+- Revisar primeiro os dois ou três assuntos que mais geraram erro ou dúvida no #157; se não houver diagnóstico, usar os seis blocos sem presumir fraqueza individual.
+- Recuperar sem consulta: teorias; LAI × LGPD; fonte × evidência; release × notícia; UX × usabilidade; indicadores × alegações.
+- Resolver 30 questões curtas, priorizando erros reais, e fazer blocos breves de Português e Inglês.
 
 ### 05/12 — Véspera
-- 60–90 minutos, no máximo, de revisão leve.
-- Ler mapa de erros, fórmulas/conceitos e flashcards marcados.
-- Separar documentos, trajeto, alimentação e materiais permitidos conforme cartão/instruções oficiais.
-- Encerrar cedo; não fazer simulado nem tentar aprender conteúdo novo.
+- 60–90 minutos, no máximo, de revisão leve; não fazer novo simulado.
+- Ler somente mapa de erros, distinções essenciais e flashcards marcados; não tentar aprender conteúdo novo.
+- Conferir novamente o Cartão de Confirmação e as orientações oficiais, separar documento, trajeto e materiais permitidos e planejar alimentação/descanso.
+- Encerrar cedo e priorizar sono.
 
 ### 06/12 — Prova
 - Ler instruções e controlar o tempo.

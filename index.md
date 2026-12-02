@@ -110,6 +110,7 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 - [[3 - Materias/Comunicacao/134 - simulado arquitetura agencias titulos e socioambiental|Simulado inédito: edição, agências, digital e socioambiental (12 questões)]]
 - [[3 - Materias/Comunicacao/135 - simulado integrado jornalismo energia crise e comunicacao publica|Simulado integrado: jornalismo, energia, crise e comunicação pública (18 questões)]]
 - [[3 - Materias/Comunicacao/156 - caderno revisao dirigida 25 questoes integradas transpetro|Caderno de revisão dirigida — 25 questões integradas para Transpetro 2026]]
+- [[3 - Materias/Comunicacao/157 - simulado completo 70 questoes transpetro 2026 jornalismo|Simulado completo — 70 questões para Transpetro 2026.4: Comunicação Social — Jornalismo]]
 
 
 ### CGU 2026: matérias numeradas
@@ -640,4 +641,4 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
   - [[3 - Materias/Redacao/03 - estrategias de argumentacao|03 • Estratégias de argumentação]]
 
 ---
-*Última atualização: 2026-11-27*
+*Última atualização: 2026-12-02*
