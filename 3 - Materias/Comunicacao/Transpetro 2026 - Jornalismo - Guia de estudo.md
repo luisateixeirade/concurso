@@ -5,7 +5,7 @@ title: "Transpetro 2026 — Jornalismo: guia e mapa do edital"
 type: "hub"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # Transpetro 2026 — Comunicação Social: Jornalismo
@@ -16,7 +16,7 @@ Guia de estudo organizado pelo **Anexo IV do Edital nº 04 — TRANSPETRO/PSP/TE
 
 **Fonte oficial:** [edital consolidado e retificações — Transpetro](https://transpetro.com.br/lumis/portal/file/fileDownload.jsp?fileId=4028908C9E22CAA601A1D66CCFC97F95). O PDF consultado apresenta retificações até 10 de novembro de 2026. Conferir comunicados posteriores na página oficial da [Fundação Cesgranrio](https://transpetro.cesgranrio.org.br/).
 
-**Prática adicional:** [[3 - Materias/Comunicacao/136 - simulado teorias da comunicacao aplicadas e comparadas|Simulado inédito de Teorias da Comunicação — 16 questões]], [[3 - Materias/Comunicacao/35 - agenda setting saliencia mediatica e agenda publica|nota aprofundada + 15 questões de agenda-setting, priming, framing e agendas]], [[3 - Materias/Comunicacao/140 - simulado efeitos recepcao opiniao publica|simulado de efeitos, recepção, opinião pública e metodologia de sondagens (15 questões)]] e [[3 - Materias/Comunicacao/141 - simulado teoria critica estudos culturais e contemporaneidade|simulado #141 — teoria crítica, Estudos Culturais e contemporaneidade (20 questões)]] e [[3 - Materias/Comunicacao/156 - caderno revisao dirigida 25 questoes integradas transpetro|Caderno #156 — revisão integrada de 25 questões (01/12)]].
+**Prática adicional:** [[3 - Materias/Comunicacao/136 - simulado teorias da comunicacao aplicadas e comparadas|Simulado inédito de Teorias da Comunicação — 16 questões]], [[3 - Materias/Comunicacao/35 - agenda setting saliencia mediatica e agenda publica|nota aprofundada + 15 questões de agenda-setting, priming, framing e agendas]], [[3 - Materias/Comunicacao/140 - simulado efeitos recepcao opiniao publica|simulado de efeitos, recepção, opinião pública e metodologia de sondagens (15 questões)]] e [[3 - Materias/Comunicacao/141 - simulado teoria critica estudos culturais e contemporaneidade|simulado #141 — teoria crítica, Estudos Culturais e contemporaneidade (20 questões)]] e [[3 - Materias/Comunicacao/156 - caderno revisao dirigida 25 questoes integradas transpetro|Caderno #156 — revisão integrada de 25 questões (01/12)]] e [[3 - Materias/Comunicacao/157 - simulado completo 70 questoes transpetro 2026 jornalismo|Simulado completo #157 — 70 questões (02/12; 4h30)]].
 
 ## Estrutura da prova
 
@@ -179,7 +179,7 @@ A distribuição de questões **entre os seis blocos específicos não foi divul
 | 29/11 | Sustentabilidade II | Escopos de GEE, inventário × projeto, créditos, greenwashing; simulado #151 + laboratório #153 + integrado #135 |
 | 30/11 | Planejamento | Diagnóstico, objetivos, públicos, estratégia, canais, indicadores e comunicação integrada |
 | 01/12 | Revisão dirigida | [[3 - Materias/Comunicacao/156 - caderno revisao dirigida 25 questoes integradas transpetro|Caderno #156 — 25 questões integradas, 50 min; revisar erros, dúvidas e chutes]] |
-| 02/12 | Simulado completo | 70 questões em 4h30 (50 específicos + 10 Português + 10 Inglês) |
+| 02/12 | Simulado completo | [[3 - Materias/Comunicacao/157 - simulado completo 70 questoes transpetro 2026 jornalismo|Simulado #157 — 70 questões em 4h30 (50 específicos + 10 Português + 10 Inglês)]] |
 | 03/12 | Correção | Classificar erros, reestudar lacunas e refazer questões |
 | 04/12 | Revisão de alta retenção | 30 questões, quadro de confusões e flashcards |
 | 05/12 | Véspera | 60–90 min leves, logística e descanso |
