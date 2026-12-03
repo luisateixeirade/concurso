@@ -5,7 +5,7 @@ title: "Transpetro 2026 — Jornalismo: guia e mapa do edital"
 type: "hub"
 status: "ativo"
 created: 2026-11-19
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # Transpetro 2026 — Comunicação Social: Jornalismo
