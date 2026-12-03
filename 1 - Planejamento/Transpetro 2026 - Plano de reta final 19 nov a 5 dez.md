@@ -124,12 +124,14 @@ Se o dia estiver pesado, preservar pelo menos o bloco de questões + correção;
 - Não olhar gabarito durante a execução.
 
 ### 03/12 — Correção e diagnóstico do #157
+- Usar a [[3 - Materias/Comunicacao/158 - folha de correcao e diagnostico simulado completo transpetro|Folha #158]] para transcrever as 70 respostas, registrar confiança e classificar a causa dos erros; manter o registro individual fora do GitHub.
 - Registrar os quatro subtotais e conferir separadamente os três critérios eliminatórios; a nota geral não compensa eventual descumprimento de mínimo por fase/matéria.
 - Classificar erros e acertos duvidosos: desconhecimento, confusão conceitual, leitura, distração, cálculo ou gestão de tempo.
 - Reestudar somente as notas correspondentes aos erros, acertos com dúvida e chutes corretos; refazer os itens sem consultar o comentário.
 - Atualizar privadamente a lista “não posso confundir”; não inferir domínio a partir de questões não respondidas.
 
 ### 04/12 — Revisão de alta retenção
+- Priorizar os até cinco conceitos identificados na correção do #157/#158; se não houver respostas registradas, manter revisão equilibrada sem presumir lacunas individuais.
 - Revisar primeiro os dois ou três assuntos que mais geraram erro ou dúvida no #157; se não houver diagnóstico, usar os seis blocos sem presumir fraqueza individual.
 - Recuperar sem consulta: teorias; LAI × LGPD; fonte × evidência; release × notícia; UX × usabilidade; indicadores × alegações.
 - Resolver 30 questões curtas, priorizando erros reais, e fazer blocos breves de Português e Inglês.
