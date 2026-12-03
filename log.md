@@ -1301,3 +1301,10 @@ Consolidação gera perfil de prioridades a partir de todas as páginas de lacun
 ## 2026-11-04: plano de sessões contínuas e expansão dos flashcards
 
 Registrado plano de sessão contínua com encerramento voluntário, migração de backups, preservação do agendamento e limites de repetição. Inventário de 86 cartões únicos e das quinze matérias CGU orienta expansão por lacunas e fontes. O plano prevê tratamento inicial da fila de conceitos sem cartão, coleções hoje zeradas e critérios de teste/publicação. Nesta operação apenas planejamento e índices foram alterados; a interface e a coleção permanecem como estão.
+
+## [2026-12-03] Transpetro 2026.4 | Folha de correção do simulado completo
+- Conferido o simulado #157: 70 questões numeradas de 1 a 70 e 70 linhas de gabarito comentado, com 14 respostas A, 13 B, 15 C, 14 D e 14 E.
+- Criada a folha #158 para transcrição individual, confiança, subtotais por fase, classificação da causa dos erros e retorno dirigido às notas.
+- A folha não registra respostas ou desempenho da candidata; dados individuais permanecem privados.
+- Atualizados plano de reta final, guia, hub de Comunicação, índice geral e catálogo da Ênfase 11.
+- PR #30 aberto para validação de catálogo, navegação, build e publicação; não integrar antes da conclusão dos checks.
