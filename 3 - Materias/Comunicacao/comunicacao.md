@@ -189,6 +189,7 @@ A trilha TC-001 a TC-024 possui notas editoriais vinculadas à Câmara, incluind
 ## Revisão integrada — Transpetro 2026
 - [[3 - Materias/Comunicacao/156 - caderno revisao dirigida 25 questoes integradas transpetro|Caderno #156 — revisão dirigida com 25 questões integradas dos seis blocos da Ênfase 11 (01/12/2026)]]
 - [[3 - Materias/Comunicacao/157 - simulado completo 70 questoes transpetro 2026 jornalismo|Simulado #157 — prova completa de 70 questões: 50 específicos, 10 Português e 10 Inglês (02/12/2026)]]
+- [[3 - Materias/Comunicacao/158 - folha de correcao e diagnostico simulado completo transpetro|Folha #158 — correção, confiança e diagnóstico do #157 (03/12/2026; uso individual)]]
 
 ## Referências e Fontes
 - [[3 - Materias/Comunicacao/referencias/Assessoria de imprensa - Jorge Duarte|Assessoria de imprensa — Jorge Duarte]]
