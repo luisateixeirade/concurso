@@ -1,5 +1,6 @@
 ---
 articleId: art-trt8-direitos-humanos-fcc-01
+articleAliases: ["3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC.md"]
 title: "TRT-8 — Noções de Direitos Humanos"
 type: "material"
 status: "ativo"
