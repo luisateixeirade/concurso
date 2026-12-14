@@ -1,0 +1,96 @@
+---
+title: "TRT-8 2026 — Calendário diário de publicações até a prova"
+type: "planejamento"
+status: "ativo"
+created: 2026-12-14
+updated: 2026-12-14
+concursoId: "trt8-2026-comunicacao-social"
+---
+
+# Calendário diário de publicações — TRT-8 2026
+
+**Período:** 15/12/2026 a 16/01/2027. **Prova prevista:** 17/01/2027.  
+**Concurso:** cargo 07 — Analista Judiciário, Área Apoio Especializado, Especialidade Comunicação Social. **Banca:** FCC.
+
+## Objetivo editorial
+
+Publicar pelo menos um entregável útil por dia no repositório e integrá-lo ao guia do concurso. “Publicação” significa conteúdo versionado na branch principal; a publicação no GitHub Pages só será considerada concluída depois de workflow bem-sucedido e conferência da página pública.
+
+O calendário não autoriza criar conteúdo fora do edital como se fosse matéria exigida. Todo item deve ser classificado como **edital**, **aprofundamento útil** ou **revisão**. Antes de escrever, conferir o Anexo II e os materiais existentes para evitar duplicação.
+
+## Padrão mínimo de cada entrega
+
+1. Teoria organizada em conceitos, regras, exceções e distinções que costumam confundir.
+2. Quadro, esquema ou exemplo aplicado ao contexto do TRT-8, da Justiça do Trabalho ou da comunicação pública.
+3. Questões autorais de cinco alternativas, em estilo FCC, identificadas como autorais; gabarito e comentários que expliquem a correta e os distratores.
+4. Fontes normativas primárias e oficiais, com data de consulta quando houver atualização legislativa.
+5. Link no guia e, quando aplicável, no hub da matéria e no catálogo JSON.
+6. Validação de links internos, metadados, IDs/aliases, JSON e Actions. Registrar SHA/commit e só afirmar que chegou ao site após conferir o Pages.
+
+## Calendário diário
+
+| Data | Eixo | Conteúdo/entregável a publicar | Critério de conclusão |
+|---|---|---|---|
+| **15/12 (ter.)** | Auditoria e Legislação | Matriz de cobertura do Anexo II para Legislação, Sustentabilidade, Direitos Humanos e PcD; mapear subitem por subitem e apontar lacunas reais. | Cada subitem tem arquivo, nível de cobertura e próxima ação. |
+| **16/12 (qua.)** | Legislação | Regimento Interno do TRT-8: organização, competências, órgãos, funcionamento e distinções relevantes ao edital. | Resumo estruturado + quadro de competências + 6 questões comentadas. |
+| **17/12 (qui.)** | Legislação | Código de Ética do TRT-8: abrangência, deveres, vedações, conflito de interesses e aplicação prática. | Quadro dever x vedação x situação prática + 6 questões. |
+| **18/12 (sex.)** | Legislação | Política de prevenção e enfrentamento do assédio e discriminação: Res. TRT-8 065/2025 e 23/2026, CNJ 351/2020 (texto compilado), CSJT 360/2023 e alterações pertinentes. | Linha normativa atualizada + fluxo conceitual + 8 questões. |
+| **19/12 (sáb.)** | Sustentabilidade | Res. CNJ 400/2021 em texto compilado: PLS, indicadores, metas, governança e responsabilidades. | Mapa dos dispositivos cobrados + 8 questões com situações concretas. |
+| **20/12 (dom.)** | Sustentabilidade | Res. CNJ 594/2024, Justiça Carbono Zero, Res. 641/2025 e PLS do TRT-8: escopo, metas, monitoramento e comunicação responsável. | Comparativo normativo + exemplo de campanha sem greenwashing + 6 questões. |
+| **21/12 (seg.)** | Direitos Humanos | Teoria geral: universalidade, indivisibilidade, interdependência, historicidade, eficácia vertical/horizontal e deveres estatais. | Mapa conceitual + distinções + 8 questões. |
+| **22/12 (ter.)** | Direitos Humanos | DUDH, PIDCP e PIDESC: natureza, estrutura, direitos protegidos e mecanismos de monitoramento. | Quadro comparativo dos instrumentos + 8 questões. |
+| **23/12 (qua.)** | Direitos Humanos | Sistema interamericano: OEA, Comissão e Corte IDH, admissibilidade, competência e efeitos das decisões. | Fluxo de petição e quadro CIDH x Corte IDH + 8 questões. |
+| **24/12 (qui.)** | Direitos Humanos | Tratados no Brasil, hierarquia, incorporação, controle de convencionalidade e diálogo entre sistemas. | Esquema hierárquico + casos hipotéticos + 6 questões. |
+| **25/12 (sex.)** | Revisão | Caderno de revisão de Legislação, Sustentabilidade e Direitos Humanos: erros típicos, flashcards e questões de recuperação ativa. | 20 flashcards + 10 questões mistas inéditas; conteúdo curto, sem matéria nova extensa. |
+| **26/12 (sáb.)** | PcD | LBI: conceito de deficiência, avaliação biopsicossocial, igualdade, discriminação, barreiras e capacidade legal. | Quadro de conceitos e artigos essenciais + 8 questões. |
+| **27/12 (dom.)** | PcD | Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário. | Comparativo dos institutos + casos práticos + 8 questões. |
+| **28/12 (seg.)** | PcD | Acessibilidade comunicacional e digital: Libras, legendas, audiodescrição, texto alternativo, linguagem simples e comunicação aumentativa e alternativa. | Checklist de publicação acessível + 8 questões. |
+| **29/12 (ter.)** | PcD | Normas do Judiciário: Res. CNJ 401/2021 compilada e Res. CSJT 386/2024; inclusão, participação e acessibilidade no trabalho. | Quadro CNJ x CSJT + aplicação ao TRT-8 + 8 questões. |
+| **30/12 (qua.)** | PcD | Direitos específicos e atualizações legislativas relevantes da LBI, inclusive necessidades complexas de comunicação, com conferência do texto oficial vigente. | Quadro de atualização legislativa + 6 questões. |
+| **31/12 (qui.)** | Revisão | Revisão integrada dos quatro eixos prioritários de Conhecimentos Gerais. | Simulado curto de 20 questões, gabarito comentado e mapa de erros. |
+| **01/01 (sex.)** | Revisão | Caderno de revisão de véspera de ciclo: legislação seca, prazos/competências quando previstos, conceitos e flashcards de PcD/DH/sustentabilidade. | 30 flashcards e uma folha de síntese; sem conteúdo extenso novo. |
+| **02/01 (sáb.)** | Constitucional | Eficácia e aplicabilidade das normas; princípios fundamentais; direitos e garantias; remédios constitucionais. | Quadro comparativo + 10 questões FCC. |
+| **03/01 (dom.)** | Constitucional | Direitos sociais, nacionalidade, direitos políticos, partidos e organização político-administrativa/competências. | Mapas de competências e distinções + 10 questões. |
+| **04/01 (seg.)** | Administrativo | Regime jurídico-administrativo, princípios, poderes e abuso de poder; discricionariedade e vinculação. | Quadro poder x abuso x controle + 8 questões. |
+| **05/01 (ter.)** | Administrativo | Atos administrativos: elementos, atributos, classificação, anulação, revogação, convalidação e efeitos. | Quadro comparativo + 10 questões. |
+| **06/01 (qua.)** | Administrativo | Processo administrativo federal, motivação, decisão, recursos e LINDB aplicada à decisão pública. | Fluxo processual + casos + 8 questões. |
+| **07/01 (qui.)** | Administrativo | Controle da Administração, improbidade após Lei 14.230/2021 e responsabilização. | Comparativo dos controles e elementos da improbidade + 8 questões. |
+| **08/01 (sex.)** | Administrativo | Lei 14.133/2021: princípios, fases, modalidades, contratação direta, contratos e fiscalização. | Fluxograma de contratação + 10 questões. |
+| **09/01 (sáb.)** | Comunicação Social | Teorias da Comunicação, escolas, paradigmas, Frankfurt e indústria cultural: revisão por autores e conceitos. | Quadro autor x conceito x crítica + 10 questões. |
+| **10/01 (dom.)** | Comunicação Social | Teoria do Jornalismo, noticiabilidade, objetividade, imparcialidade, enquadramento e ética. | Matriz comparativa + 10 questões. |
+| **11/01 (seg.)** | Comunicação Social | Pauta, apuração, fontes, reportagem, entrevista, lead, gêneros e edição. | Fluxo de produção jornalística + 10 questões. |
+| **12/01 (ter.)** | Comunicação Social | Assessoria de imprensa e comunicação pública no Judiciário: releases, notas, coletivas, clipping, media training e transparência. | Kit de instrumentos + situações-problema + 8 questões. |
+| **13/01 (qua.)** | Comunicação Social | Jornalismo digital, convergência, redes, SEO, métricas, pesquisa e opinião pública. | Quadro de conceitos e métricas + 8 questões. |
+| **14/01 (qui.)** | Comunicação Social | Ética profissional, legislação do jornalismo, publicidade, marketing institucional, eventos, processo gráfico e IA. | Revisão integrada + 10 questões. |
+| **15/01 (sex.)** | Integração | Simulado integrado de Conhecimentos Gerais com 20 questões, respeitando o conteúdo do edital e a proporção/escopo aplicável. | Gabarito comentado, análise dos erros e lista de revisão individual. |
+| **16/01 (sáb.)** | Fechamento | Revisão final leve: caderno de erros, mapas, flashcards, estrutura da redação e checklist de prova. | Publicar folha de revisão final e checklist logístico; não abrir matéria extensa nova. |
+
+## Rotina de execução diária
+
+- **Manhã:** conferir o edital, a cobertura e os arquivos existentes; escolher a lacuna de maior impacto.
+- **Produção:** desenvolver o material do dia e elaborar questões autorais com justificativas completas.
+- **Integração:** atualizar o guia, hub e catálogo; conferir links, metadados e IDs.
+- **Publicação:** commit na branch principal, aguardar Actions e conferir o site público. Se houver falha, corrigir antes de considerar a entrega concluída.
+- **Registro:** manter um log de data, tema, arquivo, commit, validação e status do Pages.
+
+## Regras de adaptação
+
+1. Se uma atualização normativa oficial mudar o conteúdo, priorizar a correção e deslocar a entrega menos urgente sem perder o registro.
+2. Se a auditoria revelar que um tema já está bem coberto, não criar outro texto redundante: publicar questões novas, quadro de revisão, flashcards ou atualização pontual.
+3. Se uma entrega diária não puder ser publicada por falha técnica, manter o arquivo pronto, registrar o bloqueio e retomar a validação no dia seguinte; não declarar publicação.
+4. A cada três dias, reavaliar os erros acumulados e ajustar a sequência dos conteúdos seguintes.
+5. A redação deve ser treinada ao longo do período, no mínimo uma produção completa por ciclo semanal, além dos materiais de conteúdo.
+
+## Indicadores de acompanhamento
+
+| Indicador | Meta |
+|---|---|
+| Entregas editoriais | 1 por dia, de 15/12 a 16/01 |
+| Integração ao guia | 100% dos novos módulos |
+| Questões autorais | 6 a 10 por módulo temático; simulados conforme calendário |
+| Revisão dos quatro eixos prioritários | Pelo menos 2 ciclos integrados |
+| Validação técnica | 100% dos commits com metadados, links e JSON conferidos |
+| Confirmação do Pages | Registrar separadamente do commit; nunca presumir publicação |
+| Redação | 1 texto completo por semana, com correção por critérios |
+
+**Nota:** este calendário é editorial e de preparação; não altera o conteúdo oficial do edital nem presume que a FCC cobrará cada subtema com igual peso.
