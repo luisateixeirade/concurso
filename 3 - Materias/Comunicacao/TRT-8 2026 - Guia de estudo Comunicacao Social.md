@@ -22,6 +22,11 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 - Prova discursiva: redação.
 - Duração total: 4h30.
 
+## Planejamento e primeiro módulo específico
+
+- [[1 - Planejamento/TRT-8 2026 - Plano de preparacao ate a prova|Plano de preparação até 17/01/2027]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Assessoria de imprensa e comunicação pública no Judiciário|Assessoria de imprensa e comunicação pública no Poder Judiciário — módulo com 8 questões autorais comentadas]].
+
 ## Como esta trilha será construída
 
 O repositório já contém uma biblioteca extensa de Comunicação Social, com materiais desenvolvidos para outros concursos. Para evitar duplicação e preservar o trabalho existente, os conceitos gerais serão **reaproveitados somente após auditoria de aderência**. Cada concurso terá questões, simulados, revisão e planejamento próprios.
@@ -76,7 +81,7 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 | Direito Constitucional | Pendente | Pendente | Pendente | Pendente |
 | Direito Administrativo | Pendente | Pendente | Pendente | Pendente |
 | Teorias da Comunicação e teoria crítica | Pendente | Pendente | Pendente | Pendente |
-| Comunicação institucional, imagem e reputação | Pendente | Pendente | Pendente | Pendente |
+| Comunicação institucional, imagem e reputação | Materiais-base identificados; módulo TRT-8 criado | Complementar por subitem | 8 questões no módulo | Pendente |
 | Teoria do Jornalismo, notícia e noticiabilidade | Pendente | Pendente | Pendente | Pendente |
 | Pauta, apuração, reportagem, entrevista e edição | Pendente | Pendente | Pendente | Pendente |
 | Assessoria de imprensa pública e media training | Pendente | Pendente | Pendente | Pendente |
