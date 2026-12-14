@@ -9,6 +9,8 @@ concursoId: "trt8-2026-comunicacao-social"
 
 # TRT-8 — Conhecimentos Gerais: legislação e direitos
 
+**Linguagem dos materiais:** todo o conteúdo deste hub deve ser apresentado em linguagem simples, com conceitos explicados, exemplos concretos e precisão normativa. Consulte o [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|padrão editorial obrigatório]].
+
 Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07.
 
 ## Auditoria de cobertura
