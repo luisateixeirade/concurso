@@ -29,6 +29,7 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Producao para radio televisao e internet|Produção para rádio, televisão e internet — módulo com 10 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Etica e legislacao profissional do jornalismo|Ética e legislação profissional do jornalismo — módulo com 6 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Historia da midia pesquisa e processo grafico|História da mídia, pesquisa de opinião e processo gráfico — módulo com 12 questões autorais comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões FCC — cobertura integrada, gabarito comentado e caderno de erros]].
 
 ## Como esta trilha será construída
 
@@ -83,16 +84,16 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 |---|---|---|---|---|
 | Direito Constitucional | Pendente | Pendente | Pendente | Pendente |
 | Direito Administrativo | Pendente | Pendente | Pendente | Pendente |
-| Teorias da Comunicação e teoria crítica | Pendente | Pendente | Pendente | Pendente |
+| Teorias da Comunicação e teoria crítica | Biblioteca-base + simulado integrado | Aprofundar por escola | 5 questões no simulado | Revisão após diagnóstico |
 | Comunicação institucional, imagem e reputação | Materiais-base identificados; módulo TRT-8 criado | Complementar por subitem | 8 questões no módulo | Pendente |
 | Teoria do Jornalismo, notícia e noticiabilidade | Pendente | Pendente | Pendente | Pendente |
 | Pauta, apuração, reportagem, entrevista e edição | Pendente | Pendente | Pendente | Pendente |
 | Assessoria de imprensa pública e media training | Base geral + módulo TRT-8 | Complementar por subitem | 8 questões autorais | Pendente |
 | Comunicação digital, redes, convergência e SEO | Base geral + módulo multiplataforma TRT-8 | IA e monitoramento aprofundar | 10 questões autorais | Pendente |
-| Opinião pública, pesquisa e públicos | Pendente | Pendente | Pendente | Pendente |
+| Opinião pública, pesquisa e públicos | Módulo TRT-8 + simulado integrado | Complementar métodos e avaliação | 3 questões no simulado | Revisão após diagnóstico |
 | Marketing, propaganda, eventos e sustentabilidade | Pendente | Pendente | Pendente | Pendente |
 | História da mídia e processo gráfico | Bases gerais existentes + módulo específico TRT-8 | Complementar por subitem | 12 questões autorais | Pendente |
-| Ética e legislação profissional | Base geral + módulo TRT-8 | Atualização normativa e revisão final | 6 questões autorais | Pendente |
+| Ética e legislação profissional | Base geral + módulo TRT-8 | Atualização normativa e revisão final | 6 questões no módulo + 3 no simulado | Revisão após diagnóstico |
 | Redação discursiva | Pendente | Pendente | Pendente | Pendente |
 
 **Atenção:** LAI e LGPD podem ser úteis como contexto de comunicação pública e proteção de dados, mas não aparecem como tópicos autônomos no programa específico transcrito para este cargo. Não deslocar o estudo dos itens expressos no edital para conteúdos apenas correlatos.
