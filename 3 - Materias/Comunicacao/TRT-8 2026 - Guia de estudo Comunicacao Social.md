@@ -26,6 +26,7 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 
 - [[1 - Planejamento/TRT-8 2026 - Plano de preparacao ate a prova|Plano de preparação até 17/01/2027]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Assessoria de imprensa e comunicação pública no Judiciário|Assessoria de imprensa e comunicação pública no Poder Judiciário — módulo com 8 questões autorais comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Producao para radio televisao e internet|Produção para rádio, televisão e internet — módulo com 10 questões autorais comentadas]].
 
 ## Como esta trilha será construída
 
@@ -84,12 +85,12 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 | Comunicação institucional, imagem e reputação | Materiais-base identificados; módulo TRT-8 criado | Complementar por subitem | 8 questões no módulo | Pendente |
 | Teoria do Jornalismo, notícia e noticiabilidade | Pendente | Pendente | Pendente | Pendente |
 | Pauta, apuração, reportagem, entrevista e edição | Pendente | Pendente | Pendente | Pendente |
-| Assessoria de imprensa pública e media training | Pendente | Pendente | Pendente | Pendente |
-| Comunicação digital, redes, convergência, SEO e IA | Pendente | Pendente | Pendente | Pendente |
+| Assessoria de imprensa pública e media training | Base geral + módulo TRT-8 | Complementar por subitem | 8 questões autorais | Pendente |
+| Comunicação digital, redes, convergência e SEO | Base geral + módulo multiplataforma TRT-8 | IA e monitoramento aprofundar | 10 questões autorais | Pendente |
 | Opinião pública, pesquisa e públicos | Pendente | Pendente | Pendente | Pendente |
 | Marketing, propaganda, eventos e sustentabilidade | Pendente | Pendente | Pendente | Pendente |
-| História da mídia e processo gráfico | Pendente | Pendente | Pendente | Pendente |
-| Ética e legislação profissional | Pendente | Pendente | Pendente | Pendente |
+| História da mídia e processo gráfico | História da mídia e jornalismo identificada | Processo gráfico aprofundar | Pendente | Pendente |
+| Ética e legislação profissional | Base geral identificada | Regulamentação e Código Brasileiro de Telecomunicações aprofundar | Pendente | Pendente |
 | Redação discursiva | Pendente | Pendente | Pendente | Pendente |
 
 **Atenção:** LAI e LGPD podem ser úteis como contexto de comunicação pública e proteção de dados, mas não aparecem como tópicos autônomos no programa específico transcrito para este cargo. Não deslocar o estudo dos itens expressos no edital para conteúdos apenas correlatos.
