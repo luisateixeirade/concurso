@@ -57,6 +57,12 @@ Materiais específicos:
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade comunicacional e Resolução CNJ 401 FCC|Acessibilidade comunicacional e Resolução CNJ nº 401/2021 — 6 questões FCC comentadas]].
 
+
+### Aprofundamento prioritário — legislação institucional do TRT-8
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Legislacao institucional, etica e enfrentamento ao assedio FCC|Legislação institucional, Código de Ética, Regimento Interno e política contra assédio — 10 questões FCC comentadas]].
+- Atualização normativa relevante: a Resolução CNJ nº 671/2026 alterou a Resolução nº 351/2020. Revisar o texto compilado, especialmente o conceito de notícia de assédio e o acolhimento quando vítima e pessoa noticiada estão em instâncias distintas.
+
 ## Como esta trilha será construída
 
 O repositório já contém uma biblioteca extensa de Comunicação Social, com materiais desenvolvidos para outros concursos. Para evitar duplicação e preservar o trabalho existente, os conceitos gerais serão **reaproveitados somente após auditoria de aderência**. Cada concurso terá questões, simulados, revisão e planejamento próprios.
