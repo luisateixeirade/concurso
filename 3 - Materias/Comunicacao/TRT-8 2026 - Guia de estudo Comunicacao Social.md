@@ -29,6 +29,7 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Producao para radio televisao e internet|Produção para rádio, televisão e internet — módulo com 10 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Etica e legislacao profissional do jornalismo|Ética e legislação profissional do jornalismo — módulo com 6 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Historia da midia pesquisa e processo grafico|História da mídia, pesquisa de opinião e processo gráfico — módulo com 12 questões autorais comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Teorias do jornalismo, objetividade e enquadramento|Teorias do Jornalismo, objetividade e enquadramento — teoria aplicada e 12 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões FCC — cobertura integrada, gabarito comentado e caderno de erros]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Marketing eventos sustentabilidade e IA|Marketing institucional, eventos, sustentabilidade e IA — teoria aplicada e 12 questões FCC comentadas]].
 
@@ -87,8 +88,8 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 | Direito Administrativo | Pendente | Pendente | Pendente | Pendente |
 | Teorias da Comunicação e teoria crítica | Biblioteca-base + simulado integrado | Aprofundar por escola | 5 questões no simulado | Revisão após diagnóstico |
 | Comunicação institucional, imagem e reputação | Materiais-base identificados; módulo TRT-8 criado | Complementar por subitem | 8 questões no módulo | Pendente |
-| Teoria do Jornalismo, notícia e noticiabilidade | Pendente | Pendente | Pendente | Pendente |
-| Pauta, apuração, reportagem, entrevista e edição | Pendente | Pendente | Pendente | Pendente |
+| Teoria do Jornalismo, notícia e noticiabilidade | Biblioteca-base + módulo TRT-8 | Revisar conceitos após questões | 12 questões autorais | Pendente |
+| Pauta, apuração, reportagem, entrevista e edição | Biblioteca-base identificada | Complementar questões FCC específicas | Itens no simulado integrado | Pendente |
 | Assessoria de imprensa pública e media training | Base geral + módulo TRT-8 | Complementar por subitem | 8 questões autorais | Pendente |
 | Comunicação digital, redes, convergência e SEO | Base geral + módulo multiplataforma TRT-8 | IA e monitoramento aprofundar | 10 questões autorais | Pendente |
 | Opinião pública, pesquisa e públicos | Módulo TRT-8 + simulado integrado | Complementar métodos e avaliação | 3 questões no simulado | Revisão após diagnóstico |
