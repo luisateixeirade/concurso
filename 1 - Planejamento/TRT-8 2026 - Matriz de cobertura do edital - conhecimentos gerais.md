@@ -98,6 +98,5 @@ A auditoria confirma que vários temas previstos para dezembro já possuem módu
 - A matriz é um diagnóstico da biblioteca, não uma afirmação de que todo dispositivo foi memorizado ou de que o tema terá determinado peso na prova.
 - A redação do Anexo II e as retificações oficiais prevalecem.
 - A retificação divulgada pelo TRT-8 em 19/10/2026 substituiu a referência à Resolução TRT-8 nº 067/2021 pela Resolução nº 065/2025, alterada pela nº 23/2026; as Resoluções CNJ nº 351/2020 e CSJT nº 360/2023 permanecem no programa.
-- A retificação posterior de 11/12/2026 (Edital nº 05/2026) localizada na consulta pública tratou de conteúdo do cargo de Psicologia; não alterou o programa do cargo 07. Revalidar o portal oficial da FCC/TRT-8 antes da prova.
 
 **Fontes oficiais prioritárias:** edital e retificações no portal do TRT-8/FCC; textos compilados no portal de atos do CNJ; legislação federal no Portal da Legislação/Planalto; atos do CSJT no repositório oficial da Justiça do Trabalho; tratados e status de ratificação na ONU e no depositário competente.
