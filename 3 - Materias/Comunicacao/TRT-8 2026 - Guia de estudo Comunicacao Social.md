@@ -48,6 +48,7 @@ A adaptação para o TRT-8 observará:
 
 ### 1. Direito Constitucional
 
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas constitucionais e controle de constitucionalidade — teoria e 15 questões FCC comentadas]].
 - [[3 - Materias/Direito Constitucional/direito-constitucional|Biblioteca de Direito Constitucional]] — auditar e selecionar notas sobre eficácia das normas, controle de constitucionalidade, princípios fundamentais, direitos e garantias, direitos sociais, nacionalidade, direitos políticos e organização político-administrativa.
 
 ### 2. Direito Administrativo
@@ -84,7 +85,7 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 
 | Eixo do edital | Auditoria de materiais | Lacunas | Questões FCC | Revisão |
 |---|---|---|---|---|
-| Direito Constitucional | Pendente | Pendente | Pendente | Pendente |
+| Direito Constitucional | Biblioteca-base + módulo TRT-8 | Aprofundar direitos sociais, nacionalidade, direitos políticos e competências federativas | 15 questões autorais de eficácia e controle | Revisão pendente |
 | Direito Administrativo | Pendente | Pendente | Pendente | Pendente |
 | Teorias da Comunicação e teoria crítica | Biblioteca-base + simulado integrado | Aprofundar por escola | 5 questões no simulado | Revisão após diagnóstico |
 | Comunicação institucional, imagem e reputação | Materiais-base identificados; módulo TRT-8 criado | Complementar por subitem | 8 questões no módulo | Pendente |
