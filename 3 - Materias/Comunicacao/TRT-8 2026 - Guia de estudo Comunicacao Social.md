@@ -64,10 +64,16 @@ A adaptação para o TRT-8 observará:
 
 ### 1. Direito Constitucional
 
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas e controle de constitucionalidade — 15 questões]].
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Direitos fundamentais e organizacao do Estado FCC|Direitos fundamentais e organização do Estado — 8 questões]].
+
 - [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas constitucionais e controle de constitucionalidade — teoria e 15 questões FCC comentadas]].
 - [[3 - Materias/Direito Constitucional/direito-constitucional|Biblioteca de Direito Constitucional]] — auditar e selecionar notas sobre eficácia das normas, controle de constitucionalidade, princípios fundamentais, direitos e garantias, direitos sociais, nacionalidade, direitos políticos e organização político-administrativa.
 
 ### 2. Direito Administrativo
+
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB e abuso de autoridade — 12 questões]].
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Poderes atos e processo administrativo FCC|Poderes, atos e processo administrativo — 10 questões]].
 
 - [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB, decisões administrativas e abuso de autoridade — teoria e 12 questões FCC comentadas]].
 - [[3 - Materias/Direito Administrativo/direito-administrativo|Biblioteca de Direito Administrativo]] — auditar as notas sobre regime jurídico, princípios, LINDB, poderes, abuso de autoridade, atos administrativos, processo administrativo, controle, improbidade e Lei nº 14.133/2021.
@@ -105,8 +111,8 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 | Noções de Legislação e Sustentabilidade | Módulo TRT-8 recém-criado | aprofundar Regimento Interno e dispositivos das resoluções locais | 12 questões autorais | Pendente |
 | Noções de Direitos Humanos | Módulo TRT-8 recém-criado | aprofundar protocolos facultativos e jurisprudência de convencionalidade | 10 questões autorais | Pendente |
 | Noções sobre Direitos das Pessoas com Deficiência | Módulo TRT-8 recém-criado | aprofundar artigos específicos da LBI e acessibilidade digital/comunicacional | 10 questões autorais | Pendente |
-| Direito Constitucional | Biblioteca-base + módulo TRT-8 | Aprofundar direitos sociais, nacionalidade, direitos políticos e competências federativas | 15 questões autorais de eficácia e controle | Revisão pendente |
-| Direito Administrativo | Biblioteca-base + módulo TRT-8 | Aprofundar atos, poderes, processo, controle, improbidade e Lei 14.133/2021 | 12 questões autorais de LINDB e abuso de autoridade | Revisão pendente |
+| Direito Constitucional | 2 módulos TRT-8 + biblioteca-base | Revisar remédios constitucionais, direitos sociais, nacionalidade, direitos políticos e competências federativas | 23 questões autorais | Revisão pendente |
+| Direito Administrativo | 2 módulos TRT-8 + biblioteca-base | Aprofundar controle, improbidade e Lei 14.133/2021; revisar poderes, atos e Lei 9.784/1999 | 22 questões autorais | Revisão pendente |
 | Teorias da Comunicação e teoria crítica | Biblioteca-base + simulado integrado | Aprofundar por escola | 5 questões no simulado | Revisão após diagnóstico |
 | Comunicação institucional, imagem e reputação | Materiais-base identificados; módulo TRT-8 criado | Complementar por subitem | 8 questões no módulo | Pendente |
 | Teoria do Jornalismo, notícia e noticiabilidade | Biblioteca-base + módulo TRT-8 | Revisar conceitos após questões | 12 questões autorais | Pendente |
