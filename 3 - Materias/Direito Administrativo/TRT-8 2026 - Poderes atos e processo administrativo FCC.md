@@ -1,5 +1,6 @@
 ---
 articleId: art-trt8-admin-poderes-atos-processo-fcc-01
+articleAliases: ["3 - Materias/Direito Administrativo/TRT-8 2026 - Poderes atos e processo administrativo FCC.md"]
 title: "TRT-8 2026 — Poderes, atos e processo administrativo"
 type: "article"
 status: "ativo"
