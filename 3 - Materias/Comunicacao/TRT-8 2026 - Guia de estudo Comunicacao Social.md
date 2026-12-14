@@ -15,6 +15,10 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 
 **Documento-base:** [[2 - Editais/TRT-8 2026 - Analista Judiciario Comunicacao Social]]. A redação oficial do edital e suas retificações prevalecem.
 
+## Como os materiais devem ser estudados
+
+Todo o conteúdo deste guia e dos módulos deve estar em linguagem simples e fácil de entender, com explicação dos termos técnicos, exemplos concretos, quadros comparativos e comentários claros das questões. Consulte o [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|padrão obrigatório de linguagem simples]], que também orienta a revisão dos materiais já publicados.
+
 ## Estrutura da prova
 
 - 20 questões objetivas de Conhecimentos Gerais.
