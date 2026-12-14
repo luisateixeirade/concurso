@@ -28,6 +28,8 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 
 ## Planejamento e primeiro módulo específico
 
+- [[1 - Planejamento/TRT-8 2026 - Calendario diario de publicacoes ate a prova|Calendário diário de publicações até a prova — 15/12/2026 a 16/01/2027]].
+
 - [[1 - Planejamento/TRT-8 2026 - Plano de preparacao ate a prova|Plano de preparação até 17/01/2027]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Assessoria de imprensa e comunicação pública no Judiciário|Assessoria de imprensa e comunicação pública no Poder Judiciário — módulo com 8 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Producao para radio televisao e internet|Produção para rádio, televisão e internet — módulo com 10 questões autorais comentadas]].
