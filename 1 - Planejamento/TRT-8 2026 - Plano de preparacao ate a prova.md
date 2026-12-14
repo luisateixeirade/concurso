@@ -11,11 +11,20 @@ concursoId: "trt8-2026-comunicacao-social"
 
 Plano específico para Analista Judiciário — Comunicação Social. A prova prevista no edital é em **17 de janeiro de 2027**. O cronograma é organizado por ciclos e entregas, não por carga horária presumida; distribua os blocos conforme o tempo real disponível.
 
+## Prioridade reforçada — quatro matérias de Conhecimentos Gerais
+
+A partir da auditoria do Anexo II, reservar blocos recorrentes para:
+- Noções de Legislação e Noções de Sustentabilidade (Resolução CNJ 400/2021 e alterações; Código de Ética TRT-8; Regimento Interno; política contra assédio/discriminação; equidade; Carta da ONU; Estatuto de Roma).
+- Noções de Direitos Humanos (teoria geral, tratados, DUDH, PIDCP, PIDESC e controle de convencionalidade).
+- Noções sobre Direitos das Pessoas com Deficiência (LBI, acessibilidade, prioridade, cão-guia, símbolo de deficiência auditiva e Resolução CSJT 386/2024, art. 6º).
+
+**Distribuição sugerida dos blocos de Conhecimentos Gerais:** 30% Legislação, 20% Sustentabilidade, 25% Direitos Humanos e 25% Direitos das Pessoas com Deficiência, ajustando após diagnóstico de questões. Não é distribuição oficial de questões: o edital não fixa quantitativo por disciplina.
+
 ## Regras de prioridade
 
 - A prova objetiva tem 60 questões: 20 de Conhecimentos Gerais e 40 de Conhecimentos Específicos. A parte específica representa dois terços da objetiva.
 - A discursiva é **redação**. Treinar texto dissertativo-argumentativo; não substituir esse treino por estudo de caso.
-- Comunicação Social recebe a maior parcela de revisão e questões específicas, sem abandonar Direito Constitucional e Direito Administrativo.
+- Comunicação Social recebe a maior parcela de revisão das 40 questões específicas. Em Conhecimentos Gerais, legislação, sustentabilidade, direitos humanos e direitos das pessoas com deficiência passam a ter blocos próprios e recorrentes, sem abandonar as demais matérias.
 - FCC: praticar leitura cuidadosa do comando, distinção entre conceitos próximos, aplicação de princípios a situações e análise de assertivas combinadas.
 - Não transferir para este concurso pontuação, simulados ou calendário da Transpetro.
 
