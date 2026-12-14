@@ -30,6 +30,7 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Etica e legislacao profissional do jornalismo|Ética e legislação profissional do jornalismo — módulo com 6 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Historia da midia pesquisa e processo grafico|História da mídia, pesquisa de opinião e processo gráfico — módulo com 12 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões FCC — cobertura integrada, gabarito comentado e caderno de erros]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Marketing eventos sustentabilidade e IA|Marketing institucional, eventos, sustentabilidade e IA — teoria aplicada e 12 questões FCC comentadas]].
 
 ## Como esta trilha será construída
 
