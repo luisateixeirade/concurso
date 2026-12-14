@@ -39,6 +39,11 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões FCC — cobertura integrada, gabarito comentado e caderno de erros]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Marketing eventos sustentabilidade e IA|Marketing institucional, eventos, sustentabilidade e IA — teoria aplicada e 12 questões FCC comentadas]].
 
+## Auditoria de cobertura do edital
+
+- [[1 - Planejamento/TRT-8 2026 - Matriz de cobertura do edital - conhecimentos gerais|Matriz de cobertura dos Conhecimentos Gerais: subitens do Anexo II, materiais existentes e lacunas prioritárias]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub de Legislação, Sustentabilidade, Direitos Humanos e PcD]].
+
 ## Prioridade imediata — Conhecimentos Gerais
 
 Além dos 40 itens específicos, o cargo 07 também exige a preparação das matérias comuns do bloco de Conhecimentos Gerais. A trilha passa a priorizar quatro frentes expressamente indicadas no Anexo II:
