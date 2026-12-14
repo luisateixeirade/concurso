@@ -49,6 +49,10 @@ Materiais específicos:
 
 **Atenção à retificação:** a política local contra violência, assédio e discriminação deve ser estudada pela Resolução TRT8 nº 065/2025, alterada pela Resolução nº 23/2026, e não pela antiga referência à Resolução nº 067/2021.
 
+### Aprofundamento prioritário — acessibilidade comunicacional
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade comunicacional e Resolução CNJ 401 FCC|Acessibilidade comunicacional e Resolução CNJ nº 401/2021 — 6 questões FCC comentadas]].
+
 ## Como esta trilha será construída
 
 O repositório já contém uma biblioteca extensa de Comunicação Social, com materiais desenvolvidos para outros concursos. Para evitar duplicação e preservar o trabalho existente, os conceitos gerais serão **reaproveitados somente após auditoria de aderência**. Cada concurso terá questões, simulados, revisão e planejamento próprios.
