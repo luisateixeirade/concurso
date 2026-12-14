@@ -1,5 +1,6 @@
 ---
 articleId: art-trt8-pcd-acessibilidade-fcc-01
+articleAliases: ["3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC.md"]
 title: "TRT-8 — Noções sobre Direitos das Pessoas com Deficiência"
 type: "material"
 status: "ativo"
