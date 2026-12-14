@@ -1,5 +1,6 @@
 ---
 articleId: art-trt8-conhecimentos-gerais-2026
+articleAliases: ["3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos.md"]
 title: "TRT-8 — Legislação, Sustentabilidade, Direitos Humanos e PcD"
 type: "hub"
 status: "ativo"
@@ -9,6 +10,10 @@ concursoId: "trt8-2026-comunicacao-social"
 # TRT-8 — Conhecimentos Gerais: legislação e direitos
 
 Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07.
+
+## Auditoria de cobertura
+
+- [[1 - Planejamento/TRT-8 2026 - Matriz de cobertura do edital - conhecimentos gerais|Matriz de cobertura do Anexo II — diagnóstico por subitem e lacunas prioritárias]].
 
 ## Trilhas e materiais
 
