@@ -63,6 +63,12 @@ Mapeamento de tópicos e organização das notas de Direito Administrativo para 
 ## 6. Licitações e Contratos
 - [[08 - licitacoes e contratos|08 • Licitações e contratos]].
 
+## 6.1 Trilha TRT-8 — módulos específicos FCC
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|TRT-8 — LINDB e abuso de autoridade]].
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Poderes atos e processo administrativo FCC|TRT-8 — Poderes, atos e processo administrativo]].
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Controle e improbidade administrativa FCC|TRT-8 — Controle e improbidade administrativa]].
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Licitacoes e contratos administrativos FCC|TRT-8 — Licitações e contratos administrativos]].
+
 ## 7. Tópicos Pendentes (Falta Estudar)
 - **Contratos administrativos** (cláusulas exorbitantes, alteração unilateral, equilíbrio econômico-financeiro, sanções e extinção).
 - **Licitações (Aprofundamento)** (pregão, registro de preços, procedimentos auxiliares e nulidades).
