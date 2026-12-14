@@ -120,3 +120,8 @@ Mapeamento de tópicos e organização das notas de Direito Constitucional para 
 - **Acompanhamento**: registro individual de estudos mantido no cofre privado
 *Última atualização: 2026-10-06*
 
+
+
+## Trilha TRT-8 2026 — Comunicação Social
+
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|TRT-8 — eficácia das normas constitucionais e controle de constitucionalidade: módulo FCC com 15 questões comentadas]].
