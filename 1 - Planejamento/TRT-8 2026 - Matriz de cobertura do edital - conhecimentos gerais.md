@@ -9,6 +9,8 @@ concursoId: "trt8-2026-comunicacao-social"
 
 # Matriz de cobertura do edital — Conhecimentos Gerais
 
+> **Padrão de leitura:** esta matriz e todos os materiais vinculados devem seguir o [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|padrão obrigatório de linguagem simples]]. Termos técnicos devem vir acompanhados de explicação acessível.
+
 **Cargo 07 — Analista Judiciário, Comunicação Social | FCC | prova prevista: 17/01/2027**  
 **Auditoria realizada em:** 14/12/2026. Esta matriz considera o Anexo II do Edital nº 01/2026 e a retificação que atualizou a norma local de prevenção ao assédio. A ficha do edital e suas retificações prevalecem.
 
