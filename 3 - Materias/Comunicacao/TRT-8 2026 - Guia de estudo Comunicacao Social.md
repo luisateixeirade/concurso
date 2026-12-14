@@ -1,0 +1,90 @@
+---
+articleId: art-trt8-comunicacao-social-2026
+articleAliases: ["3 - Materias/Comunicacao/TRT-8 2026 - Guia de estudo Comunicacao Social.md"]
+title: "TRT-8 2026 — Comunicação Social: guia de estudo"
+type: "hub"
+status: "ativo"
+created: 2026-12-14
+updated: 2026-12-14
+concursoId: "trt8-2026-comunicacao-social"
+---
+
+# TRT-8 2026 — Analista Judiciário — Comunicação Social
+
+Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do Trabalho da 8ª Região. A prova é organizada pela Fundação Carlos Chagas (FCC), com previsão de aplicação em 17/01/2027.
+
+**Documento-base:** [[2 - Editais/TRT-8 2026 - Analista Judiciario Comunicacao Social]]. A redação oficial do edital e suas retificações prevalecem.
+
+## Estrutura da prova
+
+- 20 questões objetivas de Conhecimentos Gerais.
+- 40 questões objetivas de Conhecimentos Específicos.
+- Prova discursiva: redação.
+- Duração total: 4h30.
+
+## Como esta trilha será construída
+
+O repositório já contém uma biblioteca extensa de Comunicação Social, com materiais desenvolvidos para outros concursos. Para evitar duplicação e preservar o trabalho existente, os conceitos gerais serão **reaproveitados somente após auditoria de aderência**. Cada concurso terá questões, simulados, revisão e planejamento próprios.
+
+A adaptação para o TRT-8 observará:
+- o conteúdo literal do Anexo II;
+- o perfil de múltipla escolha da FCC, com cinco alternativas;
+- distinção rigorosa entre conteúdo previsto e conteúdo complementar;
+- contexto de comunicação institucional do Poder Judiciário e da Justiça do Trabalho;
+- redação discursiva, sem confundir essa etapa com estudo de caso.
+
+## Mapa de estudos
+
+### 1. Direito Constitucional
+
+- [[3 - Materias/Direito Constitucional/direito-constitucional|Biblioteca de Direito Constitucional]] — auditar e selecionar notas sobre eficácia das normas, controle de constitucionalidade, princípios fundamentais, direitos e garantias, direitos sociais, nacionalidade, direitos políticos e organização político-administrativa.
+
+### 2. Direito Administrativo
+
+- [[3 - Materias/Direito Administrativo/direito-administrativo|Biblioteca de Direito Administrativo]] — auditar as notas sobre regime jurídico, princípios, LINDB, poderes, abuso de autoridade, atos administrativos, processo administrativo, controle, improbidade e Lei nº 14.133/2021.
+
+### 3. Comunicação Social
+
+- [[3 - Materias/Comunicacao/comunicacao|Hub geral de Comunicação Social]] — base conceitual a ser filtrada pelo Anexo II.
+- Teorias da comunicação, escolas e pensadores; teoria crítica e indústria cultural.
+- Comunicação em empresas públicas, comunicação institucional, imagem pública, credibilidade e reputação.
+- Comunicação organizacional, relacionamento com a imprensa, assessoria de imprensa e media training.
+- Teoria do Jornalismo, noticiabilidade, objetividade, imparcialidade e história da mídia.
+- Linguagem jornalística, notícia, pauta, briefing, apuração, reportagem, entrevista, gêneros opinativos, edição e pirâmide invertida.
+- Assessoria em órgãos públicos: house organ, revistas, newsletters, jornais, boletins, releases, notas, coletivas, clipping e atendimento à imprensa.
+- Jornalismo digital, redes sociais, convergência, SEO, IA aplicada à comunicação e globalização da informação.
+- Opinião pública, segmentação de públicos, pesquisa quantitativa e qualitativa, marketing institucional, propaganda, eventos, protocolo, processo gráfico, sustentabilidade e responsabilidade social.
+- Ética, Código de Ética dos Jornalistas, regulamentação profissional e Código Brasileiro de Telecomunicações.
+
+## Prioridades editoriais
+
+1. Auditoria de aderência: identificar quais notas existentes cobrem cada subitem do Anexo II e apontar lacunas sem presumir equivalência.
+2. Produção de notas específicas para lacunas, com exemplos aplicados ao TRT-8 e à Justiça do Trabalho.
+3. Questões autorais difíceis em padrão FCC, com cinco alternativas e comentários dos distratores.
+4. Revisões ativas e flashcards com foco nas distinções conceituais mais cobradas.
+5. Simulados integrados com 40 questões específicas, respeitando a matriz do edital, além de treino de redação.
+6. Caderno de erros e painel de cobertura por tópico.
+
+## Regra de separação entre concursos
+
+Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como base teórica, mas não serão automaticamente tratados como conteúdo do TRT-8. Questões Cesgranrio, Cebraspe ou FGV não serão contabilizadas como treino FCC. O progresso de um concurso não será transferido para outro.
+
+## Controle de cobertura
+
+| Eixo do edital | Auditoria de materiais | Lacunas | Questões FCC | Revisão |
+|---|---|---|---|---|
+| Direito Constitucional | Pendente | Pendente | Pendente | Pendente |
+| Direito Administrativo | Pendente | Pendente | Pendente | Pendente |
+| Teorias da Comunicação e teoria crítica | Pendente | Pendente | Pendente | Pendente |
+| Comunicação institucional, imagem e reputação | Pendente | Pendente | Pendente | Pendente |
+| Teoria do Jornalismo, notícia e noticiabilidade | Pendente | Pendente | Pendente | Pendente |
+| Pauta, apuração, reportagem, entrevista e edição | Pendente | Pendente | Pendente | Pendente |
+| Assessoria de imprensa pública e media training | Pendente | Pendente | Pendente | Pendente |
+| Comunicação digital, redes, convergência, SEO e IA | Pendente | Pendente | Pendente | Pendente |
+| Opinião pública, pesquisa e públicos | Pendente | Pendente | Pendente | Pendente |
+| Marketing, propaganda, eventos e sustentabilidade | Pendente | Pendente | Pendente | Pendente |
+| História da mídia e processo gráfico | Pendente | Pendente | Pendente | Pendente |
+| Ética e legislação profissional | Pendente | Pendente | Pendente | Pendente |
+| Redação discursiva | Pendente | Pendente | Pendente | Pendente |
+
+**Atenção:** LAI e LGPD podem ser úteis como contexto de comunicação pública e proteção de dados, mas não aparecem como tópicos autônomos no programa específico transcrito para este cargo. Não deslocar o estudo dos itens expressos no edital para conteúdos apenas correlatos.
