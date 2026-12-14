@@ -1,5 +1,6 @@
 ---
 articleId: art-trt8-legislacao-sustentabilidade-fcc-01
+articleAliases: ["3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md"]
 title: "TRT-8 — Noções de Legislação e Sustentabilidade"
 type: "material"
 status: "ativo"
