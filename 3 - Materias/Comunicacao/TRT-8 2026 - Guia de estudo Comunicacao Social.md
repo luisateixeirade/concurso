@@ -28,6 +28,7 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Assessoria de imprensa e comunicação pública no Judiciário|Assessoria de imprensa e comunicação pública no Poder Judiciário — módulo com 8 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Producao para radio televisao e internet|Produção para rádio, televisão e internet — módulo com 10 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Etica e legislacao profissional do jornalismo|Ética e legislação profissional do jornalismo — módulo com 6 questões autorais comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Historia da midia pesquisa e processo grafico|História da mídia, pesquisa de opinião e processo gráfico — módulo com 12 questões autorais comentadas]].
 
 ## Como esta trilha será construída
 
@@ -90,7 +91,7 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 | Comunicação digital, redes, convergência e SEO | Base geral + módulo multiplataforma TRT-8 | IA e monitoramento aprofundar | 10 questões autorais | Pendente |
 | Opinião pública, pesquisa e públicos | Pendente | Pendente | Pendente | Pendente |
 | Marketing, propaganda, eventos e sustentabilidade | Pendente | Pendente | Pendente | Pendente |
-| História da mídia e processo gráfico | História da mídia e jornalismo identificada | Processo gráfico aprofundar | Pendente | Pendente |
+| História da mídia e processo gráfico | Bases gerais existentes + módulo específico TRT-8 | Complementar por subitem | 12 questões autorais | Pendente |
 | Ética e legislação profissional | Base geral + módulo TRT-8 | Atualização normativa e revisão final | 6 questões autorais | Pendente |
 | Redação discursiva | Pendente | Pendente | Pendente | Pendente |
 
