@@ -1,5 +1,5 @@
 ---
-title: "TRT-8 2026 — Padrão obrigatório de linguagem simples para todos os materiais"
+title: "TRT-8 2026 — Preferência editorial por linguagem clara e acessível"
 type: "diretriz-editorial"
 status: "ativo"
 created: 2026-12-14
@@ -7,13 +7,13 @@ updated: 2026-12-14
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
-# Padrão obrigatório de linguagem simples
+# Preferência editorial: clareza e acessibilidade
 
-## Regra principal
+## Orientação geral
 
-Todo conteúdo deste projeto — teoria, resumos, quadros, questões, comentários, flashcards, simulados, guias e avisos — deve ser escrito em **português claro, direto e fácil de entender**, sem perder a precisão exigida pelo edital.
+A preferência é por uma redação clara, direta e acessível sempre que isso favorecer a compreensão. Não se trata de uma regra rígida: a forma de exposição deve respeitar a natureza do assunto, o nível de aprofundamento e a precisão exigida pelo edital.
 
-A ideia é explicar assuntos difíceis de um jeito acessível, como em uma boa aula: primeiro apresentar a ideia, depois explicar os termos técnicos, mostrar um exemplo e só então aprofundar as regras e exceções.
+A ideia é facilitar a compreensão sem empobrecer o conteúdo. A explicação em palavras comuns deve complementar — e nunca substituir ou descaracterizar — a terminologia técnica e os conceitos próprios da matéria.
 
 ## Como escrever
 
@@ -28,7 +28,7 @@ A ideia é explicar assuntos difíceis de um jeito acessível, como em uma boa a
 9. **Não esconda a complexidade.** Se houver controvérsia, exceção ou atualização normativa, explique isso com clareza e indique a fonte oficial.
 10. **Evite siglas sem explicação.** Escreva o nome por extenso na primeira ocorrência e apresente a sigla entre parênteses.
 11. **Não infantilize o texto.** Linguagem simples não significa conteúdo superficial. Preserve os conceitos, os artigos relevantes, as exceções e a precisão técnica.
-12. **Não invente simplificações.** Se uma expressão jurídica tiver sentido específico, mantenha o termo correto e explique-o em palavras comuns.
+12. **Preserve os nomes dos conceitos.** Não troque denominações consagradas de institutos jurídicos, categorias, princípios, teorias, escolas, técnicas ou conceitos de Comunicação Social por paráfrases. Mantenha o nome técnico exato e acrescente, quando útil, uma explicação em palavras comuns.
 
 ## Estrutura recomendada para cada aula ou módulo
 
@@ -65,7 +65,7 @@ Ao apresentar uma lei ou resolução:
 - Comentar **todas** as alternativas: dizer por que a correta está certa e apontar o erro específico de cada distrator.
 - Quando a alternativa estiver errada por trocar uma palavra, indicar exatamente qual palavra ou condição torna a afirmação incorreta.
 
-## Checklist obrigatório antes de publicar
+## Pontos de atenção na revisão editorial
 
 - [ ] Uma pessoa que está vendo o tema pela primeira vez consegue entender a ideia principal?
 - [ ] Os termos técnicos e as siglas foram explicados?
@@ -79,6 +79,6 @@ Ao apresentar uma lei ou resolução:
 
 ## Revisão dos materiais já existentes
 
-A regra vale também para os materiais publicados anteriormente. Em cada ciclo de trabalho, revisar os módulos antigos e reescrever trechos que estejam excessivamente técnicos, telegráficos ou difíceis de acompanhar. Não basta acrescentar um aviso de linguagem simples: é necessário melhorar a explicação real do conteúdo.
+A preferência também pode orientar a revisão de materiais anteriores quando houver ganho real de compreensão. Não é necessário reescrever trechos técnicos que já estejam claros, corretos e adequados ao nível do conteúdo.
 
-A revisão deve preservar a informação, as referências normativas, os gabaritos e a precisão técnica. Se houver dúvida entre simplificar e manter a exatidão, mantenha o termo correto e acrescente uma explicação acessível.
+A revisão deve preservar a informação, as referências normativas, os gabaritos e a precisão técnica. Se houver tensão entre simplificar e manter a exatidão, preserve a denominação e o termo técnico consagrados. Acrescente uma explicação acessível, sem substituir o conceito.
