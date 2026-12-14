@@ -969,7 +969,12 @@
           "rotulo": "Comunicação Social",
           "itemEdital": "Anexo II — Comunicação Social",
           "hubArticleId": "art-trt8-comunicacao-social-2026",
-          "articleIds": []
+          "articleIds": [
+            "art-65e3a8bd42f190c7",
+            "art-7ce2f05b3ad91486",
+            "art-a56b0f9c24d3e781",
+            "art-trt8-assessoria-fcc-01"
+          ]
         }
       ]
     }
