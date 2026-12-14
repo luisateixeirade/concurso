@@ -53,6 +53,7 @@ A adaptação para o TRT-8 observará:
 
 ### 2. Direito Administrativo
 
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB, decisões administrativas e abuso de autoridade — teoria e 12 questões FCC comentadas]].
 - [[3 - Materias/Direito Administrativo/direito-administrativo|Biblioteca de Direito Administrativo]] — auditar as notas sobre regime jurídico, princípios, LINDB, poderes, abuso de autoridade, atos administrativos, processo administrativo, controle, improbidade e Lei nº 14.133/2021.
 
 ### 3. Comunicação Social
@@ -86,7 +87,7 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 | Eixo do edital | Auditoria de materiais | Lacunas | Questões FCC | Revisão |
 |---|---|---|---|---|
 | Direito Constitucional | Biblioteca-base + módulo TRT-8 | Aprofundar direitos sociais, nacionalidade, direitos políticos e competências federativas | 15 questões autorais de eficácia e controle | Revisão pendente |
-| Direito Administrativo | Pendente | Pendente | Pendente | Pendente |
+| Direito Administrativo | Biblioteca-base + módulo TRT-8 | Aprofundar atos, poderes, processo, controle, improbidade e Lei 14.133/2021 | 12 questões autorais de LINDB e abuso de autoridade | Revisão pendente |
 | Teorias da Comunicação e teoria crítica | Biblioteca-base + simulado integrado | Aprofundar por escola | 5 questões no simulado | Revisão após diagnóstico |
 | Comunicação institucional, imagem e reputação | Materiais-base identificados; módulo TRT-8 criado | Complementar por subitem | 8 questões no módulo | Pendente |
 | Teoria do Jornalismo, notícia e noticiabilidade | Biblioteca-base + módulo TRT-8 | Revisar conceitos após questões | 12 questões autorais | Pendente |
