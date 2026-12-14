@@ -33,6 +33,22 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões FCC — cobertura integrada, gabarito comentado e caderno de erros]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Marketing eventos sustentabilidade e IA|Marketing institucional, eventos, sustentabilidade e IA — teoria aplicada e 12 questões FCC comentadas]].
 
+## Prioridade imediata — Conhecimentos Gerais
+
+Além dos 40 itens específicos, o cargo 07 também exige a preparação das matérias comuns do bloco de Conhecimentos Gerais. A trilha passa a priorizar quatro frentes expressamente indicadas no Anexo II:
+
+1. **Noções de Legislação**, incluindo normas internas do TRT-8, resoluções do CNJ/CSJT, Carta da ONU e Estatuto de Roma.
+2. **Noções de Sustentabilidade**, com foco na Resolução CNJ nº 400/2021 e suas alterações.
+3. **Noções de Direitos Humanos**, com DUDH, PIDCP, PIDESC, tratados, hierarquia e controle de convencionalidade.
+4. **Noções sobre Direitos das Pessoas com Deficiência**, com LBI, acessibilidade e Resolução CSJT nº 386/2024, especialmente o art. 6º.
+
+Materiais específicos:
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria e 12 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria e 10 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 10 questões FCC comentadas]].
+
+**Atenção à retificação:** a política local contra violência, assédio e discriminação deve ser estudada pela Resolução TRT8 nº 065/2025, alterada pela Resolução nº 23/2026, e não pela antiga referência à Resolução nº 067/2021.
+
 ## Como esta trilha será construída
 
 O repositório já contém uma biblioteca extensa de Comunicação Social, com materiais desenvolvidos para outros concursos. Para evitar duplicação e preservar o trabalho existente, os conceitos gerais serão **reaproveitados somente após auditoria de aderência**. Cada concurso terá questões, simulados, revisão e planejamento próprios.
@@ -86,6 +102,9 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 
 | Eixo do edital | Auditoria de materiais | Lacunas | Questões FCC | Revisão |
 |---|---|---|---|---|
+| Noções de Legislação e Sustentabilidade | Módulo TRT-8 recém-criado | aprofundar Regimento Interno e dispositivos das resoluções locais | 12 questões autorais | Pendente |
+| Noções de Direitos Humanos | Módulo TRT-8 recém-criado | aprofundar protocolos facultativos e jurisprudência de convencionalidade | 10 questões autorais | Pendente |
+| Noções sobre Direitos das Pessoas com Deficiência | Módulo TRT-8 recém-criado | aprofundar artigos específicos da LBI e acessibilidade digital/comunicacional | 10 questões autorais | Pendente |
 | Direito Constitucional | Biblioteca-base + módulo TRT-8 | Aprofundar direitos sociais, nacionalidade, direitos políticos e competências federativas | 15 questões autorais de eficácia e controle | Revisão pendente |
 | Direito Administrativo | Biblioteca-base + módulo TRT-8 | Aprofundar atos, poderes, processo, controle, improbidade e Lei 14.133/2021 | 12 questões autorais de LINDB e abuso de autoridade | Revisão pendente |
 | Teorias da Comunicação e teoria crítica | Biblioteca-base + simulado integrado | Aprofundar por escola | 5 questões no simulado | Revisão após diagnóstico |
@@ -100,4 +119,4 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 | Ética e legislação profissional | Base geral + módulo TRT-8 | Atualização normativa e revisão final | 6 questões no módulo + 3 no simulado | Revisão após diagnóstico |
 | Redação discursiva | Pendente | Pendente | Pendente | Pendente |
 
-**Atenção:** LAI e LGPD podem ser úteis como contexto de comunicação pública e proteção de dados, mas não aparecem como tópicos autônomos no programa específico transcrito para este cargo. Não deslocar o estudo dos itens expressos no edital para conteúdos apenas correlatos.
+**Atenção:** a leitura do edital foi corrigida para incluir os três componentes de Conhecimentos Gerais que haviam sido omitidos desta ficha: Noções de Legislação, Noções de Direitos Humanos e Noções sobre Direitos das Pessoas com Deficiência. LAI e LGPD não aparecem como tópicos autônomos no programa específico transcrito para este cargo; não deslocar o estudo dos itens expressos no edital para conteúdos apenas correlatos.
