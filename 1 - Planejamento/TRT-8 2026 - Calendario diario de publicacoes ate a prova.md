@@ -18,13 +18,13 @@ Publicar pelo menos um entregável útil por dia no repositório e integrá-lo a
 
 O calendário não autoriza criar conteúdo fora do edital como se fosse matéria exigida. Todo item deve ser classificado como **edital**, **aprofundamento útil** ou **revisão**. Antes de escrever, conferir o Anexo II e os materiais existentes para evitar duplicação.
 
-## Regra obrigatória de linguagem
+## Preferência editorial de clareza
 
-Todos os materiais, inclusive os já existentes que forem revisados, devem seguir o [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|Padrão de linguagem simples]]. O texto deve ser claro, direto e fácil de entender, sem perder a precisão jurídica ou técnica. Explique siglas e termos difíceis, use frases curtas, exemplos concretos e comentários completos das alternativas. A revisão de materiais antigos faz parte das entregas diárias.
+Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, sem transformar essa preferência em regra rígida. Preserve integralmente a denominação dos conceitos jurídicos e técnicos: não substitua termos consagrados por paráfrases. Mantenha as orientações do documento [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|Preferência editorial por linguagem clara e acessível]]: explicar termos em palavras comuns, usar exemplos práticos do TRT-8 e da Justiça do Trabalho, incluir quadros comparativos quando úteis, formular questões com enunciados claros e comentar todas as alternativas do gabarito. A revisão de materiais anteriores deve ocorrer quando trouxer benefício real, sem simplificação artificial.
 
 ## Padrão mínimo de cada entrega
 
-1. Teoria organizada em conceitos, regras, exceções e distinções que costumam confundir, explicada em linguagem simples, com termos técnicos definidos e exemplos passo a passo.
+1. Teoria organizada em conceitos, regras, exceções e distinções que costumam confundir, com explicações acessíveis dos termos quando úteis, preservando a nomenclatura técnica e os conceitos originais.
 2. Quadro, esquema ou exemplo aplicado ao contexto do TRT-8, da Justiça do Trabalho ou da comunicação pública.
 3. Questões autorais de cinco alternativas, em estilo FCC, identificadas como autorais; gabarito e comentários que expliquem a correta e os distratores.
 4. Fontes normativas primárias e oficiais, com data de consulta quando houver atualização legislativa.
