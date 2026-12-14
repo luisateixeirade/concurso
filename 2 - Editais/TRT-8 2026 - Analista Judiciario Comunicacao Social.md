@@ -23,6 +23,7 @@ concursoId: "trt8-2026-comunicacao-social"
 ## Fontes oficiais
 
 - [Notícia do TRT-8 sobre a publicação do edital e cronograma](https://intranet.trt8.jus.br/noticias/2026/edital-para-concurso-publico-do-trt-8-e-publicado)
+- [Retificação oficial do edital — atualização da norma de prevenção ao assédio e à discriminação](https://intranet.trt8.jus.br/noticias/2026/concurso-do-trt-8-tem-edital-retificado-entenda-o-que-muda-para-os-candidatos)
 - [Portal da Fundação Carlos Chagas](https://www.concursosfcc.com.br/)
 - [Edital em PDF — cópia para consulta](https://www.provasdeti.com.br/assets/editais/trt8_2026.pdf)
 
@@ -38,6 +39,43 @@ O edital original e suas retificações prevalecem sobre este resumo. Conferir a
 - Aplicação prevista para 17/01/2027, no período da manhã para Analista Judiciário.
 
 **Atenção:** para o código 07, a prova discursiva é redação, não estudo de caso. O estudo de caso é previsto para outros cargos indicados no edital.
+
+## Conhecimentos Gerais — conteúdos comuns do Anexo II
+
+**Correção importante desta ficha:** o conteúdo programático deste cargo também inclui as disciplinas comuns de Conhecimentos Gerais. A versão anterior desta síntese havia omitido Noções de Legislação, Noções de Direitos Humanos e Noções sobre Direitos das Pessoas com Deficiência. Esses conteúdos integram, sim, a preparação do cargo 07 e passam a constar expressamente abaixo.
+
+### Noções de Legislação
+
+- **Sustentabilidade:** Resolução CNJ nº 400/2021 (consultar texto compilado e alterações vigentes).
+- Código de Ética do TRT-8: Resolução TRT8 nº 88/2012.
+- Regimento Interno do TRT-8, atualizado em 22/06/2026.
+- Política de prevenção e enfrentamento da violência, do assédio e de todas as formas de discriminação no TRT-8: **Resolução TRT8 nº 065/2025, alterada pela Resolução nº 23/2026**; Resolução CNJ nº 351/2020; Resolução CSJT nº 360/2023. A referência anterior à Resolução TRT8 nº 067/2021 foi substituída pela retificação do edital.
+- Perspectiva de gênero no Poder Judiciário e Comitê de Incentivo à Participação Institucional Feminina: Resolução CNJ nº 492/2023.
+- Programa de Equidade de Raça, Gênero e Diversidade na Justiça do Trabalho: Resolução CSJT nº 368/2023.
+- Tribunal Penal Internacional: Estatuto de Roma e Decreto nº 4.388/2002.
+- Carta das Nações Unidas e Estatuto da Corte Internacional de Justiça: Decreto nº 19.841/1945.
+
+### Noções de Direitos Humanos
+
+- Evolução histórica e fundamentos filosóficos dos direitos humanos.
+- Fontes, classificação, princípios, características e gerações/dimensões.
+- Interpretação dos tratados de direitos humanos e teorias de resolução de colisões.
+- Tratados internacionais de direitos humanos em face da Constituição Federal de 1988.
+- Controle de convencionalidade.
+- Declaração Universal dos Direitos Humanos.
+- Pacto Internacional dos Direitos Civis e Políticos (PIDCP) e protocolos facultativos.
+- Pacto Internacional dos Direitos Econômicos, Sociais e Culturais (PIDESC) e protocolos facultativos.
+
+### Noções sobre Direitos das Pessoas com Deficiência
+
+O edital faz referência à Resolução CSJT nº 386/2024, art. 6º, e inclui:
+- inclusão, direitos e garantias legais e constitucionais;
+- Lei nº 13.146/2015 (Lei Brasileira de Inclusão);
+- Lei nº 11.126/2005 e Constituição Federal;
+- acessibilidade: Lei nº 10.098/2000 e Decreto nº 5.296/2004;
+- prioridade de atendimento: Lei nº 10.048/2000 e Decreto nº 5.296/2004;
+- símbolo de identificação de pessoas com deficiência auditiva: Lei nº 8.160/1991;
+- normas de apoio e integração social: Lei nº 7.853/1989 e Decreto nº 3.298/1999, com alterações.
 
 ## Atribuições do cargo — síntese do Anexo I
 
