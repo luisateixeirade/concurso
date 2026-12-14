@@ -17,7 +17,7 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 
 ## Como os materiais devem ser estudados
 
-Todo o conteúdo deste guia e dos módulos deve estar em linguagem simples e fácil de entender, com explicação dos termos técnicos, exemplos concretos, quadros comparativos e comentários claros das questões. Consulte o [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|padrão obrigatório de linguagem simples]], que também orienta a revisão dos materiais já publicados.
+Como preferência editorial, use explicações claras e acessíveis quando isso facilitar o estudo. Preserve a denominação exata dos conceitos jurídicos e técnicos, explicando-os em palavras comuns sem trocar seus nomes. Mantenha: exemplos práticos relacionados ao TRT-8 e à Justiça do Trabalho; quadros comparativos para facilitar a compreensão; questões com enunciados claros; e gabaritos que expliquem por que cada alternativa está certa ou errada. Consulte a [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|orientação editorial de clareza e acessibilidade]].
 
 ## Estrutura da prova
 
