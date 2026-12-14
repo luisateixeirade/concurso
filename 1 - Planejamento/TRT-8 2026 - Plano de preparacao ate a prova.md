@@ -28,6 +28,10 @@ A partir da auditoria do Anexo II, reservar blocos recorrentes para:
 - FCC: praticar leitura cuidadosa do comando, distinção entre conceitos próximos, aplicação de princípios a situações e análise de assertivas combinadas.
 - Não transferir para este concurso pontuação, simulados ou calendário da Transpetro.
 
+## Calendário diário de publicações
+
+- [[1 - Planejamento/TRT-8 2026 - Calendario diario de publicacoes ate a prova|Calendário diário de publicações de 15/12/2026 a 16/01/2027]] — um entregável editorial por dia, com critérios de qualidade, integração e validação do Pages.
+
 ## Ciclo 1 — 14 a 20 de dezembro: diagnóstico e fundamentos
 
 **Comunicação Social**
