@@ -945,75 +945,33 @@
       "concursoId": "trt8-2026-comunicacao-social",
       "subjects": [
         {
-          "subjectId": "nocoes-legislacao",
-          "categoria": "Noções de Legislação",
-          "ordem": 1,
-          "rotulo": "Noções de Legislação",
-          "itemEdital": "Anexo II — Conhecimentos Gerais — Noções de Legislação",
-          "hubArticleId": "art-trt8-conhecimentos-gerais-2026",
-          "articleIds": [
-            "art-trt8-legislacao-sustentabilidade-fcc-01"
-          ]
-        },
-        {
-          "subjectId": "nocoes-sustentabilidade",
-          "categoria": "Noções de Sustentabilidade",
-          "ordem": 2,
-          "rotulo": "Noções de Sustentabilidade",
-          "itemEdital": "Anexo II — Resolução CNJ nº 400/2021",
-          "hubArticleId": "art-trt8-conhecimentos-gerais-2026",
-          "articleIds": [
-            "art-trt8-legislacao-sustentabilidade-fcc-01"
-          ]
-        },
-        {
-          "subjectId": "nocoes-direitos-humanos",
-          "categoria": "Noções de Direitos Humanos",
-          "ordem": 3,
-          "rotulo": "Noções de Direitos Humanos",
-          "itemEdital": "Anexo II — Direitos Humanos, DUDH, PIDCP e PIDESC",
-          "hubArticleId": "art-trt8-conhecimentos-gerais-2026",
-          "articleIds": [
-            "art-trt8-direitos-humanos-fcc-01"
-          ]
-        },
-        {
-          "subjectId": "nocoes-direitos-pcd",
-          "categoria": "Noções sobre Direitos das Pessoas com Deficiência",
-          "ordem": 4,
-          "rotulo": "Noções sobre Direitos das Pessoas com Deficiência",
-          "itemEdital": "Anexo II — Resolução CSJT nº 386/2024, art. 6º; LBI e normas de acessibilidade",
-          "hubArticleId": "art-trt8-conhecimentos-gerais-2026",
-          "articleIds": [
-            "art-trt8-pcd-acessibilidade-fcc-01"
-          ]
-        },
-        {
           "subjectId": "direito-constitucional",
           "categoria": "Direito Constitucional",
-          "ordem": 5,
+          "ordem": 1,
           "rotulo": "Noções de Direito Constitucional",
           "itemEdital": "Anexo II — Noções de Direito Constitucional",
           "hubArticleId": "art-63ee6efc2e9e4c17",
           "articleIds": [
-            "art-trt8-const-eficacia-controle-fcc-01"
+            "art-trt8-const-eficacia-controle-fcc-01",
+            "art-trt8-const-direitos-organizacao-fcc-01"
           ]
         },
         {
           "subjectId": "direito-administrativo",
           "categoria": "Direito Administrativo",
-          "ordem": 6,
+          "ordem": 2,
           "rotulo": "Noções de Direito Administrativo",
           "itemEdital": "Anexo II — Noções de Direito Administrativo",
           "hubArticleId": "art-4dfddd0b96a7454a",
           "articleIds": [
-            "art-trt8-admin-lindb-abuso-fcc-01"
+            "art-trt8-admin-lindb-abuso-fcc-01",
+            "art-trt8-admin-poderes-atos-processo-fcc-01"
           ]
         },
         {
           "subjectId": "comunicacao-social",
           "categoria": "Comunicação Social",
-          "ordem": 7,
+          "ordem": 3,
           "rotulo": "Comunicação Social",
           "itemEdital": "Anexo II — Comunicação Social",
           "hubArticleId": "art-trt8-comunicacao-social-2026",
