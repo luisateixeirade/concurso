@@ -10,6 +10,10 @@ updated: 2026-11-03
 
 # Direito administrativo
 
+## Trilha específica TRT-8 2026 — FCC
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB, decisões administrativas e abuso de autoridade — 12 questões comentadas]].
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Poderes atos e processo administrativo FCC|Poderes, atos administrativos e processo administrativo federal — 10 questões comentadas]].
+
 Mapeamento de tópicos e organização das notas de Direito Administrativo para concursos.
 
 ---
