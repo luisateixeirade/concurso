@@ -68,3 +68,8 @@ Mapeamento de tópicos e organização das notas de Direito Administrativo para 
 ---
 - **Acompanhamento**: registro individual de estudos mantido no cofre privado
 *Última atualização: 2026-06-29*
+
+
+## Trilha TRT-8 2026 — Comunicação Social
+
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|TRT-8 — LINDB, decisões administrativas e abuso de autoridade: módulo FCC com 12 questões comentadas]].
