@@ -49,7 +49,9 @@ Além dos 40 itens específicos, o cargo 07 também exige a preparação das mat
 Materiais específicos:
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria e 12 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria e 10 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos e perspectiva de genero no Judiciario FCC|Direitos humanos, perspectiva de gênero e sistema interamericano — 8 questões FCC]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 10 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI e acessibilidade no Judiciario FCC|Atualizações da LBI, comunicação aumentativa e acessibilidade no Judiciário — 8 questões FCC]].
 
 **Atenção à retificação:** a política local contra violência, assédio e discriminação deve ser estudada pela Resolução TRT8 nº 065/2025, alterada pela Resolução nº 23/2026, e não pela antiga referência à Resolução nº 067/2021.
 
