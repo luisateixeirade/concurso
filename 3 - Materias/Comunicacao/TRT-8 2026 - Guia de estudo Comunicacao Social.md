@@ -64,18 +64,14 @@ A adaptação para o TRT-8 observará:
 
 ### 1. Direito Constitucional
 
-- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas e controle de constitucionalidade — 15 questões]].
-- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Direitos fundamentais e organizacao do Estado FCC|Direitos fundamentais e organização do Estado — 8 questões]].
-
 - [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas constitucionais e controle de constitucionalidade — teoria e 15 questões FCC comentadas]].
 - [[3 - Materias/Direito Constitucional/direito-constitucional|Biblioteca de Direito Constitucional]] — auditar e selecionar notas sobre eficácia das normas, controle de constitucionalidade, princípios fundamentais, direitos e garantias, direitos sociais, nacionalidade, direitos políticos e organização político-administrativa.
 
 ### 2. Direito Administrativo
 
-- [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB e abuso de autoridade — 12 questões]].
-- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Poderes atos e processo administrativo FCC|Poderes, atos e processo administrativo — 10 questões]].
-
 - [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB, decisões administrativas e abuso de autoridade — teoria e 12 questões FCC comentadas]].
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Controle e improbidade administrativa FCC|Controle da Administração e improbidade — teoria e 10 questões FCC comentadas]].
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Licitacoes e contratos administrativos FCC|Licitações e contratos administrativos — teoria e 10 questões FCC comentadas]].
 - [[3 - Materias/Direito Administrativo/direito-administrativo|Biblioteca de Direito Administrativo]] — auditar as notas sobre regime jurídico, princípios, LINDB, poderes, abuso de autoridade, atos administrativos, processo administrativo, controle, improbidade e Lei nº 14.133/2021.
 
 ### 3. Comunicação Social
