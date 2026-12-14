@@ -19,8 +19,9 @@ const walk = (dir, prefix = '') => {
 };
 walk(path.join(root, '3 - Materias'));
 const resultado = validarCatalogoMaterias(catalogo, arquivos, concursos);
-assert.equal(resultado.concursos, 4);
+assert.equal(resultado.concursos, 5);
 const porId = Object.fromEntries(catalogo.contests.map(item => [item.concursoId, item]));
+assert.equal(porId['trt8-2026-comunicacao-social'].subjects.length, 3, 'TRT-8 deve ter Constitucional, Administrativo e Comunicação Social');
 assert.equal(porId['cgu-2026'].subjects.length, 15, 'CGU deve ter 15 matérias');
 assert.equal(porId['dataprev-2026'].subjects.length, 6, 'Dataprev: 5 grupos básicos + comunicação');
 assert.equal(porId['camara-2026'].subjects.length, 11, 'Câmara: grupos curriculares separados');
@@ -123,4 +124,5 @@ assert.throws(() => validarCatalogoMaterias(duplicado, arquivos, concursos), /or
 const hubInvalido = clonar();
 hubInvalido.contests[2].subjects[0].hubSourcePath = '3 - Materias/Inexistente/hub.md';
 assert.throws(() => validarCatalogoMaterias(hubInvalido, arquivos, concursos), /hub não público/);
+assert.ok(porId['trt8-2026-comunicacao-social'].subjects.some(x => x.subjectId === 'comunicacao-social' && x.articleIds.includes('art-trt8-assessoria-fcc-01')), 'TRT-8 deve vincular o módulo de assessoria específico');
 console.log('SUCESSO: catálogo de ' + resultado.concursos + ' concursos, ' + resultado.materias + ' matérias, ' + resultado.vinculos + ' vínculos de artigos; privacidade e ordens validadas.');
