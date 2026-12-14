@@ -10,6 +10,10 @@ updated: 2026-10-06
 
 # Direito constitucional
 
+## Trilha específica TRT-8 2026 — FCC
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas constitucionais e controle de constitucionalidade — 15 questões comentadas]].
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Direitos fundamentais e organizacao do Estado FCC|Direitos fundamentais, direitos sociais, nacionalidade, direitos políticos e organização do Estado — 8 questões comentadas]].
+
 Mapeamento de tópicos e organização das notas de Direito Constitucional para concursos.
 
 ---
