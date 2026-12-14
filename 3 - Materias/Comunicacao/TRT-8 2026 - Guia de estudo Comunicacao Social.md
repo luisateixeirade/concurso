@@ -22,6 +22,10 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 - Prova discursiva: redação.
 - Duração total: 4h30.
 
+## Atualização prioritária — sustentabilidade institucional
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - PLS e sustentabilidade institucional no TRT-8 FCC|PLS do TRT-8, Resoluções CNJ 400/2021, 594/2024 e 641/2025 — 6 questões FCC]].
+
 ## Planejamento e primeiro módulo específico
 
 - [[1 - Planejamento/TRT-8 2026 - Plano de preparacao ate a prova|Plano de preparação até 17/01/2027]].
