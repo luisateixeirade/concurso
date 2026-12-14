@@ -1,5 +1,6 @@
 ---
 articleId: art-trt8-const-direitos-organizacao-fcc-01
+articleAliases: ["3 - Materias/Direito Constitucional/TRT-8 2026 - Direitos fundamentais e organizacao do Estado FCC.md"]
 title: "TRT-8 2026 — Direitos fundamentais e organização do Estado"
 type: "article"
 status: "ativo"
