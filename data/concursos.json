@@ -156,5 +156,28 @@
     "status": "edital_publicado",
     "sourcePath": "2 - Editais/Transpetro 2026 - Comunicacao Social Jornalismo.md",
     "fonteOficial": "https://transpetro.cesgranrio.org.br/"
+  },
+  {
+    "id": "trt8-2026-comunicacao-social",
+    "nome": "TRT-8 2026 — Comunicação Social",
+    "banca": "Fundação Carlos Chagas (FCC)",
+    "cargo": "Analista Judiciário — Área Apoio Especializado — Especialidade Comunicação Social (código 07)",
+    "dataProva": "2027-01-17T00:00:00-03:00",
+    "status": "edital_publicado",
+    "sourcePath": "2 - Editais/TRT-8 2026 - Analista Judiciario Comunicacao Social.md",
+    "fonteOficial": "https://intranet.trt8.jus.br/noticias/2026/edital-para-concurso-publico-do-trt-8-e-publicado",
+    "estruturaProva": {
+      "objetiva": {
+        "totalQuestoes": 60,
+        "conhecimentosGerais": 20,
+        "conhecimentosEspecificos": 40,
+        "alternativas": 5
+      },
+      "discursiva": {
+        "tipo": "Redação",
+        "quantidade": 1
+      },
+      "duracao": "4h30"
+    }
   }
 ]
