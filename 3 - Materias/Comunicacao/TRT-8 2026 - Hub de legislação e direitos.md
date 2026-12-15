@@ -19,6 +19,8 @@ Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07
 
 ## Trilhas e materiais
 
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023, quadro comparativo e 8 questões comentadas]].
+
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, competências e 15 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — destinatários, princípios, direitos, deveres, vedações e 6 questões comentadas]].
 

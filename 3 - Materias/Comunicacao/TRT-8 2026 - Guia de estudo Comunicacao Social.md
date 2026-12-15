@@ -9,6 +9,8 @@ updated: 2026-12-14
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023]].
+
 # TRT-8 2026 — Analista Judiciário — Comunicação Social
 
 Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do Trabalho da 8ª Região. A prova é organizada pela Fundação Carlos Chagas (FCC), com previsão de aplicação em 17/01/2027.

@@ -69,6 +69,8 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | **15/01 (sex.)** | Integração | Simulado integrado de Conhecimentos Gerais com 20 questões, respeitando o conteúdo do edital e a proporção/escopo aplicável. | Gabarito comentado, análise dos erros e lista de revisão individual. |
 | **16/01 (sáb.)** | Fechamento | Revisão final leve: caderno de erros, mapas, flashcards, estrutura da redação e checklist de prova. | Publicar folha de revisão final e checklist logístico; não abrir matéria extensa nova. |
 
+**Produção antecipada adicional em 15/12:** módulo autônomo da Resolução CSJT nº 368/2023, com conceitos, princípios, diretrizes, ações, governança e 8 questões; integrado ao hub, à matriz e ao catálogo. A revisão de 17/12 poderá concentrar-se na conferência dos arts. 6º a 9º e em eventual atualização oficial.
+
 ## Rotina de execução diária
 
 - **Manhã:** conferir o edital, a cobertura e os arquivos existentes; escolher a lacuna de maior impacto.
