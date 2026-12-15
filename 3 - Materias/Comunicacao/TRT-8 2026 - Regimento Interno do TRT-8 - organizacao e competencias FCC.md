@@ -259,3 +259,215 @@ E) solicitar que a Assessoria de Comunicação vote para desempatar o julgamento
 - [TRT-8 — Regulamento Geral da Secretaria, Portaria PRESI nº 396/2024](https://www.trt8.jus.br/sites/portal/files/roles/planejamento-estrategico/estrutura-administrativa/portaria_presi_396-2024_-_regulamento_geral_-_29_de_abril_de_2024.pdf).
 
 **Data de conferência das referências do concurso:** 15/12/2026. O edital e suas retificações prevalecem sobre este material. Antes da prova, confira se o Tribunal publicou nova versão oficial ou ato que altere a redação indicada no programa.
+
+
+## 9. Complemento — competências dos órgãos e cargos de direção
+
+Esta seção complementa o mapa organizacional. O foco agora é reconhecer **quem exerce cada atribuição**, sem confundir direção administrativa, atividade correcional e julgamento colegiado. A referência de estudo continua sendo o Regimento Interno **atualizado em 22/06/2026**, conforme o Anexo II do edital.
+
+### 9.1 Tribunal Pleno: competência colegiada
+
+O Tribunal Pleno reúne os(as) Desembargadores(as) do Trabalho e exerce competências jurisdicionais e administrativas previstas no Regimento. O art. 23 reúne atribuições como processar e julgar matérias de competência originária, incidentes de uniformização, IRDR e IAC, além de apreciar matéria administrativa e orçamentária e deliberar sobre a organização institucional nos limites regimentais.
+
+O quórum exige atenção especial:
+
+- **Instalação:** maioria absoluta dos cargos efetivamente ocupados.
+- **Deliberação:** em regra, maioria simples, ressalvadas as hipóteses em que o Regimento ou a Constituição exigem quórum especial.
+
+Não transforme a regra geral em regra universal: matérias específicas podem exigir quórum qualificado.
+
+### 9.2 Presidência — art. 37
+
+A Presidência concentra atribuições de representação e direção institucional. Entre as competências expressamente previstas no art. 37 estão:
+
+- representar o Tribunal em juízo e fora dele;
+- dirigir os trabalhos do Tribunal e da Seção Especializada I, quando nela funcionar;
+- convocar e presidir sessões do Tribunal Pleno, colher votos e proclamar resultados;
+- manter a ordem nas sessões e audiências;
+- exercer a direção geral do foro trabalhista e nomear Diretores(as) de Foro e substitutos(as);
+- proferir voto de desempate nos julgamentos do Tribunal Pleno, **exceto** na hipótese de declaração de inconstitucionalidade de lei ou ato do poder público.
+
+**Atenção:** a Presidência não substitui a competência dos órgãos colegiados. Presidir uma sessão e proclamar o resultado não significa decidir individualmente a matéria submetida ao colegiado.
+
+### 9.3 Vice-Presidência — art. 38
+
+A Vice-Presidência auxilia e substitui a Presidência nas hipóteses regimentais, cumpre delegações e possui competências próprias. Entre elas:
+
+- auxiliar o(a) Presidente e substituí-lo(a) em ausências e impedimentos;
+- presidir, conciliar e instruir audiências de dissídio coletivo, observadas as possibilidades regimentais de delegação;
+- despachar recursos de revista interpostos de decisões das Turmas, com fundamentação;
+- despachar agravos de instrumento relacionados aos despachos denegatórios de recursos;
+- proferir voto de desempate nas Turmas, observada a regra regimental de substituição;
+- presidir a Seção Especializada I quando não participar do julgamento.
+
+**Pegadinha recorrente:** o voto de desempate nas Turmas é atribuição da Vice-Presidência (art. 38, VII), enquanto o desempate no Tribunal Pleno é atribuição da Presidência, ressalvada a hipótese regimental de inconstitucionalidade (art. 37, XXI).
+
+### 9.4 Corregedoria Regional — arts. 40, 41 e 43
+
+A Corregedoria Regional exerce atividade correcional sobre os órgãos de primeiro grau da Justiça do Trabalho da 8ª Região. Não se confunde com a Presidência nem com o órgão colegiado que julga recursos.
+
+Entre as atribuições do(a) Corregedor(a) Regional estão:
+
+- presidir a Seção Especializada II;
+- exercer correição ordinária nos Foros Trabalhistas e nas Varas do Trabalho, obrigatoriamente, pelo menos uma vez por ano;
+- realizar, de ofício ou a requerimento, correições parciais e inspeções quando necessárias;
+- conhecer e decidir pedidos de providências relativos aos serviços judiciários;
+- decidir correições parciais contra atos atentatórios à boa ordem processual ou funcional, quando não houver recurso legal;
+- zelar pelo funcionamento regular dos serviços judiciários de primeiro grau;
+- examinar, em correição, livros, autos e papéis e determinar providências cabíveis;
+- acompanhar o funcionamento dos órgãos de primeiro grau, inclusive quanto à assiduidade e aos prazos para prolação de sentenças;
+- coordenar a escala de férias dos(as) Juízes(as) de primeiro grau e administrar os sistemas corporativos judiciários do primeiro grau, conforme o texto regimental.
+
+**Correição** é atividade de fiscalização e orientação da regularidade dos serviços judiciários. Não é recurso judicial comum e não serve para substituir recurso previsto em lei.
+
+### 9.5 Quadro comparativo — quem faz o quê?
+
+| Atribuição | Órgão/cargo competente | Referência regimental |
+|---|---|---|
+| Representar o Tribunal em juízo e fora dele | Presidência | art. 37, I |
+| Convocar e presidir sessões do Tribunal Pleno | Presidência | art. 37, III |
+| Desempatar julgamento do Tribunal Pleno, ressalvada a inconstitucionalidade | Presidência | art. 37, XXI |
+| Auxiliar e substituir o(a) Presidente | Vice-Presidência | art. 38, I |
+| Despachar recursos de revista das decisões das Turmas | Vice-Presidência | art. 38, V |
+| Desempatar julgamento de Turma | Vice-Presidência | art. 38, VII |
+| Presidir a Seção Especializada II | Corregedoria Regional | art. 43, I |
+| Realizar correição ordinária anual nas Varas e Foros Trabalhistas | Corregedoria Regional | art. 43, II |
+| Decidir pedidos de providências relativos aos serviços judiciários | Corregedoria Regional | art. 43, IV |
+
+### 9.6 Situações práticas no contexto da comunicação institucional
+
+1. **Pedido de confirmação sobre pauta do Pleno:** a equipe de comunicação pode consultar a unidade responsável e divulgar informação pública confirmada. A convocação e a presidência da sessão são atribuições regimentais da Presidência.
+2. **Dúvida sobre recurso de revista:** não se deve atribuir o despacho à Corregedoria. O Regimento atribui à Vice-Presidência o despacho dos recursos de revista interpostos das decisões das Turmas.
+3. **Notícia sobre inspeção em Vara do Trabalho:** a atividade correcional deve ser corretamente atribuída à Corregedoria Regional; a comunicação não deve confundir inspeção com julgamento de recurso.
+4. **Resultado de julgamento empatado:** a notícia deve identificar o órgão julgador e observar a regra de desempate aplicável — Turma ou Tribunal Pleno — sem antecipar o resultado antes da proclamação.
+
+## 10. Questões autorais adicionais — estilo FCC
+
+Questões inéditas de treino, elaboradas a partir dos arts. 23, 37, 38, 40, 41 e 43 do Regimento indicado no edital.
+
+### Questão 7 — competências da Presidência
+
+Em relação às atribuições da Presidência do TRT-8, considere o Regimento Interno e assinale a alternativa correta.
+
+A) Compete à Presidência realizar, obrigatoriamente, correição ordinária anual em todas as Varas do Trabalho.  
+B) Compete à Presidência proferir voto de desempate nos julgamentos do Tribunal Pleno, exceto na hipótese de declaração de inconstitucionalidade de lei ou ato do poder público.  
+C) Compete à Presidência despachar todos os recursos de revista interpostos das decisões das Turmas.  
+D) Compete à Presidência presidir exclusivamente a Seção Especializada II.  
+E) Compete à Presidência decidir as correições parciais contra atos de Juízes de primeiro grau.
+
+**Gabarito: B.**
+
+- **A — Incorreta.** A correição ordinária anual nas Varas e Foros Trabalhistas é atribuição da Corregedoria Regional.
+- **B — Correta.** É a regra do art. 37, XXI, com a ressalva expressa para declaração de inconstitucionalidade.
+- **C — Incorreta.** O despacho dos recursos de revista interpostos das decisões das Turmas é atribuição da Vice-Presidência.
+- **D — Incorreta.** A Corregedoria Regional preside a Seção Especializada II; a Vice-Presidência preside a Seção Especializada I, observadas as regras regimentais.
+- **E — Incorreta.** A decisão de correições parciais, nos casos regimentais, cabe ao(à) Corregedor(a) Regional.
+
+### Questão 8 — Vice-Presidência
+
+Uma questão de prova apresenta quatro atribuições e solicita a que pertence à Vice-Presidência do TRT-8. Assinale-a.
+
+A) Nomear os(as) Diretores(as) de Foro e seus(suas) substitutos(as).  
+B) Proferir voto de desempate nos julgamentos do Tribunal Pleno.  
+C) Despachar os recursos de revista interpostos das decisões das Turmas, com a devida fundamentação.  
+D) Realizar correição ordinária anual nas Varas do Trabalho.  
+E) Decidir pedidos de providências relativos aos serviços judiciários de primeiro grau.
+
+**Gabarito: C.**
+
+- **A — Incorreta.** A nomeação dos(as) Diretores(as) de Foro é atribuição da Presidência.
+- **B — Incorreta.** O desempate no Pleno é atribuição da Presidência, com ressalva para a hipótese de inconstitucionalidade.
+- **C — Correta.** O art. 38, V, atribui à Vice-Presidência o despacho dos recursos de revista das decisões das Turmas.
+- **D — Incorreta.** A correição ordinária anual é atribuição do(a) Corregedor(a) Regional.
+- **E — Incorreta.** Os pedidos de providências relativos aos serviços judiciários são decididos pela Corregedoria Regional.
+
+### Questão 9 — Corregedoria Regional
+
+A Corregedoria Regional do TRT-8 exerce atividade correcional sobre os órgãos de primeiro grau. À luz do Regimento Interno, constitui atribuição do(a) Corregedor(a) Regional:
+
+A) julgar, como regra, todos os recursos ordinários interpostos contra sentenças das Varas do Trabalho.  
+B) convocar e presidir todas as sessões do Tribunal Pleno.  
+C) realizar correição ordinária nos Foros Trabalhistas e nas Varas do Trabalho da Região, obrigatoriamente, uma vez por ano.  
+D) despachar recursos de revista interpostos das decisões das Turmas.  
+E) representar o Tribunal em juízo e fora dele.
+
+**Gabarito: C.**
+
+- **A — Incorreta.** O julgamento de recursos segue a competência dos órgãos jurisdicionais colegiados; não é atribuição geral da Corregedoria.
+- **B — Incorreta.** Convocar e presidir sessões do Pleno é atribuição da Presidência.
+- **C — Correta.** A regra consta do art. 43, II.
+- **D — Incorreta.** Essa atribuição é da Vice-Presidência.
+- **E — Incorreta.** A representação institucional em juízo e fora dele compete à Presidência.
+
+### Questão 10 — distinção entre desempates
+
+Durante a revisão do Regimento Interno, uma candidata precisa associar corretamente o voto de desempate ao órgão julgador. A associação correta é:
+
+A) Tribunal Pleno — Vice-Presidência; Turmas — Presidência.  
+B) Tribunal Pleno — Corregedoria Regional; Turmas — Presidência.  
+C) Tribunal Pleno — Presidência, ressalvada a declaração de inconstitucionalidade; Turmas — Vice-Presidência.  
+D) Tribunal Pleno — Corregedoria Regional; Turmas — Corregedoria Regional.  
+E) Tribunal Pleno e Turmas — Presidência, sem exceções.
+
+**Gabarito: C.**
+
+- **A — Incorreta.** Inverte as atribuições de desempate.
+- **B — Incorreta.** A Corregedoria Regional não recebe essas atribuições de desempate.
+- **C — Correta.** Reúne a regra do art. 37, XXI, e a do art. 38, VII.
+- **D — Incorreta.** A Corregedoria não é responsável por desempatar julgamentos do Pleno ou das Turmas.
+- **E — Incorreta.** A regra distingue os órgãos e prevê exceção expressa no Pleno.
+
+### Questão 11 — atividade correcional
+
+A respeito da correição parcial, assinale a alternativa compatível com o Regimento Interno do TRT-8.
+
+A) É recurso ordinário destinado a reexaminar o mérito de qualquer sentença trabalhista.  
+B) É atividade de fiscalização e correção de irregularidades processuais ou funcionais nos limites regimentais, não substituindo recurso legal cabível.  
+C) É atribuição exclusiva da Assessoria de Comunicação, quando houver repercussão pública.  
+D) É procedimento que permite à Corregedoria reformar livremente qualquer acórdão de Turma.  
+E) É realizada apenas mediante provocação do Conselho Nacional de Justiça.
+
+**Gabarito: B.**
+
+- **A — Incorreta.** Correição parcial não é recurso ordinário e não permite reexame irrestrito do mérito.
+- **B — Correta.** A alternativa expressa a função correcional e respeita a subsidiariedade em relação aos recursos legalmente previstos.
+- **C — Incorreta.** Comunicação institucional não exerce função correcional.
+- **D — Incorreta.** A Corregedoria não substitui o órgão julgador nem reforma livremente acórdãos.
+- **E — Incorreta.** O Regimento prevê atuação de ofício ou a requerimento, nas hipóteses pertinentes.
+
+### Questão 12 — quórum do Tribunal Pleno
+
+Conforme o Regimento Interno do TRT-8, a regra geral de funcionamento do Tribunal Pleno estabelece:
+
+A) instalação por maioria simples e deliberação por unanimidade.  
+B) instalação por maioria absoluta e deliberação por maioria simples, ressalvados os casos de quórum especial.  
+C) instalação por um terço dos membros e deliberação por maioria absoluta em todos os casos.  
+D) instalação por unanimidade e deliberação por maioria simples.  
+E) instalação por maioria simples e deliberação por dois terços em todas as matérias.
+
+**Gabarito: B.**
+
+- **A — Incorreta.** Troca o quórum de instalação e transforma a deliberação em unanimidade.
+- **B — Correta.** Corresponde à regra geral do art. 22, observadas as exceções de quórum especial.
+- **C — Incorreta.** O Regimento não estabelece instalação por um terço como regra geral.
+- **D — Incorreta.** Não exige unanimidade para instalação.
+- **E — Incorreta.** Não há exigência geral de dois terços para todas as matérias.
+
+## 11. Checklist de domínio
+
+Antes de considerar este bloco revisado, a candidata deve conseguir:
+
+- distinguir Tribunal Pleno, Seções Especializadas e Turmas;
+- explicar a diferença entre Presidência, Vice-Presidência e Corregedoria Regional;
+- associar o voto de desempate ao órgão correto;
+- identificar quem despacha recurso de revista;
+- reconhecer as atribuições de correição ordinária, inspeção e pedido de providências;
+- explicar por que a unidade de Comunicação Social não pode antecipar ou alterar decisões jurisdicionais.
+
+**Fontes para conferência:** Regimento Interno do TRT-8, na versão indicada no Anexo II (atualizada em 22/06/2026), disponível na área oficial de legislação do Tribunal; Manual de Organização do TRT-8, apenas para distinguir atribuições de unidades administrativas e de apoio. A versão do edital prevalece para delimitar o conteúdo exigido. A página institucional do Tribunal pode receber atualizações posteriores; não misture alterações posteriores a 22/06/2026 ao recorte normativo do edital sem verificar sua pertinência.
+
+- TRT-8 — [Regimento Interno e atos regimentais](https://www.trt8.jus.br/juridico/regimento-interno).
+- TRT-8 — [Manual de Organização](https://www.trt8.jus.br/sites/portal/files/roles/governanca/ato_92_manual_de_organizacao_alterado_pelo_ato_presi_419-2024_dez-2024.pdf).
+- TRT-8 — [retificação oficial do edital, publicada em 19/10/2026](https://intranet.trt8.jus.br/noticias/2026/concurso-do-trt-8-tem-edital-retificado-entenda-o-que-muda-para-os-candidatos).
+
+**Atualização do estudo:** 15/12/2026. Questões autorais; não são questões oficiais da FCC.
