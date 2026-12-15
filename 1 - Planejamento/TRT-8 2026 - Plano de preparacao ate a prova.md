@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Plano de preparação até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -80,9 +80,11 @@ Plano específico para Analista Judiciário — Comunicação Social. A prova pr
 - Treinar uma redação completa em condições próximas às da prova.
 - Reestudar somente os erros recorrentes e os tópicos do edital ainda frágeis.
 
-## Ciclo 5 — 11 a 16 de janeiro: reta final
+## Ciclo 5 — 10 a 16 de janeiro: reta final
 
-- 11–12/01: revisão de teorias, escolas, autores e distinções conceituais.
+- **10/01: simulado completo**, em aplicação única de 4h30, com 20 questões de Conhecimentos Gerais, 40 de Conhecimentos Específicos e uma redação, conforme o formato do edital para o código 07. Usar o caderno integrado publicado no repositório. A distribuição interna por disciplina é pedagógica, pois o edital não a fixa.
+- **11/01: correção integral** das 60 questões e da redação, com diagnóstico por bloco, tempo, erros e lacunas.
+- 12/01: revisão de teorias, escolas, autores e distinções conceituais.
 - 13/01: revisão de jornalismo, pauta, apuração, gêneros, edição e assessoria.
 - 14/01: revisão de digital, pesquisa, ética, publicidade, eventos e IA.
 - 15/01: revisão de Constitucional e Administrativo por quadros e questões erradas.
@@ -98,7 +100,7 @@ Plano específico para Analista Judiciário — Comunicação Social. A prova pr
 
 ## Redação: treino mínimo recorrente
 
-Em cada ciclo, produzir ao menos uma redação completa. Avaliar:
+Em cada ciclo, produzir ao menos uma redação completa; no simulado integral de 10/01, a redação será feita dentro das mesmas 4h30 das provas objetivas. Avaliar:
 - aderência ao tema e ao gênero solicitado;
 - tese clara e desenvolvimento coerente;
 - progressão argumentativa e consistência dos exemplos;

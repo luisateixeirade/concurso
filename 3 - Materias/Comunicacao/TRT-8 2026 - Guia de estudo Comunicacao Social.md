@@ -43,7 +43,8 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Etica e legislacao profissional do jornalismo|Ética e legislação profissional do jornalismo — módulo com 6 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Historia da midia pesquisa e processo grafico|História da mídia, pesquisa de opinião e processo gráfico — módulo com 12 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Teorias do jornalismo, objetividade e enquadramento|Teorias do Jornalismo, objetividade e enquadramento — teoria aplicada e 12 questões FCC comentadas]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões FCC — cobertura integrada, gabarito comentado e caderno de erros]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões de Comunicação Social — cobertura ampla e gabarito comentado]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado completo 60 questoes e redacao FCC|Simulado completo do cargo 07 — 60 questões objetivas, redação e duração de 4h30]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Marketing eventos sustentabilidade e IA|Marketing institucional, eventos, sustentabilidade e IA — teoria aplicada e 12 questões FCC comentadas]].
 
 ### Legislação institucional — Código de Ética
@@ -70,9 +71,9 @@ Além dos 40 itens específicos, o cargo 07 também exige a preparação das mat
 
 Materiais específicos:
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria e 8 questões FCC comentadas]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria e 10 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 10 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|LBI, acessibilidade e direitos das pessoas com deficiência — teoria e questões comentadas]].
 
 **Atenção à retificação:** a política local contra violência, assédio e discriminação deve ser estudada pela Resolução TRT8 nº 065/2025, alterada pela Resolução nº 23/2026, e não pela antiga referência à Resolução nº 067/2021.
@@ -108,7 +109,7 @@ A adaptação para o TRT-8 observará:
 ### 2. Direito Administrativo
 
 - [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB, decisões administrativas e abuso de autoridade — teoria e 8 questões FCC comentadas]].
-- [[3 - Materias/Direito Administrativo/11 - controle da administracao publica|Controle da Administração Pública]] e [[3 - Materias/Direito Administrativo/07 - improbidade administrativa|Improbidade administrativa]] — notas-base para revisão dirigida..
+- [[3 - Materias/Direito Administrativo/11 - controle da administracao publica|Controle da Administração Pública]] e [[3 - Materias/Direito Administrativo/07 - improbidade administrativa|Improbidade administrativa]] — notas-base para revisão dirigida.
 - [[3 - Materias/Direito Administrativo/08 - licitacoes e contratos|Licitações e contratos administrativos]] — nota-base para revisão dirigida..
 - [[3 - Materias/Direito Administrativo/direito-administrativo|Biblioteca de Direito Administrativo]] — auditar as notas sobre regime jurídico, princípios, LINDB, poderes, abuso de autoridade, atos administrativos, processo administrativo, controle, improbidade e Lei nº 14.133/2021.
 
