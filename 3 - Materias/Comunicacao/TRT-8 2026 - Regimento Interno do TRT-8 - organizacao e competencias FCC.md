@@ -488,3 +488,75 @@ Em 1º/12/2026, o TRT-8 divulgou uma reestruturação de unidades administrativa
 **Fonte institucional complementar:** [TRT-8 — Presidência promove reestruturação administrativa, cria unidades especializadas e altera comando de secretarias (01/12/2026)](https://intranet.trt8.jus.br/index.php/noticias/2026/presidencia-promove-reestruturacao-administrativa-cria-unidades-especializadas-e).
 
 **Cuidado de prova:** a existência de uma unidade administrativa, secretaria ou assessoria não a transforma em órgão julgador. Atribuições administrativas devem ser verificadas no ato de organização correspondente; competências jurisdicionais e regimentais devem ser atribuídas ao órgão indicado no Regimento.
+
+## 9. Aplicação prática: identificar a unidade competente sem extrapolar o Regimento
+
+Em questões sobre organização institucional, a FCC pode apresentar uma situação concreta e perguntar qual órgão ou unidade tem atribuição para agir. O primeiro passo é classificar a natureza do ato:
+
+| Situação hipotética | Plano institucional | Cuidado na resposta |
+|---|---|---|
+| Ato de julgamento de processo | Órgão jurisdicional competente, conforme classe e regra de competência | Não atribuir julgamento à Presidência ou a uma assessoria apenas por sua posição institucional |
+| Direção administrativa do Tribunal | Presidência ou unidade administrativa competente, conforme o ato normativo | Não presumir que toda decisão administrativa é competência exclusiva da Presidência |
+| Fiscalização correcional | Corregedoria Regional, nos limites regimentais | Não confundir correição com revisão recursal do mérito de decisão judicial |
+| Preparação de pauta, expediente ou divulgação de sessão | Secretaria/unidade de apoio competente | Apoiar a atividade não significa exercer competência jurisdicional |
+| Formação e aperfeiçoamento institucional da magistratura | Escola da Magistratura | Não classificar como órgão fracionário de julgamento |
+
+**Método de resolução:** (1) identifique o verbo do enunciado — julgar, dirigir, fiscalizar, apoiar, formar; (2) localize o órgão no Regimento; (3) confira o artigo específico da competência; (4) não deduza atribuição apenas pelo nome da unidade.
+
+### Exemplo aplicado à Comunicação Social
+
+Uma notícia institucional informa que determinada Turma julgou um recurso. A equipe de Comunicação Social pode preparar texto informativo a partir do resultado oficialmente divulgado, confirmar dados com a unidade judiciária e contextualizar a decisão. Não pode alterar o conteúdo do julgamento, antecipar resultado, substituir a publicação oficial nem atribuir à assessoria a competência de julgar. A distinção entre órgão julgador e unidade de apoio protege a precisão da informação pública e a independência da atividade jurisdicional.
+
+### Questão 13 — natureza dos órgãos
+
+Durante a preparação de uma notícia sobre sessão de julgamento, uma servidora da Comunicação Social precisa identificar a natureza institucional da unidade que deliberou sobre o processo. Considerando a organização descrita nos arts. 1º a 3º do Regimento Interno, assinale a alternativa correta.
+
+A) A Assessoria de Comunicação é órgão julgador porque divulga decisões judiciais.  
+B) As Turmas integram a estrutura colegiada de julgamento; a unidade de comunicação presta apoio informativo, sem exercer jurisdição.  
+C) A Corregedoria Regional substitui as Turmas sempre que houver repercussão pública.  
+D) A Escola da Magistratura é órgão recursal destinado a revisar decisões das Varas do Trabalho.  
+E) A sede em Belém limita a jurisdição do TRT-8 ao município.
+
+**Gabarito: B.**
+
+- **A — Incorreta.** Divulgar informação não transforma unidade de apoio em órgão jurisdicional.
+- **B — Correta.** As Turmas são órgãos colegiados do Tribunal; a Comunicação Social não exerce competência de julgamento.
+- **C — Incorreta.** A Corregedoria exerce atribuições correcionais próprias, não substitui órgão julgador por motivo de repercussão.
+- **D — Incorreta.** A Escola da Magistratura está ligada à formação institucional, não ao julgamento de recursos.
+- **E — Incorreta.** Sede e jurisdição são conceitos distintos; a jurisdição alcança Pará e Amapá.
+
+### Questão 14 — sede e jurisdição
+
+Uma publicação institucional precisa explicar por que uma decisão do TRT-8 pode produzir efeitos em processo originário de unidade judiciária situada no Amapá, embora a sede do Tribunal esteja em Belém. A explicação juridicamente adequada é:
+
+A) a sede determina necessariamente os limites territoriais da jurisdição.  
+B) o TRT-8 tem sede em Belém e jurisdição nos Estados do Pará e do Amapá.  
+C) o Amapá integra a jurisdição do TRT-11, e não do TRT-8.  
+D) a jurisdição do TRT-8 alcança todo o território nacional por ser órgão federal.  
+E) a jurisdição é definida pela localização da Assessoria de Comunicação.
+
+**Gabarito: B.**
+
+- **A — Incorreta.** A sede não se confunde com a extensão territorial da jurisdição.
+- **B — Correta.** É a distinção expressa no art. 1º do Regimento.
+- **C — Incorreta.** O Amapá integra a jurisdição do TRT-8.
+- **D — Incorreta.** A natureza federal do órgão não torna nacional sua jurisdição regional.
+- **E — Incorreta.** A localização de unidade administrativa não define competência jurisdicional.
+
+### Questão 15 — leitura de competências
+
+Ao estudar uma atribuição prevista no Regimento Interno, o candidato deve:
+
+A) deduzi-la pelo nome do órgão, sem consultar o dispositivo.  
+B) presumir que todas as unidades administrativas podem praticar atos jurisdicionais.  
+C) identificar o órgão, a hipótese de atuação e os limites definidos no artigo específico.  
+D) considerar que notícia institucional posterior substitui automaticamente o texto regimental.  
+E) utilizar regulamento administrativo para afastar competência expressa do Regimento.
+
+**Gabarito: C.**
+
+- **A — Incorreta.** O nome do órgão não basta para definir sua competência.
+- **B — Incorreta.** Apoio administrativo não equivale ao exercício de jurisdição.
+- **C — Correta.** A análise deve ser feita a partir do dispositivo aplicável e de seus limites.
+- **D — Incorreta.** Notícia institucional não substitui ato normativo.
+- **E — Incorreta.** Norma administrativa de organização não afasta, por si, competência regimental.
