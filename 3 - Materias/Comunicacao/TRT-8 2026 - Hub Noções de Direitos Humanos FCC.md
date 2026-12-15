@@ -1,0 +1,27 @@
+---
+articleId: art-trt8-direitos-humanos-hub-01
+articleAliases: ["3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Direitos Humanos FCC.md"]
+title: "TRT-8 2026 — Noções de Direitos Humanos"
+type: "hub"
+status: "ativo"
+created: 2026-12-15
+updated: 2026-12-15
+concursoId: "trt8-2026-comunicacao-social"
+---
+
+# Noções de Direitos Humanos — TRT-8 2026
+
+Trilha do bloco de **Conhecimentos Gerais** para o cargo 07 — Analista Judiciário, Comunicação Social. A organização segue a denominação própria do Anexo II.
+
+## Material de estudo
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, tratados internacionais, controle de convencionalidade e questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
+
+## Conteúdo programático
+
+Evolução histórica e fundamentos filosóficos; fontes, classificação, princípios, características e gerações; interpretação dos tratados; teorias para resolução de colisões; tratados internacionais de direitos humanos em face da Constituição Federal de 1988; controle de convencionalidade; Declaração Universal dos Direitos Humanos; PIDCP e protocolos facultativos; PIDESC e protocolos facultativos.
+
+## Revisão dirigida
+
+Distinguir declaração de tratado; obrigações imediatas de realização progressiva; controle de convencionalidade de controle de constitucionalidade; e os mecanismos dos Pactos e de seus protocolos. Conferir sempre o status de ratificação e as reservas brasileiras nas fontes oficiais.

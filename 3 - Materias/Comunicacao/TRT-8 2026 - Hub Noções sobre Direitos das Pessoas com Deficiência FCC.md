@@ -1,0 +1,27 @@
+---
+articleId: art-trt8-pcd-hub-01
+articleAliases: ["3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções sobre Direitos das Pessoas com Deficiência FCC.md"]
+title: "TRT-8 2026 — Noções sobre Direitos das Pessoas com Deficiência"
+type: "hub"
+status: "ativo"
+created: 2026-12-15
+updated: 2026-12-15
+concursoId: "trt8-2026-comunicacao-social"
+---
+
+# Noções sobre Direitos das Pessoas com Deficiência — TRT-8 2026
+
+Trilha do bloco de **Conhecimentos Gerais** para o cargo 07. A denominação da disciplina é mantida conforme o Anexo II.
+
+## Material de estudo
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — Convenção, Constituição, LBI e legislação de acessibilidade]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
+
+## Conteúdo programático
+
+Resolução CSJT nº 386/2024, art. 6º; inclusão, direitos e garantias legais e constitucionais; Lei nº 13.146/2015 (Lei Brasileira de Inclusão); Lei nº 11.126/2005; Constituição Federal de 1988; Lei nº 10.098/2000 e Decreto nº 5.296/2004; Lei nº 10.048/2000 e Decreto nº 5.296/2004; Lei nº 8.160/1991; Lei nº 7.853/1989 e Decreto nº 3.298/1999, com suas alterações.
+
+## Revisão dirigida
+
+Comparar acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva, barreiras e atendimento prioritário. Não confundir cão-guia com animal de apoio emocional nem símbolo de identificação com avaliação individual da deficiência.

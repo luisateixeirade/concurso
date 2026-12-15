@@ -945,11 +945,108 @@
       "concursoId": "trt8-2026-comunicacao-social",
       "subjects": [
         {
+          "subjectId": "portugues",
+          "categoria": "Língua Portuguesa",
+          "ordem": 1,
+          "rotulo": "Língua Portuguesa",
+          "itemEdital": "Anexo II — Conhecimentos Gerais — Língua Portuguesa",
+          "hubArticleId": "art-383ddf4724f64b80",
+          "articleIds": [
+            "art-a3dbf98e0e974302",
+            "art-98cd849c42bb4294",
+            "art-24350eefe84c43b5",
+            "art-c641f812918e4678",
+            "art-7cea3aa409804c07",
+            "art-cde55b38eb404ce7",
+            "art-1accdd2da469401d",
+            "art-b46ab5677a26469e",
+            "art-e8ba958c8c194bab",
+            "art-ffda49b0fbcc4fbe",
+            "art-f7dcd59a14c24446"
+          ]
+        },
+        {
+          "subjectId": "matematica-raciocinio-logico",
+          "categoria": "Matemática e Raciocínio Lógico",
+          "ordem": 2,
+          "rotulo": "Matemática e Raciocínio lógico",
+          "itemEdital": "Anexo II — Conhecimentos Gerais — Matemática e Raciocínio lógico",
+          "hubArticleId": "art-41d7705cb7e64e1c",
+          "articleIds": [
+            "art-4deb120dd6574387",
+            "art-fba617ec4a0f4faf",
+            "art-10517fc075cf4aaf",
+            "art-ba9ff21a0ed04e81",
+            "art-b3fca2dd9fec4de0",
+            "art-c943e569e531451f",
+            "art-53f0296d95474030",
+            "art-74440fc1db164f9a",
+            "art-d273fe550f474474",
+            "art-c66e408f47fa4576",
+            "art-5d5654c192c24db2",
+            "art-e9f2f92c92f0426b"
+          ]
+        },
+        {
+          "subjectId": "legislacao",
+          "categoria": "Noções de Legislação",
+          "ordem": 3,
+          "rotulo": "Noções de Legislação",
+          "itemEdital": "Anexo II — Conhecimentos Gerais — Noções de Legislação (inclui Noções de Sustentabilidade)",
+          "hubArticleId": "art-trt8-legislacao-hub-01",
+          "articleIds": [
+            "art-trt8-legislacao-sustentabilidade-fcc-01",
+            "art-trt8-codigo-etica-fcc-01",
+            "art-trt8-equidade-raca-genero-diversidade-fcc-01"
+          ]
+        },
+        {
+          "subjectId": "direitos-humanos",
+          "categoria": "Noções de Direitos Humanos",
+          "ordem": 4,
+          "rotulo": "Noções de Direitos Humanos",
+          "itemEdital": "Anexo II — Conhecimentos Gerais — Noções de Direitos Humanos",
+          "hubArticleId": "art-trt8-direitos-humanos-hub-01",
+          "articleIds": [
+            "art-trt8-direitos-humanos-fcc-01"
+          ]
+        },
+        {
+          "subjectId": "direitos-pessoas-com-deficiencia",
+          "categoria": "Noções sobre direitos das pessoas com deficiência",
+          "ordem": 5,
+          "rotulo": "Noções sobre direitos das pessoas com deficiência",
+          "itemEdital": "Anexo II — Conhecimentos Gerais — Noções sobre direitos das pessoas com deficiência",
+          "hubArticleId": "art-trt8-pcd-hub-01",
+          "articleIds": [
+            "art-trt8-pcd-fcc-01"
+          ]
+        },
+        {
+          "subjectId": "informatica",
+          "categoria": "Noções de Informática",
+          "ordem": 6,
+          "rotulo": "Noções de Informática",
+          "itemEdital": "Anexo II — Conhecimentos Gerais — Noções de Informática (cargo 07)",
+          "hubArticleId": "art-trt8-informatica-hub-01",
+          "articleIds": [
+            "art-74bf9176e700b4c8",
+            "art-ef60bc0a1708e23d",
+            "art-3678eef88b269f8c",
+            "art-d18ded18a3b3f763",
+            "art-0f31e15e82e0b1d1",
+            "art-cdd153e7d11a16e6",
+            "art-e66153c7ca90b06b",
+            "art-54da73b11b7b9fdd",
+            "art-2f178d9576d10289"
+          ]
+        },
+        {
           "subjectId": "direito-constitucional",
           "categoria": "Direito Constitucional",
-          "ordem": 1,
+          "ordem": 7,
           "rotulo": "Noções de Direito Constitucional",
-          "itemEdital": "Anexo II — Noções de Direito Constitucional",
+          "itemEdital": "Anexo II — Conhecimentos Específicos — Noções de Direito Constitucional (cargo 07)",
           "hubArticleId": "art-63ee6efc2e9e4c17",
           "articleIds": [
             "art-trt8-eficacia-normas-controle-fcc-01",
@@ -965,9 +1062,9 @@
         {
           "subjectId": "direito-administrativo",
           "categoria": "Direito Administrativo",
-          "ordem": 2,
+          "ordem": 8,
           "rotulo": "Noções de Direito Administrativo",
-          "itemEdital": "Anexo II — Noções de Direito Administrativo",
+          "itemEdital": "Anexo II — Conhecimentos Específicos — Noções de Direito Administrativo (cargo 07)",
           "hubArticleId": "art-4dfddd0b96a7454a",
           "articleIds": [
             "art-trt8-lindb-abuso-fcc-01",
@@ -985,9 +1082,9 @@
         {
           "subjectId": "comunicacao-social",
           "categoria": "Comunicação Social",
-          "ordem": 3,
+          "ordem": 9,
           "rotulo": "Comunicação Social",
-          "itemEdital": "Anexo II — Comunicação Social",
+          "itemEdital": "Anexo II — Conhecimentos Específicos — Comunicação Social (cargo 07)",
           "hubArticleId": "art-trt8-comunicacao-social-2026",
           "articleIds": [
             "art-65e3a8bd42f190c7",

@@ -76,6 +76,28 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
 
 ## 3 - Matérias
 
+### TRT-8 2026 — Analista Judiciário — Comunicação Social (cargo 07, FCC)
+
+**Índice verticalizado conforme o Anexo II do Edital nº 01/2026, na ordem em que as disciplinas aparecem no programa.** Conhecimentos Gerais: 20 questões; Conhecimentos Específicos: 40 questões. A prova discursiva do cargo 07 é redação.
+
+**Conhecimentos Gerais**
+1. [[3 - Materias/Portugues/portugues|Língua Portuguesa]]
+2. [[3 - Materias/Logica/00 - logica|Matemática e Raciocínio lógico]]
+3. [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Legislação FCC|Noções de Legislação — inclui Noções de Sustentabilidade]]
+4. [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Direitos Humanos FCC|Noções de Direitos Humanos]]
+5. [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções sobre Direitos das Pessoas com Deficiência FCC|Noções sobre direitos das pessoas com deficiência]]
+6. [[3 - Materias/Informatica/TRT-8 2026 - Informatica FCC|Noções de Informática — Windows 10/11 e Google Workspace]]
+
+**Conhecimentos Específicos**
+7. [[3 - Materias/Direito Constitucional/direito-constitucional|Noções de Direito Constitucional]]
+8. [[3 - Materias/Direito Administrativo/direito-administrativo|Noções de Direito Administrativo]]
+9. [[3 - Materias/Comunicacao/TRT-8 2026 - Guia de estudo Comunicacao Social|Comunicação Social — guia e trilha específica]]
+
+**Materiais de planejamento e avaliação**
+- [[1 - Planejamento/TRT-8 2026 - Plano de preparacao ate a prova|Plano de preparação até 17/01/2027]]
+- [[1 - Planejamento/TRT-8 2026 - Matriz de cobertura do edital - conhecimentos gerais|Matriz de cobertura e lacunas de Conhecimentos Gerais]]
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado completo 60 questoes e redacao FCC|Simulado completo: 60 questões e redação]]
+
 ### Transpetro 2026 — Comunicação Social: Jornalismo
 - [[3 - Materias/Comunicacao/Transpetro 2026 - Jornalismo - Guia de estudo|Guia de estudo e mapa do edital]]
 - [[3 - Materias/Comunicacao/Transpetro 2026 - Sustentabilidade e responsabilidade social corporativa|Sustentabilidade e Responsabilidade Social Corporativa]]
@@ -642,4 +664,4 @@ Catálogo global de conhecimento e planejamento do vault de concursos.
   - [[3 - Materias/Redacao/03 - estrategias de argumentacao|03 • Estratégias de argumentação]]
 
 ---
-*Última atualização: 2026-12-03*
+*Última atualização: 2026-12-15*

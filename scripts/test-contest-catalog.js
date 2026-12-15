@@ -21,7 +21,18 @@ walk(path.join(root, '3 - Materias'));
 const resultado = validarCatalogoMaterias(catalogo, arquivos, concursos);
 assert.equal(resultado.concursos, 5);
 const porId = Object.fromEntries(catalogo.contests.map(item => [item.concursoId, item]));
-assert.equal(porId['trt8-2026-comunicacao-social'].subjects.length, 3, 'TRT-8 deve ter Constitucional, Administrativo e Comunicação Social');
+const trt8 = porId['trt8-2026-comunicacao-social'];
+assert.equal(trt8.subjects.length, 9, 'TRT-8 cargo 07 deve ter as seis disciplinas gerais e as três específicas do Anexo II');
+assert.deepEqual(trt8.subjects.map(x => x.subjectId), [
+  'portugues','matematica-raciocinio-logico','legislacao','direitos-humanos',
+  'direitos-pessoas-com-deficiencia','informatica','direito-constitucional',
+  'direito-administrativo','comunicacao-social'
+], 'TRT-8 deve respeitar a ordem das disciplinas no Anexo II');
+assert.ok(trt8.subjects.find(x => x.subjectId === 'legislacao').articleIds.includes('art-trt8-legislacao-sustentabilidade-fcc-01'),
+  'Sustentabilidade deve integrar Noções de Legislação, sem virar disciplina autônoma');
+assert.ok(trt8.subjects.find(x => x.subjectId === 'direitos-humanos').articleIds.includes('art-trt8-direitos-humanos-fcc-01'));
+assert.ok(trt8.subjects.find(x => x.subjectId === 'direitos-pessoas-com-deficiencia').articleIds.includes('art-trt8-pcd-fcc-01'));
+assert.ok(trt8.subjects.find(x => x.subjectId === 'informatica').hubArticleId === 'art-trt8-informatica-hub-01');
 assert.equal(porId['cgu-2026'].subjects.length, 15, 'CGU deve ter 15 matérias');
 assert.equal(porId['dataprev-2026'].subjects.length, 6, 'Dataprev: 5 grupos básicos + comunicação');
 assert.equal(porId['camara-2026'].subjects.length, 11, 'Câmara: grupos curriculares separados');

@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Analista Judiciário — Comunicação Social"
 type: "edital-referencia"
 status: "edital_publicado"
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -42,6 +42,36 @@ O edital original e suas retificações prevalecem sobre este resumo. Conferir a
 ## Atribuições do cargo — síntese do Anexo I
 
 Entre as atividades previstas estão fornecer informações e esclarecimentos à imprensa sobre assuntos relativos à Justiça do Trabalho; produzir comunicação interna; acompanhar jornalistas em eventos e entrevistas; monitorar notícias relacionadas à Justiça do Trabalho; manter arquivo de matérias e documentos oficiais; atualizar informações do Tribunal na internet e intranet; e elaborar materiais de divulgação.
+
+## Conteúdo programático de Conhecimentos Gerais — cargo 07
+
+O cargo 07 — Analista Judiciário, Área Apoio Especializado, Especialidade Comunicação Social — integra o grupo de Analistas abrangido pelo bloco de Conhecimentos Gerais abaixo. A objetiva contém 20 questões gerais e 40 específicas, com peso 1 para Conhecimentos Gerais e peso 2 para Conhecimentos Específicos.
+
+### Língua Portuguesa
+
+Redação Oficial; ortografia e acentuação; crase; compreensão e interpretação de textos de gêneros variados; relação do texto com o contexto histórico; denotação e conotação; discurso direto, indireto e indireto livre; intertextualidade; figuras de linguagem; morfossintaxe; estrutura e formação de palavras; sinonímia e antonímia; pontuação; pronomes; concordância nominal e verbal; flexão nominal e verbal; vozes verbais; correlação de tempos e modos; regência nominal e verbal; coordenação e subordinação; conectivos; e redação, incluindo reconhecimento de frases corretas/incorretas, reorganização de orações e períodos, equivalência e transformação de estruturas.
+
+### Matemática e Raciocínio lógico
+
+Estruturas lógicas de relações entre pessoas, lugares, objetos ou eventos fictícios; dedução de novas informações; raciocínio verbal, matemático e sequencial; orientação espacial e temporal; formação de conceitos e discriminação de elementos; conclusões válidas a partir de hipóteses; números inteiros e racionais, operações e expressões numéricas; múltiplos e divisores; frações; razões e proporções; divisão proporcional; regra de três; porcentagem, acréscimos e descontos; estatística descritiva (moda, mediana, médias simples e ponderada, desvio médio, amplitude, variância e desvio padrão); leitura de gráficos e tabelas.
+
+### Noções de Legislação
+
+Noções de Sustentabilidade: Resolução CNJ nº 400/2021. Código de Ética do TRT-8 (Resolução TRT-8 nº 88/2012). Regimento Interno do TRT-8, atualizado em 22/06/2026. Política de prevenção e enfrentamento da violência, do assédio e de todas as formas de discriminação no TRT-8; Resolução CNJ nº 351/2020; Resolução CSJT nº 360/2023. Perspectiva de gênero e Comitê de Incentivo à Participação Institucional Feminina no Poder Judiciário (Resolução CNJ nº 492/2023). Programa de Equidade de Raça, Gênero e Diversidade na Justiça do Trabalho (Resolução CSJT nº 368/2023). Estatuto de Roma e Decreto nº 4.388/2002. Carta das Nações Unidas e Estatuto da Corte Internacional de Justiça (Decreto nº 19.841/1945).
+
+**Retificação:** a referência original à Resolução TRT-8 nº 067/2021 sobre a política local de prevenção ao assédio foi substituída pela Resolução TRT-8 nº 065/2025, alterada pela Resolução nº 23/2026. A referência atualizada deve prevalecer no estudo.
+
+### Noções de Direitos Humanos
+
+Evolução histórica; fundamentos filosóficos; fontes, classificação, princípios, características e gerações; interpretação dos tratados; teorias para resolução de colisões; tratados internacionais de direitos humanos em face da Constituição Federal de 1988; controle de convencionalidade; Declaração Universal dos Direitos Humanos; Pacto Internacional dos Direitos Civis e Políticos (PIDCP) e protocolos facultativos; Pacto Internacional dos Direitos Econômicos, Sociais e Culturais (PIDESC) e protocolos facultativos.
+
+### Noções sobre direitos das pessoas com deficiência
+
+Resolução CSJT nº 386/2024, art. 6º; inclusão, direitos e garantias legais e constitucionais; Lei nº 13.146/2015 (Lei Brasileira de Inclusão); Lei nº 11.126/2005; Constituição Federal de 1988; Lei nº 10.098/2000 e Decreto nº 5.296/2004; Lei nº 10.048/2000 e Decreto nº 5.296/2004; Lei nº 8.160/1991; Lei nº 7.853/1989 e Decreto nº 3.298/1999, com alterações.
+
+### Noções de Informática
+
+Windows 10 e 11. Google Workspace: e-mail, edição de textos, planilhas, agenda, apresentações e compartilhamento de arquivos. Google Drive (criação, edição, compartilhamento e permissões); Agenda (eventos, convites, horários, anexos e videoconferência); Tarefas; Google Meet; Gmail (configurações rápidas, painel de visualização e marcadores); editor Google Docs. Redes de computadores, internet e intranet; navegadores Mozilla Firefox, Google Chrome e Microsoft Edge; mecanismos de busca Google e Bing; organização e gerenciamento de arquivos, pastas e programas; procedimentos de segurança; vírus, worms e outras pragas virtuais; antivírus, firewall e antispyware; autenticação em dois fatores e gestão de senhas.
 
 ## Conteúdo programático específico — Anexo II
 

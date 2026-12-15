@@ -11,13 +11,17 @@ concursoId: "trt8-2026-comunicacao-social"
 
 **Orientação editorial:** prefira explicações acessíveis quando ajudarem a compreensão, sem substituir a denominação dos conceitos jurídicos e técnicos. Mantenha exemplos práticos do TRT-8/Justiça do Trabalho, quadros comparativos úteis, enunciados claros e gabaritos que comentem todas as alternativas. Consulte a preferência editorial por clareza e acessibilidade descrita neste hub.
 
-Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07.
+Hub de apoio a três disciplinas de Conhecimentos Gerais priorizadas: Noções de Legislação (que inclui Noções de Sustentabilidade), Noções de Direitos Humanos e Noções sobre direitos das pessoas com deficiência. O índice do concurso também contém Língua Portuguesa, Matemática e Raciocínio lógico e Noções de Informática.
 
 ## Auditoria de cobertura
 
 - [[1 - Planejamento/TRT-8 2026 - Matriz de cobertura do edital - conhecimentos gerais|Matriz de cobertura do Anexo II — diagnóstico por subitem e lacunas prioritárias]].
 
 ## Trilhas e materiais
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Legislação FCC|Índice específico — Noções de Legislação]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Direitos Humanos FCC|Índice específico — Noções de Direitos Humanos]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções sobre Direitos das Pessoas com Deficiência FCC|Índice específico — direitos das pessoas com deficiência]].
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023, quadro comparativo e 8 questões comentadas]].
 

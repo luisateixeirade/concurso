@@ -1,0 +1,35 @@
+---
+articleId: art-trt8-legislacao-hub-01
+articleAliases: ["3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Legislação FCC.md"]
+title: "TRT-8 2026 — Noções de Legislação"
+type: "hub"
+status: "ativo"
+created: 2026-12-15
+updated: 2026-12-15
+concursoId: "trt8-2026-comunicacao-social"
+---
+
+# Noções de Legislação — TRT-8 2026
+
+Trilha do bloco de **Conhecimentos Gerais** do cargo 07. No Anexo II, **Noções de Sustentabilidade integra a disciplina Noções de Legislação**; por isso, não aparece como disciplina autônoma no índice.
+
+## Materiais vinculados
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — Resolução CNJ nº 400/2021, PLS, ONU e Tribunal Penal Internacional]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — Resolução TRT-8 nº 88/2012]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT nº 368/2023]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
+
+## Pontos do edital e atualização
+
+Estudar a Resolução CNJ nº 400/2021; o Código de Ética do TRT-8; o Regimento Interno na versão atualizada em 22/06/2026; a política de prevenção e enfrentamento da violência, do assédio e da discriminação; a Resolução CNJ nº 351/2020; a Resolução CSJT nº 360/2023; a Resolução CNJ nº 492/2023; a Resolução CSJT nº 368/2023; o Estatuto de Roma; a Carta das Nações Unidas e o Estatuto da Corte Internacional de Justiça.
+
+**Atualização por retificação:** a referência original à Resolução TRT-8 nº 067/2021 foi substituída pela Resolução TRT-8 nº 065/2025, alterada pela Resolução nº 23/2026. Não estudar a norma revogada como se fosse a referência vigente do programa.
+
+## Pendências de cobertura
+
+- Regimento Interno: confirmar e incorporar a versão consolidada indicada no edital (22/06/2026) antes de fechar o material.
+- Política local de prevenção ao assédio: concluir cotejo literal da Resolução TRT-8 nº 065/2025 e da alteração nº 23/2026.
+- Resolução CNJ nº 492/2023: individualizar o Comitê de Incentivo à Participação Institucional Feminina e suas atribuições.
+
+A publicação de um artigo ou sua vinculação ao índice não significa que a unidade foi estudada ou dominada.
