@@ -43,6 +43,10 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões FCC — cobertura integrada, gabarito comentado e caderno de erros]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Marketing eventos sustentabilidade e IA|Marketing institucional, eventos, sustentabilidade e IA — teoria aplicada e 12 questões FCC comentadas]].
 
+### Aprofundamento — Regimento Interno do TRT-8
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, mapa de órgãos e 6 questões autorais comentadas]].
+
 ## Auditoria de cobertura do edital
 
 - [[1 - Planejamento/TRT-8 2026 - Matriz de cobertura do edital - conhecimentos gerais|Matriz de cobertura dos Conhecimentos Gerais: subitens do Anexo II, materiais existentes e lacunas prioritárias]].
