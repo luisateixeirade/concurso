@@ -45,7 +45,7 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 
 ### Aprofundamento — Regimento Interno do TRT-8
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, mapa de órgãos e 6 questões autorais comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, competências dos órgãos de direção e 12 questões autorais comentadas]].
 
 ## Auditoria de cobertura do edital
 
