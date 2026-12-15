@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -105,3 +105,11 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Data do registro | Entrega | Arquivos integrados | Commit | Situação |
 |---|---|---|---|---|
 | 15/12/2026 | Aprofundamento antecipado do Regimento Interno: competências do Pleno, Presidência, Vice-Presidência e Corregedoria; 6 questões adicionais com comentários de todas as alternativas | Módulo de Regimento Interno; guia; hub de Legislação e Direitos; matriz de cobertura | `674c04d` no módulo; commits de integração registrados no histórico desta atualização | Conteúdo versionado na branch principal; validação de Actions e conferência pública do Pages ainda pendentes. A conferência final do conteúdo segue prevista para 16/12. |
+
+
+### Registro complementar — 15/12/2026
+
+| Data | Verificação/entrega | Arquivos | Resultado | Pendência |
+|---|---|---|---|---|
+| 15/12/2026 | Auditoria da matriz dos Conhecimentos Gerais e revisão de delimitação temporal do Regimento Interno | Matriz de cobertura; módulo do Regimento; calendário | Confirmada a necessidade de manter como referência de prova a versão do Regimento indicada no edital (22/06/2026). Registrada separadamente a notícia institucional de 01/12/2026 sobre reestruturação administrativa, sem presumir alteração regimental. | Em 16/12, conferir diretamente na fonte normativa os capítulos das Seções Especializadas e Turmas, quóruns e regras de sessão. |
+| 15/12/2026 | Acompanhamento da publicação | GitHub Actions / GitHub Pages | Workflow "Publicar no GitHub Pages" para o commit `a5941257b55d618d0a341bc62d1032b3908016d8` concluído com sucesso; workflow de auditoria pós-publicação também concluiu com sucesso. | A abertura independente do endereço público pelo navegador de pesquisa retornou erro interno; manter o status como publicação processada pelo workflow, mas sem confirmação visual independente nesta execução. |
