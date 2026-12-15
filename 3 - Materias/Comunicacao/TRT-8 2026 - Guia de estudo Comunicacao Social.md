@@ -5,11 +5,9 @@ title: "TRT-8 2026 — Comunicação Social: guia de estudo"
 type: "hub"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 concursoId: "trt8-2026-comunicacao-social"
 ---
-
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023]].
 
 # TRT-8 2026 — Analista Judiciário — Comunicação Social
 
@@ -33,6 +31,9 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - PLS e sustentabilidade institucional no TRT-8 FCC|PLS do TRT-8, Resoluções CNJ 400/2021, 594/2024 e 641/2025 — 6 questões FCC]].
 
 ## Planejamento e primeiro módulo específico
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023]].
+
 
 - [[1 - Planejamento/TRT-8 2026 - Calendario diario de publicacoes ate a prova|Calendário diário de publicações até a prova — 15/12/2026 a 16/01/2027]].
 
