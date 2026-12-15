@@ -35,8 +35,8 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 
 | Data | Eixo | Conteúdo/entregável a publicar | Critério de conclusão |
 |---|---|---|---|
-| **15/12 (ter.)** | Auditoria e Legislação | Matriz de cobertura do Anexo II para Legislação, Sustentabilidade, Direitos Humanos e PcD; mapear subitem por subitem e apontar lacunas reais. | Cada subitem tem arquivo, nível de cobertura e próxima ação. |
-| **16/12 (qua.)** | Legislação | Regimento Interno do TRT-8: organização, competências, órgãos, funcionamento e distinções relevantes ao edital. | Resumo estruturado + quadro de competências + 6 questões comentadas. |
+| **15/12 (ter.)** | Auditoria e Legislação | Matriz de cobertura do Anexo II para Legislação, Sustentabilidade, Direitos Humanos e PcD; mapear subitem por subitem e apontar lacunas reais. | **Concluído:** matriz publicada, com arquivo, nível de cobertura e próxima ação por subitem. |
+| **16/12 (qua.)** | Legislação | Regimento Interno do TRT-8: aprofundar o mapa de órgãos e completar a matriz de competências, a partir do módulo inicial já publicado. | Complemento artigo a artigo das competências e funcionamento dos órgãos, com quadro de competências e questões comentadas; usar a versão indicada no edital. |
 | **17/12 (qui.)** | Legislação | Código de Ética do TRT-8: abrangência, deveres, vedações, conflito de interesses e aplicação prática. | Quadro dever x vedação x situação prática + 6 questões. |
 | **18/12 (sex.)** | Legislação | Política de prevenção e enfrentamento do assédio e discriminação: Res. TRT-8 065/2025 e 23/2026, CNJ 351/2020 (texto compilado), CSJT 360/2023 e alterações pertinentes. | Linha normativa atualizada + fluxo conceitual + 8 questões. |
 | **19/12 (sáb.)** | Sustentabilidade | Res. CNJ 400/2021 em texto compilado: PLS, indicadores, metas, governança e responsabilidades. | Mapa dos dispositivos cobrados + 8 questões com situações concretas. |
