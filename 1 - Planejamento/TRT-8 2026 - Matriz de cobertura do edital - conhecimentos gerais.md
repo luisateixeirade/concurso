@@ -12,7 +12,7 @@ concursoId: "trt8-2026-comunicacao-social"
 > **Orientação editorial:** quando contribuir para a compreensão, explique termos jurídicos e técnicos em palavras comuns. Preserve sempre a denominação consagrada dos conceitos; a explicação acessível complementa o termo, não o substitui. Consulte a [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|preferência editorial por clareza e acessibilidade]].
 
 **Cargo 07 — Analista Judiciário, Comunicação Social | FCC | prova prevista: 17/01/2027**  
-**Auditoria realizada em:** 14/12/2026. Esta matriz considera o Anexo II do Edital nº 01/2026 e a retificação que atualizou a norma local de prevenção ao assédio. A ficha do edital e suas retificações prevalecem.
+**Auditoria realizada em:** 14/12/2026. **Atualização de execução:** 15/12/2026. Esta matriz considera o Anexo II do Edital nº 01/2026 e a retificação que atualizou a norma local de prevenção ao assédio. A ficha do edital e suas retificações prevalecem.
 
 ## Como interpretar o diagnóstico
 
@@ -29,7 +29,7 @@ A classificação avalia a biblioteca do repositório, não o desempenho individ
 |---|---|---|---|
 | Resolução CNJ nº 400/2021 — sustentabilidade | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md`; `TRT-8 2026 - PLS e sustentabilidade institucional no TRT-8 FCC.md` | **Alta** | Consolidar leitura do texto compilado, alterações e indicadores; criar questões que exijam distinguir PLS, metas, indicadores e governança. |
 | Código de Ética do TRT-8 — Res. TRT-8 nº 88/2012 | Módulo-base de Legislação e módulo `Legislacao institucional, etica e enfrentamento ao assedio` | **Alta** | Fazer quadro artigo/dever/vedação/consequência e testar situações envolvendo servidores, estagiários, terceirizados e demais destinatários do Código. |
-| Regimento Interno do TRT-8, atualizado em 22/06/2026 | Módulo-base e novo aprofundamento de organização, composição e mapa de órgãos, com 6 questões autorais | **Média** | O mapa inicial cobre arts. 1º a 3º e diferencia órgãos colegiados, direção, corregedoria e apoio. Próxima etapa: completar a matriz artigo a artigo das competências do Pleno, Seções, Turmas, Presidência, Vice-Presidência e Corregedoria, conferindo a versão indicada no edital. |
+| Regimento Interno do TRT-8, atualizado em 22/06/2026 | Módulo de organização e composição, agora ampliado com quadro das competências do Tribunal Pleno, Presidência, Vice-Presidência e Corregedoria Regional e 12 questões autorais comentadas | **Média — em aprofundamento** | Foram individualizadas competências-chave dos arts. 23, 37, 38, 40, 41 e 43. Próxima etapa: conferir a literalidade completa dos capítulos de Seções Especializadas e Turmas, além de quóruns e regras de sessão, diretamente na versão do edital. |
 | Política local de prevenção à violência, assédio e discriminação — Res. TRT-8 nº 065/2025, alterada pela nº 23/2026 | Módulo institucional, com conceitos, acolhimento e vedação à retaliação | **Alta** | Reforçar a comparação entre norma local, CNJ 351/2020 e CSJT 360/2023 e os fluxos de acolhimento/encaminhamento. Não usar a antiga Res. 067/2021 como norma vigente do edital. |
 | Resolução CNJ nº 351/2020 | Módulo institucional atualizado com a Res. CNJ nº 671/2026 | **Alta** | Revisar texto compilado, âmbito subjetivo, notícia de assédio, acolhimento e proteção contra retaliação. |
 | Resolução CSJT nº 360/2023 | Módulo institucional | **Média** | Aprofundar dispositivos e articulação com a política local e a Res. CNJ 351/2020; não presumir que os três atos têm redação idêntica. |
