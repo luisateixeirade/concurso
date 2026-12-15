@@ -37,7 +37,7 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 |---|---|---|---|
 | **15/12 (ter.)** | Auditoria e Legislação | Matriz de cobertura do Anexo II para Legislação, Sustentabilidade, Direitos Humanos e PcD; mapear subitem por subitem e apontar lacunas reais. | **Concluído:** matriz publicada, com arquivo, nível de cobertura e próxima ação por subitem. |
 | **16/12 (qua.)** | Legislação | Regimento Interno do TRT-8: aprofundar o mapa de órgãos e completar a matriz de competências, a partir do módulo inicial já publicado. | **Produção antecipada em 15/12:** complemento dos arts. 23, 37, 38, 40, 41 e 43, quadro de competências e 12 questões comentadas. Em 16/12: conferência final da literalidade das Seções Especializadas/Turmas, quóruns e sessões na versão indicada no edital. |
-| **17/12 (qui.)** | Legislação | Código de Ética do TRT-8: abrangência, deveres, vedações, conflito de interesses e aplicação prática. | Quadro dever x vedação x situação prática + 6 questões. |
+| **17/12 (qui.)** | Legislação | Código de Ética do TRT-8: abrangência, deveres, vedações, conflito de interesses e aplicação prática. | **Produção antecipada em 15/12:** módulo específico com arts. 1º a 7º, quadro de direitos/deveres/vedações, exemplos de Comunicação Social e 6 questões comentadas. Em 17/12: conferir eventuais atualizações normativas e aprofundar consequências/procedimentos somente com fonte oficial. |
 | **18/12 (sex.)** | Legislação | Política de prevenção e enfrentamento do assédio e discriminação: Res. TRT-8 065/2025 e 23/2026, CNJ 351/2020 (texto compilado), CSJT 360/2023 e alterações pertinentes. | Linha normativa atualizada + fluxo conceitual + 8 questões. |
 | **19/12 (sáb.)** | Sustentabilidade | Res. CNJ 400/2021 em texto compilado: PLS, indicadores, metas, governança e responsabilidades. | Mapa dos dispositivos cobrados + 8 questões com situações concretas. |
 | **20/12 (dom.)** | Sustentabilidade | Res. CNJ 594/2024, Justiça Carbono Zero, Res. 641/2025 e PLS do TRT-8: escopo, metas, monitoramento e comunicação responsável. | Comparativo normativo + exemplo de campanha sem greenwashing + 6 questões. |
@@ -113,3 +113,12 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 |---|---|---|---|---|
 | 15/12/2026 | Auditoria da matriz dos Conhecimentos Gerais e revisão de delimitação temporal do Regimento Interno | Matriz de cobertura; módulo do Regimento; calendário | Confirmada a necessidade de manter como referência de prova a versão do Regimento indicada no edital (22/06/2026). Registrada separadamente a notícia institucional de 01/12/2026 sobre reestruturação administrativa, sem presumir alteração regimental. | Em 16/12, conferir diretamente na fonte normativa os capítulos das Seções Especializadas e Turmas, quóruns e regras de sessão. |
 | 15/12/2026 | Acompanhamento da publicação | GitHub Actions / GitHub Pages | Workflow "Publicar no GitHub Pages" para o commit `a5941257b55d618d0a341bc62d1032b3908016d8` concluído com sucesso; workflow de auditoria pós-publicação também concluiu com sucesso. | A abertura independente do endereço público pelo navegador de pesquisa retornou erro interno; manter o status como publicação processada pelo workflow, mas sem confirmação visual independente nesta execução. |
+
+
+### Registro complementar — 15/12/2026
+
+- **Plano de preparação:** publicado/atualizado com matriz de prioridade, distribuição flexível do tempo, organização da biblioteca e rotina de estudo em quatro blocos. Commit `2b2a3a7f92f53aabb8cc9dae4cea07b5d6313215`.
+- **Regimento Interno:** acrescentados exemplos aplicados à Comunicação Social e três questões autorais (módulo agora com 15 questões). Commit `7da5516b0674f6c2a42f31192715e688ecb1c464`.
+- **Código de Ética:** produzido antecipadamente módulo específico com base na compilação oficial da Resolução TRT-8 nº 088/2012, alterada pelas Resoluções nº 089/2017, 019/2022 e 010/2023; seis questões autorais. Commit `07968bb8f62e059b9c87471bb088175ea01aa6cb`.
+- **Integração:** guia de Comunicação Social, hub de Legislação e Direitos, matriz de cobertura e catálogo JSON atualizados para incluir o novo módulo.
+- **Validação pendente:** conferir os commits de integração, JSON, links internos e conclusão dos workflows; não considerar o Pages publicado até a conferência externa.
