@@ -36,7 +36,7 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Data | Eixo | Conteúdo/entregável a publicar | Critério de conclusão |
 |---|---|---|---|
 | **15/12 (ter.)** | Auditoria e Legislação | Matriz de cobertura do Anexo II para Legislação, Sustentabilidade, Direitos Humanos e PcD; mapear subitem por subitem e apontar lacunas reais. | **Concluído:** matriz publicada, com arquivo, nível de cobertura e próxima ação por subitem. |
-| **16/12 (qua.)** | Legislação | Regimento Interno do TRT-8: aprofundar o mapa de órgãos e completar a matriz de competências, a partir do módulo inicial já publicado. | Complemento artigo a artigo das competências e funcionamento dos órgãos, com quadro de competências e questões comentadas; usar a versão indicada no edital. |
+| **16/12 (qua.)** | Legislação | Regimento Interno do TRT-8: aprofundar o mapa de órgãos e completar a matriz de competências, a partir do módulo inicial já publicado. | **Produção antecipada em 15/12:** complemento dos arts. 23, 37, 38, 40, 41 e 43, quadro de competências e 12 questões comentadas. Em 16/12: conferência final da literalidade das Seções Especializadas/Turmas, quóruns e sessões na versão indicada no edital. |
 | **17/12 (qui.)** | Legislação | Código de Ética do TRT-8: abrangência, deveres, vedações, conflito de interesses e aplicação prática. | Quadro dever x vedação x situação prática + 6 questões. |
 | **18/12 (sex.)** | Legislação | Política de prevenção e enfrentamento do assédio e discriminação: Res. TRT-8 065/2025 e 23/2026, CNJ 351/2020 (texto compilado), CSJT 360/2023 e alterações pertinentes. | Linha normativa atualizada + fluxo conceitual + 8 questões. |
 | **19/12 (sáb.)** | Sustentabilidade | Res. CNJ 400/2021 em texto compilado: PLS, indicadores, metas, governança e responsabilidades. | Mapa dos dispositivos cobrados + 8 questões com situações concretas. |
@@ -98,3 +98,10 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Redação | 1 texto completo por semana, com correção por critérios |
 
 **Nota:** este calendário é editorial e de preparação; não altera o conteúdo oficial do edital nem presume que a FCC cobrará cada subtema com igual peso.
+
+
+## Registro de execução e validação
+
+| Data do registro | Entrega | Arquivos integrados | Commit | Situação |
+|---|---|---|---|---|
+| 15/12/2026 | Aprofundamento antecipado do Regimento Interno: competências do Pleno, Presidência, Vice-Presidência e Corregedoria; 6 questões adicionais com comentários de todas as alternativas | Módulo de Regimento Interno; guia; hub de Legislação e Direitos; matriz de cobertura | `674c04d` no módulo; commits de integração registrados no histórico desta atualização | Conteúdo versionado na branch principal; validação de Actions e conferência pública do Pages ainda pendentes. A conferência final do conteúdo segue prevista para 16/12. |
