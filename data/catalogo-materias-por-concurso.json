@@ -951,10 +951,7 @@
           "rotulo": "Noções de Direito Constitucional",
           "itemEdital": "Anexo II — Noções de Direito Constitucional",
           "hubArticleId": "art-63ee6efc2e9e4c17",
-          "articleIds": [
-            "art-trt8-const-eficacia-controle-fcc-01",
-            "art-trt8-const-direitos-organizacao-fcc-01"
-          ]
+          "articleIds": []
         },
         {
           "subjectId": "direito-administrativo",
@@ -963,12 +960,7 @@
           "rotulo": "Noções de Direito Administrativo",
           "itemEdital": "Anexo II — Noções de Direito Administrativo",
           "hubArticleId": "art-4dfddd0b96a7454a",
-          "articleIds": [
-            "art-trt8-admin-lindb-abuso-fcc-01",
-            "art-trt8-admin-poderes-atos-processo-fcc-01",
-            "art-trt8-admin-controle-improbidade-fcc-01",
-            "art-trt8-admin-licitacoes-contratos-fcc-01"
-          ]
+          "articleIds": []
         },
         {
           "subjectId": "comunicacao-social",
@@ -996,15 +988,7 @@
             "art-trt8-historia-pesquisa-grafica-fcc-01",
             "art-trt8-simulado-40-fcc-01",
             "art-trt8-marketing-eventos-ia-fcc-01",
-            "art-trt8-teorias-jornalismo-fcc-01",
-            "art-trt8-pcd-acessibilidade-comunicacional-fcc-01",
-            "art-trt8-pls-sustentabilidade-local-fcc-01",
-            "art-trt8-legislacao-institucional-fcc-02",
-            "art-trt8-pcd-atualizacoes-lbi-judiciario-fcc-02",
-            "art-trt8-dh-perspectiva-genero-judiciario-fcc-02",
-            "art-trt8-regimento-interno-organizacao-fcc-01",
-            "art-trt8-codigo-etica-servidores-fcc-01",
-            "art-trt8-equidade-raca-genero-diversidade-fcc-01"
+            "art-trt8-teorias-jornalismo-fcc-01"
           ]
         }
       ]
