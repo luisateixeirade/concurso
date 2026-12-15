@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-15
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -29,7 +29,7 @@ A classificação avalia a biblioteca do repositório, não o desempenho individ
 |---|---|---|---|
 | Resolução CNJ nº 400/2021 — sustentabilidade | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md`; `TRT-8 2026 - PLS e sustentabilidade institucional no TRT-8 FCC.md` | **Alta** | Consolidar leitura do texto compilado, alterações e indicadores; criar questões que exijam distinguir PLS, metas, indicadores e governança. |
 | Código de Ética do TRT-8 — Res. TRT-8 nº 88/2012 | Módulo-base de Legislação e módulo `Legislacao institucional, etica e enfrentamento ao assedio` | **Alta** | Fazer quadro artigo/dever/vedação/consequência e testar situações envolvendo servidores, estagiários, terceirizados e demais destinatários do Código. |
-| Regimento Interno do TRT-8, atualizado em 22/06/2026 | Módulo de organização e composição, agora ampliado com quadro das competências do Tribunal Pleno, Presidência, Vice-Presidência e Corregedoria Regional e 12 questões autorais comentadas | **Média — em aprofundamento** | Foram individualizadas competências-chave dos arts. 23, 37, 38, 40, 41 e 43. Próxima etapa: conferir a literalidade completa dos capítulos de Seções Especializadas e Turmas, além de quóruns e regras de sessão, diretamente na versão do edital. |
+| Regimento Interno do TRT-8, atualizado em 22/06/2026 | Módulo de organização e composição, quadro das competências do Tribunal Pleno, Presidência, Vice-Presidência e Corregedoria Regional e 12 questões autorais comentadas | **Média — em aprofundamento** | Foram individualizadas competências-chave dos arts. 23, 37, 38, 40, 41 e 43. Próxima etapa: conferência final da literalidade dos capítulos de Seções Especializadas e Turmas, quóruns e regras de sessão na versão indicada no edital. A reestruturação administrativa divulgada pelo TRT-8 em 01/12/2026 deve ser tratada como contexto institucional, não como alteração regimental automática; só incorporar mudança ao conteúdo cobrado após localizar o ato normativo específico e confirmar sua pertinência ao edital. |
 | Política local de prevenção à violência, assédio e discriminação — Res. TRT-8 nº 065/2025, alterada pela nº 23/2026 | Módulo institucional, com conceitos, acolhimento e vedação à retaliação | **Alta** | Reforçar a comparação entre norma local, CNJ 351/2020 e CSJT 360/2023 e os fluxos de acolhimento/encaminhamento. Não usar a antiga Res. 067/2021 como norma vigente do edital. |
 | Resolução CNJ nº 351/2020 | Módulo institucional atualizado com a Res. CNJ nº 671/2026 | **Alta** | Revisar texto compilado, âmbito subjetivo, notícia de assédio, acolhimento e proteção contra retaliação. |
 | Resolução CSJT nº 360/2023 | Módulo institucional | **Média** | Aprofundar dispositivos e articulação com a política local e a Res. CNJ 351/2020; não presumir que os três atos têm redação idêntica. |
