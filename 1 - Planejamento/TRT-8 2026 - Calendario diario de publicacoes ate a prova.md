@@ -61,13 +61,15 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | **07/01 (qui.)** | Administrativo | Controle da Administração, improbidade após Lei 14.230/2021 e responsabilização. | Comparativo dos controles e elementos da improbidade + 8 questões. |
 | **08/01 (sex.)** | Administrativo | Lei 14.133/2021: princípios, fases, modalidades, contratação direta, contratos e fiscalização. | Fluxograma de contratação + 10 questões. |
 | **09/01 (sáb.)** | Comunicação Social | Teorias da Comunicação, escolas, paradigmas, Frankfurt e indústria cultural: revisão por autores e conceitos. | Quadro autor x conceito x crítica + 10 questões. |
-| **10/01 (dom.)** | Comunicação Social | Teoria do Jornalismo, noticiabilidade, objetividade, imparcialidade, enquadramento e ética. | Matriz comparativa + 10 questões. |
-| **11/01 (seg.)** | Comunicação Social | Pauta, apuração, fontes, reportagem, entrevista, lead, gêneros e edição. | Fluxo de produção jornalística + 10 questões. |
+| **10/01 (dom.)** | **Simulado completo — prova integral** | Realizar simulado inédito e integrado, rigorosamente no formato do cargo 07 previsto no Edital nº 01/2026: **20 questões de Conhecimentos Gerais + 40 questões de Conhecimentos Específicos + 1 redação**, em uma única aplicação de **4h30**, sem pausas que não sejam permitidas pelas regras oficiais. Respeitar o conteúdo programático do Anexo II e o formato de redação indicado no edital. | Caderno único, folha de respostas e proposta de redação; controle de tempo; gabarito separado; critérios de correção da redação. Não inventar distribuição oficial de questões entre subtemas quando o edital não a estabelecer. Registrar acertos por bloco, tempo, questões não respondidas e desempenho discursivo. |
+| **11/01 (seg.)** | Correção do simulado + Comunicação Social | Corrigir integralmente as 60 questões e a redação; classificar erros por assunto e causa (conteúdo, interpretação, distração ou gestão do tempo). Retomar pauta, apuração, fontes, reportagem, entrevista, lead, gêneros e edição conforme os erros observados. | Gabarito comentado de todas as questões, correção da redação por critérios, mapa individual de erros e revisão dirigida; fluxo de produção jornalística + 6 questões de reforço. |
 | **12/01 (ter.)** | Comunicação Social | Assessoria de imprensa e comunicação pública no Judiciário: releases, notas, coletivas, clipping, media training e transparência. | Kit de instrumentos + situações-problema + 8 questões. |
 | **13/01 (qua.)** | Comunicação Social | Jornalismo digital, convergência, redes, SEO, métricas, pesquisa e opinião pública. | Quadro de conceitos e métricas + 8 questões. |
 | **14/01 (qui.)** | Comunicação Social | Ética profissional, legislação do jornalismo, publicidade, marketing institucional, eventos, processo gráfico e IA. | Revisão integrada + 10 questões. |
 | **15/01 (sex.)** | Integração | Simulado integrado de Conhecimentos Gerais com 20 questões, respeitando o conteúdo do edital e a proporção/escopo aplicável. | Gabarito comentado, análise dos erros e lista de revisão individual. |
 | **16/01 (sáb.)** | Fechamento | Revisão final leve: caderno de erros, mapas, flashcards, estrutura da redação e checklist de prova. | Publicar folha de revisão final e checklist logístico; não abrir matéria extensa nova. |
+
+**Simulado integral da semana anterior:** em 10/01/2027, reservar 4h30 contínuas para uma aplicação completa, com 20 questões de Conhecimentos Gerais, 40 de Conhecimentos Específicos e redação, reproduzindo a estrutura do cargo 07 descrita no edital. O simulado será inédito, cobrirá o Anexo II e terá correção integral no dia seguinte. O edital informa a quantidade por bloco e a duração total, mas não autoriza presumir uma distribuição oficial das 40 questões específicas entre subtemas.
 
 **Produção antecipada adicional em 15/12:** módulo autônomo da Resolução CSJT nº 368/2023, com conceitos, princípios, diretrizes, ações, governança e 8 questões; integrado ao hub, à matriz e ao catálogo. A revisão de 17/12 poderá concentrar-se na conferência dos arts. 6º a 9º e em eventual atualização oficial.
 
@@ -97,7 +99,7 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Revisão dos quatro eixos prioritários | Pelo menos 2 ciclos integrados |
 | Validação técnica | 100% dos commits com metadados, links e JSON conferidos |
 | Confirmação do Pages | Registrar separadamente do commit; nunca presumir publicação |
-| Redação | 1 texto completo por semana, com correção por critérios |
+| Redação | 1 texto completo por semana, com correção por critérios; redação incluída no simulado integral de 10/01 |
 
 **Nota:** este calendário é editorial e de preparação; não altera o conteúdo oficial do edital nem presume que a FCC cobrará cada subtema com igual peso.
 
