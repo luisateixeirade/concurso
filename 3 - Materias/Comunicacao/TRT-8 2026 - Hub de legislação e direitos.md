@@ -9,7 +9,7 @@ concursoId: "trt8-2026-comunicacao-social"
 
 # TRT-8 — Conhecimentos Gerais: legislação e direitos
 
-**Linguagem dos materiais:** todo o conteúdo deste hub deve ser apresentado em linguagem simples, com conceitos explicados, exemplos concretos e precisão normativa. Consulte o [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|padrão editorial obrigatório]].
+**Orientação editorial:** prefira explicações acessíveis quando ajudarem a compreensão, sem substituir a denominação dos conceitos jurídicos e técnicos. Mantenha exemplos práticos do TRT-8/Justiça do Trabalho, quadros comparativos úteis, enunciados claros e gabaritos que comentem todas as alternativas. Consulte a [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|preferência editorial por clareza e acessibilidade]].
 
 Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07.
 
@@ -18,6 +18,8 @@ Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07
 - [[1 - Planejamento/TRT-8 2026 - Matriz de cobertura do edital - conhecimentos gerais|Matriz de cobertura do Anexo II — diagnóstico por subitem e lacunas prioritárias]].
 
 ## Trilhas e materiais
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, mapa de órgãos e 6 questões autorais comentadas]].
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria, quadro comparativo, 12 questões FCC e flashcards]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, 10 questões FCC e flashcards]].
