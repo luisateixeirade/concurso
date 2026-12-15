@@ -24,8 +24,8 @@ Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, competências e 15 questões autorais comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — destinatários, princípios, direitos, deveres, vedações e 6 questões comentadas]].
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria, quadro comparativo, 12 questões FCC e flashcards]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, 10 questões FCC e flashcards]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria, quadro comparativo e 8 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, quadro comparativo e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria, 10 questões FCC e flashcards]].
 
 ## Matriz de cobertura
