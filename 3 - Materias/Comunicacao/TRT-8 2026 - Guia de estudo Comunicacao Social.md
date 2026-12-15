@@ -43,6 +43,10 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Simulado especifico 40 questoes FCC|Simulado específico de 40 questões FCC — cobertura integrada, gabarito comentado e caderno de erros]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Marketing eventos sustentabilidade e IA|Marketing institucional, eventos, sustentabilidade e IA — teoria aplicada e 12 questões FCC comentadas]].
 
+### Legislação institucional — Código de Ética
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — estudo artigo por artigo e 6 questões comentadas]].
+
 ### Aprofundamento — Regimento Interno do TRT-8
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, competências dos órgãos de direção e 12 questões autorais comentadas]].
