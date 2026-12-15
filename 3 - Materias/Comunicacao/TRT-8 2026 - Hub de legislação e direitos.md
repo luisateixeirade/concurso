@@ -9,7 +9,7 @@ concursoId: "trt8-2026-comunicacao-social"
 
 # TRT-8 — Conhecimentos Gerais: legislação e direitos
 
-**Orientação editorial:** prefira explicações acessíveis quando ajudarem a compreensão, sem substituir a denominação dos conceitos jurídicos e técnicos. Mantenha exemplos práticos do TRT-8/Justiça do Trabalho, quadros comparativos úteis, enunciados claros e gabaritos que comentem todas as alternativas. Consulte a [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|preferência editorial por clareza e acessibilidade]].
+**Orientação editorial:** prefira explicações acessíveis quando ajudarem a compreensão, sem substituir a denominação dos conceitos jurídicos e técnicos. Mantenha exemplos práticos do TRT-8/Justiça do Trabalho, quadros comparativos úteis, enunciados claros e gabaritos que comentem todas as alternativas. Consulte a preferência editorial por clareza e acessibilidade descrita neste hub.
 
 Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07.
 
@@ -21,21 +21,21 @@ Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023, quadro comparativo e 8 questões comentadas]].
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, competências e 15 questões autorais comentadas]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — destinatários, princípios, direitos, deveres, vedações e 6 questões comentadas]].
+- **Regimento Interno do TRT-8:** material em conferência. A versão pública localizada está desatualizada e não será usada como texto-base para a prova..
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — destinatários, princípios, direitos, deveres, vedações e 8 questões comentadas]].
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria, quadro comparativo e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, quadro comparativo e 8 questões FCC comentadas]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria, 10 questões FCC e flashcards]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 8 questões FCC comentadas]].
 
 ## Matriz de cobertura
 
 | Frente do edital | Conteúdo | Situação |
 |---|---|---|
-| Noções de Legislação | Código de Ética TRT-8; Regimento Interno; política contra assédio/discriminação; gênero/equidade; ONU; TPI | Módulos específicos criados; aprofundar legislação seca e normas ainda parciais |
+| Noções de Legislação | Código de Ética TRT-8; Regimento Interno; política contra assédio/discriminação; gênero/equidade; ONU; TPI | Código de Ética, ONU/TPI e sustentabilidade publicados; Regimento Interno e política local de assédio seguem em conferência específica |
 | Noções de Sustentabilidade | Resolução CNJ 400/2021 e alterações; PLS; indicadores; contratações sustentáveis | Módulo-base criado; aprofundar literalidade e alterações |
-| Noções de Direitos Humanos | teoria geral; DUDH; PIDCP; PIDESC; tratados e controle de convencionalidade | Módulo-base criado; ampliar protocolos e jurisprudência |
-| Noções sobre Direitos das Pessoas com Deficiência | CF; LBI; acessibilidade; prioridade; cão-guia; símbolo; normas de apoio; Res. CSJT 386/2024, art. 6º | Módulo-base criado; ampliar leitura da LBI e da resolução |
+| Noções de Direitos Humanos | teoria geral; DUDH; PIDCP; PIDESC; tratados e controle de convencionalidade | Módulo específico publicado, com protocolos facultativos; aprofundar jurisprudência |
+| Noções sobre Direitos das Pessoas com Deficiência | CF; LBI; acessibilidade; prioridade; cão-guia; símbolo; normas de apoio; Res. CSJT 386/2024, art. 6º | Módulo específico publicado; ampliar leitura literal das leis e acessibilidade digital |
 
 ## Regra de atualização
 
@@ -47,4 +47,4 @@ A retificação oficial do edital substituiu a referência à Resolução TRT8 n
 2. Questões FCC após cada bloco.
 3. Caderno de erros com registro do artigo e da distinção confundida.
 4. Revisão espaçada em 24 horas, 7 dias e 14 dias.
-5. Simulado integrado de Conhecimentos Gerais, sem presumir distribuição de questões por matéria não informada no edital.
+5. Simulado completo na semana anterior à prova: 20 questões de Conhecimentos Gerais, 40 de Conhecimentos Específicos e redação, duração total de 4h30; a distribuição interna por disciplina será identificada como escolha pedagógica quando o edital não a fixar.

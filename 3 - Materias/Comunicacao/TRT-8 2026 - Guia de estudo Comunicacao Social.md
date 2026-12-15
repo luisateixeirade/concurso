@@ -17,7 +17,7 @@ Guia de estudo específico para o cargo 07 do concurso do Tribunal Regional do T
 
 ## Como os materiais devem ser estudados
 
-Como preferência editorial, use explicações claras e acessíveis quando isso facilitar o estudo. Preserve a denominação exata dos conceitos jurídicos e técnicos, explicando-os em palavras comuns sem trocar seus nomes. Mantenha: exemplos práticos relacionados ao TRT-8 e à Justiça do Trabalho; quadros comparativos para facilitar a compreensão; questões com enunciados claros; e gabaritos que expliquem por que cada alternativa está certa ou errada. Consulte a [[1 - Planejamento/TRT-8 2026 - Padrao de linguagem simples para todos os materiais|orientação editorial de clareza e acessibilidade]].
+Como preferência editorial, use explicações claras e acessíveis quando isso facilitar o estudo. Preserve a denominação exata dos conceitos jurídicos e técnicos, explicando-os em palavras comuns sem trocar seus nomes. Mantenha: exemplos práticos relacionados ao TRT-8 e à Justiça do Trabalho; quadros comparativos para facilitar a compreensão; questões com enunciados claros; e gabaritos que expliquem por que cada alternativa está certa ou errada. Consulte a orientação editorial de clareza e acessibilidade descrita neste guia.
 
 ## Estrutura da prova
 
@@ -28,7 +28,7 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 
 ## Atualização prioritária — sustentabilidade institucional
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - PLS e sustentabilidade institucional no TRT-8 FCC|PLS do TRT-8, Resoluções CNJ 400/2021, 594/2024 e 641/2025 — 6 questões FCC]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|PLS do TRT-8, Resoluções CNJ 400/2021, 594/2024 e 641/2025 — teoria e questões FCC]].
 
 ## Planejamento e primeiro módulo específico
 
@@ -48,11 +48,11 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 
 ### Legislação institucional — Código de Ética
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — estudo artigo por artigo e 6 questões comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — princípios, direitos, deveres, vedações e 8 questões comentadas]].
 
 ### Aprofundamento — Regimento Interno do TRT-8
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, competências dos órgãos de direção e 12 questões autorais comentadas]].
+- **Regimento Interno do TRT-8:** material específico ainda em conferência. A versão localizada no portal público está desatualizada; não a use como texto-base para a prova, que exige a versão indicada no edital.
 
 ## Auditoria de cobertura do edital
 
@@ -71,20 +71,20 @@ Além dos 40 itens específicos, o cargo 07 também exige a preparação das mat
 Materiais específicos:
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria e 10 questões FCC comentadas]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos e perspectiva de genero no Judiciario FCC|Direitos humanos, perspectiva de gênero e sistema interamericano — 8 questões FCC]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 10 questões FCC comentadas]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI e acessibilidade no Judiciario FCC|Atualizações da LBI, comunicação aumentativa e acessibilidade no Judiciário — 8 questões FCC]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|LBI, acessibilidade e direitos das pessoas com deficiência — teoria e questões comentadas]].
 
 **Atenção à retificação:** a política local contra violência, assédio e discriminação deve ser estudada pela Resolução TRT8 nº 065/2025, alterada pela Resolução nº 23/2026, e não pela antiga referência à Resolução nº 067/2021.
 
 ### Aprofundamento prioritário — acessibilidade comunicacional
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade comunicacional e Resolução CNJ 401 FCC|Acessibilidade comunicacional e Resolução CNJ nº 401/2021 — 6 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Acessibilidade comunicacional, barreiras e tecnologias assistivas]].
 
 
 ### Aprofundamento prioritário — legislação institucional do TRT-8
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Legislacao institucional, etica e enfrentamento ao assedio FCC|Legislação institucional, Código de Ética, Regimento Interno e política contra assédio — 10 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética e Integridade do TRT-8 — estudo e questões comentadas]].
 - Atualização normativa relevante: a Resolução CNJ nº 671/2026 alterou a Resolução nº 351/2020. Revisar o texto compilado, especialmente o conceito de notícia de assédio e o acolhimento quando vítima e pessoa noticiada estão em instâncias distintas.
 
 ## Como esta trilha será construída
@@ -102,14 +102,14 @@ A adaptação para o TRT-8 observará:
 
 ### 1. Direito Constitucional
 
-- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas constitucionais e controle de constitucionalidade — teoria e 15 questões FCC comentadas]].
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas constitucionais e controle de constitucionalidade — teoria e 8 questões FCC comentadas]].
 - [[3 - Materias/Direito Constitucional/direito-constitucional|Biblioteca de Direito Constitucional]] — auditar e selecionar notas sobre eficácia das normas, controle de constitucionalidade, princípios fundamentais, direitos e garantias, direitos sociais, nacionalidade, direitos políticos e organização político-administrativa.
 
 ### 2. Direito Administrativo
 
-- [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB, decisões administrativas e abuso de autoridade — teoria e 12 questões FCC comentadas]].
-- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Controle e improbidade administrativa FCC|Controle da Administração e improbidade — teoria e 10 questões FCC comentadas]].
-- [[3 - Materias/Direito Administrativo/TRT-8 2026 - Licitacoes e contratos administrativos FCC|Licitações e contratos administrativos — teoria e 10 questões FCC comentadas]].
+- [[3 - Materias/Direito Administrativo/TRT-8 2026 - LINDB e abuso de autoridade FCC|LINDB, decisões administrativas e abuso de autoridade — teoria e 8 questões FCC comentadas]].
+- [[3 - Materias/Direito Administrativo/11 - controle da administracao publica|Controle da Administração Pública]] e [[3 - Materias/Direito Administrativo/07 - improbidade administrativa|Improbidade administrativa]] — notas-base para revisão dirigida..
+- [[3 - Materias/Direito Administrativo/08 - licitacoes e contratos|Licitações e contratos administrativos]] — nota-base para revisão dirigida..
 - [[3 - Materias/Direito Administrativo/direito-administrativo|Biblioteca de Direito Administrativo]] — auditar as notas sobre regime jurídico, princípios, LINDB, poderes, abuso de autoridade, atos administrativos, processo administrativo, controle, improbidade e Lei nº 14.133/2021.
 
 ### 3. Comunicação Social
@@ -142,11 +142,11 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 
 | Eixo do edital | Auditoria de materiais | Lacunas | Questões FCC | Revisão |
 |---|---|---|---|---|
-| Noções de Legislação e Sustentabilidade | Módulo TRT-8 recém-criado | aprofundar Regimento Interno e dispositivos das resoluções locais | 12 questões autorais | Pendente |
-| Noções de Direitos Humanos | Módulo TRT-8 recém-criado | aprofundar protocolos facultativos e jurisprudência de convencionalidade | 10 questões autorais | Pendente |
-| Noções sobre Direitos das Pessoas com Deficiência | Módulo TRT-8 recém-criado | aprofundar artigos específicos da LBI e acessibilidade digital/comunicacional | 10 questões autorais | Pendente |
-| Direito Constitucional | 2 módulos TRT-8 + biblioteca-base | Revisar remédios constitucionais, direitos sociais, nacionalidade, direitos políticos e competências federativas | 23 questões autorais | Revisão pendente |
-| Direito Administrativo | 2 módulos TRT-8 + biblioteca-base | Aprofundar controle, improbidade e Lei 14.133/2021; revisar poderes, atos e Lei 9.784/1999 | 22 questões autorais | Revisão pendente |
+| Noções de Legislação e Sustentabilidade | Módulo TRT-8 publicado, com Res. CNJ 400/2021, 594/2024, 641/2025, PLS local e metas da Portaria PRESI 999/2026 | conferir Regimento Interno na versão do edital | 8 questões autorais | Em revisão |
+| Noções de Direitos Humanos | Módulo TRT-8 publicado, com PIDCP, PIDESC e protocolos facultativos | aprofundar jurisprudência de convencionalidade | 8 questões autorais | Em revisão |
+| Noções sobre Direitos das Pessoas com Deficiência | Módulo TRT-8 publicado, com LBI, leis específicas e Res. CSJT 386/2024, art. 6º | aprofundar acessibilidade digital/comunicacional e literalidade das normas | 8 questões autorais | Em revisão |
+| Direito Constitucional | Módulo TRT-8 de eficácia e controle + biblioteca-base selecionada no catálogo | Revisar remédios constitucionais, direitos sociais, nacionalidade, direitos políticos e competências federativas | 8 questões novas + questões da biblioteca | Em revisão |
+| Direito Administrativo | Módulo TRT-8 de LINDB e abuso + notas-base selecionadas no catálogo | Aprofundar controle, improbidade, Lei 14.133/2021, poderes, atos e Lei 9.784/1999 | 8 questões novas + questões da biblioteca | Em revisão |
 | Teorias da Comunicação e teoria crítica | Biblioteca-base + simulado integrado | Aprofundar por escola | 5 questões no simulado | Revisão após diagnóstico |
 | Comunicação institucional, imagem e reputação | Materiais-base identificados; módulo TRT-8 criado | Complementar por subitem | 8 questões no módulo | Pendente |
 | Teoria do Jornalismo, notícia e noticiabilidade | Biblioteca-base + módulo TRT-8 | Revisar conceitos após questões | 12 questões autorais | Pendente |

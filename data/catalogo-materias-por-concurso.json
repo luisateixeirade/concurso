@@ -951,7 +951,16 @@
           "rotulo": "Noções de Direito Constitucional",
           "itemEdital": "Anexo II — Noções de Direito Constitucional",
           "hubArticleId": "art-63ee6efc2e9e4c17",
-          "articleIds": []
+          "articleIds": [
+            "art-trt8-eficacia-normas-controle-fcc-01",
+            "art-a6edc965cb9e4eb6",
+            "art-ec49c177b1ae43c7",
+            "art-b72f4e7f06344051",
+            "art-2c08fdb390ff4b8b",
+            "art-6a55fcee78be4a39",
+            "art-efb14d491dd34d54",
+            "art-7c5228e2781b4336"
+          ]
         },
         {
           "subjectId": "direito-administrativo",
@@ -960,7 +969,18 @@
           "rotulo": "Noções de Direito Administrativo",
           "itemEdital": "Anexo II — Noções de Direito Administrativo",
           "hubArticleId": "art-4dfddd0b96a7454a",
-          "articleIds": []
+          "articleIds": [
+            "art-trt8-lindb-abuso-fcc-01",
+            "art-8946971690804376",
+            "art-a7703dd0e3fc4618",
+            "art-0242ff68d8ca9529",
+            "art-b740cbbd05e54a26",
+            "art-ea06e80ef83f4af7",
+            "art-e3be4825ac4c455a",
+            "art-4c8a4b35894d4fa9",
+            "art-cbd0b4285d514319",
+            "art-c61cca38ed36e424"
+          ]
         },
         {
           "subjectId": "comunicacao-social",

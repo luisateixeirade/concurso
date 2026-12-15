@@ -28,22 +28,22 @@ A classificação avalia a biblioteca do repositório, não o desempenho individ
 | Subitem do Anexo II | Materiais existentes | Cobertura | Lacuna/ação editorial |
 |---|---|---|---|
 | Resolução CNJ nº 400/2021 — sustentabilidade | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md`; módulo de Marketing/Eventos/Sustentabilidade/IA | **Alta — teoria e questões publicadas** | Revisar o texto compilado, o PLS do TRT-8 e seus indicadores; aprofundar o recorte local e a literalidade das metas e responsabilidades. |
-| Código de Ética do TRT-8 — Res. TRT-8 nº 88/2012 | Módulo-base; módulo institucional; novo módulo específico com arts. 1º a 7º, destinatários, princípios, direitos, deveres, vedações e 6 questões | **Alta — aprofundado** | Revisar a versão compilada oficial e resolver questões; conferir eventual atualização posterior à compilação de 13/02/2023 antes da prova. |
-| Regimento Interno do TRT-8, atualizado em 22/06/2026 | Módulo de organização e composição, quadro das competências do Tribunal Pleno, Presidência, Vice-Presidência e Corregedoria Regional, exemplos aplicados à Comunicação Social e 15 questões autorais comentadas | **Média — em aprofundamento** | Foram individualizadas competências-chave dos arts. 23, 37, 38, 40, 41 e 43. Próxima etapa: conferência final da literalidade dos capítulos de Seções Especializadas e Turmas, quóruns e regras de sessão na versão indicada no edital. A reestruturação administrativa divulgada pelo TRT-8 em 01/12/2026 deve ser tratada como contexto institucional, não como alteração regimental automática; só incorporar mudança ao conteúdo cobrado após localizar o ato normativo específico e confirmar sua pertinência ao edital. |
-| Política local de prevenção à violência, assédio e discriminação — Res. TRT-8 nº 065/2025, alterada pela nº 23/2026 | Módulo institucional, com conceitos, acolhimento e vedação à retaliação | **Alta** | Reforçar a comparação entre norma local, CNJ 351/2020 e CSJT 360/2023 e os fluxos de acolhimento/encaminhamento. Não usar a antiga Res. 067/2021 como norma vigente do edital. |
+| Código de Ética do TRT-8 — Res. TRT-8 nº 88/2012 | Módulo específico publicado com arts. 1º a 7º, destinatários, princípios, direitos, deveres, vedações e 8 questões | **Alta — módulo publicado** | Revisar a versão oficial integral e conferir eventual atualização posterior à Cartilha institucional. |
+| Regimento Interno do TRT-8, atualizado em 22/06/2026 | Módulo de organização e composição, quadro das competências do Tribunal Pleno, Presidência, Vice-Presidência e Corregedoria Regional, exemplos aplicados à Comunicação Social e 15 questões autorais comentadas | **Pendente — fonte primária necessária** | Localizar a versão consolidada indicada no edital (atualizada em 22/06/2026). Não usar como base o PDF público de 2013 nem inferir alterações a partir de notícias administrativas. |
+| Política local de prevenção à violência, assédio e discriminação — Res. TRT-8 nº 065/2025, alterada pela nº 23/2026 | Notícia oficial da retificação identifica Res. TRT-8 nº 065/2025, alterada pela nº 23/2026; material específico ainda em elaboração | **Parcial** | Produzir estudo literal da norma local e comparar com CNJ 351/2020 e CSJT 360/2023. Não usar a antiga Res. 067/2021 como vigente. |
 | Resolução CNJ nº 351/2020 | Módulo institucional atualizado com a Res. CNJ nº 671/2026 | **Alta** | Revisar texto compilado, âmbito subjetivo, notícia de assédio, acolhimento e proteção contra retaliação. |
 | Resolução CSJT nº 360/2023 | Módulo institucional | **Média** | Aprofundar dispositivos e articulação com a política local e a Res. CNJ 351/2020; não presumir que os três atos têm redação idêntica. |
 | Resolução CNJ nº 492/2023 — perspectiva de gênero e Comitê de Incentivo à Participação Institucional Feminina | Módulo de Direitos Humanos e perspectiva de gênero | **Média** | O Protocolo para Julgamento com Perspectiva de Gênero está tratado; individualizar a estrutura, finalidade e atribuições do Comitê de Incentivo à Participação Institucional Feminina, conforme a literalidade do ato. |
 | Resolução CSJT nº 368/2023 — Programa de Equidade de Raça, Gênero e Diversidade na Justiça do Trabalho | Novo módulo específico com arts. 1º a 5º e 10 a 12, conceitos, princípios, diretrizes, governança e 8 questões comentadas | **Alta — aprofundado, com conferência final dos arts. 6º a 9º** | Revisar a literalidade da estrutura/composição dos colegiados dos arts. 6º a 9º diretamente no PDF oficial; comparar com a Res. CNJ 492/2023 e revisar antes da prova. |
-| Carta das Nações Unidas e Estatuto da Corte Internacional de Justiça — Decreto nº 19.841/1945 | Módulo-base de Legislação | **Média** | Aprofundar propósitos e princípios da ONU, órgãos principais e competência/estrutura da CIJ; distinguir CIJ de Tribunal Penal Internacional. |
-| Estatuto de Roma e Decreto nº 4.388/2002 — Tribunal Penal Internacional | Módulo-base de Legislação | **Média** | Aprofundar crimes sob jurisdição, complementaridade, admissibilidade e relação entre jurisdição nacional e TPI, sem extrapolar o programa. |
+| Carta das Nações Unidas e Estatuto da Corte Internacional de Justiça — Decreto nº 19.841/1945 | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md` | **Alta — teoria e questões publicadas** | Revisar propósitos, princípios, órgãos da ONU e competência da CIJ. |
+| Estatuto de Roma e Decreto nº 4.388/2002 — Tribunal Penal Internacional | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md` | **Alta — teoria e questões publicadas** | Revisar crimes sob jurisdição, complementaridade e admissibilidade. |
 
 ## 2. Noções de Sustentabilidade
 
 | Subitem do Anexo II | Materiais existentes | Cobertura | Lacuna/ação editorial |
 |---|---|---|---|
 | Resolução CNJ nº 400/2021 e alterações | Módulo-base e módulo do PLS institucional | **Alta** | Conferência final do texto compilado e das alterações; criar bateria de questões literais e situacionais. |
-| Plano de Logística Sustentável, indicadores e metas | Módulo do PLS do TRT-8, Portaria PRESI nº 999/2026 e referências às Resoluções CNJ nº 594/2024 e 641/2025 | **Alta** | Revisar o plano local e distinguir metas, indicadores, inventário de emissões e medidas de mitigação; verificar eventuais atualizações oficiais. |
+| Plano de Logística Sustentável, indicadores e metas | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md`; notícia institucional sobre Portaria PRESI nº 999/2026 | **Alta — metas locais incorporadas** | Revisar metas de energia, água, resíduos e contratações; distinguir metas previstas de resultados alcançados. |
 | Sustentabilidade aplicada à gestão e à comunicação pública | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md` e módulo de Marketing/Eventos/Sustentabilidade/IA | **Alta — base publicada** | Aprofundar o PLS local, metas e indicadores específicos do TRT-8; manter a distinção entre norma e boa prática. |
 
 ## 3. Noções de Direitos Humanos
@@ -74,11 +74,11 @@ A classificação avalia a biblioteca do repositório, não o desempenho individ
 
 ## 5. Síntese de prioridades editoriais
 
-1. **Regimento Interno do TRT-8:** ampliar o mapa de órgãos, composição e competências.
-2. **Resolução CSJT nº 368/2023:** criar material específico sobre o Programa de Equidade de Raça, Gênero e Diversidade na Justiça do Trabalho.
-3. **Protocolos facultativos do PIDCP e protocolo facultativo do PIDESC:** lacuna mais objetiva no bloco de Direitos Humanos.
+1. **Regimento Interno do TRT-8:** localizar a versão consolidada indicada no edital e só então construir mapa de órgãos, composição e competências.
+2. **Política local de prevenção ao assédio:** produzir material literal da Resolução TRT-8 nº 065/2025 e alteração nº 23/2026.
+3. **Protocolos facultativos do PIDCP e protocolo facultativo do PIDESC:** revisar admissibilidade, reserva brasileira e status de ratificação.
 4. **Carta da ONU/Estatuto da CIJ e Estatuto de Roma:** passar de visão geral a distinções e mecanismos cobrados.
-5. **Leis específicas de PcD:** transformar os tópicos já presentes no módulo-base em quadros de literalidade e questões dirigidas.
+5. **Leis específicas de PcD:** transformar os tópicos do módulo publicado em quadros de literalidade e questões dirigidas.
 6. **Questões integradas:** montar baterias novas a partir das lacunas, sem repetir questões já publicadas.
 
 ## 6. Ajuste do calendário de publicações

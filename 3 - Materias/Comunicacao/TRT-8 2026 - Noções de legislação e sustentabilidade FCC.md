@@ -70,6 +70,22 @@ No TRT-8, uma notícia sobre redução de consumo deve:
 4. evitar atribuir causalidade sem evidência;
 5. informar limitações relevantes dos dados.
 
+### 2.4 PLS do TRT-8: atualização de novembro de 2026
+
+O TRT-8 atualizou o Plano de Logística Sustentável por meio da **Portaria PRESI nº 999, de 23/11/2026**, que substituiu integralmente o anexo da Portaria PRESI nº 699/2021, considerando também a Portaria PRESI nº 293/2025. A atualização mantém o ciclo 2021–2026 e torna metas e indicadores mais objetivos e mensuráveis.
+
+A notícia institucional de 27/11/2026 destaca:
+- consumo de energia elétrica: meta de até **3 milhões de kWh** em 2026;
+- consumo de água: meta de, no máximo, **12 mil m³** em 2026;
+- destinação adequada de resíduos: ampliar **10% ao ano**, tomando 2025 como referência;
+- obras e reformas: alcançar **100% das despesas** por contratações com critérios de sustentabilidade até 2026;
+- critérios sustentáveis também em contratações, obras, reformas, limpeza e vigilância;
+- avaliação anual de desempenho e acompanhamento dos indicadores pelo Comitê de Patrimônio, Logística e Sustentabilidade (CPLS).
+
+Esses números são metas do plano divulgadas pelo próprio TRT-8, não resultados já comprovados. Em questão, diferencie **meta prevista** de **resultado efetivamente alcançado**. A atualização local observa as Resoluções CNJ nº 400/2021 e nº 594/2024.
+
+Fonte institucional: [TRT-8 atualiza Plano de Logística Sustentável — notícia de 27/11/2026](https://intranet.trt8.jus.br/noticias/2026/trt-8-atualiza-plano-de-logistica-sustentavel-e-reforca-compromisso-com-a-preservacao).
+
 ## 3. Carta das Nações Unidas e Corte Internacional de Justiça
 
 A Carta das Nações Unidas, promulgada no Brasil pelo Decreto nº 19.841/1945, estabelece propósitos e princípios da ONU. Entre eles estão a manutenção da paz e da segurança internacionais, o desenvolvimento de relações amistosas entre as nações, a cooperação internacional e a promoção do respeito aos direitos humanos.
