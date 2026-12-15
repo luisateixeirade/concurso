@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "orcamento-publico",
+  "entries": [
+    {
+      "id": "glo-receita-efetiva",
+      "term": "Receita efetiva",
+      "aliases": [],
+      "definition": "É uma receita do orçamento que aumenta o patrimônio líquido do governo quando acontece o fato que deve ser reconhecido na contabilidade. Isso significa que o governo ficou com mais patrimônio, e não apenas trocou um tipo de bem ou direito por outro.",
+      "contrast": "Efetiva ou não efetiva indica o efeito sobre o patrimônio líquido. Corrente ou de capital indica o tipo de receita no orçamento, o que responde a outra pergunta. Um imposto pode aumentar o patrimônio quando surge o direito de recebê-lo; a entrada posterior no banco só troca o valor a receber por caixa. Um empréstimo recebido cria dinheiro e dívida ao mesmo tempo, por isso normalmente é receita orçamentária não efetiva.",
+      "cebraspeTrap": "Não confundir receita orçamentária arrecadada com aumento patrimonial no mesmo momento. Classificar como corrente não determina, sozinho, se a receita é efetiva.",
+      "example": "A prefeitura registra R$ 1 mil de imposto devido e, conforme os critérios de reconhecimento, esse fato aumenta seu patrimônio líquido em R$ 1 mil. Quando o contribuinte paga, o valor deixa de estar como crédito a receber e passa ao banco: não há um segundo ganho patrimonial pelo mesmo imposto.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-b3e5d91a740c46f8"
+      ],
+      "sources": [
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-receita-nao-efetiva",
+      "term": "Receita não efetiva",
+      "aliases": [],
+      "definition": "É uma receita registrada no orçamento cujo recebimento, na operação analisada, não aumenta o patrimônio líquido do governo. Isso acontece quando o dinheiro entra acompanhado de uma dívida ou quando apenas se troca um direito ou bem por dinheiro.",
+      "contrast": "Receita orçamentária não efetiva continua sendo receita do orçamento: o nome não significa que o dinheiro deixou de entrar. Um empréstimo recebido, por exemplo, eleva o caixa e a dívida. Receita efetiva, por outro lado, corresponde a fato que aumenta o patrimônio líquido. A classificação efetiva/não efetiva não é igual à divisão entre receitas correntes e de capital.",
+      "cebraspeTrap": "A banca pode afirmar que empréstimo não é receita orçamentária porque cria dívida. Ele pode ser receita orçamentária não efetiva: o efeito patrimonial é outra classificação.",
+      "example": "O município toma empréstimo de R$ 50 mil: entram R$ 50 mil no banco, mas surge obrigação de devolver R$ 50 mil. É receita orçamentária de capital não efetiva. O governo tem mais dinheiro e também mais dívida, de modo que não ficou R$ 50 mil mais rico por causa desse recebimento.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-b3e5d91a740c46f8"
+      ],
+      "sources": [
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-dotacao-orcamentaria",
+      "term": "Dotação orçamentária",
+      "aliases": [],
+      "definition": "É a quantia que o orçamento autoriza o governo a gastar em determinada atividade ou finalidade. A dotação indica um limite de despesa, não um depósito de dinheiro. Seu valor pode mudar durante o ano por créditos adicionais e outras alterações permitidas.",
+      "contrast": "Dotação é autorização. Saldo de dotação é a parte ainda não comprometida. Empenho registra o compromisso de usar parte dessa autorização; liquidação confere o direito do fornecedor; pagamento transfere o dinheiro. Ter dotação não garante caixa disponível nem dispensa limites de empenho ou regras de fonte/destinação.",
+      "cebraspeTrap": "A banca pode confundir autorização orçamentária com dinheiro disponível ou gasto realizado. A dotação, por si só, não prova nenhum desses fatos.",
+      "example": "A lei autoriza R$ 100 mil para equipamentos. O órgão empenha R$ 40 mil em computadores: restam R$ 60 mil de saldo de dotação, se não houve outras alterações. Isso não significa que os computadores já chegaram ou que há R$ 60 mil livres no banco.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-79e2c6a4f80143bd"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-empenho-ordinario",
+      "term": "Empenho ordinário",
+      "aliases": [],
+      "definition": "É o tipo de empenho usado quando o valor da despesa já é conhecido e o pagamento será feito de uma só vez. Empenho significa registrar o compromisso da despesa no orçamento; a modalidade ordinária indica como se conhece o valor e como será feito o pagamento.",
+      "contrast": "No empenho global, o valor total também é conhecido, mas o pagamento ocorre em parcelas. No empenho por estimativa, ainda não se conhece com segurança o valor total da despesa. O fato de o contrato ter valor conhecido não basta para ser ordinário se o pagamento for parcelado. Empenhar não significa pagar.",
+      "cebraspeTrap": "Valor conhecido não separa sozinho ordinário de global: é preciso observar se o pagamento será único ou parcelado.",
+      "example": "Uma escola compra dez mesas por R$ 5 mil, com entrega e pagamento único previstos. O gasto pode ser empenhado de forma ordinária. Se o mesmo valor fosse pago em parcelas ao longo da execução, a situação poderia exigir empenho global.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-79e2c6a4f80143bd"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-empenho-global",
+      "term": "Empenho global",
+      "aliases": [],
+      "definition": "É o tipo de empenho usado para uma despesa cujo valor total já é conhecido, mas que será paga em parcelas. O governo registra o compromisso total no orçamento e paga cada parte quando cumprir as etapas necessárias.",
+      "contrast": "No empenho ordinário, o valor é conhecido e o pagamento ocorre de uma só vez. No empenho por estimativa, não se conhece antecipadamente o valor total, como pode acontecer com consumo variável. Ter pagamentos mensais não torna o empenho estimativo se o total contratado já é determinado.",
+      "cebraspeTrap": "A banca pode chamar de estimativo qualquer contrato mensal. A diferença é se o total da despesa é conhecido, e não apenas a frequência dos pagamentos.",
+      "example": "Um órgão contrata serviço de valor total fixo de R$ 24 mil, a pagar em doze parcelas de R$ 2 mil. Como o total é conhecido e o pagamento é parcelado, o empenho pode ser global. Cada parcela ainda exige conferência do direito ao pagamento.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-79e2c6a4f80143bd"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-empenho-por-estimativa",
+      "term": "Empenho por estimativa",
+      "aliases": [],
+      "definition": "É o tipo de empenho usado quando não se pode saber antecipadamente quanto será o gasto total. O governo registra uma previsão e, depois, acompanha o valor realmente devido. A conta de energia de consumo variável é um exemplo comum.",
+      "contrast": "No empenho ordinário, o valor é conhecido e o pagamento é único. No global, o total é conhecido, mas o pagamento é parcelado. No empenho por estimativa, o total ainda é incerto. Se a previsão ficar pequena, o empenho pode precisar de reforço, desde que exista autorização e sejam atendidas as regras.",
+      "cebraspeTrap": "Uma despesa paga em várias parcelas não é automaticamente por estimativa. O critério principal é não poder determinar antes o total do gasto.",
+      "example": "A prefeitura prevê gastar R$ 15 mil com eletricidade no período, mas o consumo pode variar. Faz empenho por estimativa. Se as contas somarem R$ 17 mil, será necessário verificar a possibilidade de reforçar o empenho antes de executar despesa além do valor comprometido.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-79e2c6a4f80143bd"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-nota-de-empenho",
+      "term": "Nota de empenho",
+      "aliases": [
+        "NE"
+      ],
+      "definition": "É o documento que registra o empenho de uma despesa, informando dados como valor, finalidade, fornecedor e verba do orçamento utilizada. O empenho é o ato que compromete a verba; a nota é o registro documental desse ato.",
+      "contrast": "Nota de empenho não é nota fiscal: a primeira documenta o compromisso orçamentário; a segunda pode documentar uma venda ou serviço. Emitir a nota de empenho não comprova a entrega, a liquidação nem o pagamento. Em casos especiais previstos na Lei nº 4.320/1964, pode haver dispensa de emissão da nota, sem dispensa do empenho.",
+      "cebraspeTrap": "Confundir documento de empenho com comprovante de entrega ou de pagamento torna a classificação errada. Também não se deve confundir dispensa da nota com dispensa do empenho.",
+      "example": "Uma escola emite nota de empenho de R$ 6 mil para comprar armários. O documento informa o compromisso, mas os armários podem chegar apenas no mês seguinte. Depois, o órgão precisará conferir a entrega antes de pagar.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-79e2c6a4f80143bd"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-restos-a-pagar-nao-processados-a-liquidar",
+      "term": "Restos a pagar não processados a liquidar",
+      "aliases": [
+        "RPNP a liquidar"
+      ],
+      "definition": "São despesas que o governo empenhou e não pagou até o fim do ano e para as quais a entrega do bem ou a prestação do serviço ainda não aconteceu, de acordo com a situação registrada. Podem permanecer como restos a pagar não processados a liquidar se a inscrição atender às condições legais.",
+      "contrast": "A liquidar indica que ainda falta acontecer o fato que gera a obrigação patrimonial, como a entrega. Em liquidação indica que o bem ou serviço já foi entregue, mas ainda falta terminar a conferência formal. Processado significa que a liquidação foi concluída. A inscrição regular não faz surgir uma dívida patrimonial pelo serviço que ainda não foi prestado.",
+      "cebraspeTrap": "Nem todo resto a pagar não processado está na mesma situação: a liquidar significa que ainda não ocorreu o fato que produziria a obrigação, diferentemente de em liquidação.",
+      "example": "Em dezembro, a universidade empenhou R$ 3 mil por manutenção agendada para janeiro. Como o serviço ainda não ocorreu, a despesa está a liquidar. Se o empenho atender às condições de inscrição, poderá constar entre os restos a pagar não processados a liquidar.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c85e29a3741f40bd"
+      ],
+      "sources": [
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-restos-a-pagar-nao-processados-em-liquidacao",
+      "term": "Restos a pagar não processados em liquidação",
+      "aliases": [
+        "RPNP em liquidação"
+      ],
+      "definition": "São despesas empenhadas e não pagas até o fim do ano para as quais a entrega ou o serviço já aconteceu, mas a conferência formal chamada liquidação ainda não terminou. Mesmo com o fato ocorrido, continuam não processadas até que essa conferência seja concluída.",
+      "contrast": "A liquidar aponta para fato ainda não ocorrido. Em liquidação indica fato ocorrido e verificação pendente. Processado exige liquidação concluída até o encerramento do exercício. Um serviço prestado pode gerar obrigação patrimonial antes da liquidação, mas isso não transforma automaticamente o resto a pagar em processado.",
+      "cebraspeTrap": "Serviço executado não é sinônimo de resto a pagar processado: a diferença é se a liquidação formal terminou.",
+      "example": "A escola recebeu dez mesas em dezembro e tem empenho de R$ 5 mil. O órgão ainda verifica a quantidade e a qualidade em janeiro. No encerramento do ano, se atendidas as condições de inscrição, os R$ 5 mil podem ficar como restos a pagar não processados em liquidação.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c85e29a3741f40bd"
+      ],
+      "sources": [
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-suprimento-de-fundos",
+      "term": "Suprimento de fundos",
+      "aliases": [
+        "Regime de adiantamento"
+      ],
+      "definition": "É uma forma excepcional de adiantar dinheiro a um servidor para pagar pequenas despesas ou situações em que não seja possível seguir o processo normal, respeitando as condições legais. A despesa exige empenho prévio e o servidor precisa prestar contas, mostrando o que comprou e os comprovantes.",
+      "contrast": "Suprimento de fundos não é autorização para gastar sem controle nem benefício pessoal do servidor. A lei prevê situações e impedimentos: o art. 69 da Lei nº 4.320/1964 veda o adiantamento, entre outros casos, a servidor que não prestou contas no prazo e a quem já responde por dois adiantamentos. O adiantamento não dispensa o empenho e a prestação de contas.",
+      "cebraspeTrap": "A banca pode confundir adiantamento com dispensa geral do empenho ou ignorar impedimentos legais para servidores que já precisam prestar contas.",
+      "example": "Uma unidade precisa comprar material barato para resolver problema urgente e não consegue usar o processo comum a tempo. Um servidor habilitado recebe adiantamento autorizado e empenhado, realiza a compra permitida e apresenta notas e prestação de contas. Não pode tratar o dinheiro como pagamento livre para despesas pessoais.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c85e29a3741f40bd"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "Decreto nº 93.872/1986",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto/d93872.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-superavit-financeiro",
+      "term": "Superávit financeiro",
+      "aliases": [],
+      "definition": "É o resultado positivo da diferença entre o ativo financeiro e o passivo financeiro apurados no Balanço Patrimonial do exercício anterior, observados os ajustes exigidos pela Lei nº 4.320/1964. Pode servir de recurso para abrir certos créditos adicionais no orçamento.",
+      "contrast": "Ativo financeiro inclui caixa e valores realizáveis sem nova autorização orçamentária; passivo financeiro reúne obrigações e compromissos pagáveis sem essa nova autorização. Ter saldo bancário positivo não significa ter superávit financeiro utilizável: é preciso descontar as obrigações e considerar os ajustes legais e a destinação do dinheiro. Excesso de arrecadação usa a receita do próprio exercício e sua tendência, sendo outro tipo de recurso para créditos adicionais. O cálculo precisa respeitar as fontes de recursos e os compromissos existentes.",
+      "cebraspeTrap": "Superávit financeiro não equivale a caixa final, superávit primário, sobra de dotação ou arrecadação acima da previsão. A banca pode substituir uma dessas medidas por outra.",
+      "example": "No balanço do ano anterior, uma fonte apresenta R$ 100 mil de ativo financeiro e R$ 70 mil de passivo financeiro. A diferença inicial é R$ 30 mil. Esse valor só poderá fundamentar crédito adicional depois de examinar os ajustes legais, a fonte/destinação e outros valores que a regra exigir; não se pode tratá-lo automaticamente como verba livre para qualquer gasto.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-83d7c5ef2a0b4916"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-excesso-de-arrecadacao",
+      "term": "Excesso de arrecadação",
+      "aliases": [],
+      "definition": "É a arrecadação de receitas acima do que se esperava, considerada junto com a tendência para o restante do exercício e os ajustes legais. Quando os requisitos são atendidos, pode servir de recurso para abrir créditos adicionais no orçamento.",
+      "contrast": "Excesso de arrecadação olha para a execução das receitas do ano em curso, comparando o que foi previsto e o que efetivamente entrou, com análise da tendência. Superávit financeiro é calculado com dados do Balanço Patrimonial do exercício anterior, a partir de ativos e passivos financeiros. Receber muito em um único mês não prova, sozinho, excesso utilizável para o ano.",
+      "cebraspeTrap": "Resultado positivo de um mês não é automaticamente excesso de arrecadação anual. Também não se pode confundir essa fonte de crédito adicional com superávit financeiro do ano anterior.",
+      "example": "O município previa arrecadar R$ 12 milhões no ano. Até setembro, a arrecadação superou a previsão para o período, mas é necessário avaliar o restante do ano e os ajustes legais antes de dizer qual valor pode financiar um crédito adicional. Uma entrada excepcional em setembro pode não se repetir.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-83d7c5ef2a0b4916"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Tesouro Nacional",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-anulacao-de-dotacao",
+      "term": "Anulação de dotação",
+      "aliases": [
+        "Cancelamento de dotação"
+      ],
+      "definition": "É a redução ou retirada de parte do valor que o orçamento autorizou para determinada despesa. Quando a lei permite, esse valor pode ser usado como origem de recursos para abrir ou reforçar outra autorização de gasto, por meio de crédito adicional.",
+      "contrast": "Anular dotação mexe na autorização para gastar, não no dinheiro depositado em banco. Anular empenho cancela um compromisso de despesa já registrado, o que é outra operação. Bloquear dotação restringe seu uso temporariamente sem necessariamente retirar a autorização. A anulação usada para abrir crédito adicional deve seguir as condições legais.",
+      "cebraspeTrap": "Cancelar autorização orçamentária não é arrecadar receita nem receber dinheiro. A banca pode confundir anulação de dotação, bloqueio e anulação de empenho.",
+      "example": "O município tem R$ 100 mil autorizados para uma compra que não será feita e anula R$ 20 mil da dotação, conforme a lei. Pode usar esse cancelamento como fonte para reforçar outra programação por crédito adicional, quando permitido. O banco do município não recebe R$ 20 mil novos por isso.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-83d7c5ef2a0b4916"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-reabertura-de-creditos-especiais-e-extraordinarios",
+      "term": "Reabertura de créditos especiais e extraordinários",
+      "aliases": [],
+      "definition": "É a possibilidade de aproveitar no orçamento do ano seguinte a parte ainda não utilizada de certos créditos adicionais. Pela Constituição, art. 167, § 2º, isso vale para créditos especiais e extraordinários quando o ato que os autorizou foi promulgado nos últimos quatro meses do exercício.",
+      "contrast": "Crédito suplementar reforça uma despesa que já tinha dotação; especial cria autorização para despesa sem dotação própria; extraordinário atende despesas urgentes e imprevisíveis. A exceção para passar ao ano seguinte alcança especiais e extraordinários, não suplementares. Também não basta que o crédito exista em dezembro: o ato de autorização precisa atender ao período exigido. Reabrir não significa receber dinheiro novo. A reabertura fica limitada ao saldo que sobrou.",
+      "cebraspeTrap": "A banca pode trocar 'especiais e extraordinários' por 'todos os créditos adicionais', ou dizer que basta ter saldo em 31 de dezembro sem examinar a data de autorização.",
+      "example": "Um crédito especial de R$ 500 mil é autorizado em outubro. Até dezembro, foram usados R$ 320 mil. Se os demais requisitos forem atendidos, o saldo de R$ 180 mil poderá ser reaberto no orçamento do ano seguinte. Se fosse apenas um crédito suplementar, essa regra constitucional de reabertura não se aplicaria.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-83d7c5ef2a0b4916"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 165 a 167",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-emenda-parlamentar-individual",
+      "term": "Emenda parlamentar individual",
+      "aliases": [],
+      "definition": "É uma proposta de alteração do orçamento apresentada por um deputado ou senador individualmente. Pode direcionar recursos a ações e projetos dentro das regras constitucionais e legais. Algumas emendas individuais têm execução obrigatória, sujeita a limites e impedimentos previstos na Constituição.",
+      "contrast": "Emenda individual é apresentada por um parlamentar. Emenda de bancada é apresentada coletivamente por representantes de um estado ou do Distrito Federal; emenda de comissão vem de uma comissão legislativa. A autoria não indica, sozinha, a forma de pagamento: emendas individuais podem ser executadas por diferentes mecanismos, incluindo transferência especial ou com finalidade definida, conforme os requisitos. Apresentação não equivale a empenho ou dinheiro transferido.",
+      "cebraspeTrap": "Confundir quem propôs a emenda com sua forma de transferência ou presumir que toda emenda apresentada será paga imediatamente.",
+      "example": "Uma deputada propõe destinar R$ 500 mil a equipamentos de saúde de um município. Isso é emenda individual. A proposta precisará cumprir as etapas de aprovação e execução; a simples apresentação não coloca R$ 500 mil na conta municipal.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a91ef3c628d04b57"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 165 a 167",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "Lei Complementar nº 210/2024",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-emenda-parlamentar-de-bancada",
+      "term": "Emenda parlamentar de bancada",
+      "aliases": [],
+      "definition": "É uma proposta de alteração do orçamento apresentada de forma coletiva pela bancada de parlamentares que representa um estado ou o Distrito Federal, seguindo regras de apresentação e aprovação. Pode destinar recursos a ações consideradas prioritárias pela bancada.",
+      "contrast": "A bancada atua coletivamente, ao contrário de uma emenda individual de um deputado ou senador. Emenda de comissão tem origem em um colegiado legislativo, que pode reunir parlamentares de diferentes estados. A Constituição prevê regras próprias para emendas de bancada estadual, inclusive hipóteses de execução obrigatória. Ser de bancada não significa que o dinheiro já foi pago ou que qualquer proposta possa ser executada sem restrições.",
+      "cebraspeTrap": "A banca pode confundir emenda assinada por vários parlamentares com emenda de bancada formal: é necessário identificar a origem e as regras institucionais da proposta.",
+      "example": "Parlamentares de um estado se organizam para propor recursos a um hospital regional. A proposta é de bancada porque a autoria é coletiva e ligada à representação daquele estado, mesmo que um só parlamentar coordene sua elaboração.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a91ef3c628d04b57"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 165 a 167",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "Lei Complementar nº 210/2024",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-emenda-parlamentar-de-comissao",
+      "term": "Emenda parlamentar de comissão",
+      "aliases": [],
+      "definition": "É uma proposta de mudança no orçamento apresentada por uma comissão da Câmara ou do Senado, conforme suas atribuições e regras internas. A comissão é um grupo de parlamentares que trata de determinados assuntos, como saúde ou educação.",
+      "contrast": "Emenda de comissão se identifica pelo órgão colegiado que a apresenta; emenda individual vem de um parlamentar, e emenda de bancada vem da representação coletiva de um estado ou do Distrito Federal. As condições de aprovação, execução e eventual obrigatoriedade dependem das normas aplicáveis. O fato de a comissão aprovar uma proposta não significa pagamento automático.",
+      "cebraspeTrap": "Não classificar a emenda pelo tema tratado ou pelo número de assinaturas. O que identifica a categoria é a autoria institucional.",
+      "example": "Uma comissão temática propõe destinar recursos a um programa nacional ligado à sua área de atuação. Mesmo que os integrantes venham de estados diferentes, a emenda é de comissão, e não de bancada estadual.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a91ef3c628d04b57"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 165 a 167",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "Lei Complementar nº 210/2024",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-emenda-parlamentar-impositiva",
+      "term": "Emenda parlamentar impositiva",
+      "aliases": [],
+      "definition": "É uma programação do orçamento criada por emenda parlamentar cuja execução orçamentária e financeira é obrigatória dentro das condições previstas na Constituição.",
+      "contrast": "Impositiva se refere ao dever de executar a programação dentro das regras legais; individual, de bancada e de comissão indicam quem apresentou a emenda. Uma programação pode ter impedimento técnico, como projeto sem documento indispensável, e existem procedimentos constitucionais para tratar essas situações. Empenhar, liquidar e pagar continuam sendo etapas diferentes, mesmo em despesa de execução obrigatória. A regra alcança modalidades específicas, como emendas individuais e de bancada estadual, mas a obrigação não significa pagamento imediato em qualquer situação.",
+      "cebraspeTrap": "Impositiva não quer dizer execução sem qualquer condição ou pagamento automático. Também não se deve concluir que toda emenda de qualquer autor tem exatamente o mesmo regime.",
+      "example": "Uma emenda individual é aprovada com programação de R$ 300 mil para equipamento de saúde. A execução deve observar as regras de obrigatoriedade, porém um impedimento técnico comprovado pode exigir providências antes de seguir. Aprovar a emenda não significa que o equipamento já foi comprado.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a91ef3c628d04b57"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 165 a 167 e 166-A",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "LC nº 210/2024: emendas parlamentares",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+        },
+        {
+          "label": "CGU: orientações de controle de emendas",
+          "url": "https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/relatorio-de-emendas/emendas-de-bancada-de-comissoes-e-individuais"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-transferencia-especial-emenda-parlamentar",
+      "term": "Transferência especial (emenda parlamentar)",
+      "aliases": [],
+      "definition": "É uma forma de enviar dinheiro de emenda parlamentar individual diretamente da União a um estado, ao Distrito Federal ou a um município, sem precisar firmar convênio para fazer a transferência. A Constituição, art. 166-A, chama esse mecanismo de transferência especial.",
+      "contrast": "A transferência dispensa convênio para o repasse, mas o recurso continua sujeito a regras. Pelo menos 70% devem financiar despesas de capital; é proibido pagar pessoal, encargos sociais ou serviço da dívida. A indicação da emenda já define a categoria da despesa, que deve ser respeitada pelo beneficiário. A aplicação deve atender a ações de competência do Executivo local. Na transferência com finalidade definida, o dinheiro permanece ligado à programação da emenda e às áreas de competência da União. O valor passa a pertencer ao beneficiário quando a transferência financeira ocorre.",
+      "cebraspeTrap": "Dispensar convênio não é permitir qualquer gasto. Os 70% mínimos de capital são exigência da transferência especial. A prefeitura não pode mudar livremente a categoria de despesa definida na indicação da emenda.",
+      "example": "Uma emenda individual destina R$ 1 milhão por transferência especial a um município. Não é preciso convênio para o repasse, mas ao menos R$ 700 mil devem ser aplicados em despesas de capital, respeitando as demais condições. Usar o valor para pagar a folha de servidores ou encargos da dívida contraria as proibições constitucionais.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a91ef3c628d04b57"
+      ],
+      "sources": [
+        {
+          "label": "Transferegov/MGI: categoria da despesa e mínimo de 70% nas transferências especiais",
+          "url": "https://www.gov.br/transferegov/pt-br/comunicados/comunicados-gerais/2024/comunicado-16-2024-2013-transferencia-especial-observancia-do-percentual-previsto-no-art-166-a-ss-5o-da-cf"
+        },
+        {
+          "label": "Constituição Federal, arts. 165 a 167 e 166-A",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "LC nº 210/2024: emendas parlamentares",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-transferencia-com-finalidade-definida-emenda-parlamentar",
+      "term": "Transferência com finalidade definida (emenda parlamentar)",
+      "aliases": [],
+      "definition": "É uma forma de repassar recursos de emenda individual em que o dinheiro deve ser usado na programação indicada pela própria emenda. A Constituição, art. 166-A, determina que a aplicação respeite as áreas de competência constitucional da União.",
+      "contrast": "Na transferência com finalidade definida, o recurso fica vinculado ao objetivo previsto na emenda. Na transferência especial, o dinheiro é enviado diretamente ao governo beneficiário sem convênio para o repasse e segue regras próprias, inclusive o mínimo de 70% para despesas de capital. As duas modalidades não se confundem com a autoria da emenda, pois ambas aparecem no art. 166-A para emendas individuais. A execução segue as exigências legais do instrumento aplicável.",
+      "cebraspeTrap": "A banca pode atribuir à transferência com finalidade definida a liberdade de aplicação própria de outra modalidade, ou aplicar a todas as modalidades o mínimo de 70% de capital exigido para a especial.",
+      "example": "Uma emenda individual prevê recursos para uma ação de saúde especificada na programação federal. Na modalidade com finalidade definida, o beneficiário precisa usar o valor naquela finalidade. O fato de receber a transferência não permite deslocá-la livremente para outra obra.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a91ef3c628d04b57"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 165 a 167 e 166-A",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "LC nº 210/2024: emendas parlamentares",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-impedimento-tecnico-de-emenda-parlamentar",
+      "term": "Impedimento técnico de emenda parlamentar",
+      "aliases": [],
+      "definition": "É um problema comprovado que impede executar determinada programação de emenda parlamentar dentro das exigências legais, como a falta de projeto necessário, documentação indispensável ou impossibilidade de realizar o objeto indicado. O impedimento deve ser identificado e tratado pelos procedimentos aplicáveis.",
+      "contrast": "Um impedimento técnico precisa ter fundamento verificável; não é a simples preferência do gestor por outra despesa. A execução obrigatória de certas emendas está sujeita a impedimentos dessa natureza. Isso não torna a emenda automaticamente anulada, nem transforma qualquer atraso em impedimento técnico definitivo. É preciso observar os prazos e mecanismos de solução previstos nas regras vigentes.",
+      "cebraspeTrap": "A banca pode apresentar falta de vontade política como impedimento técnico ou afirmar que a execução obrigatória ignora problemas objetivos de viabilidade.",
+      "example": "Uma emenda prevê construir uma unidade de saúde, mas o projeto técnico exigido não foi apresentado. O órgão registra o problema pelos canais aplicáveis e avalia a possibilidade de correção. O impedimento não significa que o gestor pode usar o dinheiro imediatamente em finalidade diferente.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-a91ef3c628d04b57"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 165 a 167 e 166-A",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "LC nº 210/2024: emendas parlamentares",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+        },
+        {
+          "label": "CGU: orientações de controle de emendas",
+          "url": "https://www.gov.br/cgu/pt-br/assuntos/auditoria-e-fiscalizacao/relatorio-de-emendas/emendas-de-bancada-de-comissoes-e-individuais"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-rreo-relatorio-resumido-da-execucao-orcamentaria",
+      "term": "RREO: Relatório Resumido da Execução Orçamentária",
+      "aliases": [
+        "RREO",
+        "Relatório Resumido da Execução Orçamentária"
+      ],
+      "definition": "É um relatório que permite acompanhar, a cada dois meses, quanto o governo previa arrecadar e gastar e quanto realmente executou do orçamento.",
+      "contrast": "O RREO trata principalmente da execução de receitas e despesas do orçamento e inclui demonstrativos exigidos pela LRF. O Relatório de Gestão Fiscal (RGF) acompanha limites e responsabilidades fiscais, como gastos com pessoal e dívida. O RREO é bimestral; o RGF é, em regra, quadrimestral. O RREO não é um balanço anual nem uma simples lista de pagamentos: também considera previsão, dotações e despesas empenhadas e liquidadas.",
+      "cebraspeTrap": "Trocar a periodicidade de RREO e RGF, restringir o RREO apenas ao Executivo ou dizer que ele registra somente despesas pagas são erros de classificação. O Relatório Resumido da Execução Orçamentária (RREO) reúne informações de todos os Poderes e do Ministério Público e deve ser publicado até 30 dias depois do fim de cada bimestre, conforme o art. 52 da Lei de Responsabilidade Fiscal (LRF).",
+      "example": "Depois de março e abril, o governo encerra o segundo bimestre e tem até 30 dias para publicar o RREO correspondente. O relatório mostra, por exemplo, receitas previstas e arrecadadas e despesas empenhadas e liquidadas. Não é necessário esperar o fim do ano para divulgar essas informações.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-d218c459af1e4b73"
+      ],
+      "sources": [
+        {
+          "label": "Lei de Responsabilidade Fiscal, arts. 52 e 53",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-rgf-relatorio-de-gestao-fiscal",
+      "term": "RGF: Relatório de Gestão Fiscal",
+      "aliases": [
+        "RGF",
+        "Relatório de Gestão Fiscal"
+      ],
+      "definition": "É o relatório usado para mostrar se o governo e os órgãos sujeitos à Lei de Responsabilidade Fiscal estão cumprindo limites e regras fiscais. O Relatório de Gestão Fiscal (RGF) traz informações como despesa com pessoal, dívida e outras exigências legais.",
+      "contrast": "O Relatório Resumido da Execução Orçamentária (RREO) acompanha receitas e despesas do orçamento e é bimestral. O RGF mostra limites fiscais e é, em regra, quadrimestral. Há regras específicas para determinados municípios, portanto a periodicidade normal não deve ser tratada como absoluta. Um órgão estar dentro do limite de pessoal não dispensa a apresentação das demais informações exigidas. Em regra, é emitido ao fim de cada quadrimestre e publicado até 30 dias depois, conforme os arts. 54 e 55 da LRF.",
+      "cebraspeTrap": "A banca pode trocar os prazos dos dois relatórios ou afirmar que o RGF serve apenas para listar pagamentos. Também é perigoso ignorar as regras especiais previstas na LRF.",
+      "example": "Em maio, um órgão verifica o quadrimestre de janeiro a abril e prepara o RGF para mostrar, entre outros itens, a despesa com pessoal conforme o cálculo legal. Esse relatório não se confunde com o RREO de março e abril, que acompanha a execução bimestral do orçamento.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-d218c459af1e4b73"
+      ],
+      "sources": [
+        {
+          "label": "LRF, arts. 54 e 55",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-anexo-de-metas-fiscais",
+      "term": "Anexo de Metas Fiscais",
+      "aliases": [
+        "AMF"
+      ],
+      "definition": "É uma parte da Lei de Diretrizes Orçamentárias (LDO) que apresenta os objetivos e números usados para acompanhar as contas públicas. O Anexo de Metas Fiscais traz metas de receitas, despesas, resultados fiscais e dívida, além de avaliações e demonstrativos previstos na Lei de Responsabilidade Fiscal (LRF), art. 4º.",
+      "contrast": "Metas fiscais são resultados que o governo pretende alcançar e acompanhar. Riscos fiscais são acontecimentos incertos que podem atrapalhar essas contas, tratados em outro anexo. A LDO orienta a preparação do orçamento anual; a Lei Orçamentária Anual (LOA) autoriza receitas e despesas para execução. Uma meta definida na LDO não equivale a dinheiro disponível nem garante que será atingida.",
+      "cebraspeTrap": "Confundir objetivo planejado com resultado já alcançado ou trocar o Anexo de Metas Fiscais pelo Anexo de Riscos Fiscais.",
+      "example": "Ao preparar a LDO, o governo fixa uma meta de resultado primário e apresenta projeções e informações exigidas para acompanhá-la. O anexo permite depois comparar o resultado alcançado com o objetivo planejado. Uma possível condenação judicial de valor elevado é exemplo de risco fiscal, não de meta.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-d218c459af1e4b73"
+      ],
+      "sources": [
+        {
+          "label": "LRF, art. 4º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-anexo-de-riscos-fiscais",
+      "term": "Anexo de Riscos Fiscais",
+      "aliases": [
+        "ARF"
+      ],
+      "definition": "É uma parte da Lei de Diretrizes Orçamentárias (LDO) que mostra acontecimentos incertos capazes de prejudicar as contas do governo e as providências previstas caso se confirmem.",
+      "contrast": "Risco fiscal é uma possibilidade que precisa ser acompanhada, como uma ação judicial que pode exigir pagamento. Meta fiscal é um resultado que o governo quer alcançar, como determinado saldo das contas, e aparece no Anexo de Metas Fiscais. Apresentar uma ação como risco não significa que a dívida já foi reconhecida como passivo no Balanço Patrimonial: esse reconhecimento segue critérios contábeis próprios. O Anexo de Riscos Fiscais é exigido pela Lei de Responsabilidade Fiscal (LRF), art. 4º, e inclui a avaliação de passivos contingentes e outros riscos relevantes.",
+      "cebraspeTrap": "A banca pode confundir divulgação de risco com pagamento efetivo ou reconhecimento obrigatório de provisão. Também é incorreto colocar uma meta de arrecadação no lugar do risco.",
+      "example": "Um estado responde a processo judicial que pode resultar em pagamento de R$ 20 milhões, mas a decisão ainda é incerta. O governo avalia o risco e descreve possíveis medidas no anexo, sem concluir automaticamente que já existe uma dívida patrimonial registrada nesse valor.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-d218c459af1e4b73"
+      ],
+      "sources": [
+        {
+          "label": "LRF, art. 4º, § 3º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-limite-prudencial-de-despesa-com-pessoal",
+      "term": "Limite prudencial de despesa com pessoal",
+      "aliases": [],
+      "definition": "É uma faixa de atenção prevista na Lei de Responsabilidade Fiscal: quando a despesa total com pessoal de um Poder ou órgão ultrapassa 95% do limite legal que se aplica a ele, começam restrições para evitar o excesso. Entre elas estão proibições e condições para aumentar gastos com pessoal, conforme o art. 22 da LRF.",
+      "contrast": "O limite de alerta corresponde a 90% do limite máximo e serve para o Tribunal de Contas avisar o responsável. O prudencial é de 95% do limite máximo e aciona restrições legais. O limite máximo é 100% do teto definido para aquele Poder ou órgão. São percentuais do limite legal, não percentuais da receita corrente líquida usados diretamente como novos tetos autônomos.",
+      "cebraspeTrap": "A banca pode trocar 90% e 95% ou interpretar 95% como porcentagem direta da receita, em vez de percentual do limite de pessoal do órgão.",
+      "example": "Se o limite máximo de um órgão for R$ 100 milhões no cálculo aplicável, o patamar de alerta será R$ 90 milhões e o prudencial será R$ 95 milhões. Ao ultrapassar R$ 95 milhões, incidem as restrições previstas na LRF. Os R$ 95 milhões não significam 95% de toda a receita do governo.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-d218c459af1e4b73"
+      ],
+      "sources": [
+        {
+          "label": "LRF, art. 22",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-limite-de-alerta-de-despesa-com-pessoal",
+      "term": "Limite de alerta de despesa com pessoal",
+      "aliases": [],
+      "definition": "É o patamar em que o Tribunal de Contas deve alertar um Poder ou órgão sobre o risco de ultrapassar seu limite de despesa com pessoal. A Lei de Responsabilidade Fiscal (LRF), art. 59, prevê o alerta quando a despesa total com pessoal ultrapassa 90% do limite aplicável.",
+      "contrast": "O alerta chama a atenção para o risco, mas não é o mesmo que o limite prudencial, que começa quando a despesa ultrapassa 95% do limite e produz restrições previstas na LRF. O limite máximo é o teto de referência completo. Para fazer a conta, primeiro se identifica o limite legal próprio do Poder ou órgão e depois se aplica o percentual de 90%.",
+      "cebraspeTrap": "Alerta de 90% e prudencial de 95% têm consequências diferentes. O primeiro não deve ser apresentado como se já impusesse todas as restrições do segundo.",
+      "example": "Uma instituição tem limite de pessoal de R$ 100 milhões. Se o gasto calculado ultrapassar R$ 90 milhões, entra na faixa de alerta. Ao ultrapassar R$ 95 milhões, chega à faixa prudencial. Esses valores ilustram percentuais do teto, não uma nova autorização de gasto.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-d218c459af1e4b73"
+      ],
+      "sources": [
+        {
+          "label": "LRF, art. 59, § 1º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-orc10-conta-unica",
+      "term": "Conta Única do Tesouro Nacional",
+      "aliases": [
+        "Conta Única federal"
+      ],
+      "definition": "É o mecanismo de centralização das disponibilidades de caixa da União. Os valores ficam depositados no Banco Central, enquanto a Secretaria do Tesouro Nacional administra a movimentação financeira segundo as regras aplicáveis.",
+      "contrast": "A Conta Única é o mecanismo de caixa; o Banco Central é depositário; o Tesouro administra o fluxo; o SIAFI é o sistema de registro. Centralizar recursos não transforma receita vinculada em dinheiro de uso livre.",
+      "cebraspeTrap": "Afirmar que o Banco do Brasil é o depositário da Conta Única federal ou que o Banco Central decide a aplicação de cada dotação.",
+      "example": "Uma universidade tem dotação para laboratório, mas precisa seguir os limites de pagamento. O saldo global da Conta Única não permite pagar sem empenho e liquidação regulares.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "articleIds": [
+        "art-743d234d819842d1"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, art. 164, § 3º",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "Tesouro Nacional: Gestão da Conta Única",
+          "url": "https://www.gov.br/tesouronacional/pt-br/execucao-orcamentaria-e-financeira/programacao-financeira/gestao-da-conta-unica"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-orc10-provisao-destaque",
+      "term": "Provisão e destaque de crédito",
+      "aliases": [
+        "Provisão orçamentária",
+        "Destaque orçamentário"
+      ],
+      "definition": "São formas de descentralizar autorização orçamentária entre unidades: provisão ocorre dentro do mesmo órgão ou entidade, e destaque entre órgãos ou entidades distintos, conforme a estrutura federal.",
+      "contrast": "Provisão e destaque movimentam crédito, não dinheiro; cota, repasse e sub-repasse são movimentações financeiras.",
+      "cebraspeTrap": "Confundir destaque de crédito com repasse financeiro ou somar a parcela descentralizada à dotação original como dinheiro novo.",
+      "example": "De uma dotação de R$ 1 milhão, R$ 300 mil são destacados para outro órgão executar parte da ação. A autorização total não passa a R$ 1,3 milhão.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "articleIds": [
+        "art-743d234d819842d1"
+      ],
+      "sources": [
+        {
+          "label": "Manual SIAFI, descentralização orçamentária",
+          "url": "https://conteudo.tesouro.gov.br/manuais/modules/mod_pdf_manual/pdf/manual-siafi.pdf"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-orc10-cota-repasse-subrepassse",
+      "term": "Cota, repasse e sub-repasse",
+      "aliases": [
+        "Cota financeira",
+        "Repasse financeiro",
+        "Sub-repasse financeiro"
+      ],
+      "definition": "No fluxo federal, cota é a disponibilização financeira do órgão central aos órgãos setoriais; repasse ocorre entre órgãos ou entidades distintos; sub-repasse ocorre entre unidades do mesmo órgão ou entidade.",
+      "contrast": "As três operações movimentam disponibilidade financeira; não criam, por si, nova autorização de gasto na Lei Orçamentária Anual.",
+      "cebraspeTrap": "Tratar cota como crédito suplementar ou supor que um repasse comprova a entrega do bem ou serviço ao fornecedor.",
+      "example": "O Tesouro libera uma cota para órgão setorial, que pode movimentar valores na estrutura aplicável. A unidade só paga o credor depois dos procedimentos de execução e dos limites financeiros.",
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "articleIds": [
+        "art-743d234d819842d1"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional, Manual SIAFI",
+          "url": "https://conteudo.tesouro.gov.br/manuais/modules/mod_pdf_manual/pdf/manual-siafi.pdf"
+        }
+      ],
+      "status": "reviewed"
+    }
+  ]
+}

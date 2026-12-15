@@ -1,0 +1,1992 @@
+{
+  "schemaVersion": 1,
+  "kind": "glossario-camara",
+  "created": "2026-11-12",
+  "scope": "Câmara 2026, Cargo 1, Divulgação Institucional; compartilhamento apenas por vínculo material com a CGU.",
+  "terms": [
+    {
+      "id": "glo-camara-lei-ordinaria",
+      "term": "Lei ordinária",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-lei-complementar",
+      "term": "Lei complementar",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-reserva-lei-complementar",
+      "term": "Reserva de lei complementar",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-pec",
+      "term": "Proposta de emenda à Constituição (PEC)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-emenda-constitucional",
+      "term": "Emenda constitucional",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-maioria-simples",
+      "term": "Maioria simples de aprovação",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-maioria-absoluta",
+      "term": "Maioria absoluta",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-quorum-presenca",
+      "term": "Quórum de presença",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-quorum-aprovacao",
+      "term": "Quórum de aprovação",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-sancao-presidencial",
+      "term": "Sanção presidencial",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-veto-presidencial",
+      "term": "Veto presidencial",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-veto-parcial",
+      "term": "Veto parcial",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-promulgacao",
+      "term": "Promulgação de norma",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-lei-delegada",
+      "term": "Lei delegada",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-medida-provisoria",
+      "term": "Medida provisória",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-decreto-legislativo",
+      "term": "Decreto legislativo",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-resolucao-legislativa",
+      "term": "Resolução legislativa",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-iniciativa-legislativa",
+      "term": "Iniciativa legislativa",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-iniciativa-reservada",
+      "term": "Iniciativa legislativa reservada",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-iniciativa-popular",
+      "term": "Iniciativa popular de lei",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-apreciacao-conclusiva",
+      "term": "Apreciação conclusiva em comissão",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-votacao-simbolica",
+      "term": "Votação simbólica",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-votacao-nominal",
+      "term": "Votação nominal",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-bicameralismo",
+      "term": "Bicameralismo do Congresso Nacional",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-clausula-petrea",
+      "term": "Cláusula pétrea",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-projeto-lei-complementar",
+      "term": "Projeto de lei complementar (PLP)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comunicacao-publica",
+      "term": "Comunicação pública",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comunicacao-governamental",
+      "term": "Comunicação governamental",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-publicidade-institucional",
+      "term": "Publicidade institucional",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-promocao-pessoal",
+      "term": "Promoção pessoal em publicidade oficial",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comunicacao-interna",
+      "term": "Comunicação interna",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-linguagem-simples",
+      "term": "Linguagem simples",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-acessibilidade-digital",
+      "term": "Acessibilidade digital",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-transparencia-ativa",
+      "term": "Transparência ativa",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-transparencia-passiva",
+      "term": "Transparência passiva",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-noticiabilidade",
+      "term": "Noticiabilidade",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-agenda-setting",
+      "term": "Agenda-setting",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-framing",
+      "term": "Framing (enquadramento)",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-gatekeeping",
+      "term": "Gatekeeping",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-publicidade-agencias-lei-12232",
+      "term": "Lei nº 12.232/2010",
+      "subjectId": "comunicacao",
+      "examBlock": "Específicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-sumula-vinculante",
+      "term": "Súmula vinculante",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-reclamacao-sumula-vinculante",
+      "term": "Reclamação por desrespeito a súmula vinculante",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-dolo-improbidade",
+      "term": "Dolo na improbidade administrativa",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-tipificacao-improbidade",
+      "term": "Tipificação da improbidade administrativa",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-dano-erario-improbidade",
+      "term": "Dano efetivo ao erário na improbidade",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-prescricao-improbidade",
+      "term": "Prescrição na improbidade administrativa",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-improbidade-enriquecimento",
+      "term": "Enriquecimento ilícito na improbidade",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-improbidade-principios",
+      "term": "Improbidade por violação de princípios",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-efeito-suspensivo-recurso",
+      "term": "Efeito suspensivo do recurso administrativo",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-recurso-revisao-sancionadora",
+      "term": "Recurso administrativo e revisão de sanção",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-maioria-qualificada",
+      "term": "Maioria qualificada",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-quorum-tres-quintos",
+      "term": "Três quintos (3/5) dos membros",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-quorum-dois-tercos",
+      "term": "Dois terços (2/3) dos membros",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-incapacidade-civil-absoluta",
+      "term": "Incapacidade civil absoluta",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-incapacidade-civil-relativa",
+      "term": "Incapacidade civil relativa",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-representacao-assistencia-civil",
+      "term": "Representação e assistência civil",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-foro-prerrogativa-apos-mandato",
+      "term": "Foro por prerrogativa de função após o mandato",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-controle-difuso-constitucionalidade",
+      "term": "Controle difuso de constitucionalidade",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-perda-eficacia-mp",
+      "term": "Perda de eficácia de medida provisória",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos básicos: Direito Constitucional",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-mesa-diretora",
+      "term": "Mesa Diretora da Câmara dos Deputados",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-ordem-do-dia",
+      "term": "Ordem do Dia",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-poder-conclusivo",
+      "term": "Poder conclusivo das comissões",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-apensacao",
+      "term": "Apensação de proposições",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-parecer-terminativo",
+      "term": "Caráter terminativo do parecer",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-enquadramento-residual",
+      "term": "Enquadramento residual de competência",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comissao-merito",
+      "term": "Comissão de mérito",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-ccjc",
+      "term": "Comissão de Constituição e Justiça e de Cidadania (CCJC)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-cft",
+      "term": "Comissão de Finanças e Tributação (CFT)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-cmo",
+      "term": "Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-vinculacao-tutela",
+      "term": "Vinculação e tutela administrativa",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-fundacao-autarquica",
+      "term": "Fundação pública autárquica",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-funcao-confianca",
+      "term": "Função de confiança",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-motivacao-dispensa-estatal",
+      "term": "Motivação da dispensa de empregado público concursado",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-juridicidade-administrativa",
+      "term": "Juridicidade administrativa",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-decadencia-autotutela",
+      "term": "Decadência da autotutela federal",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-dasp",
+      "term": "Departamento Administrativo do Serviço Público (DASP)",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-pdrae",
+      "term": "Plano Diretor da Reforma do Aparelho do Estado (PDRAE)",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-publicizacao-pdrae",
+      "term": "Publicização no PDRAE",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-contrato-desempenho",
+      "term": "Contrato de desempenho",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-agencia-executiva",
+      "term": "Agência executiva",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-agencia-reguladora-federal",
+      "term": "Agência reguladora federal",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-delegacao-policia-tema532",
+      "term": "Delegação do poder de polícia: Tema 532",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-sentidos-administracao",
+      "term": "Administração Pública em sentido subjetivo e objetivo",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-permissao-servico-publico-contrato",
+      "term": "Permissão de serviço público e contrato de adesão",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-governanca-publica-decreto",
+      "term": "Governança pública no Decreto nº 9.203/2017",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-valor-publico",
+      "term": "Valor público",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-triangulo-mark-moore",
+      "term": "Triângulo estratégico de Mark Moore",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-mecanismos-governanca-9203",
+      "term": "Mecanismos de governança: liderança, estratégia e controle",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-riscos-controles-9203",
+      "term": "Gestão de riscos e controles internos no Decreto nº 9.203/2017",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-silencio-administrativo",
+      "term": "Silêncio administrativo e dever de decidir",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-aprovacao-tacita-liberdade-economica",
+      "term": "Aprovação tácita em atos de liberação econômica",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-accountability-transparencia",
+      "term": "Accountability",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-dado-pessoal-lgpd",
+      "term": "Dado pessoal",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-dado-pessoal-sensivel-lgpd",
+      "term": "Dado pessoal sensível",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-acesso-parcial-lai",
+      "term": "Acesso parcial à informação pública",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-prazo-resposta-lai",
+      "term": "Prazo de resposta ao pedido LAI",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-protecao-informacoes-pessoais-lai",
+      "term": "Proteção de informações pessoais na LAI",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-recursos-lai-camara",
+      "term": "Recurso de acesso à informação na Câmara",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-incidente-relevante-anpd",
+      "term": "Incidente de segurança com risco ou dano relevante",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-encarregado-lgpd",
+      "term": "Encarregado pelo tratamento de dados pessoais",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-nova-governanca-publica-npg",
+      "term": "Nova Governança Pública (New Public Governance)",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, item 8.1",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-estado-plural-pluralista-osborne",
+      "term": "Estado plural e pluralista em Osborne",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, item 8.1",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-governanca-compartilhada-rede",
+      "term": "Governança compartilhada pelos participantes da rede",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, item 8.1",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-organizacao-lider-rede",
+      "term": "Governança de rede por organização líder",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, item 8.1",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-organizacao-administrativa-rede",
+      "term": "Organização administrativa da rede (NAO)",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, item 8.1",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-contingencias-governanca-rede",
+      "term": "Condições de adequação dos modelos de governança de rede",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, item 8.1",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-governanca-colaborativa-ansell-gash",
+      "term": "Governança colaborativa em Ansell e Gash",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, item 8.1",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-rede-cooperacao-interinstitucional",
+      "term": "Rede de cooperação interinstitucional",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, redes de cooperação",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-articulacao-interinstitucional",
+      "term": "Articulação interinstitucional",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, redes de cooperação",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-acordo-cooperacao-tecnica-11531",
+      "term": "Acordo de cooperação técnica do Decreto nº 11.531/2023",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, redes de cooperação",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-acordo-adesao-11531",
+      "term": "Acordo de adesão para cooperação do Decreto nº 11.531/2023",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, redes de cooperação",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-acordo-cooperacao-osc-mrosc",
+      "term": "Acordo de cooperação com OSC na Lei nº 13.019/2014",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, redes de cooperação",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-consorcio-publico-11107",
+      "term": "Consórcio público na Lei nº 11.107/2005",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, redes de cooperação",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-responsabilidade-coordenacao-rede",
+      "term": "Responsabilidade e controle em rede de cooperação",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, redes de cooperação",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-lei9784-contagem-prazos",
+      "term": "Contagem de prazos na Lei nº 9.784/1999",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-lei9784-decisao-coordenada",
+      "term": "Decisão coordenada no processo administrativo federal",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-lei9784-intimacao-efeitos",
+      "term": "Intimação e não comparecimento no processo administrativo",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-coproducao-servicos",
+      "term": "Coprodução de serviços públicos",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-matriz-bovaird",
+      "term": "Matriz de coprodução de Bovaird",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-codesenho-coentrega",
+      "term": "Codesenho e coentrega",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-quatro-fases-nabatchi",
+      "term": "Quatro fases da coprodução em Nabatchi e colaboradores",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-escada-arnstein",
+      "term": "Escada de participação de Arnstein",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-conselho-usuarios-13460",
+      "term": "Conselhos de usuários da Lei 13.460/2017",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-avaliacao-servicos-13460",
+      "term": "Avaliação continuada de serviços: Lei 13.460/2017",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-acessibilidade-digital-lbi",
+      "term": "Acessibilidade de sítios governamentais: art. 63 da LBI",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-riscos-coproducao",
+      "term": "Riscos de exclusão e transferência de custos na coprodução",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, coprodução e participação cidadã",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da19-requisicao-eleitoral",
+      "term": "Requisição de servidor pela Justiça Eleitoral",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da19-cessao-condicoes",
+      "term": "Cessão de agente público",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da19-onus-reembolso",
+      "term": "Ônus da remuneração e reembolso em movimentação",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da20-posse-exercicio",
+      "term": "Posse e exercício na Lei nº 8.112/1990",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da20-reconducao-reintegracao",
+      "term": "Recondução e reintegração",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da20-probatorio-estabilidade",
+      "term": "Estágio probatório e estabilidade do servidor federal",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da20-reversao-aposentadoria",
+      "term": "Reversão do servidor aposentado",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da21-professor-acumulacao-ec138",
+      "term": "Acumulação de professor após a EC 138/2025",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da21-teto-indenizacoes-ec135",
+      "term": "Teto remuneratório e indenizações após a EC 135/2024",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da21-licencas-remuneracao",
+      "term": "Licenças remuneradas e não remuneradas na Lei 8.112",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da21-penalidades-art117",
+      "term": "Proibições do art. 117 e sanções da Lei nº 8.112",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da21-vencimento-remuneracao",
+      "term": "Vencimento, remuneração e indenizações no RJU",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-absolvicao-criminal",
+      "term": "Absolvição criminal e responsabilidade administrativa",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-responsabilidades-civil-penal-adm",
+      "term": "Responsabilidades civil, penal e administrativa do servidor",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-acumulacao-ilicita-boa-fe",
+      "term": "Acumulação ilegal de cargos: opção e boa-fé",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-abandono-inassiduidade",
+      "term": "Abandono de cargo e inassiduidade habitual",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-prescricao-sumula635",
+      "term": "Prescrição disciplinar e Súmula 635 do STJ",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-prescricao-penal-ms20857",
+      "term": "Prazo penal em infração disciplinar tipificada como crime",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-adi2975",
+      "term": "ADI 2.975 e impedimento de retorno ao serviço público",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-competencia-sancoes",
+      "term": "Competência para aplicar penalidades do art. 141 da Lei 8.112",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-ppp-lei-11079",
+      "term": "Parceria público-privada na Lei nº 11.079/2004",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-ppp-patrocinada",
+      "term": "Concessão patrocinada de PPP",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-ppp-administrativa",
+      "term": "Concessão administrativa de PPP",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-ppp-valor-prazo-objeto",
+      "term": "Requisitos de valor, prazo e objeto em PPP",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-mrosc-termo-colaboracao",
+      "term": "Termo de colaboração do MROSC",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-mrosc-termo-fomento",
+      "term": "Termo de fomento do MROSC",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-mrosc-chamamento-art29",
+      "term": "Chamamento público e art. 29 do MROSC",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-os-contrato-gestao-9637",
+      "term": "Organização social (OS) e contrato de gestão",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-oscip-termo-parceria-9790",
+      "term": "OSCIP e termo de parceria",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-mrosc-exclusoes-os-oscip",
+      "term": "Exclusão dos instrumentos de OS e OSCIP do MROSC",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-mrosc-terceiro-setor-osc",
+      "term": "Terceiro setor, OSC e qualificações especiais",
+      "subjectId": "administracao-publica",
+      "examBlock": "Conhecimentos básicos: Administração Pública, parcerias com setor privado e terceiro setor",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da23-defesa-tecnica",
+      "term": "Defesa técnica no PAD e defensor dativo",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da23-sumula665",
+      "term": "Súmula 665 do STJ e controle judicial do PAD",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da24-sumario-acumulacao-prazos",
+      "term": "Acumulação ilegal: opção prévia e defesa no rito sumário",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da24-divergencia-nulidade",
+      "term": "PAD: divergência do relatório e nulidade por vício insanável",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da25-delegacao-limites",
+      "term": "Delegação administrativa: exercício, limites e autoria do ato",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da25-decisao-coordenada-requisitos",
+      "term": "Decisão coordenada: condições cumulativas e exclusões",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-objetiva",
+      "term": "Responsabilidade civil objetiva do Estado",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-risco-administrativo",
+      "term": "Teoria do risco administrativo",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-risco-integral-ambiental",
+      "term": "Risco integral no dano ambiental",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-regresso",
+      "term": "Ação regressiva por dano de agente público",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-dupla-garantia",
+      "term": "Dupla garantia no Tema 940 do STF",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-nao-usuario",
+      "term": "Responsabilidade perante não usuários no Tema 130",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-omissao-detento",
+      "term": "Omissão em dever específico de proteção: Tema 592",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-nexo-fuga",
+      "term": "Nexo causal direto e preso foragido: Tema 362",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-excludentes",
+      "term": "Excludentes e atenuantes no risco administrativo",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-operacoes",
+      "term": "Responsabilidade em operações de segurança: Tema 1237",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da06-erro-judiciario",
+      "term": "Indenização constitucional por erro judiciário",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, responsabilidade civil do Estado",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da26-impedimento-suspeicao",
+      "term": "Impedimento e suspeição na Lei 9.784/1999",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da26-prazos-recursos",
+      "term": "Lei 9.784/1999: prazos recursais e alegações de interessados",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da15-imperatividade-autoexecutoriedade",
+      "term": "Imperatividade, exigibilidade e executoriedade",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da16-simples-complexo-composto",
+      "term": "Ato simples, complexo e composto",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da17-anulacao-revogacao-convalidacao",
+      "term": "Anulação, revogação e convalidação",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da18-parecer-obrigatorio-vinculante",
+      "term": "Parecer obrigatório e parecer vinculante",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da27-hierarquico-disciplinar",
+      "term": "Poder hierárquico e poder disciplinar",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-modalidade-criterio",
+      "term": "Modalidade de licitação × critério de julgamento",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-dispensa-inexigibilidade",
+      "term": "Dispensa × inexigibilidade de licitação",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-adjudicacao-homologacao",
+      "term": "Adjudicação × homologação na Lei nº 14.133/2021",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-pregao-concorrencia",
+      "term": "Pregão × concorrência e serviços de engenharia",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-dialogo-competitivo",
+      "term": "Diálogo competitivo da Lei nº 14.133/2021",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-inversao-habilitacao",
+      "term": "Inversão da habilitação no art. 17",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-etp-termo-referencia",
+      "term": "Estudo Técnico Preliminar (ETP) × Termo de Referência (TR)",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-publicidade-inexigibilidade",
+      "term": "Vedação de inexigibilidade para publicidade e divulgação no art. 74, III",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-limites-dispensa-2026",
+      "term": "Dispensa de licitação por valor em 2026",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-processo-contratacao-direta",
+      "term": "Instrução da contratação direta no art. 72",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-pncp-eficacia",
+      "term": "PNCP e eficácia dos contratos no art. 94",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-fiscal-recebimento",
+      "term": "Fiscalização e recebimento provisório × definitivo do contrato",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-alteracoes-25-50",
+      "term": "Alterações unilaterais de 25% e 50% nos contratos",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-impedimento-inidoneidade",
+      "term": "Impedimento de licitar × declaração de inidoneidade",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-recurso-sancao-prazos",
+      "term": "Prazos recursais de licitação e sanções na Lei nº 14.133/2021",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-proposta-inexequivel-engenharia",
+      "term": "Inexequibilidade de proposta e garantia adicional em engenharia",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da08-contrato-verbal-2026",
+      "term": "Contrato verbal e documento substitutivo no art. 95",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, licitações e contratos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da10-titularidade-execucao",
+      "term": "Titularidade e execução de serviço público",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, serviços públicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da10-concessao-permissao",
+      "term": "Concessão e permissão de serviço público",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, serviços públicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da10-servico-adequado",
+      "term": "Serviço adequado na Lei nº 8.987/1995",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, serviços públicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da10-corte-inadimplemento",
+      "term": "Interrupção por inadimplemento e proibição de início em certos dias",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, serviços públicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da10-encampacao-caducidade",
+      "term": "Encampação e caducidade de concessão",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, serviços públicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da10-rescisao-concessionaria",
+      "term": "Rescisão judicial de concessão a pedido da concessionária",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, serviços públicos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da11-autotutela-anular-revogar",
+      "term": "Autotutela: anulação e revogação",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, controle da Administração",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da11-tcu-parecer-contas-presidente",
+      "term": "Parecer prévio do TCU e julgamento das contas presidenciais",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, controle da Administração",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da11-controle-interno-externo",
+      "term": "Controle interno e controle externo constitucionais",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, controle da Administração",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da11-tcu-sustacao-contratos",
+      "term": "Sustação de atos e contratos no controle externo",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, controle da Administração",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da11-tema-445-contas",
+      "term": "Tema 445 do STF: prazo de registro de aposentadoria",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, controle da Administração",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da11-controle-judicial-merito",
+      "term": "Controle judicial da juridicidade e mérito administrativo",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, controle da Administração",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-da11-supervisao-vinculacao",
+      "term": "Supervisão finalística e hierarquia administrativa",
+      "subjectId": "direito-administrativo",
+      "examBlock": "Conhecimentos básicos: Direito Administrativo, controle da Administração",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-orc10-conta-unica",
+      "term": "Conta Única do Tesouro Nacional",
+      "subjectId": "orcamento-publico",
+      "examBlock": "Conhecimentos específicos: Orçamento Público e Finanças Públicas",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-orc10-provisao-destaque",
+      "term": "Provisão e destaque de crédito",
+      "subjectId": "orcamento-publico",
+      "examBlock": "Conhecimentos específicos: Orçamento Público e Finanças Públicas",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-orc10-cota-repasse-subrepassse",
+      "term": "Cota, repasse e sub-repasse",
+      "subjectId": "orcamento-publico",
+      "examBlock": "Conhecimentos específicos: Orçamento Público e Finanças Públicas",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-substitutivo",
+      "term": "Substitutivo",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-emenda-saneadora",
+      "term": "Emenda saneadora",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-sobrestamento",
+      "term": "Sobrestamento das deliberações",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-procedimento-abreviado",
+      "term": "Procedimento abreviado",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-procedimento-sumario",
+      "term": "Procedimento sumário",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-plv",
+      "term": "Projeto de lei de conversão (PLV)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-prn",
+      "term": "Projeto de resolução do Congresso Nacional (PRN)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-prc",
+      "term": "Projeto de resolução da Câmara dos Deputados (PRC)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-prs",
+      "term": "Projeto de resolução do Senado Federal (PRS)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-pdl",
+      "term": "Projeto de decreto legislativo (PDL)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-competencia-remanescente-estados",
+      "term": "Competência remanescente (ou residual) dos estados",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-pfc",
+      "term": "Proposta de Fiscalização e Controle (PFC)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-cffc",
+      "term": "Comissão de Fiscalização Financeira e Controle (CFFC)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-pafc",
+      "term": "Plano Anual de Fiscalização Financeira e Controle (PAFC)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comissao-geral",
+      "term": "Comissão Geral",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comissao-mista",
+      "term": "Comissão mista do Congresso Nacional",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-questao-de-ordem",
+      "term": "Questão de ordem",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-ato-da-mesa",
+      "term": "Ato da Mesa",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-inversao-de-pauta",
+      "term": "Inversão de pauta",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-requerimento",
+      "term": "Requerimento",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-prazo-relator-comissao",
+      "term": "Prazo do relator e da comissão",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-reconducao-mesa-legislatura",
+      "term": "Recondução à Mesa e mudança de legislatura",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-iniciativa-lei-remuneracao-servidores",
+      "term": "Iniciativa de lei para remuneração dos servidores dos Poderes",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comissao-mista-ordinaria",
+      "term": "Comissão mista ordinária",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comissao-mista-mp",
+      "term": "Comissão mista de medida provisória",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-comissao-representativa-recesso",
+      "term": "Comissão Representativa do Congresso no recesso",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-cpi",
+      "term": "Comissão Parlamentar de Inquérito (CPI)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-cpmi",
+      "term": "Comissão Parlamentar Mista de Inquérito (CPMI)",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-cpi-versus-cpmi",
+      "term": "CPI versus CPMI",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-preliminar",
+      "term": "Questão preliminar",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-quorum-especial",
+      "term": "Quórum especial de aprovação",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-verificacao-votacao-simbolica",
+      "term": "Verificação de votação simbólica",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-destaque",
+      "term": "Destaque para votação em separado",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    },
+    {
+      "id": "glo-camara-autografos",
+      "term": "Autógrafos legislativos",
+      "subjectId": "direito-constitucional",
+      "examBlock": "Conhecimentos legislativos",
+      "contestId": "camara-2026",
+      "status": "planned"
+    }
+  ]
+}

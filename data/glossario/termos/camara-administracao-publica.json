@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "administracao-publica",
+  "entries": [
+    {
+      "id": "glo-camara-dasp",
+      "term": "Departamento Administrativo do Serviço Público (DASP)",
+      "aliases": [
+        "DASP"
+      ],
+      "definition": "Órgão criado pelo Decreto-Lei nº 579/1938 junto à Presidência da República para racionalizar repartições, estudar processos de trabalho e atuar na seleção e aperfeiçoamento de servidores federais. É um marco histórico da organização burocrática no Brasil.",
+      "contrast": "A reforma burocrática buscava regras, profissionalização e impessoalidade. A existência do DASP não significou que o patrimonialismo ou o clientelismo desapareceram.",
+      "cebraspeTrap": "Afirmar que o DASP foi criado pelo Plano Diretor de 1995 ou que introduziu o modelo gerencial de metas de resultados no Brasil.",
+      "example": "Uma repartição passa a selecionar pessoas por critérios técnicos e a registrar procedimentos: isso ilustra o esforço burocrático de padronização, sem provar que todo favorecimento acabou.",
+      "articleIds": [
+        "art-2e8a8f600b964d40"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Decreto-Lei nº 579/1938, arts. 1º e 2º",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/1937-1946/del0579.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-pdrae",
+      "term": "Plano Diretor da Reforma do Aparelho do Estado (PDRAE)",
+      "aliases": [
+        "PDRAE",
+        "Plano Diretor de 1995"
+      ],
+      "definition": "Plano de reforma administrativa aprovado em 1995 que distingue núcleo estratégico, atividades exclusivas, serviços não exclusivos e produção para o mercado. Relaciona cada setor a formas de propriedade e gestão e propõe ampliar o controle de resultados.",
+      "contrast": "O PDRAE é um documento de política administrativa, não uma lei que transferiu automaticamente serviços. A proposta combinava controle burocrático e gerencial, com intensidades distintas conforme o setor.",
+      "cebraspeTrap": "Tratar os quatro setores como categorias jurídicas obrigatórias ou concluir que serviços de saúde e ensino passaram necessariamente para organizações privadas.",
+      "example": "Uma universidade pública permanece estatal apesar de atuar em serviço social classificado pelo PDRAE como não exclusivo; o setor de atividade não determina sozinho a personalidade jurídica.",
+      "articleIds": [
+        "art-2e8a8f600b964d40"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Plano Diretor da Reforma do Aparelho do Estado, Presidência da República/MARE, 1995, seções 5 e 6",
+          "url": "https://www.biblioteca.presidencia.gov.br/publicacoes-oficiais/catalogo/fhc/plano-diretor-da-reforma-do-aparelho-do-estado-1995.pdf/view"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-publicizacao-pdrae",
+      "term": "Publicização no PDRAE",
+      "aliases": [
+        "publicização da execução de serviços não exclusivos"
+      ],
+      "definition": "Na proposta do PDRAE de 1995, publicização significava transferir a execução de serviços não exclusivos do aparelho estatal para organizações públicas não estatais, por formas próprias de parceria e com financiamento e controle públicos.",
+      "contrast": "Privatização envolve a transferência de atividade ou propriedade empresarial ao setor privado; terceirização contrata atividades específicas. Publicização, no sentido histórico do plano, envolve serviços não exclusivos e parceria com entidades públicas não estatais.",
+      "cebraspeTrap": "Afirmar que qualquer contrato de manutenção, concessão ou privatização de empresa estatal é uma publicização nos termos do PDRAE.",
+      "example": "Uma instituição social de pesquisa passa a executar atividades sob contrato de gestão com uma organização social: esse arranjo pode integrar a estratégia histórica de publicização.",
+      "articleIds": [
+        "art-2e8a8f600b964d40"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "PDRAE, 1995, serviços não exclusivos e publicização",
+          "url": "https://www.biblioteca.presidencia.gov.br/publicacoes-oficiais/catalogo/fhc/plano-diretor-da-reforma-do-aparelho-do-estado-1995.pdf/view"
+        },
+        {
+          "label": "Lei nº 9.637/1998, organizações sociais",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9637.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-contrato-desempenho",
+      "term": "Contrato de desempenho",
+      "aliases": [
+        "contrato de desempenho da Lei nº 13.934/2019"
+      ],
+      "definition": "Acordo da Lei nº 13.934/2019 entre supervisor e supervisionado da Administração federal para fixar metas, prazos, indicadores de qualidade e autonomias especiais. O art. 7º prevê vigência de um a cinco anos e publicação oficial do extrato como condição de eficácia.",
+      "contrast": "O contrato de gestão com organização social, da Lei nº 9.637/1998, envolve entidade privada qualificada; o termo de parceria com OSCIP segue a Lei nº 9.790/1999. O contrato de desempenho não se confunde com esses instrumentos.",
+      "cebraspeTrap": "Aplicar o limite de um a cinco anos ao contrato de gestão de agência executiva ou afirmar que metas criam liberdade para descumprir regras legais.",
+      "example": "Uma unidade federal pactua indicadores e recebe flexibilidades legais condicionadas a resultados; metas intermediárias descumpridas podem levar à suspensão motivada prevista no art. 10.",
+      "articleIds": [
+        "art-2e8a8f600b964d40"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 13.934/2019, arts. 1º a 3º, 7º e 10",
+          "url": "https://legis.senado.gov.br/norma/31808180/publicacao/31808789"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-agencia-executiva",
+      "term": "Agência executiva",
+      "aliases": [
+        "qualificação de agência executiva"
+      ],
+      "definition": "Qualificação federal de autarquia ou fundação que possui plano estratégico de reestruturação em andamento e contrato de gestão com o ministério supervisor, nos termos do art. 51 da Lei nº 9.649/1998. A qualificação ocorre por ato do Presidente da República.",
+      "contrast": "A agência executiva recebe qualificação para gestão e resultados; a agência reguladora federal é autarquia em regime especial com competência regulatória definida por lei. Não são duas denominações para a mesma espécie de entidade.",
+      "cebraspeTrap": "Supor que qualquer autarquia com metas vira agência executiva ou que a qualificação dobra todos os limites de qualquer modalidade licitatória.",
+      "example": "Uma autarquia federal qualificada pode aplicar, quando cabível, a duplicação específica dos limites de dispensa por valor prevista no art. 75, § 2º, da Lei nº 14.133/2021.",
+      "articleIds": [
+        "art-2e8a8f600b964d40"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.649/1998, arts. 51 e 52",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9649-27-maio-1998-372115-normaatualizada-pl.html"
+        },
+        {
+          "label": "Lei nº 14.133/2021, art. 75, § 2º",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-agencia-reguladora-federal",
+      "term": "Agência reguladora federal",
+      "aliases": [
+        "autarquia reguladora federal"
+      ],
+      "definition": "Autarquia sob regime especial disciplinada pela Lei nº 13.848/2019, com autonomia funcional, decisória, administrativa e financeira, ausência de subordinação hierárquica e dirigentes investidos em mandatos nos termos legais. Atua nas competências regulatórias e fiscalizatórias de sua lei específica.",
+      "contrast": "Autonomia decisória não equivale a ausência de prestação de contas, controle externo ou legalidade. A Lei nº 13.848/2019 é federal e não se aplica automaticamente a todas as agências estaduais e municipais.",
+      "cebraspeTrap": "Afirmar que a agência reguladora não presta contas ao TCU ou que seu dirigente pode ser exonerado livremente por conveniência política durante o mandato.",
+      "example": "Uma agência federal verifica o cumprimento de obrigações de concessionária: fiscalizar o contrato e editar regras técnicas são ações distintas, ambas limitadas por competência legal.",
+      "articleIds": [
+        "art-2e8a8f600b964d40"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 13.848/2019, arts. 1º e 3º",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2019/lei-13848-25-junho-2019-788523-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-governanca-publica-decreto",
+      "term": "Governança pública no Decreto nº 9.203/2017",
+      "aliases": [],
+      "definition": "Conjunto de mecanismos de liderança, estratégia e controle para avaliar, direcionar e monitorar a gestão. O Decreto nº 9.203/2017 estabelece a política de governança da administração direta, autárquica e fundacional do Poder Executivo federal.",
+      "contrast": "Governança orienta e monitora a gestão; gestão executa processos e administra recursos. Governabilidade expressa condições políticas para sustentar decisões e não é definida por esse decreto.",
+      "cebraspeTrap": "Afirmar que governança consiste apenas na execução de tarefas ou que esse decreto federal automaticamente vincula a Câmara como seu regimento interno.",
+      "example": "A direção define o resultado público esperado, recebe indicadores sobre a execução e decide corrigir um serviço que não atende parte da população.",
+      "articleIds": [
+        "art-23fe2441eab94f8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Decreto nº 9.203/2017, arts. 1º e 2º, I",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2017/decreto-9203-22-novembro-2017-785782-normaatualizada-pe.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-valor-publico",
+      "term": "Valor público",
+      "aliases": [],
+      "definition": "Produtos e resultados efetivos e úteis para necessidades de interesse público, capazes de produzir mudanças para a sociedade ou grupos destinatários legítimos, conforme o art. 2º, II, do Decreto nº 9.203/2017.",
+      "contrast": "Economizar recursos ou publicar muitas páginas não comprova, sozinho, que os cidadãos receberam benefício, que direitos foram respeitados ou que os grupos mais afetados foram alcançados.",
+      "cebraspeTrap": "Tratar a quantidade de serviços entregues como prova suficiente de que houve mudança efetiva e equitativa para todos os destinatários.",
+      "example": "Publicar relatórios é uma entrega; melhorar a capacidade das pessoas de encontrá-los e compreendê-los pode ser resultado com valor público.",
+      "articleIds": [
+        "art-23fe2441eab94f8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Decreto nº 9.203/2017, art. 2º, II",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2017/decreto-9203-22-novembro-2017-785782-normaatualizada-pe.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-triangulo-mark-moore",
+      "term": "Triângulo estratégico de Mark Moore",
+      "aliases": [],
+      "definition": "Modelo teórico de estratégia pública que examina conjuntamente o valor público pretendido, a legitimidade e o apoio para agir e a capacidade operacional para executar. A coerência entre os três eixos orienta decisões de política pública.",
+      "contrast": "Os eixos do modelo de Moore são distintos dos mecanismos liderança, estratégia e controle do art. 5º do Decreto nº 9.203/2017; não são três nomes para o mesmo conteúdo normativo.",
+      "cebraspeTrap": "Afirmar que capacidade técnica e recursos bastam para justificar uma política sem investigar necessidade pública, autorização e sustentação institucional.",
+      "example": "Antes de lançar serviço digital, o órgão avalia a utilidade social, a autorização necessária e a disponibilidade de equipes e infraestrutura.",
+      "articleIds": [
+        "art-23fe2441eab94f8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Mark Moore, On Creating Public Value, Harvard Kennedy School",
+          "url": "https://www.hks.harvard.edu/sites/default/files/centers/mrcbg/programs/cri/files/workingpaper_3_moore_khagram.pdf"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-mecanismos-governanca-9203",
+      "term": "Mecanismos de governança: liderança, estratégia e controle",
+      "aliases": [],
+      "definition": "O art. 5º do Decreto nº 9.203/2017 define liderança como condições humanas de integridade e competência, estratégia como direção e prioridades, e controle como processos para reduzir riscos e preservar legalidade e economicidade.",
+      "contrast": "Esses mecanismos podem operar simultaneamente e não são etapas cronológicas obrigatórias. Fiscalizar conformidade é parte possível do controle, mas não equivale ao sistema inteiro de governança.",
+      "cebraspeTrap": "Trocar um dos três mecanismos por execução ou afirmar que controle vem apenas depois de terminada toda atividade estratégica.",
+      "example": "Dirigentes designam responsabilidades, escolhem prioridades de acesso à informação e monitoram riscos e resultados do serviço.",
+      "articleIds": [
+        "art-23fe2441eab94f8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Decreto nº 9.203/2017, arts. 5º e 6º",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2017/decreto-9203-22-novembro-2017-785782-normaatualizada-pe.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-riscos-controles-9203",
+      "term": "Gestão de riscos e controles internos no Decreto nº 9.203/2017",
+      "aliases": [],
+      "definition": "Processo permanente de identificar, avaliar e gerenciar eventos que possam ameaçar objetivos. O art. 17 exige que riscos integrem o planejamento e que controles sejam proporcionais, considerando custo-benefício e responsabilidade da alta administração.",
+      "contrast": "Gestão de riscos produz segurança razoável, não certeza absoluta. Auditoria interna, no art. 18, avalia e presta consultoria independente, sem assumir a decisão gerencial.",
+      "cebraspeTrap": "Considerar que todo aumento do número de controles é melhor ou que o auditor passa a ser o responsável por dirigir a organização.",
+      "example": "Para evitar divulgação indevida de dados, o órgão identifica riscos, institui revisão proporcional, monitora incidentes e corrige falhas.",
+      "articleIds": [
+        "art-23fe2441eab94f8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Decreto nº 9.203/2017, arts. 2º, IV, 17 e 18",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2017/decreto-9203-22-novembro-2017-785782-normaatualizada-pe.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-accountability-transparencia",
+      "term": "Accountability",
+      "aliases": [],
+      "definition": "Dever institucional de prestar contas, explicar escolhas e permitir controle e responsabilização dentro das competências legais, distinguindo informação publicada, justificativa das decisões e apuração de eventuais irregularidades.",
+      "contrast": "Transparência disponibiliza informações; accountability exige também explicações e condições de fiscalização e responsabilização. Controle social não é atribuição constitucional do órgão de controle externo.",
+      "cebraspeTrap": "Afirmar que a simples publicação mensal de planilhas garante prestação de contas efetiva e responsabilização automática dos agentes públicos.",
+      "example": "Uma unidade publica gastos, fundamenta escolhas e responde a fiscalização: informações, justificativas e responsabilidades são dimensões distintas do processo.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "LAI, arts. 3º e 8º",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-dado-pessoal-lgpd",
+      "term": "Dado pessoal",
+      "aliases": [],
+      "definition": "Informação relacionada a pessoa natural identificada ou identificável, conforme o art. 5º, I, da LGPD. Abrange identificadores diretos e dados que, em conjunto com outras informações disponíveis, permitam reconhecer uma pessoa.",
+      "contrast": "Dado pessoal não é sinônimo de dado pessoal sensível. Informação pública também pode conter dado pessoal e precisa ter finalidade e hipótese de tratamento adequadas.",
+      "cebraspeTrap": "Concluir que matrícula funcional ou identificador de usuário deixa de ser dado pessoal apenas porque não inclui o nome por extenso.",
+      "example": "Uma planilha identifica servidor por matrícula associada ao cadastro institucional: a informação permite identificação e deve ser analisada sob a LGPD.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "LGPD, art. 5º, I",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-dado-pessoal-sensivel-lgpd",
+      "term": "Dado pessoal sensível",
+      "aliases": [],
+      "definition": "Dado pessoal que revela origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou organização das categorias legais, saúde, vida sexual, dados genéticos ou biométricos associados a pessoa natural, conforme art. 5º, II, da LGPD.",
+      "contrast": "CPF, salário ou endereço podem exigir proteção, mas não são automaticamente dados sensíveis. O tratamento de dados sensíveis depende das bases do art. 11, diferentes das bases gerais do art. 7º.",
+      "cebraspeTrap": "Afirmar que qualquer informação confidencial é sensível ou que o legítimo interesse do art. 7º serve, por si, como base para dados de saúde.",
+      "example": "Um diagnóstico médico ligado ao prontuário de pessoa identificável é sensível; o valor total de despesa pública não assume essa categoria só por constar no mesmo relatório.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "LGPD, arts. 5º, II, e 11",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-acesso-parcial-lai",
+      "term": "Acesso parcial à informação pública",
+      "aliases": [],
+      "definition": "Quando apenas parte de um documento público estiver legalmente protegida, a LAI assegura acesso à parte não sigilosa por certidão, extrato ou cópia com ocultação de trechos restritos, nos termos do art. 7º, § 2º.",
+      "contrast": "Ocultar trecho protegido é técnica de atendimento parcial; não é justificativa para negar o documento inteiro quando a separação é possível.",
+      "cebraspeTrap": "Afirmar que uma única célula com dado de saúde torna sigilosa toda uma planilha sobre gastos públicos, sem examinar separação de conteúdo.",
+      "example": "O órgão fornece valores e datas de contratos, ocultando apenas dados médicos identificáveis sem interesse público prevalente para divulgação.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "LAI, art. 7º, § 2º",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-prazo-resposta-lai",
+      "term": "Prazo de resposta ao pedido LAI",
+      "aliases": [],
+      "definition": "O art. 11 da LAI determina acesso imediato à informação disponível. Se não for possível, prevê resposta em até vinte dias, prorrogáveis por dez dias com justificativa expressa e ciência do interessado.",
+      "contrast": "Prazos de resposta de vinte mais dez dias não são os prazos de classificação reservada, secreta e ultrassecreta nem o prazo de acesso do titular pela LGPD, art. 19.",
+      "cebraspeTrap": "Afirmar que o órgão pode aguardar vinte dias para responder qualquer pedido simples ou que a prorrogação é automática e dispensa justificativa.",
+      "example": "O interessado pede cópia de contrato já digitalizado: o acesso deve ser imediato se disponível, sem exigir aguardar o fim do prazo máximo.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "LAI, art. 11, caput e §§ 1º e 2º",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-protecao-informacoes-pessoais-lai",
+      "term": "Proteção de informações pessoais na LAI",
+      "aliases": [],
+      "definition": "O art. 31 da LAI protege informações pessoais relacionadas à intimidade, vida privada, honra e imagem com restrição por até cem anos desde a produção, independente de classificação de sigilo, ressalvadas hipóteses legais de acesso.",
+      "contrast": "O limite de cem anos não é quarto grau de sigilo e não se aplica de modo automático a qualquer nome ou CPF presente em documento de interesse público.",
+      "cebraspeTrap": "Afirmar que valores de despesas públicas precisam permanecer ocultos por cem anos sempre que houver o nome de um servidor na planilha.",
+      "example": "Em relatório de fiscalização, dados de saúde identificáveis recebem proteção específica; valores públicos podem ser fornecidos com ocultação dos trechos protegidos.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "LAI, art. 31",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12527-18-novembro-2011-611802-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-recursos-lai-camara",
+      "term": "Recurso de acesso à informação na Câmara",
+      "aliases": [],
+      "definition": "Procedimento de contestação de negativa de acesso disciplinado pelo Ato da Mesa nº 45/2012, arts. 12 a 15, com vias próprias para matérias administrativas e legislativas e prazo de dez dias da ciência da decisão para recorrer.",
+      "contrast": "A CGU é instância recursal do Executivo federal nas hipóteses legais; ela não constitui terceira instância universal para negativas da Câmara dos Deputados.",
+      "cebraspeTrap": "Encaminhar automaticamente à CGU pedido de recurso contra informação legislativa negada por órgão da Câmara, ignorando o Ato da Mesa e as instâncias institucionais.",
+      "example": "Negativa de informação administrativa é levada à autoridade hierarquicamente superior; matéria legislativa segue as autoridades e colegiados definidos no ato.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Ato da Mesa nº 45/2012, arts. 12 a 15",
+          "url": "https://www2.camara.leg.br/legin/int/atomes/2012/atodamesa-45-16-julho-2012-773823-normaatualizada-cd-mesa.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-incidente-relevante-anpd",
+      "term": "Incidente de segurança com risco ou dano relevante",
+      "aliases": [],
+      "definition": "Incidente confirmado que afete dados pessoais e possa produzir risco ou dano relevante aos titulares. A Resolução CD/ANPD nº 15/2024, art. 5º, exige possibilidade de lesão significativa e envolvimento de categoria especificada, como dados sensíveis, autenticação ou larga escala.",
+      "contrast": "Vulnerabilidade identificada sem ocorrência não é incidente confirmado. Nem todo incidente exige comunicação, mas todos os riscos devem ser analisados e tratados com medidas proporcionais.",
+      "cebraspeTrap": "Afirmar que qualquer erro técnico deve ser comunicado automaticamente ou que o controlador pode aguardar vinte dias úteis antes da primeira comunicação obrigatória.",
+      "example": "Exposição confirmada de senhas vinculadas a titulares pode demandar comunicação à ANPD e aos afetados no prazo geral de três dias úteis.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Resolução CD/ANPD nº 15/2024, arts. 3º a 10",
+          "url": "https://bibliotecadigital.mj.gov.br/bitstream/1/12879/2/RES_ANPD_2024_15.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-encarregado-lgpd",
+      "term": "Encarregado pelo tratamento de dados pessoais",
+      "aliases": [],
+      "definition": "Pessoa indicada para atuar como canal de comunicação entre agentes de tratamento, titulares e a ANPD, conforme LGPD art. 5º, VIII, com redação da Lei nº 15.352/2026; a indicação pelo controlador segue o art. 41 e as regras da Resolução CD/ANPD nº 18/2024.",
+      "contrast": "A redação de 2026 menciona controlador e operador na definição. A indicação por operador é facultativa segundo o art. 6º da resolução, enquanto o controlador tem dever legal sujeito às dispensas aplicáveis.",
+      "cebraspeTrap": "Concluir que a atualização da definição em 2026 tornou obrigatória a indicação de encarregado por todos os operadores sem observar o regulamento.",
+      "example": "A Câmara indica encarregado para orientar a instituição e receber comunicações sobre dados; a empresa operadora pode nomear encarregado por boa prática.",
+      "articleIds": [
+        "art-2ca37017208841b8"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "LGPD, arts. 5º, VIII, e 41",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-nova-governanca-publica-npg",
+      "term": "Nova Governança Pública (New Public Governance)",
+      "definition": "Perspectiva de administração e gestão pública sintetizada por Stephen P. Osborne em 2006, voltada a políticas e serviços produzidos em ambientes plurais por organizações interdependentes, com atenção às relações contínuas, à confiança e aos resultados coletivos.",
+      "contrast": "Nova Governança Pública não elimina a burocracia nem a New Public Management. O foco passa a incluir coordenação entre organizações e efetividade social, para além de cumprimento de regras e desempenho isolado de unidades.",
+      "cebraspeTrap": "Afirmar que NPG é uma lei brasileira obrigatória, que extingue contratos de desempenho ou que qualquer terceirização comprova uma rede cooperativa.",
+      "example": "Um serviço de dados legislativos depende de padrões e correções de diferentes instituições: metas internas não bastam sem coordenação do conjunto.",
+      "sources": [
+        {
+          "label": "Osborne, The New Public Governance?, 2006",
+          "url": "https://doi.org/10.1080/14719030600853022"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-b72a64e019f34c8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-estado-plural-pluralista-osborne",
+      "term": "Estado plural e pluralista em Osborne",
+      "definition": "Na explicação de Osborne sobre Nova Governança Pública, Estado plural envolve múltiplas organizações interdependentes na prestação de serviços públicos; Estado pluralista envolve diferentes processos e interesses influenciando a formulação das políticas.",
+      "contrast": "Pluralidade de prestadores não é idêntica à pluralidade de posições e processos de decisão. A presença de muitos fornecedores não assegura participação democrática ou poder decisório compartilhado.",
+      "cebraspeTrap": "Tratar as expressões plural e pluralista como termos necessariamente sinônimos ou concluir que a NPG exige unanimidade de todos os atores envolvidos.",
+      "example": "Vários órgãos alimentam uma base de dados pública: pluralidade na prestação. Grupos e processos distintos influenciam prioridades legislativas: pluralismo na decisão.",
+      "sources": [
+        {
+          "label": "Osborne, The New Public Governance?, 2006, discussão de plural/pluralist state",
+          "url": "https://doi.org/10.1080/14719030600853022"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-b72a64e019f34c8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-governanca-compartilhada-rede",
+      "term": "Governança compartilhada pelos participantes da rede",
+      "definition": "Um dos três tipos analíticos de Provan e Kenis (2008): os participantes da rede coordenam decisões coletivamente, sem uma organização coordenadora exclusiva ou entidade administrativa criada apenas para dirigir a rede.",
+      "contrast": "A governança compartilhada é mais plausível em redes com poucos membros, confiança distribuída e acordo elevado sobre objetivos; não é requisito obrigatório da Nova Governança Pública.",
+      "cebraspeTrap": "Afirmar que toda rede colaborativa precisa de autoridade central única ou que a forma compartilhada se torna mais eficiente necessariamente à medida que cresce o número de participantes.",
+      "example": "Três unidades públicas com objetivo comum e rotina estável definem diretamente padrões de atualização, responsáveis e formas de resolver conflitos.",
+      "sources": [
+        {
+          "label": "Provan e Kenis, Modes of Network Governance, 2008",
+          "url": "https://doi.org/10.1093/jopart/mum015"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-b72a64e019f34c8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-organizacao-lider-rede",
+      "term": "Governança de rede por organização líder",
+      "definition": "Forma de coordenação descrita por Provan e Kenis (2008) em que um dos participantes da rede assume a condução das atividades e das decisões da rede, oferecendo coordenação central sem criar uma entidade independente para esse fim.",
+      "contrast": "Difere da governança compartilhada, em que todos os membros coordenam diretamente, e da organização administrativa da rede, em que há entidade específica para coordenar. A organização líder não detém automaticamente competência legal sobre outros órgãos.",
+      "cebraspeTrap": "Interpretar a liderança da rede como transferência automática de poderes legais de todos os participantes ou ausência de obrigação de prestação de contas.",
+      "example": "Um dos órgãos integrantes organiza calendário e padrões conjuntos, enquanto cada parceiro continua responsável por seus atos e dados.",
+      "sources": [
+        {
+          "label": "Provan e Kenis, Modes of Network Governance, 2008",
+          "url": "https://doi.org/10.1093/jopart/mum015"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-b72a64e019f34c8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-organizacao-administrativa-rede",
+      "term": "Organização administrativa da rede (NAO)",
+      "definition": "Categoria analítica de Provan e Kenis (2008), chamada Network Administrative Organization, na qual uma entidade específica coordena atividades, decisões e relações entre organizações participantes de uma rede.",
+      "contrast": "NAO não é espécie de autarquia, órgão ou pessoa jurídica criada por lei brasileira. Seu desenho jurídico depende dos instrumentos e competências aplicáveis, e sua estrutura adiciona custos de coordenação.",
+      "cebraspeTrap": "Afirmar que toda NAO é necessariamente autarquia federal ou que sua criação dispensa fundamentação normativa e contratos quando exigidos pelo regime jurídico.",
+      "example": "Uma rede ampla designa estrutura administrativa própria para administrar dados, acompanhar acordos e mediar conflitos entre parceiros.",
+      "sources": [
+        {
+          "label": "Provan e Kenis, Modes of Network Governance, 2008",
+          "url": "https://doi.org/10.1093/jopart/mum015"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-b72a64e019f34c8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-contingencias-governanca-rede",
+      "term": "Condições de adequação dos modelos de governança de rede",
+      "definition": "Provan e Kenis (2008) examinam confiança entre participantes, número de organizações, consenso sobre objetivos e necessidade de competências em nível de rede para avaliar quando formas compartilhadas ou coordenadas podem funcionar melhor.",
+      "contrast": "As quatro condições não formam lei universal nem garantem sucesso. Redes pequenas e confiáveis podem coordenar-se diretamente; redes maiores ou mais complexas podem precisar de estruturas estáveis de articulação.",
+      "cebraspeTrap": "Presumir que uma rede numerosa deve sempre ser governada igualmente por todos ou que aumentar estruturas coordenadoras garante impacto sem considerar contexto.",
+      "example": "Uma rede de poucos parceiros com confiança mútua usa coordenação direta; ao crescer e depender de sistemas complexos pode necessitar de coordenação especializada.",
+      "sources": [
+        {
+          "label": "Provan e Kenis, Modes of Network Governance, 2008, contingências",
+          "url": "https://doi.org/10.1093/jopart/mum015"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-b72a64e019f34c8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-governanca-colaborativa-ansell-gash",
+      "term": "Governança colaborativa em Ansell e Gash",
+      "definition": "Modelo de governança colaborativa estudado por Ansell e Gash (2008) que considera condições iniciais, desenho institucional, liderança facilitadora e processo colaborativo com diálogo, construção de confiança, compromisso e entendimento compartilhado.",
+      "contrast": "Um fórum colaborativo de decisão conjunta não é idêntico a qualquer rede interorganizacional ou a uma simples consulta pública. A participação de interessados não transfere automaticamente competências decisórias legais.",
+      "cebraspeTrap": "Afirmar que participação formal por si elimina assimetrias de poder ou que todo conflito precisa resultar em consenso para que se reconheça cooperação entre instituições.",
+      "example": "Um fórum de aperfeiçoamento do acesso à informação inclui públicos diversos, regras transparentes e liderança mediadora, registra conflitos e testa resultados antes de novas decisões.",
+      "sources": [
+        {
+          "label": "Ansell e Gash, Collaborative Governance in Theory and Practice, 2008",
+          "url": "https://doi.org/10.1093/jopart/mum032"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-b72a64e019f34c8d"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-rede-cooperacao-interinstitucional",
+      "term": "Rede de cooperação interinstitucional",
+      "definition": "Relações estáveis entre organizações que conservam competências e recursos próprios, mas coordenam ações ou informações por depender umas das outras para alcançar um objetivo de interesse público. A rede não é, por definição, pessoa jurídica nem modalidade de contrato.",
+      "contrast": "Reunião isolada, contrato de fornecimento e redistribuição de tarefas dentro de uma entidade não comprovam, isoladamente, governança em rede. É preciso verificar dependências e coordenação continuada.",
+      "cebraspeTrap": "Afirmar que a rede substitui a personalidade jurídica dos órgãos ou elimina suas hierarquias e controles internos.",
+      "example": "Diversas instituições combinam padrões de dados, responsabilidades de atualização e procedimentos para corrigir discrepâncias em informações de um serviço público.",
+      "sources": [
+        {
+          "label": "Provan e Kenis, Modes of Network Governance, 2008",
+          "url": "https://doi.org/10.1093/jopart/mum015"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-c59173b20e684daf"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-articulacao-interinstitucional",
+      "term": "Articulação interinstitucional",
+      "definition": "Atividade de reconhecer dependências e construir acordos, interfaces, rotinas e formas de resolução de conflito entre instituições com atribuições distintas, visando coordenar a realização de uma política ou serviço público.",
+      "contrast": "Articular órgãos não é, por si só, descentralizar a atividade, desconcentrar competências ou delegar poderes legais. Cada alteração jurídica exige fundamento e procedimento próprios.",
+      "cebraspeTrap": "Concluir que quem coordena tecnicamente uma rede automaticamente pode ordenar despesas, aplicar sanções ou decidir o sigilo das informações mantidas por outros órgãos.",
+      "example": "Equipes de órgãos diferentes definem o formato de um campo de dados e escalonam divergências à unidade formalmente responsável por cada registro.",
+      "sources": [
+        {
+          "label": "Provan e Kenis, Modes of Network Governance, 2008",
+          "url": "https://doi.org/10.1093/jopart/mum015"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-c59173b20e684daf"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-acordo-cooperacao-tecnica-11531",
+      "term": "Acordo de cooperação técnica do Decreto nº 11.531/2023",
+      "definition": "Instrumento de cooperação do regime do Decreto nº 11.531/2023 para executar ação de interesse recíproco em mútua colaboração, a título gratuito, sem transferência de recursos ou doação de bens, com objeto e condições definidos de comum acordo entre as partes.",
+      "contrast": "Diferencia-se do acordo de adesão do mesmo decreto, em que as condições são previamente fixadas, e do acordo de cooperação com OSC da Lei nº 13.019/2014, sujeito a regime próprio.",
+      "cebraspeTrap": "Tratar o ACT como convênio com repasse financeiro obrigatório ou supor que o decreto do Executivo federal vale automaticamente como regulamento interno de cooperação da Câmara.",
+      "example": "Dois órgãos abrangidos pelo regime negociam responsabilidades e fluxo de informações para integrar serviços, sem repasse financeiro e com obrigações pactuadas.",
+      "sources": [
+        {
+          "label": "Decreto nº 11.531/2023, arts. 1º, 2º, XIII, 24 e 25",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2023/decreto-11531-16-maio-2023-794191-normaatualizada-pe.html"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-c59173b20e684daf"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-acordo-adesao-11531",
+      "term": "Acordo de adesão para cooperação do Decreto nº 11.531/2023",
+      "definition": "Instrumento gratuito de cooperação do Decreto nº 11.531/2023, sem transferência de recursos ou bens, em que objeto e condições são previamente definidos pela entidade federal responsável pela política e aceitos pelo participante que adere.",
+      "contrast": "No acordo de cooperação técnica do mesmo decreto, as partes ajustam juntas condições e objeto. Acordo de adesão de cooperação não equivale a contrato de adesão para permissão de serviço público.",
+      "cebraspeTrap": "Afirmar que todo acordo de adesão resulta da negociação individual de todas as cláusulas ou que seu nome implica contratação de fornecedor privado.",
+      "example": "Um programa federal disponibiliza condições padrão de intercâmbio de dados e órgão participante adere aos termos previstos, se cumprir os requisitos jurídicos.",
+      "sources": [
+        {
+          "label": "Decreto nº 11.531/2023, arts. 2º, XIV, e 24, II",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2023/decreto-11531-16-maio-2023-794191-normaatualizada-pe.html"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-c59173b20e684daf"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-acordo-cooperacao-osc-mrosc",
+      "term": "Acordo de cooperação com OSC na Lei nº 13.019/2014",
+      "definition": "Instrumento de parceria entre Administração e organização da sociedade civil no Marco Regulatório das Organizações da Sociedade Civil para finalidades de interesse público e recíproco sem transferência de recursos financeiros, observados os requisitos da Lei nº 13.019/2014.",
+      "contrast": "Não se confunde com o ACT previsto no Decreto nº 11.531/2023, cujo art. 1º, parágrafo único, expressamente afasta os acordos de cooperação sujeitos ao regime da Lei nº 13.019/2014.",
+      "cebraspeTrap": "Aplicar automaticamente às OSCs o procedimento do ACT de órgãos federais ou afirmar que o acordo de cooperação do MROSC exige sempre transferência financeira.",
+      "example": "A administração e uma organização da sociedade civil pactuam ação pública de cooperação sem repasse financeiro, examinando os requisitos próprios do MROSC.",
+      "sources": [
+        {
+          "label": "Lei nº 13.019/2014, arts. 2º e 16 e seguintes, regime de parceria",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13019.htm"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-c59173b20e684daf",
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-consorcio-publico-11107",
+      "term": "Consórcio público na Lei nº 11.107/2005",
+      "definition": "Arranjo formal de cooperação federativa entre entes da Federação, constituído por contrato de consórcio segundo a Lei nº 11.107/2005. Pode adquirir personalidade jurídica de direito público como associação pública ou de direito privado nos requisitos legais.",
+      "contrast": "A rede interorganizacional em sentido teórico não é necessariamente pessoa jurídica; um consórcio público formal tem procedimentos constitutivos e regime jurídico definidos em lei.",
+      "cebraspeTrap": "Afirmar que toda rede tem personalidade jurídica de consórcio ou que o consórcio público é composto livremente por empresas particulares sem entes federativos.",
+      "example": "Municípios constituem consórcio para desenvolver serviço de interesse comum, com protocolo de intenções e ratificação conforme o regime legal.",
+      "sources": [
+        {
+          "label": "Lei nº 11.107/2005, arts. 1º, 3º, 5º e 6º",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-c59173b20e684daf"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-responsabilidade-coordenacao-rede",
+      "term": "Responsabilidade e controle em rede de cooperação",
+      "definition": "Definição de quais instituições devem decidir, executar, corrigir falhas e prestar contas por cada ato na cooperação interorganizacional, com procedimentos de rastreabilidade, avaliação do resultado conjunto e respeito às competências legais.",
+      "contrast": "Objetivo público compartilhado não implica solidariedade jurídica automática entre todos os parceiros, nem transfere ao coordenador da rede o poder de aplicar sanções ou divulgar dados sigilosos.",
+      "cebraspeTrap": "Concluir que a coordenação horizontal permite afastar LAI, LGPD, contratos e responsabilidades formais dos participantes.",
+      "example": "A coordenação registra divergência em dados; o órgão que mantém a base corrige os registros, e a autoridade competente responde pela publicação e pelo atendimento à LAI.",
+      "sources": [
+        {
+          "label": "LGPD, arts. 23, 25 e 26, compartilhamento e responsabilidades",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        },
+        {
+          "label": "Provan e Kenis, 2008, governança de redes",
+          "url": "https://doi.org/10.1093/jopart/mum015"
+        }
+      ],
+      "aliases": [],
+      "articleIds": [
+        "art-c59173b20e684daf"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-coproducao-servicos",
+      "term": "Coprodução de serviços públicos",
+      "definition": "Articulação de contribuições substanciais de profissionais e usuários ou comunidades na produção de bens ou serviços públicos, como conhecimento, trabalho e capacidades em etapas do serviço.",
+      "contrast": "Uma enquete sem influência efetiva não prova coprodução; os autores divergem sobre a inclusão do codesenho sem execução. O dever estatal de prestar serviços permanece.",
+      "cebraspeTrap": "Afirmar que toda pesquisa de opinião é coprodução ou que cidadãos voluntários podem substituir compulsoriamente servidores.",
+      "example": "Usuários e técnicos mantêm juntos glossário acessível, com decisões institucionais e verificação técnica preservadas.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Ostrom (1996), Crossing the Great Divide",
+          "url": "https://doi.org/10.1016/0305-750X(96)00023-X"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-matriz-bovaird",
+      "term": "Matriz de coprodução de Bovaird",
+      "definition": "Modelo acadêmico que cruza quem planeja e quem entrega: profissionais, profissionais com usuários ou só usuários. Comporta oito configurações e uma combinação não aplicável.",
+      "contrast": "Prestação puramente profissional é caso tradicional de comparação, não coprodução plena; a matriz trata de papéis produtivos e não de poder político.",
+      "cebraspeTrap": "Afirmar que os oito tipos são figuras jurídicas ou degraus da escada de Arnstein.",
+      "example": "Usuários participam do planejamento da interface e também ajudam na manutenção, aproximando-se de coprodução plena.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Bovaird (2007), Beyond Engagement and Participation",
+          "url": "https://doi.org/10.1111/j.1540-6210.2007.00773.x"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-codesenho-coentrega",
+      "term": "Codesenho e coentrega",
+      "definition": "Codesenho incorpora contribuição efetiva de usuários para projetar o serviço; coentrega envolve a contribuição na execução. Podem acontecer separadamente ou em conjunto.",
+      "contrast": "Consultar preferências é diferente de construir soluções conjuntamente; codesenho não garante coentrega nem altera competência administrativa.",
+      "cebraspeTrap": "Afirmar que todo teste de protótipo concede ao usuário poder final de publicação ou comprova manutenção continuada.",
+      "example": "Grupo revisa nomes de seções com técnicos e depois pode colaborar na atualização de glossário, sob supervisão.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Nabatchi, Sancino e Sicilia (2017), Varieties of Participation",
+          "url": "https://doi.org/10.1111/puar.12765"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-quatro-fases-nabatchi",
+      "term": "Quatro fases da coprodução em Nabatchi e colaboradores",
+      "definition": "Nabatchi, Sancino e Sicilia (2017) distinguem co-commissioning, escolha de prioridades, co-design, desenho, co-delivery, entrega e co-assessment, avaliação, cruzados com três níveis de participação.",
+      "contrast": "As quatro fases são categorias analíticas e não rito jurídico obrigatório; colaborar na avaliação não significa ter participado da execução.",
+      "cebraspeTrap": "Afirmar que todas as quatro fases precisam sempre ocorrer ou que qualquer consulta prova participação substantiva.",
+      "example": "Cidadãos ajudam a priorizar serviço, projetar interface, testar entrega e avaliar efeitos, em momentos distintos.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Nabatchi, Sancino e Sicilia (2017), Varieties of Participation",
+          "url": "https://doi.org/10.1111/puar.12765"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-escada-arnstein",
+      "term": "Escada de participação de Arnstein",
+      "definition": "Tipologia de oito níveis de Sherry Arnstein, de manipulação, terapia, informação, consulta, pacificação, parceria, poder delegado até controle cidadão, segundo a influência sobre decisões.",
+      "contrast": "Mede poder nas decisões e não o volume de trabalho operacional; delegação no modelo não equivale automaticamente à delegação jurídica de competência.",
+      "cebraspeTrap": "Afirmar que muitas reuniões ou oficinas demonstram necessariamente controle cidadão sobre a política.",
+      "example": "A instituição consulta pessoas mas conserva a decisão, nível distinto de uma parceria com poder negociado.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Arnstein (1969), A Ladder of Citizen Participation",
+          "url": "https://doi.org/10.1080/01944366908977225"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-conselho-usuarios-13460",
+      "term": "Conselhos de usuários da Lei 13.460/2017",
+      "definition": "Órgãos consultivos para acompanhar serviços, participar de avaliações, propor melhorias e contribuir para diretrizes de atendimento, conforme arts. 18 a 22 da Lei 13.460/2017.",
+      "contrast": "Representatividade e pluralidade devem ser observadas; o conselho não substitui competência de autoridade administrativa para contratar ou impor sanções.",
+      "cebraspeTrap": "Afirmar que todo membro de conselho recebe automaticamente competência decisória ou que somente o Executivo pode regular seus conselhos.",
+      "example": "Um conselho examina problemas de atendimento, recomenda mudanças e acompanha melhorias, mantendo sua natureza consultiva.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Lei 13.460/2017, direitos e avaliação dos usuários",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13460-26-junho-2017-785098-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-avaliacao-servicos-13460",
+      "term": "Avaliação continuada de serviços: Lei 13.460/2017",
+      "definition": "O art. 23 exige avaliar satisfação, qualidade, prazos, manifestações e medidas de melhoria, com pesquisa ao menos anual ou outro método com significância estatística e publicação dos resultados.",
+      "contrast": "Pesquisa de satisfação é avaliação; não demonstra por si só codesenho, coprodução da entrega, representatividade ou efeito causal da política.",
+      "cebraspeTrap": "Afirmar que contar respostas basta para demonstrar inclusão e resultados de serviço público.",
+      "example": "Órgão avalia satisfação e cumprimento de prazos por perfis de usuários, publica resultados e reorienta o atendimento.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Lei 13.460/2017, direitos e avaliação dos usuários",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13460-26-junho-2017-785098-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-acessibilidade-digital-lbi",
+      "term": "Acessibilidade de sítios governamentais: art. 63 da LBI",
+      "definition": "A Lei 13.146/2015, art. 63, obriga acessibilidade nos sítios de órgãos de governo para pessoas com deficiência, observadas diretrizes e boas práticas de acessibilidade.",
+      "contrast": "O codesenho com pessoas com deficiência ajuda a detectar barreiras, mas a obrigação legal não depende da participação voluntária delas.",
+      "cebraspeTrap": "Afirmar que o site pode continuar inacessível se não houver voluntários para testar o serviço.",
+      "example": "Órgão mantém portal acessível e usa testes inclusivos como apoio adicional a um dever já existente.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Lei 13.146/2015, art. 63, acessibilidade digital",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-riscos-coproducao",
+      "term": "Riscos de exclusão e transferência de custos na coprodução",
+      "definition": "Problemas de coprodução quando grupos com mais tempo monopolizam o processo, usuários assumem custos de serviços obrigatórios, dados pessoais ficam expostos ou responsabilidades são indefinidas.",
+      "contrast": "Economia no orçamento interno não demonstra economia social nem valor público; avaliar tempo dos participantes, acessibilidade e distribuição de benefícios.",
+      "cebraspeTrap": "Afirmar que substituir trabalho profissional por trabalho gratuito sempre aumenta eficiência e equidade.",
+      "example": "Projeto exige que usuários mantenham informação pública sem apoio, excluindo quem não tem tempo nem internet.",
+      "aliases": [],
+      "articleIds": [
+        "art-ae41d8c6920f4b57"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "sources": [
+        {
+          "label": "Bovaird (2007), Beyond Engagement and Participation",
+          "url": "https://doi.org/10.1111/j.1540-6210.2007.00773.x"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-ppp-lei-11079",
+      "term": "Parceria público-privada na Lei nº 11.079/2004",
+      "aliases": [],
+      "definition": "Contrato de concessão patrocinada ou administrativa sujeito aos requisitos específicos de valor, duração, objeto e repartição de riscos da Lei nº 11.079/2004.",
+      "contrast": "Uma concessão comum ou um contrato de aquisição não constituem necessariamente PPP no sentido jurídico.",
+      "cebraspeTrap": "Toda compra pública de serviço privado já configura PPP.",
+      "example": "Projeto de serviço continuado que adota a estrutura legal de concessão e remuneração própria da PPP.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 11.079/2004, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-11079-30-dezembro-2004-535279-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-ppp-patrocinada",
+      "term": "Concessão patrocinada de PPP",
+      "aliases": [],
+      "definition": "Concessão de serviço público ou obra pública que reúne tarifa paga por usuários e contraprestação pecuniária adicional do parceiro público, segundo o art. 2º, § 1º, da Lei nº 11.079/2004.",
+      "contrast": "Concessão comum não tem a contraprestação pecuniária adicional, e concessão administrativa possui outro critério definidor.",
+      "cebraspeTrap": "Basta cobrar tarifa dos usuários para que toda concessão seja patrocinada.",
+      "example": "Serviço concedido recebe tarifa dos usuários e pagamento adicional da Administração nas condições legais.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 11.079/2004, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-11079-30-dezembro-2004-535279-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-ppp-administrativa",
+      "term": "Concessão administrativa de PPP",
+      "aliases": [],
+      "definition": "Modalidade de concessão em que a Administração é usuária direta ou indireta do serviço, inclusive com obra ou instalação de bens, nos termos do art. 2º, § 2º, da Lei nº 11.079.",
+      "contrast": "O fato de a Administração usar software contratado não faz dessa compra uma concessão administrativa de PPP.",
+      "cebraspeTrap": "Qualquer contrato de serviço usado pelo órgão é uma PPP administrativa.",
+      "example": "Projeto de prestação continuada é estruturado como concessão para serviço de que a Administração é usuária.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 11.079/2004, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-11079-30-dezembro-2004-535279-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-ppp-valor-prazo-objeto",
+      "term": "Requisitos de valor, prazo e objeto em PPP",
+      "aliases": [],
+      "definition": "A Lei nº 11.079/2004 veda PPP com valor inferior a R$ 10 milhões, serviço inferior a cinco anos ou objeto único de mão de obra, equipamentos ou obra; o prazo máximo é de 35 anos, inclusive prorrogações.",
+      "contrast": "Cumprir os pisos de valor e duração não basta quando a estrutura do contrato não constitui concessão patrocinada ou administrativa.",
+      "cebraspeTrap": "Comprar apenas equipamentos por R$ 12 milhões pode ser PPP por superar o limite de valor.",
+      "example": "Uma contratação de serviço por quatro anos não atende à duração mínima da PPP, ainda que o valor seja elevado.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 11.079/2004, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2004/lei-11079-30-dezembro-2004-535279-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-mrosc-termo-colaboracao",
+      "term": "Termo de colaboração do MROSC",
+      "aliases": [],
+      "definition": "Parceria entre Administração e organização da sociedade civil elegível proposta pela Administração e com transferência de recursos financeiros, segundo a Lei nº 13.019/2014.",
+      "contrast": "O termo de fomento nasce de proposta da OSC, e o acordo de cooperação não envolve repasse financeiro.",
+      "cebraspeTrap": "Termo de colaboração e fomento se distinguem apenas pelo montante de recursos.",
+      "example": "O órgão propõe atividade de formação cidadã financiada por repasse público a OSC apta.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 13.019/2014, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13019-31-julho-2014-779123-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-mrosc-termo-fomento",
+      "term": "Termo de fomento do MROSC",
+      "aliases": [],
+      "definition": "Parceria proposta por organização da sociedade civil elegível e com transferência de recursos financeiros da Administração, nos termos do art. 2º, VIII, da Lei nº 13.019/2014.",
+      "contrast": "A proposta de termo de colaboração parte da Administração; termo de parceria é próprio do regime de OSCIP.",
+      "cebraspeTrap": "Uma OSC pode receber recursos sem cumprir os requisitos de seleção e prestação de contas.",
+      "example": "Associação propõe programa de formação com repasse e plano de trabalho submetido ao procedimento legal.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 13.019/2014, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13019-31-julho-2014-779123-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-mrosc-chamamento-art29",
+      "term": "Chamamento público e art. 29 do MROSC",
+      "aliases": [],
+      "definition": "Termos de colaboração e fomento em regra exigem chamamento, salvo exceções. O art. 29 prevê acordo de cooperação sem chamamento, exceto quando envolve comodato, doação ou compartilhamento patrimonial.",
+      "contrast": "Dispensa de chamamento não elimina as exigências de formalização, fiscalização e controle da parceria.",
+      "cebraspeTrap": "Acordo de cooperação nunca exige chamamento público, mesmo com doação de bens.",
+      "example": "Cooperação sem dinheiro pode ter chamamento caso envolva compartilhamento de recurso patrimonial.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 13.019/2014, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13019-31-julho-2014-779123-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-os-contrato-gestao-9637",
+      "term": "Organização social (OS) e contrato de gestão",
+      "aliases": [],
+      "definition": "Entidade privada sem fins lucrativos qualificada conforme Lei nº 9.637/1998, que celebra contrato de gestão com programa de trabalho, metas, indicadores e supervisão para atividades legalmente previstas.",
+      "contrast": "Contrato de gestão de OS não é termo de parceria de OSCIP nem aquisição ordinária pela Lei nº 14.133/2021.",
+      "cebraspeTrap": "Selecionar uma OS dispensa publicidade e critérios objetivos, segundo o STF.",
+      "example": "Organização qualificada executa atividade cultural com metas e presta contas ao órgão supervisor.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.637/1998, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1998/lei-9637-15-maio-1998-372244-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-oscip-termo-parceria-9790",
+      "term": "OSCIP e termo de parceria",
+      "aliases": [],
+      "definition": "OSCIP é qualificação legal para entidade privada sem fins lucrativos com requisitos como funcionamento regular de três anos, que pode celebrar termo de parceria conforme Lei nº 9.790/1999.",
+      "contrast": "Uma OS não pode ser qualificada também como OSCIP pelo art. 2º, IX, e termo de parceria difere de termo de fomento do MROSC.",
+      "cebraspeTrap": "Qualquer associação com finalidade social é OSCIP desde a sua constituição.",
+      "example": "Entidade solicita qualificação após três anos de funcionamento e, se aprovada, pode firmar termo de parceria.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.790/1999, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9790-23-marco-1999-349541-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-mrosc-exclusoes-os-oscip",
+      "term": "Exclusão dos instrumentos de OS e OSCIP do MROSC",
+      "aliases": [],
+      "definition": "O art. 3º, III e VI, da Lei nº 13.019/2014 exclui de suas exigências contratos de gestão de OS e termos de parceria de OSCIP quando atendidos os requisitos das leis especiais.",
+      "contrast": "A exclusão se refere aos instrumentos especiais regulares, não a qualquer relacionamento de terceiro setor com o Estado.",
+      "cebraspeTrap": "Todo contrato de gestão de OS deve adotar as regras de chamamento do termo de fomento.",
+      "example": "Contrato de gestão regular segue as condições da Lei nº 9.637/1998 e princípios constitucionais.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 13.019/2014, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13019-31-julho-2014-779123-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-mrosc-terceiro-setor-osc",
+      "term": "Terceiro setor, OSC e qualificações especiais",
+      "aliases": [],
+      "definition": "Terceiro setor designa em geral organizações privadas voltadas a fins sociais. A definição legal de OSC abrange entidades privadas sem fins lucrativos e certas cooperativas e organizações religiosas.",
+      "contrast": "Ser OSC não concede automaticamente os títulos de OS ou OSCIP nem torna uma entidade apta a todos os instrumentos.",
+      "cebraspeTrap": "Todas as entidades privadas de fins sociais têm qualificação de OS e de OSCIP.",
+      "example": "Cooperativa prevista no art. 2º, I, da Lei nº 13.019 pode ser OSC se cumprir as condições.",
+      "articleIds": [
+        "art-d8257e60c3494b91"
+      ],
+      "subjectIds": [
+        "administracao-publica"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 13.019/2014, texto consolidado da Câmara",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13019-31-julho-2014-779123-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    }
+  ]
+}

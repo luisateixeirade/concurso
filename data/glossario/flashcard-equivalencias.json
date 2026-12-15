@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "description": "Equivalências editoriais entre conceitos de glossário e cartões já existentes. Não alterar IDs para não perder revisões.",
+  "links": [
+    {
+      "glossaryId": "glo-alienacao-de-bens",
+      "cardId": "alienacao"
+    },
+    {
+      "glossaryId": "glo-amortizacao-de-emprestimos-concedidos",
+      "cardId": "amortizacao-emprestimo"
+    },
+    {
+      "glossaryId": "glo-arrecadacao-da-receita",
+      "cardId": "arrecadacao"
+    },
+    {
+      "glossaryId": "glo-ativo-patrimonial",
+      "cardId": "ativo"
+    },
+    {
+      "glossaryId": "glo-contingenciamento",
+      "cardId": "contingenciamento"
+    },
+    {
+      "glossaryId": "glo-credito-especial",
+      "cardId": "especial"
+    },
+    {
+      "glossaryId": "glo-credito-extraordinario",
+      "cardId": "extraordinario"
+    },
+    {
+      "glossaryId": "glo-credito-suplementar",
+      "cardId": "suplementar"
+    },
+    {
+      "glossaryId": "glo-cronograma-de-desembolso",
+      "cardId": "cronograma"
+    },
+    {
+      "glossaryId": "glo-demonstracao-das-variacoes-patrimoniais",
+      "cardId": "dvp"
+    },
+    {
+      "glossaryId": "glo-despesas-de-exercicios-anteriores",
+      "cardId": "dea"
+    },
+    {
+      "glossaryId": "glo-elemento-de-despesa",
+      "cardId": "elemento"
+    },
+    {
+      "glossaryId": "glo-empenho",
+      "cardId": "empenho"
+    },
+    {
+      "glossaryId": "glo-grupo-de-natureza-da-despesa-gnd",
+      "cardId": "gnd"
+    },
+    {
+      "glossaryId": "glo-ingresso-extraorcamentario",
+      "cardId": "ingresso-extra"
+    },
+    {
+      "glossaryId": "glo-ldo",
+      "cardId": "ldo"
+    },
+    {
+      "glossaryId": "glo-liquidacao-da-despesa",
+      "cardId": "liquidacao"
+    },
+    {
+      "glossaryId": "glo-loa",
+      "cardId": "loa"
+    },
+    {
+      "glossaryId": "glo-pagamento-da-despesa",
+      "cardId": "pagamento"
+    },
+    {
+      "glossaryId": "glo-passivo-patrimonial",
+      "cardId": "passivo"
+    },
+    {
+      "glossaryId": "glo-patrimonio-liquido",
+      "cardId": "patrimonio-liquido"
+    },
+    {
+      "glossaryId": "glo-ppa",
+      "cardId": "ppa"
+    },
+    {
+      "glossaryId": "glo-previsao-de-receita",
+      "cardId": "previsao"
+    },
+    {
+      "glossaryId": "glo-principio-da-anualidade",
+      "cardId": "anualidade"
+    },
+    {
+      "glossaryId": "glo-principio-da-exclusividade",
+      "cardId": "exclusividade"
+    },
+    {
+      "glossaryId": "glo-principio-da-unidade",
+      "cardId": "unidade"
+    },
+    {
+      "glossaryId": "glo-principio-da-universalidade",
+      "cardId": "universalidade"
+    },
+    {
+      "glossaryId": "glo-principio-do-orcamento-bruto",
+      "cardId": "orcamento-bruto"
+    },
+    {
+      "glossaryId": "glo-programa-de-trabalho",
+      "cardId": "aud-programa-trabalho"
+    },
+    {
+      "glossaryId": "glo-programacao-financeira",
+      "cardId": "programacao-financeira"
+    },
+    {
+      "glossaryId": "glo-receita-orcamentaria",
+      "cardId": "receita-orcamentaria"
+    },
+    {
+      "glossaryId": "glo-regime-de-competencia",
+      "cardId": "competencia"
+    },
+    {
+      "glossaryId": "glo-restos-a-pagar-nao-processados",
+      "cardId": "rp-nao-processados"
+    },
+    {
+      "glossaryId": "glo-restos-a-pagar-processados",
+      "cardId": "rp-processados"
+    },
+    {
+      "glossaryId": "glo-risco-inerente",
+      "cardId": "aud-risco-inerente"
+    },
+    {
+      "glossaryId": "glo-risco-residual",
+      "cardId": "aud-risco-residual"
+    },
+    {
+      "glossaryId": "glo-variacao-patrimonial-aumentativa",
+      "cardId": "vpa"
+    },
+    {
+      "glossaryId": "glo-variacao-patrimonial-diminutiva",
+      "cardId": "vpd"
+    },
+    {
+      "glossaryId": "glo-camara-sumula-vinculante",
+      "cardId": "camara-sumula-vinculante-aprovacao"
+    },
+    {
+      "glossaryId": "glo-camara-reclamacao-sumula-vinculante",
+      "cardId": "camara-sumula-vinculante-reclamacao"
+    },
+    {
+      "glossaryId": "glo-camara-dolo-improbidade",
+      "cardId": "camara-improbidade-dolo-tipificacao"
+    },
+    {
+      "glossaryId": "glo-camara-dano-erario-improbidade",
+      "cardId": "camara-improbidade-dano-erario"
+    },
+    {
+      "glossaryId": "glo-camara-prescricao-improbidade",
+      "cardId": "camara-improbidade-prescricao-transicao"
+    },
+    {
+      "glossaryId": "glo-camara-quorum-presenca",
+      "cardId": "camara-quorum-presenca-casas"
+    },
+    {
+      "glossaryId": "glo-camara-maioria-simples",
+      "cardId": "camara-maioria-simples-exemplo"
+    },
+    {
+      "glossaryId": "glo-camara-maioria-absoluta",
+      "cardId": "camara-maioria-absoluta-duas-casas"
+    },
+    {
+      "glossaryId": "glo-camara-maioria-qualificada",
+      "cardId": "camara-maioria-qualificada-tres-quintos"
+    },
+    {
+      "glossaryId": "glo-camara-quorum-tres-quintos",
+      "cardId": "camara-maioria-qualificada-tres-quintos"
+    },
+    {
+      "glossaryId": "glo-camara-quorum-dois-tercos",
+      "cardId": "camara-maioria-qualificada-dois-tercos"
+    },
+    {
+      "glossaryId": "glo-camara-quorum-aprovacao",
+      "cardId": "camara-quorum-aprovacao-diferenca"
+    },
+    {
+      "glossaryId": "glo-camara-projeto-lei-complementar",
+      "cardId": "camara-plp-lc-estagios"
+    },
+    {
+      "glossaryId": "glo-camara-foro-prerrogativa-apos-mandato",
+      "cardId": "camara-foro-pos-mandato-hc232627"
+    },
+    {
+      "glossaryId": "glo-camara-controle-difuso-constitucionalidade",
+      "cardId": "camara-difuso-controle-abstrato-legitimidade"
+    },
+    {
+      "glossaryId": "glo-camara-perda-eficacia-mp",
+      "cardId": "camara-mp-perda-eficacia-relacoes-juridicas"
+    },
+    {
+      "glossaryId": "glo-camara-transparencia-ativa",
+      "cardId": "transparencia-ativa"
+    },
+    {
+      "glossaryId": "glo-camara-transparencia-passiva",
+      "cardId": "transparencia-passiva"
+    },
+    {
+      "glossaryId": "glo-camara-accountability-transparencia",
+      "cardId": "accountability"
+    },
+    {
+      "glossaryId": "glo-camara-dado-pessoal-lgpd",
+      "cardId": "dado-pessoal"
+    },
+    {
+      "glossaryId": "glo-camara-dado-pessoal-sensivel-lgpd",
+      "cardId": "dado-sensivel"
+    },
+    {
+      "glossaryId": "glo-camara-da08-modalidade-criterio",
+      "cardId": "cgu-modalidade-criterio"
+    },
+    {
+      "glossaryId": "glo-camara-da08-dispensa-inexigibilidade",
+      "cardId": "cgu-dispensa-inexigibilidade"
+    },
+    {
+      "glossaryId": "glo-camara-da08-adjudicacao-homologacao",
+      "cardId": "contr-adjudicacao-fases"
+    }
+  ]
+}

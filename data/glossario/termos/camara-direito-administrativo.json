@@ -1,0 +1,2523 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "direito-administrativo",
+  "entries": [
+    {
+      "id": "glo-camara-dolo-improbidade",
+      "term": "Dolo na improbidade administrativa",
+      "aliases": [],
+      "definition": "É a vontade livre e consciente de alcançar o resultado ilícito previsto em uma conduta específica da Lei de Improbidade Administrativa (LIA). O agente precisa ter a intenção exigida pelo tipo legal, e não apenas realizar voluntariamente uma ação.",
+      "contrast": "Dolo é diferente de culpa, que envolve descuido, imprudência ou falta de técnica. A simples intenção de praticar o ato não prova a intenção de alcançar resultado ilícito.",
+      "cebraspeTrap": "Considerar que todo ato administrativo ilegal e voluntário configura improbidade, mesmo sem prova do dolo exigido pela lei.",
+      "example": "Uma servidora digita um código errado por distração. O erro pode exigir correção, mas não demonstra, por si só, intenção de alcançar resultado ilícito.",
+      "articleIds": [
+        "art-ea06e80ef83f4af7"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.429/1992, arts. 1º, 9º a 11",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-tipificacao-improbidade",
+      "term": "Tipificação da improbidade administrativa",
+      "aliases": [],
+      "definition": "É a correspondência entre a conduta comprovada e uma hipótese de improbidade descrita nos arts. 9º, 10 ou 11 da Lei nº 8.429/1992. É necessário demonstrar também os requisitos específicos da hipótese legal.",
+      "contrast": "Ilegalidade é a violação de uma regra; tipificação exige identificar qual conduta legal de improbidade foi praticada e quais requisitos foram preenchidos.",
+      "cebraspeTrap": "Tratar o art. 11 como autorização genérica para punir por improbidade qualquer violação de princípios, sem indicar a conduta legal específica.",
+      "example": "Um gestor deixa de publicar um ato oficial. Para avaliar improbidade, é necessário examinar o inciso aplicável, as exceções legais e o dolo, em vez de concluir apenas pelo atraso.",
+      "articleIds": [
+        "art-ea06e80ef83f4af7"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.429/1992, arts. 1º, 9º a 11",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-dano-erario-improbidade",
+      "term": "Dano efetivo ao erário na improbidade",
+      "aliases": [],
+      "definition": "No art. 10 da Lei de Improbidade Administrativa (LIA), é a perda patrimonial efetiva e comprovada causada por ação ou omissão dolosa enquadrada na lei. Erário é o conjunto de recursos e bens públicos protegidos.",
+      "contrast": "Uma falha de procedimento ou resultado econômico desfavorável não equivale, por si só, a perda patrimonial efetiva e comprovada com dolo e nexo com a conduta.",
+      "cebraspeTrap": "Presumir dano ao erário só porque a contratação pública foi irregular, sem demonstrar perda patrimonial e os demais requisitos do art. 10.",
+      "example": "Uma compra teve resultado ruim. É necessário provar perda patrimonial efetiva, sua relação com a conduta e o dolo exigido antes de afirmar improbidade do art. 10.",
+      "articleIds": [
+        "art-ea06e80ef83f4af7"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.429/1992, arts. 1º, 9º a 11",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-prescricao-improbidade",
+      "term": "Prescrição na improbidade administrativa",
+      "aliases": [],
+      "definition": "Prazo para exigir sanções por improbidade, em regra oito anos (art. 23 da LIA), com suspensão e interrupção legais; após interrupção válida, o prazo recomeça integralmente, observado o limite global máximo de vinte anos definido pelo STF em 2026.",
+      "contrast": "A prescrição da pretensão sancionatória não se confunde com a ação de ressarcimento ao erário fundada em ato doloso tipificado na LIA, que o STF considerou imprescritível no Tema 897.",
+      "cebraspeTrap": "Aplicar quatro anos após interrupção, contrariando as ADIs 7.156 e 7.236, ou afirmar que toda reparação civil é imprescritível.",
+      "example": "Ao examinar um processo, identifique a data dos fatos e cada causa de interrupção; a contagem depende do regime aplicável e dos marcos reconhecidos pelo STF.",
+      "articleIds": [
+        "art-ea06e80ef83f4af7"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.429/1992, art. 23 (prescrição), e arts. 1º, 9º a 11 (tipificação)",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+        },
+        {
+          "label": "STF, Informativo 1225, ADIs 7.156 e 7.236",
+          "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1225.htm"
+        },
+        {
+          "label": "STF, Tema 897: ressarcimento por ato doloso tipificado",
+          "url": "https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=897"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-improbidade-enriquecimento",
+      "term": "Enriquecimento ilícito na improbidade",
+      "aliases": [],
+      "definition": "É o ato de obter, mediante conduta dolosa tipificada, dinheiro, bens ou outra vantagem econômica indevida em razão do exercício de função pública, nas hipóteses do art. 9º da Lei de Improbidade Administrativa (LIA).",
+      "contrast": "No art. 9º, a pergunta central é se houve vantagem patrimonial indevida em razão da função; no art. 10, exige-se perda patrimonial efetiva e comprovada ao erário. A existência de dano ao erário não é requisito universal do art. 9º.",
+      "cebraspeTrap": "Afirmar que todo enriquecimento ilícito do art. 9º exige dano comprovado ao erário. O art. 9º se concentra na vantagem indevida, com os requisitos de seu tipo legal.",
+      "example": "Um agente público recebe conscientemente vantagem econômica indevida por causa de sua função. Para enquadrar o fato no art. 9º, é necessário verificar a hipótese legal específica e os elementos de dolo.",
+      "articleIds": [
+        "art-ea06e80ef83f4af7"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.429/1992, Art. 9º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-improbidade-principios",
+      "term": "Improbidade por violação de princípios",
+      "aliases": [],
+      "definition": "Conduta dolosa e taxativamente prevista no art. 11 da Lei nº 8.429/1992, com demonstração da norma violada, do fim ilícito aplicável e de lesividade relevante, sem exigir necessariamente dano patrimonial ao erário.",
+      "contrast": "O art. 10 requer dano patrimonial efetivo e comprovado. O art. 11 protege princípios em hipóteses específicas, inclusive publicidade custeada pelo erário para enaltecer inequivocamente agente público e personalizar atos ou serviços (inciso XII).",
+      "cebraspeTrap": "Tratar toda violação genérica de princípio ou toda campanha institucional como improbidade, sem provar dolo, lesividade relevante e o inciso específico.",
+      "example": "Uma campanha informa como acessar serviço público; uma peça preparada deliberadamente para enaltecer autoridade com recursos públicos pode preencher o art. 11, XII, conforme os requisitos legais.",
+      "articleIds": [
+        "art-ea06e80ef83f4af7"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.429/1992, Art. 11",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+        },
+        {
+          "label": "STF, Informativo 1225/2026: ADIs 7.156 e 7.236",
+          "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1225.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-efeito-suspensivo-recurso",
+      "term": "Efeito suspensivo do recurso administrativo",
+      "aliases": [],
+      "definition": "Suspende os efeitos da decisão durante o exame do recurso. Pela Lei nº 9.784/1999, art. 61, a suspensão não é automática: pode ser concedida pela autoridade recorrida ou imediatamente superior diante de justo receio de prejuízo de difícil ou incerta reparação.",
+      "contrast": "Efeito devolutivo significa reexame da matéria, enquanto efeito suspensivo impede temporariamente os efeitos da decisão.",
+      "cebraspeTrap": "Afirmar que todo recurso suspende automaticamente a decisão.",
+      "example": "Uma pessoa recorre de multa. O protocolo do recurso não suspende, por si só, os efeitos da multa.",
+      "articleIds": [
+        "art-bc65879a85f5b5d8"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, art. 61",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-recurso-revisao-sancionadora",
+      "term": "Recurso administrativo e revisão de sanção",
+      "aliases": [],
+      "definition": "No recurso, o órgão competente pode agravar a decisão, desde que dê ciência prévia ao recorrente para apresentar alegações (art. 64). A revisão de sanção exige fatos novos ou circunstâncias relevantes e não pode agravar a penalidade (art. 65).",
+      "contrast": "O agravamento é possível no recurso com manifestação prévia; na revisão sancionadora, é vedado.",
+      "cebraspeTrap": "Aplicar a proibição de agravamento da revisão a qualquer recurso administrativo.",
+      "example": "Uma multa pode ser aumentada no julgamento do recurso após ciência prévia; a revisão da sanção por fatos novos não pode aumentá-la.",
+      "articleIds": [
+        "art-bc65879a85f5b5d8"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, arts. 64 e 65",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-vinculacao-tutela",
+      "term": "Vinculação e tutela administrativa",
+      "aliases": [
+        "supervisão ministerial",
+        "controle finalístico"
+      ],
+      "definition": "É a ligação entre uma entidade com personalidade jurídica própria e o órgão público que acompanha suas finalidades e resultados. A supervisão respeita as competências legais e não transforma a entidade em departamento subordinado.",
+      "contrast": "Hierarquia ocorre entre órgãos da mesma pessoa jurídica e admite poderes internos de direção e revisão. Tutela relaciona pessoas jurídicas distintas, conforme os poderes de controle previstos na legislação.",
+      "cebraspeTrap": "Afirmar que a vinculação ao ministério autoriza qualquer revisão de decisões técnicas de autarquia.",
+      "example": "Um ministério acompanha a aplicação de recursos de uma autarquia federal, mas não substitui automaticamente suas decisões técnicas.",
+      "sources": [
+        {
+          "label": "Decreto-Lei nº 200/1967, arts. 19 a 26",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+        },
+        {
+          "label": "Parecer AGU AC-51/2006",
+          "url": "https://www.gov.br/agu/pt-br/assuntos-1/Publicacoes/cartilhas/ConsolidacaodePareceresVinculantesatualizacao.pdf"
+        }
+      ],
+      "articleIds": [
+        "art-86dee064aef44ba4"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-fundacao-autarquica",
+      "term": "Fundação pública autárquica",
+      "aliases": [
+        "fundação pública de direito público",
+        "autarquia fundacional"
+      ],
+      "definition": "É uma fundação governamental com personalidade de direito público, criada diretamente por lei específica e submetida ao regime jurídico das autarquias. Em geral, realiza atividades de interesse público definidas em lei.",
+      "contrast": "A fundação pública de direito privado depende de lei que autorize a instituição e de atos de constituição. Para reconhecer a natureza da fundação, examinam-se sua lei e as atividades exercidas.",
+      "cebraspeTrap": "Tratar toda fundação pública como pessoa de direito privado nascida somente após registro dos estatutos.",
+      "example": "Uma lei cria diretamente uma fundação pública de direito público; para outra fundação de direito privado, autoriza que os atos constitutivos sejam praticados.",
+      "sources": [
+        {
+          "label": "Constituição Federal, art. 37, XIX",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "STF, Tema 545",
+          "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo946.htm"
+        }
+      ],
+      "articleIds": [
+        "art-86dee064aef44ba4"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "articleIds": [
+        "art-6b9002df47604ea5"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "id": "glo-camara-funcao-confianca",
+      "term": "Função de confiança",
+      "aliases": [
+        "Função gratificada"
+      ],
+      "definition": "Atribuições de direção, chefia ou assessoramento exercidas exclusivamente por servidor ocupante de cargo efetivo.",
+      "contrast": "O cargo em comissão pode ser ocupado por pessoa sem cargo efetivo, observados os percentuais mínimos legais para servidores de carreira.",
+      "cebraspeTrap": "Afirmar que pessoa sem cargo efetivo pode exercer função de confiança.",
+      "example": "Servidora efetiva designada para chefiar uma equipe sem perder seu cargo original.",
+      "sources": [
+        {
+          "label": "Constituição Federal, art. 37, V",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        }
+      ]
+    },
+    {
+      "articleIds": [
+        "art-6b9002df47604ea5"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "id": "glo-camara-motivacao-dispensa-estatal",
+      "term": "Motivação da dispensa de empregado público concursado",
+      "aliases": [
+        "Tema 1022 STF"
+      ],
+      "definition": "Dever de empresa pública ou sociedade de economia mista justificar formalmente a dispensa de empregado admitido por concurso, conforme STF Tema 1022.",
+      "contrast": "Motivação não confere estabilidade constitucional do art. 41 nem exige PAD em toda dispensa.",
+      "cebraspeTrap": "Confundir dispensa motivada com estabilidade do servidor titular de cargo efetivo.",
+      "example": "Estatal registra os critérios operacionais usados para dispensar empregado concursado.",
+      "sources": [
+        {
+          "label": "STF, RE 688.267, Tema 1022",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1022"
+        }
+      ]
+    },
+    {
+      "id": "glo-camara-juridicidade-administrativa",
+      "term": "Juridicidade administrativa",
+      "aliases": [
+        "legalidade ampliada",
+        "atuação conforme a lei e o Direito"
+      ],
+      "definition": "É o dever da Administração Pública de agir conforme a Constituição, as leis, os princípios e as demais normas válidas. Cada autoridade precisa exercer competências dentro dos limites e da hierarquia do ordenamento.",
+      "contrast": "Legalidade estrita destaca que o gestor depende de autorização jurídica para agir; juridicidade ressalta que sua atuação respeita também princípios e a Constituição, sem transformar regulamentos em normas superiores à lei.",
+      "cebraspeTrap": "Afirmar que a Administração só deve obediência à lei formal e pode ignorar princípios constitucionais ou que um regulamento pode contrariar uma lei.",
+      "example": "Um órgão não pode criar por regulamento uma restrição não autorizada na legislação apenas porque considera a medida eficiente.",
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, art. 2º, parágrafo único, I",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        },
+        {
+          "label": "Constituição Federal de 1988, art. 37",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        }
+      ],
+      "articleIds": [
+        "art-8946971690804376"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-decadencia-autotutela",
+      "term": "Decadência da autotutela federal",
+      "aliases": [
+        "prazo de cinco anos para anular ato favorável",
+        "artigo 54 da Lei nº 9.784/1999"
+      ],
+      "definition": "É o limite de tempo para a Administração Pública Federal exercer o direito de anular ato administrativo que produz efeitos favoráveis ao destinatário. Em regra, o prazo é de cinco anos, salvo comprovada má-fé.",
+      "contrast": "Decadência limita temporalmente o direito administrativo de anular; convalidação é a correção de defeito sanável, enquanto revogação retira ato válido por conveniência ou oportunidade, nos limites legais.",
+      "cebraspeTrap": "Afirmar que todo ato ilegal pode ser anulado a qualquer tempo ou que cada pagamento mensal reinicia o prazo de decadência do ato com efeitos patrimoniais contínuos.",
+      "example": "Um benefício favorável concedido por ato administrativo federal tem, em regra, prazo de cinco anos para anulação; se gera pagamentos contínuos, conta-se do primeiro pagamento, salvo má-fé comprovada.",
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, arts. 53 a 55",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        }
+      ],
+      "articleIds": [
+        "art-8946971690804376"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-delegacao-policia-tema532",
+      "term": "Delegação do poder de polícia: Tema 532",
+      "aliases": [
+        "Tema 532 do STF",
+        "polícia administrativa delegada a estatal"
+      ],
+      "definition": "É a possibilidade de lei atribuir exercício do poder de polícia a pessoa jurídica de direito privado integrante da Administração Indireta, com capital social majoritariamente público, que preste exclusivamente serviço público próprio do Estado e atue em regime não concorrencial.",
+      "contrast": "A tese do STF não autoriza delegação indiscriminada a particulares ou empresas privadas concorrenciais. A atividade de legislar, que estabelece a ordem de polícia, permanece reservada ao Poder Legislativo.",
+      "cebraspeTrap": "Afirmar que nenhuma estatal de direito privado pode aplicar multa administrativa ou que toda empresa privada pode exercer poder de polícia.",
+      "example": "Uma sociedade de economia mista pública prestadora exclusiva de serviço de trânsito pode, quando preenchidos os critérios e houver lei delegando, aplicar multa de trânsito, conforme o RE 633.782.",
+      "sources": [
+        {
+          "label": "STF, Tema 532 (RE 633.782)",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=532"
+        }
+      ],
+      "articleIds": [
+        "art-b740cbbd05e54a26"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-sentidos-administracao",
+      "term": "Administração Pública em sentido subjetivo e objetivo",
+      "aliases": [
+        "critério orgânico e material",
+        "sentido formal e funcional da Administração"
+      ],
+      "definition": "O sentido subjetivo ou orgânico identifica quem integra a estrutura administrativa, como órgãos e entidades da Administração Direta e Indireta. O sentido objetivo ou material identifica o que se faz administrativamente, como serviços públicos, polícia administrativa, fomento e intervenção.",
+      "contrast": "Uma concessionária privada pode prestar serviço público em sentido material sem integrar a Administração Indireta em sentido subjetivo. O vínculo estrutural não se confunde com a natureza da atividade desempenhada.",
+      "cebraspeTrap": "Afirmar que serviço público, fomento e poder de polícia são a definição de Administração em sentido subjetivo ou que toda prestadora de serviço público integra a Administração Indireta.",
+      "example": "A Câmara dos Deputados integra a estrutura administrativa estatal quando gere seus servidores; uma empresa privada concessionária presta serviço público sem tornar-se autarquia.",
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 37, 173 a 175",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "label": "Decreto-Lei nº 200/1967, art. 4º",
+          "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+        }
+      ],
+      "articleIds": [
+        "art-0242ff68d8ca9529"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-permissao-servico-publico-contrato",
+      "term": "Permissão de serviço público e contrato de adesão",
+      "aliases": [
+        "permissão de serviço público",
+        "artigo 40 da Lei nº 8.987/1995"
+      ],
+      "definition": "Permissão de serviço público é modalidade de delegação da prestação de serviço público. A Lei nº 8.987/1995 exige sua formalização mediante contrato de adesão, com observância das normas, do edital, da precariedade e da revogabilidade unilateral pelo poder concedente.",
+      "contrast": "Concessão também envolve contrato, mas o regime de permissão possui previsão expressa de precariedade e revogabilidade unilateral. Autorização de atividade ou serviço tem disciplina própria e não deve ser confundida com permissão.",
+      "cebraspeTrap": "Afirmar que, após a Lei nº 8.987/1995, toda permissão de serviço público se formaliza exclusivamente por ato administrativo unilateral, sem contrato.",
+      "example": "O município seleciona prestador por procedimento cabível e formaliza permissão de serviço nos termos do art. 40 por contrato de adesão.",
+      "sources": [
+        {
+          "label": "Lei nº 8.987/1995, art. 40",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+        }
+      ],
+      "articleIds": [
+        "art-880b577a5c2ba82d"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-silencio-administrativo",
+      "term": "Silêncio administrativo e dever de decidir",
+      "aliases": [
+        "silêncio da Administração",
+        "omissão de resposta administrativa"
+      ],
+      "definition": "É a falta de decisão expressa que a autoridade deveria tomar. No processo administrativo federal, a Lei nº 9.784/1999 impõe o dever de decidir e prevê prazo de até 30 dias após a instrução, prorrogável por igual período com motivação. O silêncio não aprova nem rejeita pedido sem regra específica.",
+      "contrast": "Aprovação tácita exige previsão normativa e requisitos próprios. Silêncio administrativo ordinário é omissão, cuja correção pode ser exigida; decisão expressa desfavorável é um ato sujeito a recursos nas hipóteses legais.",
+      "cebraspeTrap": "Afirmar que qualquer requerimento administrativo federal fica automaticamente aprovado após 30 dias de silêncio ou que o prazo de decisão começa sempre na data do protocolo.",
+      "example": "Pedido administrativo cuja instrução terminou deve ser decidido pela autoridade competente; sua omissão não concede automaticamente a licença que o cidadão solicitou.",
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, arts. 48 e 49",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        }
+      ],
+      "status": "reviewed",
+      "articleIds": [
+        "art-e9d0b4352f3e1455"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ]
+    },
+    {
+      "id": "glo-camara-aprovacao-tacita-liberdade-economica",
+      "term": "Aprovação tácita em atos de liberação econômica",
+      "aliases": [
+        "art. 3º, IX, da Lei nº 13.874/2019",
+        "deferimento tácito econômico"
+      ],
+      "definition": "É o efeito que a Lei nº 13.874/2019 prevê para pedidos de atos públicos de liberação de atividade econômica abrangidos por ela quando o interessado apresenta elementos necessários, recebe prazo definido e a autoridade permanece em silêncio depois de esgotado esse prazo, observadas as exceções legais.",
+      "contrast": "Dispensa de ato de liberação para atividades de baixo risco (art. 3º, I) não se confunde com aprovação tácita de um pedido (art. 3º, IX). Nem todo pedido ou ente federativo se enquadra automaticamente na regra.",
+      "cebraspeTrap": "Confundir atividade de baixo risco dispensada de alvará com aprovação tácita universal, ou ignorar as exclusões e a disciplina de entes federativos.",
+      "example": "Um pedido federal de ato de liberação econômica coberto pela lei pode obter efeito de aprovação após o prazo comunicado se todos os requisitos legais forem cumpridos e não houver exceção aplicável.",
+      "sources": [
+        {
+          "label": "Lei nº 13.874/2019, art. 3º, I e IX e §§ 5º a 8º",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm"
+        }
+      ],
+      "status": "reviewed",
+      "articleIds": [
+        "art-e9d0b4352f3e1455"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ]
+    },
+    {
+      "id": "glo-camara-lei9784-contagem-prazos",
+      "term": "Contagem de prazos na Lei nº 9.784/1999",
+      "definition": "Nos processos administrativos federais regidos pela Lei nº 9.784/1999, o art. 66 manda excluir o dia do começo, incluir o vencimento e contar prazos em dias de modo contínuo. Vencimento em dia sem expediente é prorrogado ao primeiro dia útil seguinte, ressalvada regra específica que use dias úteis.",
+      "contrast": "Os três dias úteis de antecedência da intimação (arts. 26 e 41) e os cinco dias úteis para alegações dos demais interessados após recurso (art. 62) são exceções expressas, não a regra para todo prazo em dias.",
+      "cebraspeTrap": "Confundir a realização de atos em dias úteis com contagem de todos os prazos em dias úteis; ou iniciar os trinta dias para decidir desde o protocolo, e não do fim da instrução.",
+      "example": "Em prazo de dez dias com ciência numa segunda-feira, a contagem geral começa na terça e inclui fim de semana; se vencer sem expediente, prorroga até o próximo dia útil.",
+      "articleIds": [
+        "art-4c8a4b35894d4fa9"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, arts. 23, 24, 26, 49, 59, 62 e 66",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-lei9784-decisao-coordenada",
+      "term": "Decisão coordenada no processo administrativo federal",
+      "definition": "Procedimento dos arts. 49-A a 49-G da Lei nº 9.784/1999 em que três ou mais setores, órgãos ou entidades federais participam simultaneamente de uma decisão relevante, diante de discordância que prejudique a celeridade, mantendo cada órgão sua competência e responsabilidade.",
+      "contrast": "Não é uma decisão superior que absorve competência. É proibida em licitações, processos relacionados ao poder sancionador e procedimentos com autoridades de Poderes distintos (art. 49-A, § 6º).",
+      "cebraspeTrap": "Afirmar que envolver três órgãos basta ou que a coordenação serve para solucionar divergência em licitação ou processo sancionador.",
+      "example": "Três setores administrativos federais divergentes podem discutir simultaneamente decisão de gestão relevante, com relatório e ata, desde que cumpridos os requisitos e sem afetar exclusões.",
+      "articleIds": [
+        "art-4c8a4b35894d4fa9"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, arts. 49-A a 49-G, incluídos pela Lei nº 14.210/2021",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-lei9784-intimacao-efeitos",
+      "term": "Intimação e não comparecimento no processo administrativo",
+      "definition": "Intimação é o ato de dar ciência de uma decisão ou convocar o interessado para diligência. A intimação para comparecimento exige antecedência mínima de três dias úteis, e a falta de comparecimento não é confissão nem renúncia a direitos (arts. 26 e 27 da Lei nº 9.784/1999).",
+      "contrast": "Intimação regular não se confunde com obrigação de comparecer sob pena de presumir verdadeiras todas as alegações; o processo pode prosseguir, mas deve assegurar a defesa.",
+      "cebraspeTrap": "Afirmar que falta de resposta a intimação faz o administrado confessar os fatos ou renunciar ao direito de ampla defesa.",
+      "example": "Pessoa convocada não comparece. O processo pode continuar, mas a Administração não pode concluir por confissão automática.",
+      "articleIds": [
+        "art-4c8a4b35894d4fa9"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, arts. 26 a 28 e 41",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da19-requisicao-eleitoral",
+      "term": "Requisição de servidor pela Justiça Eleitoral",
+      "definition": "Ordem de tribunal ou juiz eleitoral legalmente competente que desloca o exercício de servidor elegível para serviço eleitoral. É irrecusável quando regular, mas a Lei nº 6.999/1982 e a Resolução TSE nº 23.523/2017, alterada em 2026, impõem restrições de cargo, prazo e competência.",
+      "contrast": "Ao contrário da cessão regida pelo Decreto nº 10.835/2021, a requisição regular dispensa concordância da origem. O TSE admite requisição nominal, mas nem todo servidor efetivo é elegível.",
+      "cebraspeTrap": "Afirmar que irrecusabilidade autoriza requisitar servidor em estágio probatório ou qualquer cargo técnico, ignorando os impedimentos legais.",
+      "example": "Tribunal eleitoral requisita servidor de cargo apto; a origem não pode recusar só por carência de pessoal, embora devam ser observados limites de elegibilidade.",
+      "sources": [
+        {
+          "label": "TSE, Resolução nº 23.523/2017, atualizada pela nº 23.765/2026, arts. 1º a 8º",
+          "url": "https://www.tse.jus.br/legislacao/compilada/res/2017/resolucao-no-23-523-de-27-de-junho-de-2017"
+        }
+      ],
+      "articleIds": [
+        "art-b1f27b8954f08262"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da19-cessao-condicoes",
+      "term": "Cessão de agente público",
+      "definition": "Alteração do exercício para outro órgão ou entidade, preservado o vínculo com a origem. Na disciplina do Decreto nº 10.835/2021, depende de pedido do cessionário e concordância do cedente e do agente, e normalmente de cargo em comissão ou função de confiança.",
+      "contrast": "Requisição decorre de prerrogativa legal de caráter impositivo; composição da força de trabalho se limita ao Executivo federal. A cessão também deve respeitar o art. 93 da Lei nº 8.112/1990 e limites legais.",
+      "cebraspeTrap": "Afirmar que uma cessão para tarefas técnicas ordinárias é sempre possível sem cargo comissionado nem hipótese legal específica.",
+      "example": "Ministério pede servidora de autarquia para direção comissionada, mediante concordâncias e requisitos legais.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, art. 93",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        },
+        {
+          "label": "Decreto nº 10.835/2021, arts. 3º a 8º",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2021/decreto-10835-14-outubro-2021-791864-normaatualizada-pe.html"
+        }
+      ],
+      "articleIds": [
+        "art-b1f27b8954f08262"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da19-onus-reembolso",
+      "term": "Ônus da remuneração e reembolso em movimentação",
+      "definition": "Ônus econômico é quem suporta o custo do agente; pagamento em folha é quem entrega a remuneração; reembolso é o ressarcimento entre órgãos quando determinado por lei ou regulamento. As três operações podem envolver sujeitos diferentes.",
+      "contrast": "Uma origem continuar pagando em folha não significa necessariamente que suporta o ônus final. Nem toda cessão ou requisição gera reembolso automático, e nem todas as parcelas são reembolsáveis.",
+      "cebraspeTrap": "Confundir pagamento direto ao agente com ônus econômico e presumir reembolso integral em qualquer movimentação.",
+      "example": "Servidor cedido ao Município pode seguir na folha da União enquanto o Município assume o ônus e realiza reembolso nas condições aplicáveis.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, art. 93, §§ 1º e 2º",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        },
+        {
+          "label": "Decreto nº 10.835/2021, arts. 17 a 26",
+          "url": "https://www2.camara.leg.br/legin/fed/decret/2021/decreto-10835-14-outubro-2021-791864-normaatualizada-pe.html"
+        }
+      ],
+      "articleIds": [
+        "art-b1f27b8954f08262"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da20-posse-exercicio",
+      "term": "Posse e exercício na Lei nº 8.112/1990",
+      "definition": "Posse é a investidura mediante assinatura do termo, somente quando o provimento é por nomeação. Exercício é o início efetivo das atribuições. A posse ocorre, em regra, até 30 dias da publicação; o exercício, até 15 dias da posse.",
+      "contrast": "Falta de posse torna sem efeito o ato de nomeação (art. 13, § 6º). Falta de exercício após posse gera exoneração de ofício (art. 15, § 2º).",
+      "cebraspeTrap": "Afirmar que a nomeação já investe no cargo ou que a falta de exercício torna a nomeação sem efeito.",
+      "example": "Uma pessoa foi nomeada, mas não tomou posse: nomeação sem efeito. Outra tomou posse e não começou a trabalhar: exoneração de ofício.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 7º e 13 a 15",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "articleIds": [
+        "art-d982b608fc646e5a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da20-reconducao-reintegracao",
+      "term": "Recondução e reintegração",
+      "definition": "Recondução é o retorno do servidor estável ao cargo anteriormente ocupado por reprovação em estágio probatório de outro cargo ou reintegração do antigo titular (art. 29). Reintegração é o retorno do servidor estável após anulação de sua demissão, com ressarcimento (art. 28).",
+      "contrast": "Na recondução, se a origem estiver ocupada, o art. 29, parágrafo único, determina aproveitamento em outro cargo. Na reintegração, o art. 28, § 2º, disciplina o destino do eventual ocupante do cargo.",
+      "cebraspeTrap": "Aplicar a regra de deslocamento do ocupante da reintegração à recondução do servidor inabilitado em outro estágio probatório.",
+      "example": "Servidor estável muda de cargo e é reprovado no estágio, mas origem está ocupada: aproveitamento em outro. Se sua demissão anterior foi invalidada: reintegração.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 20, 28 a 30",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "articleIds": [
+        "art-d982b608fc646e5a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da20-probatorio-estabilidade",
+      "term": "Estágio probatório e estabilidade do servidor federal",
+      "definition": "Estágio probatório avalia a aptidão do servidor para exercer determinado cargo efetivo. A estabilidade constitucional exige três anos de efetivo exercício e avaliação especial por comissão (art. 41, § 4º, da Constituição).",
+      "contrast": "A Lei nº 8.112/1990 ainda contém redação de 24 meses no art. 20, superada na interpretação constitucional. Estabilidade anterior pode coexistir com probatório em novo cargo, permitindo recondução se houver inabilitação.",
+      "cebraspeTrap": "Memorizar 24 meses como duração aplicável do probatório ou afirmar que três anos, sem avaliação especial, bastam para estabilidade.",
+      "example": "Uma servidora já estável toma posse em outro cargo e inicia novo estágio probatório para as novas atribuições.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, art. 20",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        },
+        {
+          "label": "Constituição Federal, art. 41, § 4º",
+          "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/constituicao1988"
+        }
+      ],
+      "articleIds": [
+        "art-d982b608fc646e5a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da20-reversao-aposentadoria",
+      "term": "Reversão do servidor aposentado",
+      "definition": "É o retorno à atividade do aposentado por cessação das causas de incapacidade médica ou, no interesse da Administração, a pedido do aposentado voluntário que preencha os requisitos do art. 25. A reversão se submete também ao art. 27 da Lei nº 8.112/1990.",
+      "contrast": "Reversão por cessação da incapacidade pode ocorrer como excedente se não houver vaga. A reversão no interesse da Administração exige cargo vago, estabilidade anterior, pedido e aposentadoria nos cinco anos anteriores, entre outros requisitos.",
+      "cebraspeTrap": "Afirmar que toda reversão depende de cargo vago ou que a reversão a pedido pode ocorrer como excedente.",
+      "example": "Aposentado por incapacidade recupera aptidão e volta como excedente se não há vaga; aposentado voluntário pede retorno, mas precisa cumprir requisitos legais.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 25 e 27",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "articleIds": [
+        "art-d982b608fc646e5a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da21-professor-acumulacao-ec138",
+      "term": "Acumulação de professor após a EC 138/2025",
+      "definition": "Desde dezembro de 2025, o art. 37, XVI, b, da Constituição permite acumular um cargo de professor com outro cargo de qualquer natureza, desde que haja compatibilidade de horários e cumprimento das demais exigências constitucionais.",
+      "contrast": "A redação antiga restringia a segunda posição a cargo técnico ou científico. Essa restrição deixou de integrar o texto constitucional em 2025.",
+      "cebraspeTrap": "Afirmar em prova de 2026 que o segundo cargo precisa ser técnico ou científico ou que a nova regra dispensa comprovar horários compatíveis.",
+      "example": "Professora pode acumular com cargo administrativo de outra natureza se os horários forem compatíveis e não houver outro obstáculo.",
+      "sources": [
+        {
+          "label": "Emenda Constitucional nº 138/2025, art. 1º",
+          "url": "https://legis.senado.leg.br/norma/41853798/publicacao/41861303"
+        },
+        {
+          "label": "Constituição, art. 37, XVI",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        }
+      ],
+      "articleIds": [
+        "art-2c1333aa75b06e9c"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da21-teto-indenizacoes-ec135",
+      "term": "Teto remuneratório e indenizações após a EC 135/2024",
+      "definition": "O art. 37, § 11, da Constituição passou a prever exclusão do teto para indenizações expressas em lei ordinária nacional aprovada pelo Congresso. O art. 3º da EC 135/2024 estabeleceu regra de transição até a edição dessa lei; decisões do STF em 2026 combateram verbas sem base legal e disfarces remuneratórios.",
+      "contrast": "Uma indenização não se incorpora ao vencimento ou provento pelo art. 49, § 1º, da Lei nº 8.112. Isso não é o mesmo que sua exclusão constitucional do teto.",
+      "cebraspeTrap": "Confundir não incorporação de indenização com exclusão automática de todo pagamento denominado indenizatório, sem observar base legal e transição.",
+      "example": "Um órgão cria por ato interno um pagamento e o chama de ressarcimento para ultrapassar o teto; a denominação isolada não o torna constitucional.",
+      "sources": [
+        {
+          "label": "EC nº 135/2024, arts. 1º e 3º",
+          "url": "https://www2.camara.leg.br/legin/fed/emecon/2024/emendaconstitucional-135-20-dezembro-2024-796776-norma-pl.html"
+        },
+        {
+          "label": "STF, Informativo 1210/2026",
+          "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1210.htm"
+        }
+      ],
+      "articleIds": [
+        "art-2c1333aa75b06e9c"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da21-licencas-remuneracao",
+      "term": "Licenças remuneradas e não remuneradas na Lei 8.112",
+      "definition": "Licenças do art. 81 têm regras próprias. Doença em pessoa da família pode ter até 60 dias remunerados e 90 sem por período de 12 meses (art. 83). Atividade política é sem remuneração antes do registro e com vencimentos do cargo efetivo por até três meses após registro (art. 86).",
+      "contrast": "A licença para interesses particulares (art. 91) é sem remuneração e vedada durante estágio probatório. Capacitação (art. 87) tem até três meses remunerados após cada quinquênio, conforme interesse da Administração.",
+      "cebraspeTrap": "Dizer que licença política é integralmente remunerada, que todas as licenças do art. 81 são iguais ou que licença para própria saúde integra os incisos do art. 81.",
+      "example": "Candidato escolhido em convenção não recebe nessa primeira fase; após o registro pode ter vencimentos até o limite legal.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 81, 83, 86, 87 e 91",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "articleIds": [
+        "art-2c1333aa75b06e9c"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da21-penalidades-art117",
+      "term": "Proibições do art. 117 e sanções da Lei nº 8.112",
+      "definition": "O art. 129 prevê advertência escrita para violações dos incisos I a VIII e XIX, quando não couber sanção mais grave. O art. 132, XIII, vincula demissão às infrações dos incisos IX a XVI. Para XVII e XVIII, em regra cabe suspensão pelo art. 130, observados fatos e gravidade.",
+      "contrast": "Nem toda proibição do art. 117 é causa direta de demissão. Reincidência em falta advertível pode levar à suspensão; a imposição de pena exige apuração, fundamento legal e garantias de defesa.",
+      "cebraspeTrap": "Colocar o inciso XVIII na lista de demissão automática do art. 132, XIII, ou tratar o inciso XIV, usura, apenas como advertência.",
+      "example": "Usar recursos da repartição em atividade particular enquadra-se no inciso XVI; exercer atividade incompatível com horário no XVIII demanda outro enquadramento disciplinar.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 117 e 128 a 132",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "articleIds": [
+        "art-2c1333aa75b06e9c"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da21-vencimento-remuneracao",
+      "term": "Vencimento, remuneração e indenizações no RJU",
+      "definition": "Vencimento é a retribuição legal do cargo (art. 40); remuneração é o vencimento do cargo efetivo mais vantagens permanentes previstas em lei (art. 41). Indenizações compensam despesas e não se incorporam ao vencimento ou provento (art. 49, § 1º).",
+      "contrast": "A garantia de salário mínimo recai sobre a remuneração total (Súmula Vinculante nº 16); diárias não são vencimento básico, nem gratificação se incorpora sem previsão legal.",
+      "cebraspeTrap": "Tratar vencimento singular, remuneração e verba indenizatória como conceitos idênticos.",
+      "example": "Vencimento básico + gratificação permanente legal compõe remuneração; diária por viagem é verba compensatória separada.",
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 40, 41 e 49",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "articleIds": [
+        "art-2c1333aa75b06e9c"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da22-absolvicao-criminal",
+      "term": "Absolvição criminal e responsabilidade administrativa",
+      "aliases": [],
+      "definition": "Absolvição penal que reconheça categoricamente inexistência do fato ou negativa de autoria afasta a imputação disciplinar pelo mesmo fato (art. 126 da Lei nº 8.112/1990). Outras absolvições podem não ter esse efeito.",
+      "contrast": "Insuficiência de provas ou atipicidade penal não apagam automaticamente infração disciplinar; falta residual independente pode ser apurada (Súmula 18 do STF).",
+      "cebraspeTrap": "Dizer que qualquer absolvição penal impede PAD, ou que negativa categórica de autoria pode ser ignorada.",
+      "example": "Servidor absolvido porque ficou provado não ser autor da divulgação não pode ser punido por essa divulgação, mas pode responder por outra falta independente.",
+      "articleIds": [
+        "art-18fed28e7af50bca"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 125 e 126",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-responsabilidades-civil-penal-adm",
+      "term": "Responsabilidades civil, penal e administrativa do servidor",
+      "aliases": [],
+      "definition": "A mesma conduta pode produzir responsabilidade civil por dano, penal por crime/contravenção e administrativa por infração funcional (arts. 121 a 125 da Lei nº 8.112/1990), desde que atendidos seus requisitos.",
+      "contrast": "Na reparação por dano a terceiro cometido por agente nessa qualidade, o particular se dirige ao Estado; regresso contra o agente exige dolo ou culpa (Constituição art. 37, § 6º, Tema 940).",
+      "cebraspeTrap": "Presumir que qualquer infração funcional é crime ou que a vítima deve processar diretamente o servidor.",
+      "example": "Divulgação ilícita de documento pode gerar três apurações distintas; nenhuma condenação decorre automaticamente da outra.",
+      "articleIds": [
+        "art-18fed28e7af50bca"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 121 a 125",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-acumulacao-ilicita-boa-fe",
+      "term": "Acumulação ilegal de cargos: opção e boa-fé",
+      "aliases": [],
+      "definition": "No art. 133 da Lei nº 8.112/1990, o servidor é notificado para optar por vínculo em dez dias. Se permanecer omisso, há rito sumário; opção até último dia para defesa configura boa-fé (§ 5º), enquanto demissão por acumulação ilegal exige má-fé comprovada (§ 6º).",
+      "contrast": "Detectar acumulação ilegal não equivale a demitir de imediato: devem ser observados oportunidade de opção, contraditório, defesa e apuração.",
+      "cebraspeTrap": "Afirmar que escolha dentro do prazo de defesa não produz boa-fé ou que qualquer acumulação irregular gera demissão sem demonstração de má-fé.",
+      "example": "Pessoa opta por um vínculo durante prazo de defesa e tem o pedido de exoneração do outro cargo regularizado.",
+      "articleIds": [
+        "art-18fed28e7af50bca"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 132, XII, e 133",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-abandono-inassiduidade",
+      "term": "Abandono de cargo e inassiduidade habitual",
+      "aliases": [],
+      "definition": "Abandono (arts. 132, II, e 138) é ausência intencional superior a trinta dias consecutivos. Inassiduidade habitual (arts. 132, III, e 139) é falta injustificada por sessenta dias intercalados dentro de doze meses.",
+      "contrast": "Abandono exige examinar intenção e sequência; inassiduidade se caracteriza por faltas intercaladas sem causa justa e contagem no período legal.",
+      "cebraspeTrap": "Confundir trinta dias exatos com mais de trinta, ou usar sessenta dias consecutivos como definição de inassiduidade.",
+      "example": "Ausência intencional durante 31 dias seguidos pode ser abandono; 60 faltas esparsas sem causa em doze meses podem ser inassiduidade.",
+      "articleIds": [
+        "art-18fed28e7af50bca"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 138 a 140",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-prescricao-sumula635",
+      "term": "Prescrição disciplinar e Súmula 635 do STJ",
+      "aliases": [],
+      "definition": "O prazo do art. 142 (cinco anos, dois anos ou 180 dias) inicia quando autoridade competente para instaurar apuração conhece o fato; primeiro ato válido de sindicância punitiva ou PAD interrompe; após 140 dias, sem decisão, volta a fluir por inteiro.",
+      "contrast": "140 dias são limite de interrupção no PAD segundo STJ, não o prazo prescricional universal nem o tempo de cancelamento de registro de sanção do art. 131.",
+      "cebraspeTrap": "Contar da data do fato ou de simples ciência de qualquer servidor; interromper por investigação preliminar não punitiva.",
+      "example": "PAD interrompe prazo de cinco anos; transcorridos 140 dias sem decisão, os cinco anos voltam a correr inteiros.",
+      "articleIds": [
+        "art-18fed28e7af50bca"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STJ, Súmula 635",
+          "url": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&i=1&l=10&livre=%22635%22.num.&operador=AND&ordenacao=-%40NUM&p=false"
+        },
+        {
+          "label": "Lei nº 8.112/1990, art. 142",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-prescricao-penal-ms20857",
+      "term": "Prazo penal em infração disciplinar tipificada como crime",
+      "aliases": [],
+      "definition": "O art. 142, § 2º, da Lei nº 8.112/1990 aplica prazos da lei penal à falta disciplinar também tipificada como crime; o STJ, no MS 20.857/DF, esclareceu que não é necessária abertura de investigação ou ação criminal.",
+      "contrast": "Enquadramento da conduta como crime precisa ser fundamentado; sem tipificação criminal, prevalece prazo disciplinar próprio.",
+      "cebraspeTrap": "Afirmar que ausência de inquérito policial impede usar prazo penal ou que toda falta grave recebe prazo criminal.",
+      "example": "O órgão apura disciplinarmente conduta que também constitui crime mesmo sem ação penal instaurada.",
+      "articleIds": [
+        "art-18fed28e7af50bca"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STJ, MS 20.857/DF, Informativo 651",
+          "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=%270651%27.cod."
+        },
+        {
+          "label": "Lei nº 8.112/1990, art. 142, § 2º",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-adi2975",
+      "term": "ADI 2.975 e impedimento de retorno ao serviço público",
+      "aliases": [],
+      "definition": "O STF invalidou a proibição perpétua de retorno ao serviço público federal do art. 137, parágrafo único, da Lei nº 8.112/1990. Nos embargos publicados em 2023, determinou aplicar o prazo de cinco anos do caput às hipóteses alcançadas, até nova disciplina legal.",
+      "contrast": "A perda do cargo pela demissão é diferente da incompatibilidade temporária para uma nova investidura federal.",
+      "cebraspeTrap": "Afirmar que demitido por corrupção jamais poderá prestar novo concurso ou que o art. 137 deixou de prever qualquer prazo de incompatibilidade.",
+      "example": "Quem foi demitido por hipótese abrangida no antigo parágrafo único sujeita-se ao regime de cinco anos definido pelo STF, até mudança legislativa.",
+      "articleIds": [
+        "art-18fed28e7af50bca"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STF, ADI 2.975, embargos de declaração",
+          "url": "https://www.tst.jus.br/documents/10157/31760431/STF%2B-%2BA%C3%A7%C3%A3o%2BDireta%2Bde%2BInconstitucionalidade%2Bn%C2%BA%2B2.975%2C%2BDOU%2Bde%2B26.5.2023%2B-%2BADI-ED.pdf/ac22d3ef-d140-3138-4577-672bbef9eb4f?download=true&t=1688400959344"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da22-competencia-sancoes",
+      "term": "Competência para aplicar penalidades do art. 141 da Lei 8.112",
+      "aliases": [],
+      "definition": "Demissão e cassação: autoridade máxima indicada no art. 141, I, inclusive presidentes das Casas legislativas para seus servidores. Suspensão acima de trinta dias: autoridades imediatamente inferiores. Advertência e suspensão até trinta dias: chefias e outras autoridades conforme regimento.",
+      "contrast": "Quem instaura ou instrui o PAD pode não ser quem julga e aplica a penalidade. Destituição de cargo em comissão segue a autoridade que nomeou.",
+      "cebraspeTrap": "Afirmar que chefia imediata pode demitir servidor da Câmara apenas por ter coordenado a investigação.",
+      "example": "Comissão conclui relatório do PAD; aplicação de demissão de servidor da Câmara segue a competência do presidente da Casa, nos termos legais.",
+      "articleIds": [
+        "art-18fed28e7af50bca"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, art. 141",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da23-defesa-tecnica",
+      "term": "Defesa técnica no PAD e defensor dativo",
+      "definition": "A Súmula Vinculante 5 do STF dispensa advogado como requisito geral de validade do PAD. Se o indiciado regularmente citado não apresentar defesa no prazo, a autoridade instauradora nomeia defensor dativo com os requisitos funcionais ou de escolaridade do art. 164, § 2º, da Lei 8.112/1990.",
+      "contrast": "Ausência de advogado não equivale a ausência de defesa; revelia exige defensor dativo no regime da Lei 8.112.",
+      "cebraspeTrap": "Dizer que todo PAD sem advogado é nulo ou que defensor dativo precisa ter inscrição na OAB.",
+      "example": "Servidor citado não entrega defesa escrita: a autoridade nomeia defensor dativo conforme o art. 164, § 2º.",
+      "articleIds": [
+        "art-71166a1de21cc98f"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STF, Súmula Vinculante 5",
+          "url": "https://noticias.stf.jus.br/postsnoticias/sumula-vinculante-no-5-stf-decide-que-nao-e-obrigatoria-defesa-elaborada-por-advogado-em-processo-administrativo-disciplinar/"
+        },
+        {
+          "label": "Lei 8.112/1990, art. 164",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da23-sumula665",
+      "term": "Súmula 665 do STJ e controle judicial do PAD",
+      "definition": "O Judiciário pode verificar regularidade do procedimento e legalidade da sanção disciplinar; não substitui livremente o mérito administrativo, salvo flagrante ilegalidade, teratologia ou manifesta desproporcionalidade.",
+      "contrast": "Rever legalidade e garantias não equivale a julgar novamente, por preferência, a conveniência da penalidade.",
+      "cebraspeTrap": "Afirmar que qualquer discordância judicial sobre a sanção autoriza substituir o enquadramento administrativo.",
+      "example": "Decisão disciplinar sem prova de infração pode ser anulada; simples preferência judicial por pena mais branda não é fundamento suficiente.",
+      "articleIds": [
+        "art-71166a1de21cc98f"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STJ, Súmula 665",
+          "url": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=665"
+        }
+      ],
+      "status": "reviewed",
+      "aliases": []
+    },
+    {
+      "id": "glo-camara-da24-sumario-acumulacao-prazos",
+      "term": "Acumulação ilegal: opção prévia e defesa no rito sumário",
+      "aliases": [
+        "Opção em dez dias e defesa em cinco dias"
+      ],
+      "definition": "Ao detectar acumulação ilegal, a Administração notifica o servidor para optar em dez dias improrrogáveis. Se ele não optar, instaura o rito sumário, com termo de indiciação em até três dias e defesa em cinco dias. A opção até o fim da defesa caracteriza boa-fé e converte-se em pedido de exoneração do outro cargo.",
+      "contrast": "Os dez dias da notificação inicial são anteriores à instauração do procedimento; os cinco dias pertencem à defesa depois da indiciação.",
+      "cebraspeTrap": "Tratar os dez dias como prazo da defesa do sumário ou afirmar que a opção até o fim da defesa equivale a demissão.",
+      "example": "Servidor com dois cargos incompatíveis ignora a notificação inicial; a comissão é instaurada e abre defesa de cinco dias. Se optar dentro desse prazo, incide o art. 133, § 5º.",
+      "articleIds": [
+        "art-cc7c145f65061c3a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, art. 133, caput e §§ 2º, 5º e 6º",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da24-divergencia-nulidade",
+      "term": "PAD: divergência do relatório e nulidade por vício insanável",
+      "aliases": [
+        "Artigos 168 e 169 no PAD"
+      ],
+      "definition": "Se o relatório contradiz as provas, a autoridade julgadora pode motivadamente agravar, abrandar ou afastar a penalidade proposta (art. 168). Se há vício insanável do procedimento, a autoridade competente declara nulidade total ou parcial e constitui nova comissão (art. 169).",
+      "contrast": "Discordar do enquadramento ou da sanção sugerida não é o mesmo que reconhecer vício insanável no procedimento.",
+      "cebraspeTrap": "Atribuir ao art. 168 a anulação automática do PAD ou exigir que a autoridade acate relatório contrário às provas.",
+      "example": "Comissão propõe advertência, mas provas autorizam outra sanção: examinar art. 168; comissão cerceou gravemente defesa: examinar nulidade do art. 169.",
+      "articleIds": [
+        "art-cc7c145f65061c3a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.112/1990, arts. 168 e 169",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8112-11-dezembro-1990-322161-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da25-delegacao-limites",
+      "term": "Delegação administrativa: exercício, limites e autoria do ato",
+      "aliases": [
+        "Delegação e autoridade delegada"
+      ],
+      "definition": "A competência é irrenunciável, mas o art. 12 admite delegar parte do exercício a órgão ou titular mesmo sem subordinação, salvo as três proibições do art. 13. O ato de delegação e a revogação são publicados; a decisão deve indicar a delegação e considera-se editada pelo delegado (art. 14).",
+      "contrast": "Delegação muda o exercício da competência em limites definidos; não transfere definitivamente sua titularidade e não depende necessariamente de hierarquia.",
+      "cebraspeTrap": "Indicar a autoridade delegante como autora do ato delegado ou permitir delegação de recursos, atos normativos ou competência exclusiva.",
+      "example": "Diretor delega a outra autoridade uma decisão individual permitida em lei, com delimitação publicada: o ato final deve indicar a delegação e é considerado editado pelo delegado.",
+      "articleIds": [
+        "art-c61cca38ed36e424"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999 atualizada pela Câmara dos Deputados",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da25-decisao-coordenada-requisitos",
+      "term": "Decisão coordenada: condições cumulativas e exclusões",
+      "aliases": [
+        "Cabimento da decisão coordenada"
+      ],
+      "definition": "Art. 49-A da Lei 9.784/1999: decisão administrativa que envolva pelo menos três setores, órgãos ou entidades, relevância da matéria e discordância que prejudique a celeridade. O § 6º exclui licitação, poder sancionador e processos com autoridades de Poderes distintos.",
+      "contrast": "A decisão coordenada mantém a responsabilidade decisória de cada órgão; não equivale à delegação nem à avocação.",
+      "cebraspeTrap": "Bastar dois setores ou citar § 1º como se contivesse vedações; ignorar o impedimento para autoridades de Poderes distintos.",
+      "example": "Quatro setores do mesmo Poder divergem e atrasam decisão relevante: poderá caber coordenação; em PAD ou licitação, o § 6º impede.",
+      "articleIds": [
+        "art-c61cca38ed36e424"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999 atualizada pela Câmara dos Deputados",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-objetiva",
+      "term": "Responsabilidade civil objetiva do Estado",
+      "aliases": [],
+      "definition": "Regra de responsabilidade de pessoa jurídica de direito público ou prestadora de serviço público por dano causado por agente nessa qualidade, sem exigir prova de dolo ou culpa pessoal para a reparação da vítima.",
+      "contrast": "Mesmo objetiva, depende de conduta imputável ao serviço, dano e nexo causal. A ação regressiva contra agente exige dolo ou culpa.",
+      "cebraspeTrap": "Afirmar que o dano basta, sem nexo causal, ou que a vítima precisa comprovar negligência do servidor.",
+      "example": "Veículo em serviço causa colisão e a vítima demonstra prejuízo e nexo sem provar culpa do condutor.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 37, §6º e 5º",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-risco-administrativo",
+      "term": "Teoria do risco administrativo",
+      "aliases": [],
+      "definition": "Teoria geral de responsabilidade estatal objetiva que permite examinar fatos capazes de romper ou reduzir o nexo causal, mesmo quando a vítima não precisa demonstrar culpa pessoal do agente.",
+      "contrast": "Diferencia-se do risco integral, que tem aplicação excepcional e não admite as excludentes usuais em certos contextos.",
+      "cebraspeTrap": "Afirmar que responsabilidade objetiva é sempre risco integral ou que um evento fortuito sempre exime o Estado.",
+      "example": "Conduta exclusivamente atribuível à vítima causa o acidente, podendo afastar imputação ao serviço.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 37, §6º e 5º",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-risco-integral-ambiental",
+      "term": "Risco integral no dano ambiental",
+      "aliases": [],
+      "definition": "Regime excepcional empregado pelo STJ em dano ambiental no Tema 681, com responsabilidade objetiva e rejeição das excludentes tradicionais de reparação, mantendo a exigência do nexo causal.",
+      "contrast": "Não se aplica automaticamente a todo dano estatal; excluir defesas usuais não equivale a dispensar a ligação causal com o dano.",
+      "cebraspeTrap": "Afirmar que o STJ dispensa o nexo causal por aplicar a teoria do risco integral.",
+      "example": "Dano ambiental vinculado à atividade do causador segue o regime especial examinado no Tema 681.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STJ, Tema 681",
+          "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=681&cod_tema_inicial=681&novaConsulta=true&tipo_pesquisa=T"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-regresso",
+      "term": "Ação regressiva por dano de agente público",
+      "aliases": [],
+      "definition": "Pretensão da pessoa jurídica que indenizou ou deve ressarcimento para cobrar do agente causador o prejuízo imputável à sua atuação pessoal quando comprovados dolo ou culpa, conforme art. 37, § 6º.",
+      "contrast": "A demanda da vítima contra a pessoa jurídica é em regra objetiva, mas o regresso exige responsabilização subjetiva do agente.",
+      "cebraspeTrap": "Afirmar que a pessoa jurídica pode cobrar regressivamente do agente sem qualquer prova de culpa ou dolo.",
+      "example": "Após indenizar colisão funcional, ente busca ressarcimento se comprovar imprudência do servidor.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 37, §6º e 5º",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-dupla-garantia",
+      "term": "Dupla garantia no Tema 940 do STF",
+      "aliases": [],
+      "definition": "Expressão doutrinária que resume a tese segundo a qual a vítima demanda a pessoa jurídica responsável por dano funcional, sendo o agente parte ilegítima nessa ação direta, com regresso por dolo ou culpa.",
+      "contrast": "Dupla garantia não é denominação literal constitucional nem impede que o agente responda em outros procedimentos juridicamente cabíveis.",
+      "cebraspeTrap": "Afirmar que vítima pode escolher ajuizar ação diretamente contra servidor por ato funcional sob Tema 940.",
+      "example": "O prejudicado busca reparação perante o ente responsável, que pode ajuizar ação regressiva contra agente culposo.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STF, Tema 940",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=5136782&numeroProcesso=1027633&numeroTema=940"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-nao-usuario",
+      "term": "Responsabilidade perante não usuários no Tema 130",
+      "aliases": [],
+      "definition": "Tese do STF de responsabilidade objetiva de pessoa jurídica privada prestadora de serviço público perante usuários e não usuários, observados conduta funcional, dano e nexo causal.",
+      "contrast": "Fornecer bens comuns ao Estado não converte uma empresa automaticamente em prestadora de serviço público para esse efeito.",
+      "cebraspeTrap": "Afirmar que concessionária de ônibus só responde objetivamente a passageiros com tarifa paga.",
+      "example": "Concessionária provoca dano a pedestre que não embarcou; condição de não usuário não afasta o regime.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STF, Tema 130",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=2635450&numeroTema=130"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-omissao-detento",
+      "term": "Omissão em dever específico de proteção: Tema 592",
+      "aliases": [],
+      "definition": "Tese que reconhece a responsabilidade estatal pela morte de detento quando descumprido o dever específico de proteção da integridade de pessoa sob custódia, previsto no art. 5º, XLIX.",
+      "contrast": "Não equivale à responsabilidade automática por qualquer morte em qualquer contexto, nem à regra genérica de toda omissão.",
+      "cebraspeTrap": "Afirmar que todas as omissões dependem necessariamente de culpa subjetiva, inclusive na custódia.",
+      "example": "Pessoa sob custódia morre após falha causalmente relacionada ao dever de proteção estatal.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STF, Tema 592",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4645403&numeroProcesso=841526&numeroTema=592"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-nexo-fuga",
+      "term": "Nexo causal direto e preso foragido: Tema 362",
+      "aliases": [],
+      "definition": "O STF afasta a responsabilidade civil objetiva do Estado por crime de preso foragido quando não se demonstra relação causal direta entre o momento da fuga e a conduta criminosa posterior.",
+      "contrast": "Fuga anterior não presume nexo para todo crime futuro, diferentemente da análise do dever específico em prisão sob custódia.",
+      "cebraspeTrap": "Afirmar que qualquer delito cometido por foragido deve ser indenizado automaticamente pelo Estado.",
+      "example": "Um preso foge e comete crime meses depois; a tese exige verificar nexo direto entre os fatos.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STF, Tema 362",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3838114&numeroProcesso=608880&numeroTema=362"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-excludentes",
+      "term": "Excludentes e atenuantes no risco administrativo",
+      "aliases": [],
+      "definition": "Causas que podem romper ou reduzir a imputação estatal diante de dano, incluindo culpa exclusiva de vítima, fato exclusivo de terceiro, fortuito externo pertinente e culpa concorrente.",
+      "contrast": "Culpa concorrente costuma repercutir na extensão da indenização; causa exclusiva e independente pode romper o nexo causal.",
+      "cebraspeTrap": "Afirmar que toda força maior afasta automaticamente responsabilidade ou que culpa concorrente sempre elimina reparação.",
+      "example": "Atuação estatal e imprudência da vítima concorrem para acidente, com possível redução do valor reparatório.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 37, §6º e 5º",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-operacoes",
+      "term": "Responsabilidade em operações de segurança: Tema 1237",
+      "aliases": [],
+      "definition": "O STF afirma o risco administrativo para morte ou ferimento decorrente de operação de segurança pública, impõe ao ente demonstrar excludentes e não considera perícia inconclusiva motivo suficiente, por si, para afastar responsabilidade.",
+      "contrast": "Perícia inconclusiva não significa automaticamente ausência de vínculo com a operação, mas a tese não elimina análise da relação causal.",
+      "cebraspeTrap": "Afirmar que laudo inconclusivo isenta sempre o Estado ou que o ente não precisa demonstrar excludentes.",
+      "example": "Pessoa ferida durante operação tem perícia inconclusiva sobre disparo; isso isoladamente não afasta indenização.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "STF, Tema 1237",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=6411925&numeroProcesso=1385315&numeroTema=1237"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da06-erro-judiciario",
+      "term": "Indenização constitucional por erro judiciário",
+      "aliases": [],
+      "definition": "Garantia do art. 5º, LXXV, de indenização do condenado por erro judiciário e de quem ficar preso além do tempo fixado na sentença.",
+      "contrast": "A simples reforma de decisão judicial não comprova automaticamente erro judiciário indenizável; a hipótese exige análise concreta.",
+      "cebraspeTrap": "Afirmar que qualquer recurso provido gera indenização por erro judiciário sem outros pressupostos.",
+      "example": "Condenado comprova erro judiciário reparável ou prisão além do prazo da sentença e requer indenização.",
+      "articleIds": [
+        "art-9f98650edd9e4278"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição Federal, arts. 37, §6º e 5º",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da26-impedimento-suspeicao",
+      "term": "Impedimento e suspeição na Lei 9.784/1999",
+      "aliases": [
+        "Impedimento e suspeição processual administrativa"
+      ],
+      "definition": "Impedimento (arts. 18-19): interesse próprio, participação prévia relacionada ou litígio com interessado; o agente deve comunicar e afastar-se. Suspeição (arts. 20-21): amizade íntima ou inimizade notória, com possibilidade de arguição e recurso sem efeito suspensivo.",
+      "contrast": "Deixar de comunicar impedimento é falta grave expressa no art. 19; a lei não atribui automaticamente a mesma tipificação à não comunicação de suspeição.",
+      "cebraspeTrap": "Igualar suspeição a impedimento e afirmar que recurso contra indeferimento de suspeição suspende o processo.",
+      "example": "Servidor com interesse financeiro no pedido deve comunicar impedimento; amizade íntima pode fundamentar arguição de suspeição.",
+      "articleIds": [
+        "art-bc65879a85f5b5d8"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Câmara dos Deputados: Lei nº 9.784/1999, texto atualizado",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da26-prazos-recursos",
+      "term": "Lei 9.784/1999: prazos recursais e alegações de interessados",
+      "aliases": [
+        "Prazos de recurso: 10, 5 e 30 dias"
+      ],
+      "definition": "Lei 9.784: dez dias para interpor recurso (art. 59); cinco para reconsideração (art. 56, § 1º); trinta para decidir, prorrogáveis por trinta com justificativa (art. 59, §§ 1º e 2º). Outros interessados têm cinco dias úteis para alegações (art. 62).",
+      "contrast": "Dez dias de interposição, cinco de reconsideração, cinco dias úteis para demais interessados e trinta mais trinta de julgamento são contagens distintas.",
+      "cebraspeTrap": "Atribuir prazo de julgamento aos §§ 2º e 3º do art. 59 ou contar todos os prazos em dias úteis.",
+      "example": "O recorrente interpõe em dez dias contínuos; depois da interposição, os demais interessados têm cinco dias úteis para alegações.",
+      "articleIds": [
+        "art-bc65879a85f5b5d8"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Câmara dos Deputados: Lei nº 9.784/1999, texto atualizado",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da15-imperatividade-autoexecutoriedade",
+      "term": "Imperatividade, exigibilidade e executoriedade",
+      "aliases": [
+        "Imperatividade versus autoexecutoriedade"
+      ],
+      "definition": "Imperatividade permite impor deveres sem a concordância do destinatário. Exigibilidade permite pressionar indiretamente pelo cumprimento, como por multa legal. Executoriedade permite realizar materialmente uma medida, sem ordem judicial prévia, quando houver fundamento jurídico suficiente ou urgência justificada.",
+      "contrast": "Impor multa não autoriza penhorar diretamente dinheiro do particular. A cobrança forçada segue, em regra, execução judicial; já uma apreensão sanitária pode envolver execução material, se autorizada.",
+      "cebraspeTrap": "Afirmar que toda decisão imperativa é autoexecutória ou que a Administração pode cobrar compulsoriamente multa sem via judicial.",
+      "example": "Fiscal aplica multa sanitária, mas não penhora recursos bancários por conta própria; uma apreensão urgente de alimento impróprio exige base jurídica e proporcionalidade.",
+      "articleIds": [
+        "art-733c0e474219cd22"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 6.437/1977, art. 2º; Lei nº 6.830/1980",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l6437.htm"
+        }
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da16-simples-complexo-composto",
+      "term": "Ato simples, complexo e composto",
+      "aliases": [
+        "Formação da vontade do ato administrativo"
+      ],
+      "definition": "Ato simples nasce da manifestação de um só órgão, ainda que colegiado. Ato complexo reúne vontades de órgãos distintos para formar um único ato. Ato composto apresenta ato principal e manifestação acessória exigida para sua eficácia ou execução, segundo a doutrina.",
+      "contrast": "Na classificação adotada tradicionalmente pelo STF, a concessão inicial de aposentadoria sujeita a registro de tribunal de contas é ato complexo; não ato composto com mera homologação acessória. O Tema 445 estabelece prazo de cinco anos a partir da chegada do processo ao tribunal.",
+      "cebraspeTrap": "Tratar ato de órgão colegiado como complexo só por envolver várias pessoas, ou classificar registro inicial de aposentadoria como ato composto.",
+      "example": "Decisão de colegiado em um só órgão é ato simples; concessão inicial de aposentadoria sujeita a registro de tribunal de contas é exemplo tradicional de ato complexo.",
+      "articleIds": [
+        "art-10a91f6bf9b53f1a"
+      ],
+      "sources": [
+        {
+          "label": "Constituição, art. 71, III; STF, Tema 445 (RE 636.553)",
+          "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=445"
+        }
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da17-anulacao-revogacao-convalidacao",
+      "term": "Anulação, revogação e convalidação",
+      "aliases": [
+        "Autotutela: invalidar, revogar e convalidar"
+      ],
+      "definition": "Anulação corrige ilegalidade, em regra com efeitos retroativos, respeitados decadência e segurança jurídica. Revogação retira ato válido por conveniência, em regra para o futuro. Convalidação sana defeito corrigível sem lesão ao interesse público nem prejuízo a terceiros, preservando efeitos juridicamente admitidos.",
+      "contrast": "Ilegalidade pede análise de anulação ou convalidação, não revogação. Ato válido e ainda revogável pode ser retirado por conveniência. O prazo do art. 54 da Lei 9.784/1999 aplica-se em regra à anulação administrativa de atos favoráveis, salvo má-fé.",
+      "cebraspeTrap": "Afirmar que o Judiciário revoga atos de outro Poder por conveniência, que todo ato ilegal deve ser desfeito sem observar prazos, ou que qualquer vício pode ser convalidado.",
+      "example": "Autorização precária válida pode ser revogada por motivo legítimo; um ato de competência não exclusiva irregular pode ser convalidado se cumprido o art. 55.",
+      "articleIds": [
+        "art-61c7724cba33648a"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, arts. 53 a 55",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        }
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da18-parecer-obrigatorio-vinculante",
+      "term": "Parecer obrigatório e parecer vinculante",
+      "aliases": [
+        "Obrigatoriedade de consulta e vinculação do parecer"
+      ],
+      "definition": "Parecer obrigatório exige consulta prévia quando a norma a impõe. Parecer vinculante obriga a autoridade a observar a conclusão nos limites da norma. Uma consulta pode ser obrigatória e a opinião continuar não vinculante; a divergência da autoridade deve ser fundamentada e observar o regime aplicável.",
+      "contrast": "Na Lei 14.133/2021, a análise jurídica prévia é regra com dispensas previstas no art. 53, § 5º, e não vincula automaticamente toda decisão. O parecer da AGU aprovado pelo Presidente e publicado na forma do art. 40, § 1º, da LC 73/1993 possui efeito vinculante na Administração Federal.",
+      "cebraspeTrap": "Concluir que toda consulta obrigatória é vinculante, ou que um parecer favorável imuniza automaticamente gestor e parecerista de responsabilidade.",
+      "example": "Consultoria jurídica aponta risco em minuta contratual; gestor corrige a minuta ou, quando o parecer não for vinculante, justifica solução diferente e avalia necessidade de nova consulta.",
+      "articleIds": [
+        "art-0bf3465cd357e76e"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, art. 53",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        },
+        {
+          "label": "LC nº 73/1993, art. 40",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp73.htm"
+        }
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da27-hierarquico-disciplinar",
+      "term": "Poder hierárquico e poder disciplinar",
+      "aliases": [
+        "Hierarquia versus disciplina administrativa"
+      ],
+      "definition": "Poder hierárquico organiza e supervisiona tarefas de órgãos e agentes subordinados. Poder disciplinar apura infrações funcionais e aplica sanções previstas em lei após procedimento adequado; certas sanções contratuais são classificadas doutrinariamente em relações especiais, mas têm regime legal próprio.",
+      "contrast": "Rever ato ilegal de subordinado é exercício de controle hierárquico e autotutela; punir servidor por falta funcional é disciplina. Ministério e autarquia vinculada não têm hierarquia geral. Delegação pode ocorrer sem subordinação; avocação exige hierarquia e justificativa excepcional.",
+      "cebraspeTrap": "Confundir anulação de ato com punição pessoal, avocar competência exclusiva de autarquia vinculada ou admitir execução de ordem manifestamente ilegal.",
+      "example": "Diretor redistribui equipes e revê decisão administrativa quando competente; se um servidor comete infração, instaura-se a apuração legal antes de eventual sanção.",
+      "articleIds": [
+        "art-20294d2578a610bd"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 9.784/1999, arts. 12 a 15; Lei nº 8.112/1990, arts. 116, IV, e 143",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        }
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-modalidade-criterio",
+      "term": "Modalidade de licitação × critério de julgamento",
+      "aliases": [],
+      "definition": "Modalidade é a espécie de procedimento licitatório do art. 28 da Lei nº 14.133/2021; critério de julgamento é a forma de comparar propostas e identificar vencedora, conforme art. 33.",
+      "contrast": "Pregão e concorrência são modalidades; menor preço, maior desconto e maior retorno econômico são critérios, sem correspondência universal de um para um.",
+      "cebraspeTrap": "Afirmar que menor preço é uma modalidade ou que pregão é critério de seleção da melhor proposta.",
+      "example": "Em uma compra padronizada, a Administração pode usar pregão como modalidade e menor preço como critério.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-dispensa-inexigibilidade",
+      "term": "Dispensa × inexigibilidade de licitação",
+      "aliases": [],
+      "definition": "Inexigibilidade é contratação direta fundada em inviabilidade de competição, segundo o art. 74; dispensa é contratação direta autorizada por hipótese legal, como as previstas no art. 75, mesmo havendo competição possível em abstrato.",
+      "contrast": "Ambas exigem processo formal e fundamentação do art. 72; nenhuma se torna uma modalidade de licitação e não basta chamar o objeto de singular.",
+      "cebraspeTrap": "Afirmar que dispensa exige inviabilidade de competição ou que contratação direta dispensa justificativa de preço.",
+      "example": "Um fornecedor comprovadamente exclusivo pode fundamentar inexigibilidade; compra abaixo do limite legal pode enquadrar-se em dispensa.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-adjudicacao-homologacao",
+      "term": "Adjudicação × homologação na Lei nº 14.133/2021",
+      "aliases": [],
+      "definition": "Homologação é a sétima e última fase expressa do art. 17; adjudicação é providência de encerramento atribuída à autoridade superior pelo art. 71, IV, para vincular o objeto ao vencedor.",
+      "contrast": "Adjudicação não é uma oitava fase posterior à homologação. A autoridade superior também pode determinar saneamento, revogar ou anular nas condições legais.",
+      "cebraspeTrap": "Afirmar que o art. 17 enumera oito fases e encerra com adjudicação, após homologar.",
+      "example": "Exauridos recursos, a autoridade pode adjudicar objeto e homologar licitação nos termos do art. 71.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-pregao-concorrencia",
+      "term": "Pregão × concorrência e serviços de engenharia",
+      "aliases": [],
+      "definition": "Pregão seleciona bens e serviços comuns com especificações usuais de mercado, pelos critérios menor preço ou maior desconto. Concorrência alcança bens e serviços especiais e obras ou serviços de engenharia na forma legal.",
+      "contrast": "O art. 29, parágrafo único, afasta pregão para serviços técnicos predominantemente intelectuais e obras e serviços de engenharia, ressalvados serviços comuns de engenharia.",
+      "cebraspeTrap": "Afirmar que toda engenharia usa concorrência ou que qualquer serviço complexo de publicidade pode ir a pregão.",
+      "example": "Compra de computador comum admite pregão; obra especial pode seguir concorrência; serviço comum de engenharia exige analisar exceção.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-dialogo-competitivo",
+      "term": "Diálogo competitivo da Lei nº 14.133/2021",
+      "aliases": [],
+      "definition": "Modalidade do art. 28 e art. 32 destinada a situações legalmente caracterizadas de inovação, necessidade de adaptação de soluções ou dificuldade de especificação técnica precisa, com diálogo e fase competitiva posterior.",
+      "contrast": "Não pode ser utilizada apenas porque a Administração deseja negociar preços ou conversar com fornecedores; demanda requisitos, publicidade e comissão previstos em lei.",
+      "cebraspeTrap": "Afirmar que é livre escolha da Administração para qualquer serviço tecnologicamente complexo.",
+      "example": "Órgão precisa desenvolver alternativas para objeto que não consegue especificar suficientemente, observadas hipóteses do art. 32.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-inversao-habilitacao",
+      "term": "Inversão da habilitação no art. 17",
+      "aliases": [],
+      "definition": "No procedimento licitatório da Lei nº 14.133/2021, a habilitação sucede o julgamento como regra; pode anteceder propostas e julgamento se ato motivado explicitar benefícios e o edital prever expressamente a inversão.",
+      "contrast": "A sequência invertida exige pressupostos do art. 17, § 1º; não equivale ao regime antigo de habilitação obrigatoriamente anterior ao julgamento.",
+      "cebraspeTrap": "Afirmar que habilitação é sempre a primeira fase ou que a autoridade a inverte sem motivo e sem edital.",
+      "example": "Edital justificadamente prevê comprovar habilitação antes de apresentação das propostas, após ato motivado.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-etp-termo-referencia",
+      "term": "Estudo Técnico Preliminar (ETP) × Termo de Referência (TR)",
+      "aliases": [],
+      "definition": "ETP fundamenta necessidade, alternativas e viabilidade técnica e econômica da solução no planejamento; TR especifica parâmetros necessários à contratação de bens ou serviços, como objeto, execução, gestão e critérios de pagamento.",
+      "contrast": "Identificar a demanda não é descrever critérios de execução e recebimento; o art. 18 e o art. 6º estabelecem requisitos e hipóteses de documentação cabível.",
+      "cebraspeTrap": "Afirmar que ETP e TR são documentos intercambiáveis ou que ambos apenas escolhem previamente o fornecedor.",
+      "example": "ETP compara comprar software e adaptar plataforma; TR descreve resultados, aceitação e medições de serviço selecionado.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-publicidade-inexigibilidade",
+      "term": "Vedação de inexigibilidade para publicidade e divulgação no art. 74, III",
+      "aliases": [],
+      "definition": "O art. 74, III, da Lei nº 14.133/2021 veda aplicar a inexigibilidade desse inciso aos serviços de publicidade e divulgação, mesmo que se alegue notória especialização em serviço intelectual.",
+      "contrast": "A vedação da hipótese específica não proíbe toda contratação de publicidade; a Lei nº 12.232/2010 disciplina licitações próprias de agências de propaganda nas condições legais.",
+      "cebraspeTrap": "Afirmar que campanha criativa ou agência premiada dispensa competição pelo art. 74, III.",
+      "example": "Órgão precisa contratar campanha pública e não pode usar notória especialização como autorização automática de inexigibilidade.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-limites-dispensa-2026",
+      "term": "Dispensa de licitação por valor em 2026",
+      "aliases": [],
+      "definition": "Pelo Decreto nº 12.807/2025, desde 1º/01/2026, o art. 75, I, exige valor inferior a R$ 130.984,20 para engenharia e manutenção de veículos; o inciso II exige inferior a R$ 65.492,11 para outras compras e serviços.",
+      "contrast": "Além de valor inferior ao teto, observam-se somatórios por unidade gestora, exercício e ramo de atividade no § 1º, e instrução do art. 72. Os valores mudam anualmente.",
+      "cebraspeTrap": "Afirmar que qualquer compra isolada abaixo do teto permite dispensa sem somar despesas do mesmo ramo.",
+      "example": "Compra de serviço comum por R$ 40 mil pode ser examinada sob o inciso II em 2026, após verificar gastos acumulados e preço.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Portal de Compras, valores 2026, Decreto nº 12.807/2025",
+          "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2025/no-47-25-decreto-altera-valores-da-lei-14-133-para-compras-publicas"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-processo-contratacao-direta",
+      "term": "Instrução da contratação direta no art. 72",
+      "aliases": [],
+      "definition": "Contratação direta precisa de processo com formalização da demanda e documentos preparatórios cabíveis, estimativa, pareceres quando pertinentes, compatibilidade orçamentária, habilitação mínima, razão da escolha, justificativa de preço e autorização.",
+      "contrast": "Dispensa ou inexigibilidade afastam a licitação, não a necessidade de processo regular ou a publicidade dos atos nos dispositivos aplicáveis.",
+      "cebraspeTrap": "Afirmar que o gestor escolhe verbalmente o fornecedor e dispensa justificar preço quando a competição é inviável.",
+      "example": "Na aquisição por fornecedor exclusivo, órgão documenta exclusividade, preço, habilitação e autorização competente.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-pncp-eficacia",
+      "term": "PNCP e eficácia dos contratos no art. 94",
+      "aliases": [],
+      "definition": "A divulgação do contrato e aditamentos no Portal Nacional de Contratações Públicas é condição de eficácia, em regra até 20 dias úteis da assinatura após licitação e 10 dias úteis após contratação direta.",
+      "contrast": "Nos contratos urgentes, a eficácia se inicia na assinatura, mas a publicação no prazo continua exigida sob pena de nulidade, conforme art. 94, § 1º.",
+      "cebraspeTrap": "Afirmar que a assinatura elimina a necessidade de publicação no PNCP ou que todos os contratos têm prazo de 20 dias.",
+      "example": "Contrato de compra após dispensa é divulgado no PNCP em até dez dias úteis da assinatura, segundo a regra aplicável.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-fiscal-recebimento",
+      "term": "Fiscalização e recebimento provisório × definitivo do contrato",
+      "aliases": [],
+      "definition": "O art. 117 impõe acompanhamento por fiscais designados que registram ocorrências e encaminham decisões fora da competência; o art. 140 distingue recebimento provisório de definitivo do objeto, conforme espécie contratual.",
+      "contrast": "Auxílio de empresa externa não substitui fiscal público. Recebimento provisório não prova automaticamente conformidade final nem extingue obrigações de correção.",
+      "cebraspeTrap": "Afirmar que o próprio fornecedor pode assumir fiscalização pública exclusiva ou que aceite provisório equivale ao definitivo.",
+      "example": "Fiscal registra falha em teste de acessibilidade e exige correção antes de recebimento definitivo nos termos do contrato.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-alteracoes-25-50",
+      "term": "Alterações unilaterais de 25% e 50% nos contratos",
+      "aliases": [],
+      "definition": "O art. 125 da Lei nº 14.133/2021 obriga o contratado a aceitar acréscimos e supressões unilaterais de até 25% do valor inicial atualizado, e acréscimos de até 50% em reforma de edifício ou equipamento.",
+      "contrast": "Os 50% valem apenas para acréscimos nas reformas indicadas, não para supressão geral; art. 126 veda transfigurar o objeto, ainda que o percentual seja baixo.",
+      "cebraspeTrap": "Afirmar que qualquer compra pode receber adição unilateral de 50% ou que percentual autoriza trocar inteiramente o objeto.",
+      "example": "Reforma de edifício pode ter acréscimo unilateral de 40%, observado objeto, justificativa e equilíbrio; supressão unilateral não tem esse teto de 50%.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-impedimento-inidoneidade",
+      "term": "Impedimento de licitar × declaração de inidoneidade",
+      "aliases": [],
+      "definition": "O art. 156 prevê impedimento de licitar e contratar por até três anos no ente federativo sancionador para infrações dos incisos II a VII do art. 155 quando não couber punição mais grave; inidoneidade de três a seis anos alcança todos os entes.",
+      "contrast": "Não confundir alcance territorial e duração: impedimento restringe-se ao ente que aplicou a sanção; inidoneidade alcança Administração direta e indireta de todos os entes.",
+      "cebraspeTrap": "Afirmar que as duas sanções alcançam obrigatoriamente toda a federação pelo mesmo prazo.",
+      "example": "Fornecedor atrasou entrega sem justificativa e pode sofrer impedimento após processo; fraude documental pode justificar inidoneidade.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-recurso-sancao-prazos",
+      "term": "Prazos recursais de licitação e sanções na Lei nº 14.133/2021",
+      "aliases": [],
+      "definition": "Recurso contra julgamento ou habilitação no art. 165 tem em regra três dias úteis, enquanto recurso contra advertência, multa ou impedimento no art. 166 e reconsideração de inidoneidade no art. 167 têm quinze dias úteis.",
+      "contrast": "A intenção de recorrer em julgamento e habilitação tem regras próprias; os prazos de 15 dias para sanção não devem ser confundidos com impugnação do edital, art. 164.",
+      "cebraspeTrap": "Afirmar que o recurso de sanção de multa tem sempre três dias úteis por ser licitação.",
+      "example": "Fornecedor punido com multa dispõe de quinze dias úteis para recorrer, diferentemente do recurso do julgamento do certame.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-proposta-inexequivel-engenharia",
+      "term": "Inexequibilidade de proposta e garantia adicional em engenharia",
+      "aliases": [],
+      "definition": "Nos arts. 59, §§ 4º e 5º, propostas de obras e serviços de engenharia inferiores a 75% do orçamento são consideradas inexequíveis; se vencedor ofertar abaixo de 85% deve apresentar garantia adicional correspondente à diferença.",
+      "contrast": "Os percentuais não são regra universal de compra comum; garantia adicional abaixo de 85% não transforma proposta inexequível abaixo de 75% em válida.",
+      "cebraspeTrap": "Afirmar que toda proposta de R$ 74 mil para obra orçada em R$ 100 mil é validada apenas com garantia adicional.",
+      "example": "Obra orçada em R$ 100 mil: proposta de R$ 82 mil pode exigir garantia adicional; R$ 74 mil cai na regra de inexequibilidade.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 14.133/2021, dispositivos relacionados",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da08-contrato-verbal-2026",
+      "term": "Contrato verbal e documento substitutivo no art. 95",
+      "aliases": [],
+      "definition": "A Lei nº 14.133/2021 exige instrumento contratual, com hipóteses legais de substituição por documento hábil, e admite contrato verbal excepcional para pequenas compras e serviços de pronto pagamento até R$ 13.098,41 em 2026.",
+      "contrast": "Documento substitutivo de contrato não é igual a contratação verbal; o art. 95, § 2º, fixa exceção, e valores são atualizados anualmente.",
+      "cebraspeTrap": "Afirmar que todo contrato verbal é válido se o preço for baixo, sem observar o objeto, a finalidade e o limite anual.",
+      "example": "Compra de pronto pagamento dentro do limite de 2026 pode ser verbal na exceção legal, distinta de compra formal por nota de empenho.",
+      "articleIds": [
+        "art-e3be4825ac4c455a"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Portal de Compras, valores 2026, Decreto nº 12.807/2025",
+          "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/comunicados/2025/no-47-25-decreto-altera-valores-da-lei-14-133-para-compras-publicas"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da10-titularidade-execucao",
+      "term": "Titularidade e execução de serviço público",
+      "aliases": [],
+      "definition": "Titularidade é a competência e a responsabilidade pública pelo serviço; execução é a prestação material, que pode ser realizada diretamente ou delegada.",
+      "contrast": "Concessão e permissão delegam a execução, não tornam concessionária titular da competência estatal.",
+      "cebraspeTrap": "Dizer que a concessionária se torna titular porque cobra tarifa.",
+      "example": "Município continua titular do transporte concedido a empresa.",
+      "articleIds": [
+        "art-b3edb79bff314c93"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.987/1995, texto atualizado, arts. 2º, 6º, 37 a 40",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-8987-13-fevereiro-1995-349810-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da10-concessao-permissao",
+      "term": "Concessão e permissão de serviço público",
+      "aliases": [],
+      "definition": "A Lei nº 8.987/1995 define concessão como delegação por licitação a pessoa jurídica ou consórcio, com prazo determinado, e permissão como delegação precária por licitação a pessoa física ou jurídica.",
+      "contrast": "Permissão exige contrato de adesão (art. 40) e não se reduz a ato sem vínculo contratual; concessão também é contratual.",
+      "cebraspeTrap": "Afirmar que permissão dispensa licitação ou somente pode envolver empresa.",
+      "example": "Permissionário pessoa física recebe delegação após licitação, com contrato de adesão.",
+      "articleIds": [
+        "art-b3edb79bff314c93"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.987/1995, texto atualizado, arts. 2º, 6º, 37 a 40",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-8987-13-fevereiro-1995-349810-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da10-servico-adequado",
+      "term": "Serviço adequado na Lei nº 8.987/1995",
+      "aliases": [],
+      "definition": "Art. 6º, § 1º: regularidade, continuidade, eficiência, segurança, atualidade, generalidade, cortesia e modicidade das tarifas.",
+      "contrast": "Modicidade não significa gratuidade; continuidade admite exceções taxadas pelo § 3º.",
+      "cebraspeTrap": "Afirmar que basta eficiência financeira e que todo corte é proibido.",
+      "example": "Ônibus moderno, seguro, contínuo e com tarifa módica atende critérios diferentes.",
+      "articleIds": [
+        "art-b3edb79bff314c93"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.987/1995, texto atualizado, arts. 2º, 6º, 37 a 40",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-8987-13-fevereiro-1995-349810-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da10-corte-inadimplemento",
+      "term": "Interrupção por inadimplemento e proibição de início em certos dias",
+      "aliases": [],
+      "definition": "Art. 6º, §§ 3º e 4º: admite interrupção por inadimplemento após aviso, considerado o interesse coletivo, mas não pode iniciar corte em sexta, sábado, domingo, feriado ou véspera de feriado.",
+      "contrast": "Emergência dispensa o aviso prévio exigido para interrupções técnicas ou por inadimplemento; aviso não afasta a proibição de certos dias.",
+      "cebraspeTrap": "Dizer que corte notificado pode começar na sexta-feira.",
+      "example": "Concessionária avisou na terça mas não pode iniciar o corte na sexta.",
+      "articleIds": [
+        "art-b3edb79bff314c93"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.987/1995, texto atualizado, arts. 2º, 6º, 37 a 40",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-8987-13-fevereiro-1995-349810-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da10-encampacao-caducidade",
+      "term": "Encampação e caducidade de concessão",
+      "aliases": [],
+      "definition": "Art. 37: encampação é retomada por interesse público durante o prazo, com lei específica e indenização prévia; art. 38: caducidade decorre das falhas legais e exige procedimento.",
+      "contrast": "Caducidade exige comunicação das falhas, prazo de correção e processo com defesa, e é declarada por decreto sem indenização prévia.",
+      "cebraspeTrap": "Tratar retomada por conveniência como punição por descumprimento.",
+      "example": "Município retoma linha por nova política de transporte: encampação, não caducidade.",
+      "articleIds": [
+        "art-b3edb79bff314c93"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.987/1995, texto atualizado, arts. 2º, 6º, 37 a 40",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-8987-13-fevereiro-1995-349810-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da10-rescisao-concessionaria",
+      "term": "Rescisão judicial de concessão a pedido da concessionária",
+      "aliases": [],
+      "definition": "Art. 39: por descumprimento contratual do poder concedente, concessionária pode buscar rescisão por ação judicial específica e não pode interromper a prestação até trânsito em julgado.",
+      "contrast": "Difere da caducidade, decretada pelo poder concedente por descumprimento da concessionária.",
+      "cebraspeTrap": "Afirmar que ajuizar ação libera automaticamente a concessionária para parar.",
+      "example": "Operadora questiona falta de pagamento em juízo, mas mantém serviço até decisão definitiva.",
+      "articleIds": [
+        "art-b3edb79bff314c93"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 8.987/1995, texto atualizado, arts. 2º, 6º, 37 a 40",
+          "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-8987-13-fevereiro-1995-349810-normaatualizada-pl.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da11-autotutela-anular-revogar",
+      "term": "Autotutela: anulação e revogação",
+      "aliases": [],
+      "definition": "A Administração revê seus atos: anula os ilegais e revoga os válidos, quando houver mérito administrativo e respeito aos limites jurídicos.",
+      "contrast": "O Judiciário pode anular ilegalidade, mas não revoga ato por mera discordância sobre conveniência; Súmulas STF 346 e 473.",
+      "cebraspeTrap": "Dizer que qualquer vício leva à revogação.",
+      "example": "Ato ilegal favorável pode exigir processo e respeito à decadência antes de ser anulado.",
+      "articleIds": [
+        "art-cbd0b4285d514319"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição, Lei nº 9.784/1999 ou jurisprudência STF indicada",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da11-tcu-parecer-contas-presidente",
+      "term": "Parecer prévio do TCU e julgamento das contas presidenciais",
+      "aliases": [],
+      "definition": "O TCU aprecia as contas anuais do Presidente e emite parecer prévio (CF art. 71, I); cabe ao Congresso Nacional julgá-las (art. 49, IX).",
+      "contrast": "O TCU julga contas de administradores e responsáveis por recursos federais nas hipóteses do art. 71, II.",
+      "cebraspeTrap": "Afirmar que o TCU julga definitivamente as contas anuais presidenciais.",
+      "example": "O parecer sobre contas do Presidente é submetido ao julgamento pelo Congresso.",
+      "articleIds": [
+        "art-cbd0b4285d514319"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição, Lei nº 9.784/1999 ou jurisprudência STF indicada",
+          "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da11-controle-interno-externo",
+      "term": "Controle interno e controle externo constitucionais",
+      "aliases": [],
+      "definition": "Cada Poder mantém controle interno (CF art. 74), enquanto o Congresso exerce controle externo federal com auxílio do TCU (arts. 70 e 71).",
+      "contrast": "Controle interno não é monopólio do Executivo nem órgão hierarquicamente inferior ao TCU.",
+      "cebraspeTrap": "Dizer que o Legislativo não tem sistema próprio de controle interno.",
+      "example": "Controle interno da Câmara auxilia a fiscalização externa sem virar unidade do TCU.",
+      "articleIds": [
+        "art-cbd0b4285d514319"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição, Lei nº 9.784/1999 ou jurisprudência STF indicada",
+          "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da11-tcu-sustacao-contratos",
+      "term": "Sustação de atos e contratos no controle externo",
+      "aliases": [],
+      "definition": "A CF art. 71, X, permite ao TCU sustar execução de ato impugnado após providências legais; para contratos, a sustação cabe diretamente ao Congresso, com procedimento dos §§ 1º e 2º.",
+      "contrast": "Não aplicar ao contrato o mesmo caminho da sustação direta de ato.",
+      "cebraspeTrap": "Afirmar que o TCU susta sozinho qualquer contrato na primeira constatação de irregularidade.",
+      "example": "Contrato irregular exige seguir procedimento constitucional de comunicação e sustação.",
+      "articleIds": [
+        "art-cbd0b4285d514319"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição, Lei nº 9.784/1999 ou jurisprudência STF indicada",
+          "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da11-tema-445-contas",
+      "term": "Tema 445 do STF: prazo de registro de aposentadoria",
+      "aliases": [],
+      "definition": "O STF fixou prazo de cinco anos para Tribunais de Contas julgarem legalidade da concessão inicial de aposentadoria, reforma ou pensão, contado da chegada do processo à Corte de Contas.",
+      "contrast": "Não é o mesmo prazo da decadência administrativa do art. 54 da Lei nº 9.784/1999; marcos e objetos distintos.",
+      "cebraspeTrap": "Contar cinco anos da assinatura do ato de concessão sem considerar sua chegada ao TCU.",
+      "example": "Aposentadoria chega à Corte dois anos após ato: marco do Tema 445 é a chegada.",
+      "articleIds": [
+        "art-cbd0b4285d514319"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição, Lei nº 9.784/1999 ou jurisprudência STF indicada",
+          "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=437550&ori=1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da11-controle-judicial-merito",
+      "term": "Controle judicial da juridicidade e mérito administrativo",
+      "aliases": [],
+      "definition": "O Judiciário examina legalidade, finalidade, proporcionalidade e limites jurídicos dos atos, inclusive discricionários, mas não substitui opção válida por preferência própria.",
+      "contrast": "Anulação judicial de ato por desvio de finalidade não equivale a revogação administrativa por conveniência.",
+      "cebraspeTrap": "Afirmar que qualquer ato discricionário é imune a controle judicial.",
+      "example": "Juiz anula seleção por discriminação ilícita; não escolhe fornecedor por preferência pessoal.",
+      "articleIds": [
+        "art-cbd0b4285d514319"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição, Lei nº 9.784/1999 ou jurisprudência STF indicada",
+          "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-camara-da11-supervisao-vinculacao",
+      "term": "Supervisão finalística e hierarquia administrativa",
+      "aliases": [],
+      "definition": "Órgão da Administração Direta exerce controle finalístico sobre entidades vinculadas da Administração Indireta nos limites legais, sem hierarquia geral entre pessoas jurídicas distintas.",
+      "contrast": "Hierarquia existe entre órgãos na mesma estrutura; vinculação não autoriza ordens ilimitadas a autarquia.",
+      "cebraspeTrap": "Afirmar que ministro é superior hierárquico genérico de presidente de autarquia.",
+      "example": "Ministério monitora resultados de autarquia segundo lei, mas não substitui automaticamente seus atos.",
+      "articleIds": [
+        "art-cbd0b4285d514319"
+      ],
+      "subjectIds": [
+        "direito-administrativo"
+      ],
+      "contestIds": [
+        "camara-2026"
+      ],
+      "sources": [
+        {
+          "label": "Constituição, Lei nº 9.784/1999 ou jurisprudência STF indicada",
+          "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html"
+        }
+      ],
+      "status": "reviewed"
+    }
+  ]
+}

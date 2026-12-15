@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "orcamento-publico",
+  "entries": [
+    {
+      "id": "glo-sistema-integrado-administracao-financeira-governo-federal-siafi",
+      "term": "Sistema Integrado de Administração Financeira do Governo Federal (SIAFI)",
+      "aliases": [
+        "SIAFI",
+        "Sistema Integrado de Administração Financeira"
+      ],
+      "definition": "É o sistema usado pelo governo federal para registrar e acompanhar operações do orçamento, pagamentos e informações contábeis da União. O Sistema Integrado de Administração Financeira do Governo Federal (SIAFI) reúne registros da execução orçamentária, financeira e patrimonial.",
+      "contrast": "SIAFI é um sistema de informação e registro. Secretaria do Tesouro Nacional (STN) é o órgão responsável por funções de administração e orientação desse sistema. Conta Única do Tesouro Nacional é um mecanismo de concentração dos recursos financeiros federais, e não outro nome para o SIAFI. Registrar uma etapa no sistema não dispensa cumprir os requisitos legais dessa etapa.",
+      "cebraspeTrap": "A banca pode chamar SIAFI de conta bancária ou dizer que lançar uma operação no sistema substitui a conferência do direito do credor.",
+      "example": "Um órgão federal registra o empenho de R$ 3 mil no SIAFI. Quando recebe o material, precisa conferir a entrega para liquidar a despesa; depois poderá registrar e realizar o pagamento conforme as regras. O sistema não transforma o registro de empenho em prova de entrega.",
+      "articleIds": [
+        "art-743d234d819842d1"
+      ],
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: SIAFI",
+          "url": "https://www.gov.br/tesouronacional/pt-br/siafi"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-manual-tecnico-orcamento-mto",
+      "term": "Manual Técnico de Orçamento (MTO)",
+      "aliases": [
+        "MTO",
+        "Manual Técnico de Orçamento"
+      ],
+      "definition": "É o manual usado como referência para preparar a proposta orçamentária federal e classificar receitas e despesas da União. O Manual Técnico de Orçamento (MTO) explica códigos e procedimentos, como função, programa, ação e natureza da despesa, conforme a edição do exercício.",
+      "contrast": "MTO trata de orçamento federal; Manual de Contabilidade Aplicada ao Setor Público (MCASP) orienta procedimentos contábeis e demonstrações. Saber que a despesa está no grupo Investimentos pelo MTO não resolve, sozinho, quando um bem deve ser registrado como ativo na contabilidade patrimonial. Também é importante consultar a edição correta do manual.",
+      "cebraspeTrap": "O código de despesa do orçamento não determina, por si, o momento em que nasce uma obrigação ou uma variação patrimonial.",
+      "example": "Ao montar o orçamento de uma universidade federal, o analista consulta o MTO para classificar uma ação e suas despesas. Para registrar contabilmente o recebimento de equipamentos, usa as normas contábeis e o MCASP aplicáveis.",
+      "articleIds": [
+        "art-d8b1c5e6037249fa"
+      ],
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "sources": [
+        {
+          "label": "SIOP: Manual Técnico de Orçamento 2026",
+          "url": "https://www1.siop.planejamento.gov.br/mto/doku.php/mto2026"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-codigo-tributario-nacional-ctn",
+      "term": "Código Tributário Nacional (CTN)",
+      "aliases": [
+        "CTN",
+        "Lei nº 5.172/1966"
+      ],
+      "definition": "É a Lei nº 5.172/1966, conhecida como Código Tributário Nacional (CTN). Ela estabelece regras gerais sobre tributos, como impostos, taxas e contribuições, e sobre procedimentos para constituir e cobrar créditos tributários.",
+      "contrast": "O CTN trata, entre outros assuntos, do lançamento tributário, ato que constitui o crédito nos casos previstos. Lançar um imposto não significa que o contribuinte já pagou. A arrecadação ocorre quando o dinheiro é recebido pelo agente autorizado, conforme as regras do orçamento. Nem toda receita pública é tributo ou depende de lançamento tributário.",
+      "cebraspeTrap": "A banca pode confundir lançamento com recebimento e tratar todos os ingressos do orçamento como se fossem tributos regidos pelo CTN.",
+      "example": "O município lança R$ 700 de imposto em março. O contribuinte paga em maio: março é o momento do lançamento; maio é o da arrecadação. O CTN ajuda a explicar a constituição do crédito, mas o pagamento é outro acontecimento.",
+      "articleIds": [
+        "art-4677cfa327ce43bb"
+      ],
+      "subjectIds": [
+        "orcamento-publico"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "sources": [
+        {
+          "label": "Código Tributário Nacional, texto compilado",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+        }
+      ],
+      "status": "reviewed"
+    }
+  ]
+}

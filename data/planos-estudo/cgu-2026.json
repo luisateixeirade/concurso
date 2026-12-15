@@ -1,0 +1,2675 @@
+{
+  "schemaVersion": 1,
+  "concursoId": "cgu-2026",
+  "editalPath": "2 - Editais/CGU 2026 - Auditoria.md",
+  "programSource": "Cotejo temático de P3.2 (18 subitens) realizado em 04/11/2026 com a versão HTML oficial do Edital 1/2026, item 15.2.4, Cargo 1. A retificação 2 (15/10/2026) não alterou esse conteúdo. Auditoria normativa fina de cada artigo e estudo real permanecem pendentes. Ver 1 - Planejamento/Contabilidade Publica - Auditoria de cobertura CGU 2026.md.",
+  "blocks": [
+    {
+      "id": "P1.1",
+      "heading": "1. Estado, democracia, direitos e ciência política",
+      "weight": 1
+    },
+    {
+      "id": "P1.2",
+      "heading": "2. Sociedade brasileira, desigualdades, diversidade e desenvolvimento",
+      "weight": 1
+    },
+    {
+      "id": "P1.3",
+      "heading": "3. Ética pública e responsabilidade profissional",
+      "weight": 1
+    },
+    {
+      "id": "P1.4",
+      "heading": "4. Administração pública e fundamentos de políticas públicas",
+      "weight": 1
+    },
+    {
+      "id": "P2.1",
+      "heading": "1. Fundamentos de governança, riscos e integridade pública e privada",
+      "weight": 1
+    },
+    {
+      "id": "P2.2",
+      "heading": "2. Fundamentos de transparência, ouvidoria e participação social",
+      "weight": 1
+    },
+    {
+      "id": "P2.3",
+      "heading": "3. Fundamentos de direito público aplicado, controle e responsabilização",
+      "weight": 1
+    },
+    {
+      "id": "P2.4",
+      "heading": "4. Fundamentos de evidências, dados e inteligência artificial",
+      "weight": 1
+    },
+    {
+      "id": "P2.5",
+      "heading": "5. Fundamentos de auditoria governamental e atuação integrada da CGU",
+      "weight": 1
+    },
+    {
+      "id": "P3.1",
+      "heading": "1. Auditoria governamental: avaliação, consultoria e apuração",
+      "weight": 2
+    },
+    {
+      "id": "P3.2",
+      "heading": "2. Finanças públicas, orçamento e contabilidade pública",
+      "weight": 2
+    },
+    {
+      "id": "P3.3",
+      "heading": "3. Políticas públicas e métodos de investigação e avaliação",
+      "weight": 2
+    },
+    {
+      "id": "P3.4",
+      "heading": "4. Auditoria de contratações, transferências e execução de recursos",
+      "weight": 2
+    },
+    {
+      "id": "P3.5",
+      "heading": "5. Integridade, transparência e responsabilização aplicadas ao controle público",
+      "weight": 2
+    }
+  ],
+  "sources": {
+    "edital": {
+      "label": "Edital CGU 2026, item 15.2.4, Cargo 1, publicação oficial do Cebraspe",
+      "ref": "2 - Editais/CGU 2026 - Auditoria#Checklist completo de estudos por bloco",
+      "url": "https://cdn.cebraspe.org.br/concursos/CGU_26_AFFC/arquivos/90B861E07F72AFB1ECB1B3AE8974443779FFF17388907D1F7F5FDB621761295F.html",
+      "scope": "Cotejo temático de P3.2 contra os 18 subitens oficiais concluído em 04/11/2026; retificação 2/2026 atingiu inscrição/cronograma; cotejo não equivale a validação normativa fina nem estudo",
+      "catalogUrl": "https://www.cebraspe.org.br/concursos/cgu_26_affc",
+      "verifiedAt": "2026-11-04"
+    },
+    "referencial": {
+      "label": "Referencial Técnico: Instrução Normativa SFC nº 3/2017",
+      "url": "https://repositorio.cgu.gov.br/bitstream/1/33409/21/Instrucao_Normativa_CGU_3_2017.pdf",
+      "scope": "Conferir itens pertinentes na aula"
+    },
+    "mot": {
+      "label": "Manual de Orientações Técnicas da CGU",
+      "url": "https://wiki.cgu.gov.br/index.php/Manual_de_Orienta%C3%A7%C3%B5es_T%C3%A9cnicas_da_Atividade_de_Auditoria_Interna_Governamental_do_Poder_Executivo_Federal",
+      "scope": "Unidade 07: 4.3.4 (testes e técnicas, incluindo 4.3.4.6.1 inspeção); evidências em 5.3. Conferir texto e condições na fonte."
+    },
+    "mcasp": {
+      "label": "Manual de Contabilidade Aplicada ao Setor Público: 11ª edição",
+      "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf",
+      "catalogUrl": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1",
+      "scope": "Entrada: Parte Geral; orçamento: Parte I; patrimônio: Parte II; demonstrações: Parte V. Verificar trechos e versão exigida antes de ensinar. MIC e estatais requerem fontes complementares no bloco próprio.",
+      "verifiedAt": "2026-11-03"
+    },
+    "constituicao": {
+      "label": "Constituição Federal: texto oficial",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "scope": "Recorte do edital e das notas; conferir texto vigente na aula"
+    },
+    "processo-administrativo": {
+      "label": "Lei nº 9.784/1999: processo administrativo federal",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
+      "scope": "Arts. 18 a 21: impedimento, dever de comunicação, suspeição e recurso; verificado em 04/11/2026",
+      "provenance": "Fontes da nota de atos e catálogo da Base de Conhecimento da CGU"
+    },
+    "conflitos": {
+      "label": "Lei nº 12.813/2013: conflitos de interesses",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2013/lei-12813-16-maio-2013-776005-normaatualizada-pl.html",
+      "scope": "Arts. 2º a 6º, 8º e 10: hipótese, sujeitos, divisão de competência e extensão; verificado em 04/11/2026"
+    },
+    "contratacoes": {
+      "label": "Lei nº 14.133/2021: licitações e contratos",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "scope": "Planejamento e execução; selecionar dispositivos pertinentes antes dos testes"
+    },
+    "lai": {
+      "label": "Lei de Acesso à Informação (Lei nº 12.527/2011)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+      "scope": "Pedidos, sigilos e acesso parcial; conferir artigos pertinentes"
+    },
+    "lgpd": {
+      "label": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "scope": "Necessidade, finalidade, dados sensíveis e exercício de direitos; conferir texto vigente"
+    },
+    "lei4320": {
+      "label": "Lei nº 4.320/1964: normas gerais de direito financeiro",
+      "url": "https://legis.senado.leg.br/norma/546169/publicacao/34620275",
+      "scope": "Orçamento, receita, despesa, créditos adicionais e execução; conferir texto e alterações vigentes."
+    },
+    "lrf": {
+      "label": "Lei Complementar nº 101/2000: Lei de Responsabilidade Fiscal",
+      "url": "https://legis.senado.leg.br/norma/572856/publicacao/34621009",
+      "scope": "LDO, metas fiscais, programação, limitação de empenho, limites e relatórios; conferir alterações e vigência."
+    },
+    "mto2026": {
+      "label": "Manual Técnico de Orçamento, edição 2026",
+      "url": "https://www1.siop.planejamento.gov.br/mto/doku.php/mto2026",
+      "scope": "Classificações de receita/despesa e programação; conferir versão aplicável."
+    },
+    "lc210": {
+      "label": "Lei Complementar nº 210/2024: emendas parlamentares",
+      "url": "https://legis.senado.gov.br/norma/39857130/publicacao/39857348",
+      "scope": "Emendas parlamentares na LOA federal, com atos e decisões posteriores a conferir."
+    },
+    "decreto1171": {
+      "label": "Decreto nº 1.171/1994: código de ética do Executivo Federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/d1171.htm",
+      "scope": "Regras deontológicas, deveres e vedações; verificar texto vigente"
+    },
+    "lei8112": {
+      "label": "Lei nº 8.112/1990, deveres e proibições",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm",
+      "scope": "Arts. 116 e 117; verificar condições e regimes aplicáveis"
+    },
+    "codigo-cgu": {
+      "label": "Código de Conduta da CGU e Comissão de Ética",
+      "url": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/governanca/comissao-de-etica",
+      "scope": "Portaria CGU nº 2.425/2009: princípios, destinatários e deveres"
+    },
+    "seci": {
+      "label": "SeCI: Sistema Eletrônico de Prevenção de Conflito de Interesses, CGU",
+      "url": "https://seci.cgu.gov.br/",
+      "scope": "Consultas e pedidos de autorização de atividade privada; procedimento atual, não substitui a lei"
+    },
+    "decreto93872": {
+      "label": "Decreto nº 93.872/1986: unificação de caixa e suprimento de fundos",
+      "url": "https://legis.senado.gov.br/norma/516512/publicacao/15785552",
+      "scope": "Conta Única, tesouraria, programação financeira e adiantamentos; conferir redação vigente."
+    },
+    "mfas2025": {
+      "label": "Tesouro Nacional: Manual de Análise Fiscal de Estados e Municípios (2025)",
+      "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51484_1600177/Manual%20de%20an%C3%A1lise%20fiscal%20-%202025%20-%20vers%C3%A3o%20final.pdf",
+      "scope": "Distinguir cancelamento de restos a pagar de receita orçamentária, na metodologia fiscal vigente."
+    },
+    "decreto12122": {
+      "label": "Decreto nº 12.122/2024: programa federal de assédio e discriminação",
+      "url": "https://www.gov.br/ouvidorias/pt-br/prevencao-e-enfretamento-assedio-discriminacao/pfpead",
+      "scope": "Quatro diretrizes e três eixos; órgãos federais abrangidos"
+    },
+    "lei14540": {
+      "label": "Lei nº 14.540/2023: prevenção do assédio sexual e violência sexual",
+      "url": "https://www.gov.br/mds/pt-br/acesso-a-informacao/legislacao/leis/lei-no-14-540-de-3-de-abril-de-2023",
+      "scope": "Objeto e abrangência federativa"
+    },
+    "guia-lilas": {
+      "label": "Guia Lilás da CGU, 2024",
+      "url": "https://www.gov.br/fazenda/pt-br/internet/gabriel-teste/integridade-programa-proposta/guia-lilas",
+      "scope": "Conceitos e jornada de acolhimento e denúncia; guia orientativo"
+    },
+    "decreto6029": {
+      "label": "Decreto nº 6.029/2007: Sistema de Gestão da Ética",
+      "url": "https://legis.senado.leg.br/norma/566597/publicacao/15735475",
+      "scope": "CEP e comissões, procedimento, garantias e prazos"
+    },
+    "decreto11529": {
+      "label": "Decreto nº 11.529/2023: Sitai",
+      "url": "https://www.gov.br/cgu/pt-br/assuntos/integridade-publica/sitai",
+      "scope": "CGU como órgão central, unidades setoriais e escopo"
+    },
+    "portaria239": {
+      "label": "Portaria Normativa CGU nº 239/2025: CGU+Integridade",
+      "url": "https://basedeconhecimento.cgu.gov.br/items/71b30979-38b6-4b5a-b4ff-980dd71ff4ec",
+      "scope": "Programa de integridade da CGU"
+    },
+    "portaria283": {
+      "label": "Portaria Normativa CGU nº 283/2026: Plano de Integridade 2026–2027",
+      "url": "https://basedeconhecimento.cgu.gov.br/items/10ec3d73-ee56-40e0-86a4-d09f800edf91",
+      "scope": "Plano da CGU como desdobramento operacional"
+    },
+    "nbc-tsp-34": {
+      "label": "NBC TSP 34: Custos no Setor Público, CFC",
+      "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/",
+      "scope": "Itens 5, 19-26, 28-44 e 48-58; fundamentos, objetos, classificações e métodos",
+      "verifiedAt": "2026-11-04"
+    },
+    "mic-2025": {
+      "label": "MIC: Manual de Informações do Sistema de Custos, 2ª edição (2025)",
+      "url": "https://www.tesourotransparente.gov.br/publicacoes/mic-manual-de-informacoes-do-sistema-de-custos-do-governo-federal/2025/26",
+      "scope": "Fundamentos e detalhamento do sistema, SIC/TG, processos e indicadores; validação integral do edital pendente",
+      "verifiedAt": "2026-11-04"
+    },
+    "nbc-tsp-03-2026": {
+      "label": "NBC TSP 03 (2016), aplicável aos exercícios de 2026",
+      "url": "https://www.legisweb.com.br/legislacao/?id=330456",
+      "catalogUrl": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/",
+      "scope": "Provisões, passivos e ativos contingentes: classificação, mensuração, divulgação e casos",
+      "verifiedAt": "2026-11-04"
+    },
+    "nbc-tsp-03-r1-2027": {
+      "label": "NBC TSP 03 (R1), publicada em 17/03/2026 e aplicável a exercícios de 2027",
+      "url": "https://www.legisweb.com.br/legislacao/?id=492475",
+      "catalogUrl": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/",
+      "scope": "Vigência de revisão: 01/01/2027, ressalvados prazos nacionais específicos",
+      "verifiedAt": "2026-11-04"
+    },
+    "cpc25-societario": {
+      "label": "CPC 25, provisões e contingências em demonstrações societárias",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=56",
+      "scope": "Contraste de alcance e itens com NBC TSP 03 em contexto de estatais, junto da Lei 13.303/2016",
+      "verifiedAt": "2026-11-04"
+    },
+    "nbc-tsp-ativos-2026": {
+      "label": "NBC TSP 07, 08, 09 e 10, versões aplicáveis a exercícios de 2026",
+      "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/",
+      "scope": "Imobilizado, intangível, depreciação, amortização, redução ao valor recuperável de geradores e não geradores de caixa",
+      "verifiedAt": "2026-11-04"
+    },
+    "nbc-tsp-ativos-2027": {
+      "label": "NBC TSP 37 e revisões NBC TSP 08(R1), 09(R1), 10(R1) aplicáveis a partir de 2027",
+      "url": "https://www.legisweb.com.br/legislacao/?id=492508",
+      "catalogUrl": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/",
+      "scope": "NBC TSP 37 substitui a 07 em 01/01/2027; revisões 08/09/10 a partir de 2027, ressalvados normativos nacionais específicos",
+      "verifiedAt": "2026-11-04"
+    },
+    "cpc-ativos-societario": {
+      "label": "CPC 27 e CPC 01(R1), ativos e recuperabilidade societários",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=58",
+      "scope": "Comparação para demonstrações societárias de estatais, segundo regime aplicável",
+      "verifiedAt": "2026-11-04"
+    },
+    "lei-13303": {
+      "label": "Lei nº 13.303/2016",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+      "scope": "Lei das Estatais, arts. 1º, 2º, 6º a 10, 13 a 27 e 85 a 90, com atualizações da Lei 15.177/2025",
+      "verifiedAt": "2026-11-04"
+    },
+    "lei-6404": {
+      "label": "Lei nº 6.404/1976",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm",
+      "scope": "Arts. 176, 186 a 188, peças societárias e resultado",
+      "verifiedAt": "2026-11-04"
+    },
+    "cpc26-societario": {
+      "label": "CPC 26 (R1), Apresentação das Demonstrações Contábeis",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=57",
+      "scope": "BP, DRE, DRA, DMPL, DFC e notas em contexto societário",
+      "verifiedAt": "2026-11-04"
+    },
+    "cpc05-partes-relacionadas": {
+      "label": "CPC 05 (R1), Divulgação sobre Partes Relacionadas",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=36",
+      "scope": "Relacionamentos, transações e saldos, exceção parcial Estado nos itens 25 a 27",
+      "verifiedAt": "2026-11-04"
+    },
+    "cpc36-consolidacao": {
+      "label": "CPC 36 (R3), Demonstrações Consolidadas",
+      "url": "https://www.cpc.org.br/CPC/Documentos-Emitidos/Pronunciamentos/Pronunciamento?Id=67",
+      "scope": "Controle, grupo e eliminações intragrupo; comparação com CPC 18 (R3)",
+      "verifiedAt": "2026-11-04"
+    },
+    "lei-15177-2025": {
+      "label": "Lei 15.177/2025: reserva de mulheres e divulgação de igualdade",
+      "url": "https://legis.senado.leg.br/norma/41155497/publicacao/41159056",
+      "scope": "Quotas e subquotas art. 2º, implementação gradual art. 3º, inserção do art. 8º X e art. 19-A na Lei 13.303",
+      "verifiedAt": "2026-11-04"
+    },
+    "decreto-8945-2016": {
+      "label": "Decreto 8.945/2016 e alterações, regulamentação das estatais federais",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2016/decreto-8945-27-dezembro-2016-784146-norma-pe.html",
+      "scope": "Detalhamento federal da governança; não aplicar automaticamente a outros entes",
+      "verifiedAt": "2026-11-04"
+    },
+    "lei-12527": {
+      "label": "Lei 12.527/2011, Lei de Acesso à Informação",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+      "scope": "Transparência e sigilo na fiscalização das estatais",
+      "verifiedAt": "2026-11-04"
+    },
+    "fmi-funcoes-fiscais": {
+      "label": "FMI: Fiscal Policy and Macroeconomic Management, funções econômicas de Musgrave",
+      "url": "https://www.elibrary.imf.org/abstract/book/9781589060944/ch08.xml",
+      "scope": "Alocação, distribuição e estabilização; distinções teóricas na preparação CGU",
+      "verifiedAt": "2026-11-04"
+    },
+    "oecd-federalismo": {
+      "label": "OCDE: Fiscal Federalism 2022, descentralização e equalização",
+      "url": "https://www.oecd.org/en/publications/fiscal-federalism-2022_201c75b6-en/full-report/component-4.html",
+      "relatedUrl": "https://www.oecd.org/en/publications/fiscal-federalism-2022_201c75b6-en/full-report/component-5.html",
+      "scope": "Descentralização, desequilíbrios vertical/horizontal, externalidades e transferências",
+      "verifiedAt": "2026-11-04"
+    },
+    "openstax-bens-publicos": {
+      "label": "OpenStax: Public Goods",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "scope": "Rivalidade, exclusão, problema de carona e classificação econômica",
+      "verifiedAt": "2026-11-04"
+    },
+    "openstax-monopolios-naturais": {
+      "label": "OpenStax: Regulating Natural Monopolies",
+      "url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-3-regulating-natural-monopolies?message=retired",
+      "scope": "Custos fixos, custo marginal e médio; eficiência e cobertura de custos na regulação",
+      "verifiedAt": "2026-11-04"
+    },
+    "openstax-incidencia-tributaria": {
+      "label": "OpenStax: Elasticity and Pricing, Tax Incidence",
+      "url": "https://openstax.org/books/principles-economics-2e/pages/5-3-elasticity-and-pricing",
+      "scope": "Incidência estatutária versus econômica, elasticidades e ônus de compradores/fornecedores",
+      "verifiedAt": "2026-11-04"
+    },
+    "oecd-progressividade-tributaria-2026": {
+      "label": "OCDE: Taxing Wages 2026, Progressivity of Labour Taxation",
+      "url": "https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/progressivity-of-labour-taxation-in-oecd-countries_80dc82f1.html",
+      "scope": "Taxa média e marginal, progressividade e limites de interpretação",
+      "verifiedAt": "2026-11-04"
+    },
+    "bcb-metodologia-nfsp": {
+      "label": "Banco Central do Brasil: Manual de Estatísticas Fiscais e notas metodológicas",
+      "url": "https://www.bcb.gov.br/ftp/infecon/Estatisticasfiscais.pdf",
+      "scope": "NFSP acima/abaixo da linha, primário e nominal, juros e dívida líquida ajustada",
+      "verifiedAt": "2026-11-04"
+    },
+    "cpc03-fluxos-caixa": {
+      "label": "CPC 03 (R2), Demonstração dos Fluxos de Caixa",
+      "url": "https://www.cpc.org.br/CPC/Documentos-emitidos/Pronunciamentos/Pronunciamento?Id=34",
+      "scope": "Fluxos operacionais, de investimento e financiamento; distinção de resultados de competência e caixa na empresa estatal",
+      "verifiedAt": "2026-11-05"
+    }
+  },
+  "subjects": [
+    {
+      "id": "auditoria-governamental",
+      "name": "Auditoria Governamental",
+      "aliases": [
+        "Auditoria Governamental",
+        "auditoria",
+        "auditoria interna governamental"
+      ],
+      "hub": "3 - Materias/Auditoria Governamental/auditoria-governamental",
+      "legacyDisciplines": [
+        "Auditoria Governamental"
+      ],
+      "priority": {
+        "tier": "A",
+        "rationale": "Peso 2 na P3, fundamento da situação-problema e estudo já em curso",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "u01",
+          "title": "Estrutura da auditoria pública e serviços",
+          "plannedConcepts": [
+            "CGU/SFC, Audin, Sistema de Controle Interno, controle externo",
+            "avaliação × consultoria × apuração, competências, objetos e limites"
+          ],
+          "editalItems": [
+            "P2.5.1",
+            "P3.1.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/01 - finalidades e tres linhas",
+            "3 - Materias/Auditoria Governamental/modelo-das-tres-linhas-e-controle"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada"
+        },
+        {
+          "id": "u02",
+          "title": "Independência, objetividade, ética e ceticismo",
+          "plannedConcepts": [
+            "Autonomia da UAIG",
+            "conflito, ameaças, salvaguardas, regra dos 24 meses, consultoria × gestão",
+            "supervisão",
+            "sigilo/comunicação (55 a 58)",
+            "**proficiência, zelo e ceticismo (59+)**"
+          ],
+          "editalItems": [
+            "P2.5.1",
+            "P3.1.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/03 - independencia objetividade e sigilo",
+            "3 - Materias/Auditoria Governamental/sigilo-e-transparencia-em-auditoria",
+            "3 - Materias/Auditoria Governamental/04 - proficiencia zelo e ceticismo profissional"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada",
+          "historicalExposure": {
+            "date": "2026-10-30",
+            "evidenceRef": "3 - Materias/Auditoria Governamental/auditoria-governamental#Planejamento de aprofundamento para o intensivão CGU",
+            "status": "encerrada-didaticamente",
+            "taughtConcepts": [
+              "Autonomia da UAIG",
+              "conflito, ameaças, salvaguardas, regra dos 24 meses, consultoria × gestão",
+              "supervisão",
+              "sigilo/comunicação (55 a 58)",
+              "**proficiência, zelo e ceticismo (59+)**"
+            ],
+            "boundaries": [
+              "independência versus objetividade",
+              "sigilo versus comunicação institucional",
+              "proficiência individual versus capacidade coletiva"
+            ]
+          }
+        },
+        {
+          "id": "u03",
+          "title": "Governança, riscos, controles e três linhas",
+          "plannedConcepts": [
+            "Objetivos organizacionais, identificação e avaliação de riscos, desenho × operação de controles, papéis da gestão e auditoria, responsabilidades que não podem migrar"
+          ],
+          "editalItems": [
+            "P2.1.1",
+            "P2.1.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas"
+          ],
+          "requires": [
+            "u02"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada",
+          "historicalExposure": {
+            "date": "2026-10-30",
+            "evidenceRef": "3 - Materias/Auditoria Governamental/auditoria-governamental#Planejamento de aprofundamento para o intensivão CGU",
+            "status": "encerrada-didaticamente",
+            "taughtConcepts": [
+              "Objetivos organizacionais, identificação e avaliação de riscos, desenho × operação de controles, papéis da gestão e auditoria, responsabilidades que não podem migrar"
+            ],
+            "boundaries": [
+              "resposta ao risco versus atividade de controle",
+              "risco residual versus eficácia demonstrada"
+            ]
+          }
+        },
+        {
+          "id": "u04",
+          "title": "Planejamento da UAIG baseado em riscos",
+          "plannedConcepts": [
+            "Universo auditável, fatores de risco e materialidade, escolha e priorização de objetos, recursos, PAINT e RAINT, diferença entre plano anual e auditoria específica"
+          ],
+          "editalItems": [
+            "P2.5.2",
+            "P3.1.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/planejamento-baseado-em-riscos",
+            "3 - Materias/Auditoria Governamental/paint-raint-e-prestacao-de-contas"
+          ],
+          "requires": [
+            "u03"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada",
+          "historicalExposure": {
+            "date": "2026-11-02",
+            "evidenceRef": "3 - Materias/Auditoria Governamental/auditoria-governamental#Planejamento de aprofundamento para o intensivão CGU",
+            "status": "encerrada-didaticamente",
+            "taughtConcepts": [
+              "Universo auditável, fatores de risco e materialidade, escolha e priorização de objetos, recursos, PAINT e RAINT, diferença entre plano anual e auditoria específica"
+            ],
+            "boundaries": [
+              "priorização direta versus fatores indiretos",
+              "materialidade versus relevância versus criticidade",
+              "aprovação do PAINT versus alteração do programa individual"
+            ]
+          }
+        },
+        {
+          "id": "u05",
+          "title": "Planejamento individual e desenho da auditoria",
+          "plannedConcepts": [
+            "Objetivo, objeto, escopo, critérios, questões/subquestões, matriz de planejamento, programa de trabalho, risco de auditoria, supervisão, alterações justificadas"
+          ],
+          "editalItems": [
+            "P2.5.2",
+            "P3.1.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/planejamento-individual-de-auditoria"
+          ],
+          "requires": [
+            "u04"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada",
+          "historicalExposure": {
+            "date": "2026-11-03",
+            "evidenceRef": "3 - Materias/Auditoria Governamental/auditoria-governamental#Planejamento de aprofundamento para o intensivão CGU",
+            "status": "encerrada-didaticamente",
+            "taughtConcepts": [
+              "Objetivo, objeto, escopo, critérios, questões/subquestões, matriz de planejamento, programa de trabalho, risco de auditoria, supervisão, alterações justificadas"
+            ],
+            "boundaries": [
+              "objetivo versus escopo versus critério",
+              "supervisão do programa versus aprovação do plano anual",
+              "avaliação versus consultoria"
+            ]
+          }
+        },
+        {
+          "id": "u06",
+          "title": "Evidências e documentação",
+          "plannedConcepts": [
+            "Evidência × indício × conclusão",
+            "suficiência, adequação, confiabilidade, relevância, rastreabilidade",
+            "fontes e papéis de trabalho",
+            "limitações"
+          ],
+          "editalItems": [
+            "P2.5.3",
+            "P3.1.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/evidencias-e-documentacao"
+          ],
+          "requires": [
+            "u05"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada",
+          "historicalExposure": {
+            "date": "2026-11-03",
+            "evidenceRef": "3 - Materias/Auditoria Governamental/auditoria-governamental#Planejamento de aprofundamento para o intensivão CGU",
+            "status": "encerrada-didaticamente",
+            "taughtConcepts": [
+              "Evidência × indício × conclusão",
+              "suficiência, adequação, confiabilidade, relevância, rastreabilidade",
+              "fontes e papéis de trabalho",
+              "limitações"
+            ],
+            "boundaries": [
+              "suficiência versus adequação",
+              "política de acesso versus pedidos individuais",
+              "papéis permanentes versus correntes",
+              "observação exclusiva versus observação como uma das fontes"
+            ]
+          }
+        },
+        {
+          "id": "u07",
+          "title": "Procedimentos e testes de auditoria",
+          "plannedConcepts": [
+            "Inspeção, observação, confirmação, entrevista/indagação, recálculo, reexecução, revisão analítica",
+            "teste de controle × procedimento substantivo"
+          ],
+          "editalItems": [
+            "P3.1.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/procedimentos-e-testes-de-auditoria",
+            "3 - Materias/Auditoria Governamental/02 - ciclo de auditoria#2. Execução: testar, comparar e documentar"
+          ],
+          "requires": [
+            "u06"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada",
+          "historicalExposure": {
+            "date": "2026-11-03",
+            "evidenceRef": "3 - Materias/Auditoria Governamental/auditoria-governamental#Planejamento de aprofundamento para o intensivão CGU",
+            "status": "em-aula",
+            "taughtConcepts": [
+              "testes de controle versus substantivos",
+              "reexecução versus observação",
+              "limites do recálculo",
+              "procedimentos analíticos substantivos"
+            ],
+            "boundaries": [
+              "técnica de inspeção versus finalidade de teste",
+              "observação versus reexecução",
+              "recálculo versus confiabilidade dos dados"
+            ]
+          }
+        },
+        {
+          "id": "u08",
+          "title": "Amostragem e generalização",
+          "plannedConcepts": [
+            "População, unidade amostral, critérios de seleção, métodos estatísticos × não estatísticos, risco de amostragem, ampliação de testes × alteração de escopo"
+          ],
+          "editalItems": [
+            "P3.1.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/amostragem-e-generalizacao"
+          ],
+          "requires": [
+            "u07"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada"
+        },
+        {
+          "id": "u09",
+          "title": "Achados, causas e fraude",
+          "plannedConcepts": [
+            "Critério, condição, causa, efeito, materialidade, evidências e responsabilização",
+            "achado × mera irregularidade",
+            "indício de fraude, comunicação e encaminhamento"
+          ],
+          "editalItems": [
+            "P3.1.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/achados-causas-e-indicios-de-fraude"
+          ],
+          "requires": [
+            "u08"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada"
+        },
+        {
+          "id": "u10",
+          "title": "Comunicação e relatórios",
+          "plannedConcepts": [
+            "Discussão de achados, manifestação da unidade, conclusões, recomendações, relatórios, limitações, qualidade e clareza",
+            "informar × decidir"
+          ],
+          "editalItems": [
+            "P2.5.4",
+            "P3.1.6"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/comunicacao-e-relatorios-de-auditoria",
+            "3 - Materias/Auditoria Governamental/02 - ciclo de auditoria#3. Comunicação: transformar evidências em conclusões úteis"
+          ],
+          "requires": [
+            "u09"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada"
+        },
+        {
+          "id": "u11",
+          "title": "Monitoramento, ações e benefícios",
+          "plannedConcepts": [
+            "Recomendação × plano de ação",
+            "gestor implementa, auditor verifica",
+            "cumprimento formal × efetividade",
+            "benefício financeiro e não financeiro, riscos residuais"
+          ],
+          "editalItems": [
+            "P2.5.4",
+            "P3.1.6"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/monitoramento-de-recomendacoes-e-beneficios",
+            "3 - Materias/Auditoria Governamental/02 - ciclo de auditoria#4. Monitoramento: verificar a resposta e o resultado"
+          ],
+          "requires": [
+            "u10"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada"
+        },
+        {
+          "id": "u12",
+          "title": "Supervisão e qualidade da auditoria",
+          "plannedConcepts": [
+            "Revisão dos trabalhos, supervisão técnica, Programa de Gestão e Melhoria da Qualidade (PGMQ), avaliações internas/externas, supervisão × independência"
+          ],
+          "editalItems": [
+            "P3.1.6"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/supervisao-e-qualidade-da-auditoria",
+            "3 - Materias/Auditoria Governamental/03 - independencia objetividade e sigilo#Supervisão, revisão técnica e documentação"
+          ],
+          "requires": [
+            "u11"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada"
+        },
+        {
+          "id": "u13",
+          "title": "Dados, análise e IA aplicados à auditoria",
+          "plannedConcepts": [
+            "Tratamento e validação de dados, trilha de auditoria, qualidade, vieses, cruzamentos, rastreabilidade, limites e validação humana de resultados da IA"
+          ],
+          "editalItems": [
+            "P3.1.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/dados-analise-e-ia-na-auditoria",
+            "3 - Materias/Auditoria Governamental/procedimentos-e-testes-de-auditoria"
+          ],
+          "requires": [
+            "u12"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada"
+        },
+        {
+          "id": "u14",
+          "title": "Integração das funções da CGU",
+          "plannedConcepts": [
+            "Auditoria × ouvidoria × transparência × integridade × correição × responsabilização",
+            "encaminhamentos, proteção da informação, diferenças institucionais"
+          ],
+          "editalItems": [
+            "P2.5.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Auditoria Governamental/integracao-das-funcoes-da-cgu",
+            "3 - Materias/Auditoria Governamental/01 - finalidades e tres linhas"
+          ],
+          "requires": [
+            "u13"
+          ],
+          "sourceIds": [
+            "referencial",
+            "mot"
+          ],
+          "coverage": "aprofundada"
+        }
+      ],
+      "legacySourceUnits": {
+        "cgu-2026-auditoria-2026-10-30-unidade02": "u02",
+        "cgu-2026-auditoria-2026-10-30-unidade03": "u03",
+        "cgu-2026-auditoria-2026-11-02-unidade04": "u04",
+        "cgu-2026-auditoria-2026-11-03-unidade04-revisao": "u04",
+        "cgu-2026-auditoria-2026-11-03-unidade05-aprendizagem": "u05",
+        "cgu-2026-auditoria-2026-11-03-unidade05-revisao": "u05",
+        "cgu-2026-auditoria-2026-11-03-unidade05-para-valer": "u05",
+        "cgu-2026-auditoria-2026-11-03-unidade06-aprendizagem": "u06",
+        "cgu-2026-auditoria-2026-11-03-unidade06-revisao-dirigida": "u06",
+        "cgu-2026-auditoria-2026-11-03-unidade06-revisao-aplicada": "u06",
+        "cgu-2026-auditoria-2026-11-03-unidade06-para-valer": "u06",
+        "cgu-2026-auditoria-2026-11-03-unidade07-aprendizagem": "u07",
+        "cgu-2026-auditoria-2026-11-03-unidade07-aprendizagem-aplicada": "u07"
+      },
+      "requiresSubjects": []
+    },
+    {
+      "id": "estado-democracia",
+      "name": "Estado e democracia",
+      "aliases": [
+        "Estado e democracia",
+        "estado-democracia"
+      ],
+      "hub": "3 - Materias/Estado e Democracia/estado-e-democracia",
+      "legacyDisciplines": [
+        "Estado e democracia"
+      ],
+      "priority": {
+        "tier": "C",
+        "rationale": "Peso 1, base parcial aproveitável e validação CGU pendente",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up1-1-1",
+          "editalItems": [
+            "P1.1.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Estado e Democracia/01 - estado governo administracao e legitimidade"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-1-2",
+          "editalItems": [
+            "P1.1.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Estado e Democracia/02 - democracia representacao e accountability"
+          ],
+          "requires": [
+            "up1-1-1"
+          ],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-1-3",
+          "editalItems": [
+            "P1.1.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Estado e Democracia/03 - federalismo e capacidades estatais"
+          ],
+          "requires": [
+            "up1-1-2"
+          ],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-1-4",
+          "editalItems": [
+            "P1.1.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica"
+          ],
+          "requires": [
+            "up1-1-3"
+          ],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-1-5",
+          "editalItems": [
+            "P1.1.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Administracao Publica/02 - governanca publica"
+          ],
+          "requires": [
+            "up1-1-4"
+          ],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-1-6",
+          "editalItems": [
+            "P1.1.6"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Estado e Democracia/06 - corrupcao clientelismo patronagem e captura"
+          ],
+          "requires": [
+            "up1-1-5"
+          ],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-1-7",
+          "editalItems": [
+            "P1.1.7"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Estado e Democracia/07 - principal agente acao coletiva e captura"
+          ],
+          "requires": [
+            "up1-1-6"
+          ],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-1-8",
+          "editalItems": [
+            "P1.1.8"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Estado e Democracia/08 - consequencias prevencao e respostas a corrupcao"
+          ],
+          "requires": [
+            "up1-1-7"
+          ],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-1-9",
+          "editalItems": [
+            "P1.1.9"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Constitucional/01 - principios fundamentais",
+            "3 - Materias/Direito Constitucional/05 - direitos politicos",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Estado e Democracia/09 - estado regulacao e modelos de desenvolvimento"
+          ],
+          "requires": [
+            "up1-1-8"
+          ],
+          "sourceIds": [
+            "constituicao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "sociedade-brasileira",
+      "name": "Sociedade brasileira",
+      "aliases": [
+        "Sociedade brasileira",
+        "sociedade-brasileira"
+      ],
+      "hub": "3 - Materias/Sociedade Brasileira/sociedade-brasileira",
+      "legacyDisciplines": [
+        "Sociedade brasileira"
+      ],
+      "priority": {
+        "tier": "C",
+        "rationale": "Peso 1, base parcial aproveitável e validação CGU pendente",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up1-2-1",
+          "editalItems": [
+            "P1.2.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais",
+            "3 - Materias/Atualidades/05 - mercado de trabalho desemprego e informalidade",
+            "3 - Materias/Comunicacao/10 - linguagem simples",
+            "3 - Materias/Sociedade Brasileira/01 - instituicoes estratificacao e mobilidade social"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-2-2",
+          "editalItems": [
+            "P1.2.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais",
+            "3 - Materias/Atualidades/05 - mercado de trabalho desemprego e informalidade",
+            "3 - Materias/Comunicacao/10 - linguagem simples",
+            "3 - Materias/Sociedade Brasileira/02 - formacao social cidadania e hierarquias"
+          ],
+          "requires": [
+            "up1-2-1"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-2-3",
+          "editalItems": [
+            "P1.2.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais",
+            "3 - Materias/Atualidades/05 - mercado de trabalho desemprego e informalidade",
+            "3 - Materias/Comunicacao/10 - linguagem simples"
+          ],
+          "requires": [
+            "up1-2-2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-2-4",
+          "editalItems": [
+            "P1.2.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais",
+            "3 - Materias/Atualidades/05 - mercado de trabalho desemprego e informalidade",
+            "3 - Materias/Comunicacao/10 - linguagem simples",
+            "3 - Materias/Sociedade Brasileira/04 - diversidade interseccionalidade e acesso efetivo"
+          ],
+          "requires": [
+            "up1-2-3"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-2-5",
+          "editalItems": [
+            "P1.2.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais",
+            "3 - Materias/Atualidades/05 - mercado de trabalho desemprego e informalidade",
+            "3 - Materias/Comunicacao/10 - linguagem simples",
+            "3 - Materias/Sociedade Brasileira/05 - pobreza desigualdade desenvolvimento e indicadores"
+          ],
+          "requires": [
+            "up1-2-4"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "etica-publica",
+      "name": "Ética pública",
+      "aliases": [
+        "Ética pública",
+        "etica-publica"
+      ],
+      "hub": "3 - Materias/Etica Publica/etica-publica",
+      "legacyDisciplines": [
+        "Ética pública"
+      ],
+      "priority": {
+        "tier": "C",
+        "rationale": "Peso 1, base parcial aproveitável e validação CGU pendente",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up1-3-1",
+          "editalItems": [
+            "P1.3.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Etica Publica/01 - etica moralidade e interesse publico",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Comunicacao/11 - etica em comunicacao"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "edital",
+            "constituicao",
+            "decreto1171",
+            "conflitos",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-3-2",
+          "editalItems": [
+            "P1.3.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Etica Publica/02 - deveres e conduta profissional",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Comunicacao/11 - etica em comunicacao"
+          ],
+          "requires": [
+            "up1-3-1"
+          ],
+          "sourceIds": [
+            "edital",
+            "lei8112",
+            "codigo-cgu",
+            "conflitos",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-3-3",
+          "editalItems": [
+            "P1.3.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Etica Publica/03 - conflito de interesses lei 12813",
+            "3 - Materias/Etica Publica/04 - impedimento e suspeicao processo administrativo",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Comunicacao/11 - etica em comunicacao"
+          ],
+          "requires": [
+            "up1-3-2"
+          ],
+          "sourceIds": [
+            "edital",
+            "conflitos",
+            "processo-administrativo",
+            "seci"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-teorica-preparada-sem-exposicao"
+        },
+        {
+          "id": "up1-3-4",
+          "editalItems": [
+            "P1.3.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Etica Publica/05 - assedio discriminacao e relacoes de trabalho",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Comunicacao/11 - etica em comunicacao"
+          ],
+          "requires": [
+            "up1-3-3"
+          ],
+          "sourceIds": [
+            "edital",
+            "decreto12122",
+            "lei14540",
+            "guia-lilas",
+            "lei8112",
+            "conflitos",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-teorica-preparada-sem-exposicao"
+        },
+        {
+          "id": "up1-3-5",
+          "editalItems": [
+            "P1.3.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Etica Publica/06 - integridade institucional e comissoes de etica",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Comunicacao/11 - etica em comunicacao"
+          ],
+          "requires": [
+            "up1-3-4"
+          ],
+          "sourceIds": [
+            "edital",
+            "decreto6029",
+            "decreto11529",
+            "portaria239",
+            "portaria283",
+            "decreto1171",
+            "conflitos",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-teorica-preparada-sem-exposicao"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "administracao-publica",
+      "name": "Administração Pública",
+      "aliases": [
+        "Administração Pública",
+        "administracao-publica"
+      ],
+      "hub": "3 - Materias/Administracao Publica/administracao-publica",
+      "legacyDisciplines": [
+        "Administração Pública"
+      ],
+      "priority": {
+        "tier": "C",
+        "rationale": "Peso 1, base parcial aproveitável e validação CGU pendente",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up1-4-1",
+          "editalItems": [
+            "P1.4.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/01 - evolucao da administracao publica",
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Administracao Geral/03 - gestao de processos"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-4-2",
+          "editalItems": [
+            "P1.4.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/01 - evolucao da administracao publica",
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Administracao Geral/03 - gestao de processos"
+          ],
+          "requires": [
+            "up1-4-1"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-4-3",
+          "editalItems": [
+            "P1.4.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/01 - evolucao da administracao publica",
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Administracao Geral/03 - gestao de processos"
+          ],
+          "requires": [
+            "up1-4-2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-4-4",
+          "editalItems": [
+            "P1.4.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/01 - evolucao da administracao publica",
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Administracao Geral/03 - gestao de processos"
+          ],
+          "requires": [
+            "up1-4-3"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up1-4-5",
+          "editalItems": [
+            "P1.4.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/01 - evolucao da administracao publica",
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Administracao Geral/03 - gestao de processos"
+          ],
+          "requires": [
+            "up1-4-4"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "governanca-riscos-integridade",
+      "name": "Governança, riscos e integridade",
+      "aliases": [
+        "Governança, riscos e integridade",
+        "governanca-riscos-integridade"
+      ],
+      "hub": "3 - Materias/Governanca Riscos e Integridade/governanca-riscos-e-integridade",
+      "legacyDisciplines": [
+        "Governança, riscos e integridade"
+      ],
+      "priority": {
+        "tier": "C",
+        "rationale": "Peso 1, base parcial aproveitável e validação CGU pendente",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up2-1-1",
+          "editalItems": [
+            "P2.1.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "sharedExposureFrom": {
+            "subjectId": "auditoria-governamental",
+            "unitId": "u03"
+          },
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-1-2",
+          "editalItems": [
+            "P2.1.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas"
+          ],
+          "requires": [
+            "up2-1-1"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "sharedExposureFrom": {
+            "subjectId": "auditoria-governamental",
+            "unitId": "u03"
+          },
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-1-3",
+          "editalItems": [
+            "P2.1.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas",
+            "3 - Materias/Governanca Riscos e Integridade/01 - integridade publica prevencao e sitai"
+          ],
+          "requires": [
+            "up2-1-2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-1-4",
+          "editalItems": [
+            "P2.1.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas",
+            "3 - Materias/Governanca Riscos e Integridade/02 - integridade privada e diligencia de terceiros"
+          ],
+          "requires": [
+            "up2-1-3"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-1-5",
+          "editalItems": [
+            "P2.1.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/02 - governanca publica",
+            "3 - Materias/Auditoria Governamental/05 - governanca riscos controles e tres linhas",
+            "3 - Materias/Governanca Riscos e Integridade/03 - maturidade controles e incentivos"
+          ],
+          "requires": [
+            "up2-1-4"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "transparencia-ouvidoria",
+      "name": "Transparência e ouvidoria",
+      "aliases": [
+        "Transparência e ouvidoria",
+        "transparencia-ouvidoria"
+      ],
+      "hub": "3 - Materias/Transparencia e Ouvidoria/transparencia-e-ouvidoria",
+      "legacyDisciplines": [
+        "Transparência e ouvidoria"
+      ],
+      "priority": {
+        "tier": "C",
+        "rationale": "Peso 1, base parcial aproveitável e validação CGU pendente",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up2-2-1",
+          "editalItems": [
+            "P2.2.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Comunicacao/02 - comunicacao publica"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "lai",
+            "lgpd"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-2-2",
+          "editalItems": [
+            "P2.2.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Comunicacao/02 - comunicacao publica"
+          ],
+          "requires": [
+            "up2-2-1"
+          ],
+          "sourceIds": [
+            "lai",
+            "lgpd"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-2-3",
+          "editalItems": [
+            "P2.2.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Comunicacao/02 - comunicacao publica",
+            "3 - Materias/Transparencia e Ouvidoria/01 - ciclo das manifestacoes e resposta ao usuario"
+          ],
+          "requires": [
+            "up2-2-2"
+          ],
+          "sourceIds": [
+            "lai",
+            "lgpd"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-2-4",
+          "editalItems": [
+            "P2.2.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Comunicacao/02 - comunicacao publica",
+            "3 - Materias/Transparencia e Ouvidoria/02 - participacao social escuta e melhoria de servicos"
+          ],
+          "requires": [
+            "up2-2-3"
+          ],
+          "sourceIds": [
+            "lai",
+            "lgpd"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-2-5",
+          "editalItems": [
+            "P2.2.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Comunicacao/02 - comunicacao publica"
+          ],
+          "requires": [
+            "up2-2-4"
+          ],
+          "sourceIds": [
+            "lai",
+            "lgpd"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "direito-administrativo",
+      "name": "Direito Administrativo",
+      "aliases": [
+        "Direito Administrativo",
+        "direito-administrativo"
+      ],
+      "hub": "3 - Materias/Direito Administrativo/direito-administrativo",
+      "legacyDisciplines": [
+        "Direito Administrativo"
+      ],
+      "priority": {
+        "tier": "C",
+        "rationale": "Peso 1, base parcial aproveitável e validação CGU pendente",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up2-3-1",
+          "editalItems": [
+            "P2.3.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/03 - atos administrativos",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-3-2",
+          "editalItems": [
+            "P2.3.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/03 - atos administrativos",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa"
+          ],
+          "requires": [
+            "up2-3-1"
+          ],
+          "sourceIds": [
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-3-3",
+          "editalItems": [
+            "P2.3.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/03 - atos administrativos",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa"
+          ],
+          "requires": [
+            "up2-3-2"
+          ],
+          "sourceIds": [
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-3-4",
+          "editalItems": [
+            "P2.3.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/03 - atos administrativos",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa"
+          ],
+          "requires": [
+            "up2-3-3"
+          ],
+          "sourceIds": [
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-3-5",
+          "editalItems": [
+            "P2.3.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/03 - atos administrativos",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Direito Administrativo/11 - controle da administracao publica",
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa"
+          ],
+          "requires": [
+            "up2-3-4"
+          ],
+          "sourceIds": [
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "evidencias-dados-ia",
+      "name": "Evidências, dados e inteligência artificial",
+      "aliases": [
+        "Evidências, dados e inteligência artificial",
+        "evidencias-dados-ia"
+      ],
+      "hub": "3 - Materias/Evidencias Dados e IA/evidencias-dados-e-ia",
+      "legacyDisciplines": [
+        "Evidências, dados e inteligência artificial"
+      ],
+      "priority": {
+        "tier": "C",
+        "rationale": "Peso 1, base parcial aproveitável e validação CGU pendente",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up2-4-1",
+          "editalItems": [
+            "P2.4.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/01 - inteligencia artificial",
+            "3 - Materias/Auditoria Governamental/evidencias-e-documentacao",
+            "3 - Materias/Evidencias Dados e IA/01 - perguntas fontes e qualidade da evidencia"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-4-2",
+          "editalItems": [
+            "P2.4.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/01 - inteligencia artificial",
+            "3 - Materias/Auditoria Governamental/evidencias-e-documentacao",
+            "3 - Materias/Evidencias Dados e IA/02 - indicadores denominadores e subnotificacao"
+          ],
+          "requires": [
+            "up2-4-1"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-4-3",
+          "editalItems": [
+            "P2.4.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/01 - inteligencia artificial",
+            "3 - Materias/Auditoria Governamental/evidencias-e-documentacao",
+            "3 - Materias/Evidencias Dados e IA/03 - inferencias falacias e falsos positivos"
+          ],
+          "requires": [
+            "up2-4-2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-4-4",
+          "editalItems": [
+            "P2.4.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/01 - inteligencia artificial",
+            "3 - Materias/Auditoria Governamental/evidencias-e-documentacao",
+            "3 - Materias/Evidencias Dados e IA/04 - escuta rastreabilidade e protecao de fontes"
+          ],
+          "requires": [
+            "up2-4-3"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up2-4-5",
+          "editalItems": [
+            "P2.4.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/01 - inteligencia artificial",
+            "3 - Materias/Auditoria Governamental/evidencias-e-documentacao",
+            "3 - Materias/Evidencias Dados e IA/05 - ia responsavel e validacao de decisoes publicas"
+          ],
+          "requires": [
+            "up2-4-4"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "financas-publicas",
+      "name": "Finanças Públicas",
+      "aliases": [
+        "Finanças Públicas",
+        "financas-publicas"
+      ],
+      "hub": "3 - Materias/Financas Publicas/financas-publicas",
+      "legacyDisciplines": [
+        "Finanças Públicas"
+      ],
+      "priority": {
+        "tier": "B",
+        "rationale": "Peso 2, aplicação e integração com auditoria",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up3-2-1",
+          "editalItems": [
+            "P3.2.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Financas Publicas/01 - funcoes economicas do estado bens publicos e falhas de mercado",
+            "3 - Materias/Financas Publicas/02 - tributacao incidencia economica e equidade",
+            "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica",
+            "3 - Materias/Financas Publicas/03 - bens publicos clube e recursos comuns",
+            "3 - Materias/Financas Publicas/04 - externalidades e monopolios naturais",
+            "3 - Materias/Financas Publicas/05 - federalismo fiscal e transferencias",
+            "3 - Materias/Financas Publicas/06 - progressividade equidade e neutralidade tributaria",
+            "3 - Materias/Financas Publicas/07 - resultados fiscais nfsp e divida"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "edital",
+            "fmi-funcoes-fiscais",
+            "oecd-federalismo",
+            "openstax-bens-publicos",
+            "openstax-monopolios-naturais",
+            "openstax-incidencia-tributaria",
+            "oecd-progressividade-tributaria-2026",
+            "bcb-metodologia-nfsp"
+          ],
+          "coverage": "parcial",
+          "noteRole": "p3-2-1-1-e-1-2-sete-notas-editoriais-originais-e-desdobramentos-sem-validacao-de-estudo"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "orcamento-publico",
+      "name": "Orçamento Público",
+      "aliases": [
+        "Orçamento Público",
+        "orcamento-publico",
+        "AFO",
+        "administração financeira e orçamentária",
+        "orçamento"
+      ],
+      "hub": "3 - Materias/Orcamento Publico/orcamento-publico",
+      "legacyDisciplines": [
+        "Orçamento Público"
+      ],
+      "priority": {
+        "tier": "A",
+        "rationale": "Peso 2 e lacuna extensa de base",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up3-2-2",
+          "editalItems": [
+            "P3.2.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Orcamento Publico/CGU 2026 - ciclo orcamentario e evidencias de auditoria",
+            "3 - Materias/Orcamento Publico/CGU 2026 - ppa ldo e loa",
+            "3 - Materias/Orcamento Publico/CGU 2026 - principios orcamentarios e vedacoes",
+            "3 - Materias/Orcamento Publico/CGU 2026 - classificacoes de receitas e despesas",
+            "3 - Materias/Orcamento Publico/CGU 2026 - creditos adicionais e evidencias de auditoria",
+            "3 - Materias/Orcamento Publico/CGU 2026 - programacao financeira contingenciamento e bloqueio",
+            "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "mcasp",
+            "constituicao",
+            "lei4320",
+            "lrf",
+            "mto2026",
+            "lc210"
+          ],
+          "coverage": "parcial",
+          "noteRole": "auditoria-p3-2-2-1-e-2-2-substanciais-confirmar-aplicacao-normativa"
+        },
+        {
+          "id": "up3-2-3",
+          "editalItems": [
+            "P3.2.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Orcamento Publico/CGU 2026 - receitas publicas registros e evidencias",
+            "3 - Materias/Orcamento Publico/CGU 2026 - despesa empenho liquidacao e evidencias",
+            "3 - Materias/Orcamento Publico/CGU 2026 - restos a pagar dea e suprimento de fundos",
+            "3 - Materias/Orcamento Publico/CGU 2026 - conta unica e execucao financeira",
+            "3 - Materias/Orcamento Publico/CGU 2026 - responsabilidade fiscal riscos e controle",
+            "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica"
+          ],
+          "requires": [
+            "up3-2-2"
+          ],
+          "sourceIds": [
+            "mcasp",
+            "lei4320",
+            "lrf",
+            "constituicao",
+            "decreto93872",
+            "mfas2025"
+          ],
+          "coverage": "parcial",
+          "noteRole": "auditoria-p3-2-3-1-e-3-2-substanciais-confirmar-aplicacao-normativa"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "contabilidade-publica",
+      "name": "Contabilidade Pública",
+      "aliases": [
+        "Contabilidade Pública",
+        "contabilidade-publica",
+        "contabilidade",
+        "contabilidade aplicada ao setor público",
+        "CASP"
+      ],
+      "hub": "3 - Materias/Contabilidade Publica/contabilidade-publica",
+      "legacyDisciplines": [
+        "Contabilidade Pública"
+      ],
+      "priority": {
+        "tier": "A",
+        "rationale": "Peso 2 e lacuna extensa de base",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "fundamentos",
+          "title": "Patrimônio e óticas orçamentária, financeira e patrimonial",
+          "editalItems": [
+            "P3.2.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "mcasp"
+          ],
+          "coverage": "parcial",
+          "plannedConcepts": [
+            "objeto da contabilidade pública",
+            "execução orçamentária versus financeira versus variação patrimonial"
+          ],
+          "noteRole": "base-canônica-desenvolvida-nao-estudada"
+        },
+        {
+          "id": "up3-2-4",
+          "editalItems": [
+            "P3.2.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Contabilidade Publica/03 - balanco patrimonial e demonstracao das variacoes patrimoniais",
+            "3 - Materias/Contabilidade Publica/04 - fluxos de caixa notas explicativas e conciliacoes",
+            "3 - Materias/Contabilidade Publica/02 - balanco orcamentario e balanco financeiro",
+            "3 - Materias/Contabilidade Publica/01 - patrimonio publico e regimes de reconhecimento",
+            "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica"
+          ],
+          "requires": [
+            "fundamentos"
+          ],
+          "sourceIds": [
+            "mcasp"
+          ],
+          "coverage": "parcial",
+          "recommendedPrerequisites": [
+            {
+              "subjectId": "orcamento-publico",
+              "unitId": "up3-2-3"
+            }
+          ],
+          "noteRole": "auditoria-p3-2-4-1-e-4-2-substanciais-validacao-normativa-pendente"
+        },
+        {
+          "id": "up3-2-5",
+          "editalItems": [
+            "P3.2.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Contabilidade Publica/05 - custos publicos fundamentos e objetos de custo",
+            "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica",
+            "3 - Materias/Contabilidade Publica/06 - mic sic e informacoes gerenciais de custos"
+          ],
+          "requires": [
+            "up3-2-4"
+          ],
+          "sourceIds": [
+            "mcasp",
+            "nbc-tsp-34",
+            "mic-2025",
+            "lei4320"
+          ],
+          "coverage": "parcial",
+          "noteRole": "auditoria-p3-2-5-1-5-2-5-3-substantivos-caso-documental-entrega-liquidacao-custo-qualidade-sem-validacao-normativa-ou-estudo"
+        },
+        {
+          "id": "up3-2-6",
+          "editalItems": [
+            "P3.2.6"
+          ],
+          "noteRefs": [
+            "3 - Materias/Contabilidade Publica/07 - provisoes e passivos e ativos contingentes",
+            "3 - Materias/Contabilidade Publica/08 - depreciacao reducao ao valor recuperavel e ativos",
+            "3 - Materias/Contabilidade Publica/09 - demonstracoes societarias das estatais",
+            "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica"
+          ],
+          "requires": [
+            "up3-2-5"
+          ],
+          "sourceIds": [
+            "mcasp",
+            "nbc-tsp-03-2026",
+            "nbc-tsp-03-r1-2027",
+            "cpc25-societario",
+            "nbc-tsp-ativos-2026",
+            "nbc-tsp-ativos-2027",
+            "cpc-ativos-societario",
+            "lei-13303",
+            "lei-6404",
+            "cpc26-societario",
+            "cpc05-partes-relacionadas",
+            "cpc36-consolidacao"
+          ],
+          "coverage": "parcial",
+          "noteRole": "auditoria-p3-2-6-1-6-2-6-3-substantivos-nota09-caso-societario-cpc01-05-25-27-sem-validacao-normativa-fina"
+        },
+        {
+          "id": "up3-2-7",
+          "editalItems": [
+            "P3.2.7"
+          ],
+          "noteRefs": [
+            "3 - Materias/Contabilidade Publica/10 - governanca transparencia e finalidade publica das estatais",
+            "3 - Materias/Contabilidade Publica/11 - sustentabilidade economico-financeira das estatais",
+            "3 - Materias/Atualidades/06 - politica fiscal resultado primario e divida publica"
+          ],
+          "requires": [
+            "up3-2-6"
+          ],
+          "sourceIds": [
+            "mcasp",
+            "lei-13303",
+            "lei-15177-2025",
+            "decreto-8945-2016",
+            "lei-12527",
+            "lrf",
+            "cpc03-fluxos-caixa"
+          ],
+          "coverage": "parcial",
+          "noteRole": "auditoria-p3-2-7-1-a-7-4-substantivos-governanca-e-sustentabilidade-notas-10-11-revisao-normativa-e-treino-pendentes"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "politicas-publicas",
+      "name": "Políticas Públicas e avaliação",
+      "aliases": [
+        "Políticas Públicas e avaliação",
+        "politicas-publicas",
+        "Avaliação de Políticas Públicas"
+      ],
+      "hub": "3 - Materias/Avaliacao de Politicas Publicas/avaliacao-de-politicas-publicas",
+      "legacyDisciplines": [
+        "Políticas Públicas e avaliação"
+      ],
+      "priority": {
+        "tier": "B",
+        "rationale": "Peso 2, aplicação e integração com auditoria",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up3-3-1",
+          "editalItems": [
+            "P3.3.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Avaliacao de Politicas Publicas/01 - teoria da mudanca",
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-3-2",
+          "editalItems": [
+            "P3.3.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Avaliacao de Politicas Publicas/02 - implementacao de politicas publicas",
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais"
+          ],
+          "requires": [
+            "up3-3-1"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "nota-especializada-aprofundada; desempenho e retenção são aferidos separadamente"
+        },
+        {
+          "id": "up3-3-3",
+          "editalItems": [
+            "P3.3.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Avaliacao de Politicas Publicas/03 - monitoramento e avaliacao de politicas publicas",
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais"
+          ],
+          "requires": [
+            "up3-3-2"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "nota-especializada-aprofundada; desempenho, lacunas e retencao acompanhados separadamente"
+        },
+        {
+          "id": "up3-3-4",
+          "editalItems": [
+            "P3.3.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais"
+          ],
+          "requires": [
+            "up3-3-3"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-3-5",
+          "editalItems": [
+            "P3.3.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais"
+          ],
+          "requires": [
+            "up3-3-4"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-3-6",
+          "editalItems": [
+            "P3.3.6"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais"
+          ],
+          "requires": [
+            "up3-3-5"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-3-7",
+          "editalItems": [
+            "P3.3.7"
+          ],
+          "noteRefs": [
+            "3 - Materias/Comunicacao/17 - pesquisa em comunicacao",
+            "3 - Materias/Atualidades/09 - demografia e indicadores sociais"
+          ],
+          "requires": [
+            "up3-3-6"
+          ],
+          "sourceIds": [
+            "edital"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "contratacoes-transferencias",
+      "name": "Contratações e transferências",
+      "aliases": [
+        "Contratações e transferências",
+        "contratacoes-transferencias"
+      ],
+      "hub": "3 - Materias/Contratacoes e Transferencias/contratacoes-e-transferencias",
+      "legacyDisciplines": [
+        "Contratações e transferências"
+      ],
+      "priority": {
+        "tier": "B",
+        "rationale": "Peso 2, aplicação e integração com auditoria",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up3-4-1",
+          "editalItems": [
+            "P3.4.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/08 - licitacoes e contratos",
+            "3 - Materias/Contratacoes e Transferencias/09 - planejamento da contratacao e riscos"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "contratacoes"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-4-2",
+          "editalItems": [
+            "P3.4.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/08 - licitacoes e contratos",
+            "3 - Materias/Contratacoes e Transferencias/10 - fiscalizacao medicao e recebimento contratual"
+          ],
+          "requires": [
+            "up3-4-1"
+          ],
+          "sourceIds": [
+            "contratacoes"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-4-3",
+          "editalItems": [
+            "P3.4.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/08 - licitacoes e contratos",
+            "3 - Materias/Contratacoes e Transferencias/01 - modalidades e regimes de transferencias da uniao",
+            "3 - Materias/Contratacoes e Transferencias/02 - convenios contratos de repasse e plano de trabalho",
+            "3 - Materias/Contratacoes e Transferencias/03 - regime ordinario e simplificado de convenios",
+            "3 - Materias/Contratacoes e Transferencias/04 - parcerias com organizacoes da sociedade civil",
+            "3 - Materias/Contratacoes e Transferencias/05 - transferencias especiais e emendas parlamentares"
+          ],
+          "requires": [
+            "up3-4-2"
+          ],
+          "sourceIds": [
+            "contratacoes"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-4-4",
+          "editalItems": [
+            "P3.4.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/08 - licitacoes e contratos",
+            "3 - Materias/Contratacoes e Transferencias/06 - fiscalizacao da execucao e comprovacao do objeto",
+            "3 - Materias/Contratacoes e Transferencias/08 - riscos cruzamentos e encaminhamentos em transferencias"
+          ],
+          "requires": [
+            "up3-4-3"
+          ],
+          "sourceIds": [
+            "contratacoes"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-4-5",
+          "editalItems": [
+            "P3.4.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/08 - licitacoes e contratos",
+            "3 - Materias/Contratacoes e Transferencias/07 - prestacao de contas e tomada de contas especial",
+            "3 - Materias/Contratacoes e Transferencias/08 - riscos cruzamentos e encaminhamentos em transferencias"
+          ],
+          "requires": [
+            "up3-4-4"
+          ],
+          "sourceIds": [
+            "contratacoes"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    },
+    {
+      "id": "integridade-responsabilizacao",
+      "name": "Integridade e responsabilização",
+      "aliases": [
+        "Integridade e responsabilização",
+        "integridade-responsabilizacao"
+      ],
+      "hub": "3 - Materias/Integridade e Responsabilizacao/integridade-e-responsabilizacao",
+      "legacyDisciplines": [
+        "Integridade e responsabilização"
+      ],
+      "priority": {
+        "tier": "B",
+        "rationale": "Peso 2, aplicação e integração com auditoria",
+        "nature": "proposta-pedagogica-sem-estatistica-de-incidencia"
+      },
+      "units": [
+        {
+          "id": "up3-5-1",
+          "editalItems": [
+            "P3.5.1"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Integridade e Responsabilizacao/01 - funcoes da cgu e respostas de controle"
+          ],
+          "requires": [],
+          "sourceIds": [
+            "edital",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-5-2",
+          "editalItems": [
+            "P3.5.2"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Integridade e Responsabilizacao/02 - denuncia e protecao ao denunciante"
+          ],
+          "requires": [
+            "up3-5-1"
+          ],
+          "sourceIds": [
+            "edital",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-5-3",
+          "editalItems": [
+            "P3.5.3"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Integridade e Responsabilizacao/02 - denuncia e protecao ao denunciante"
+          ],
+          "requires": [
+            "up3-5-2"
+          ],
+          "sourceIds": [
+            "edital",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-5-4",
+          "editalItems": [
+            "P3.5.4"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Integridade e Responsabilizacao/03 - programas de integridade publicos e privados"
+          ],
+          "requires": [
+            "up3-5-3"
+          ],
+          "sourceIds": [
+            "edital",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-5-5",
+          "editalItems": [
+            "P3.5.5"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Integridade e Responsabilizacao/04 - admissibilidade prova e regimes de responsabilidade"
+          ],
+          "requires": [
+            "up3-5-4"
+          ],
+          "sourceIds": [
+            "edital",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-5-6",
+          "editalItems": [
+            "P3.5.6"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Integridade e Responsabilizacao/05 - pad par leniencia e instrumentos consensuais",
+            "3 - Materias/Integridade e Responsabilizacao/06 - sancoes reparacao e efetividade das respostas"
+          ],
+          "requires": [
+            "up3-5-5"
+          ],
+          "sourceIds": [
+            "edital",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        },
+        {
+          "id": "up3-5-7",
+          "editalItems": [
+            "P3.5.7"
+          ],
+          "noteRefs": [
+            "3 - Materias/Direito Administrativo/07 - improbidade administrativa",
+            "3 - Materias/Direito Administrativo/09 - processo administrativo federal",
+            "3 - Materias/Administracao Publica/03 - transparencia acesso a informacao e protecao de dados",
+            "3 - Materias/Integridade e Responsabilizacao/06 - sancoes reparacao e efetividade das respostas"
+          ],
+          "requires": [
+            "up3-5-6"
+          ],
+          "sourceIds": [
+            "edital",
+            "processo-administrativo"
+          ],
+          "coverage": "parcial",
+          "noteRole": "base-aproveitavel-a-conferir-no-recorte"
+        }
+      ],
+      "requiresSubjects": []
+    }
+  ],
+  "reviewPolicy": {
+    "intervalDays": [
+      1,
+      7,
+      21
+    ],
+    "minimumSpacingDays": 1,
+    "nature": "heuristica-pedagogica-ajustavel-sem-promessa-de-dominio"
+  },
+  "questionFormat": "CE",
+  "discursivePractice": {
+    "status": "planejado; nenhuma produção registrada",
+    "sourceRef": "3 - Materias/Estrategia de Prova/Cebraspe - CGU 2026 Auditoria e metodo C E#Discursiva CGU — protocolo completo",
+    "exam": {
+      "date": "2026-12-13",
+      "questionP2": {
+        "maxLines": 30,
+        "maxPoints": 30
+      },
+      "caseP3": {
+        "maxLines": 60,
+        "maxPoints": 70
+      }
+    },
+    "routine": {
+      "suggestedSessionsPerWeek": 2,
+      "shortSessionMinutes": 20,
+      "startWindow": "2026-11-05 a 2026-11-08",
+      "pucWeek": "reduzir ou suspender treinos curtos durante a preparação prioritária da prova PUC em 14/11; retomar a partir de 15/11",
+      "fullExamPractice": "incluir progressivamente respostas completas e simulação manuscrita com cronômetro; 20 minutos servem ao treino curto, não equivalem às condições da prova"
+    },
+    "practiceTypes": [
+      {
+        "id": "complementar-p2",
+        "part": "P2",
+        "objective": "Responder quesitos de governança, riscos, controles ou atuação integrada; usar comando com critérios explícitos."
+      },
+      {
+        "id": "situacao-problema-p3",
+        "part": "P3",
+        "objective": "Analisar caso envolvendo auditoria, orçamento ou contabilidade; distinguir situação, critérios, evidências, conclusão e recomendações."
+      }
+    ],
+    "attemptRequiredFields": [
+      "id",
+      "date",
+      "practiceType",
+      "subjectIds",
+      "promptRef",
+      "commandRequirements",
+      "responseRef",
+      "durationMinutes",
+      "lineCount",
+      "assessment",
+      "conceptualGaps",
+      "writingGaps",
+      "rewriteRef",
+      "nextReviewOn"
+    ],
+    "assessmentCriteria": [
+      "atendimento a cada quesito do comando",
+      "precisão dos conceitos e das normas aplicáveis",
+      "encadeamento de análise, justificativa e conclusão",
+      "organização, clareza e correção formal",
+      "respeito ao tempo e ao limite de linhas"
+    ],
+    "scorePolicy": "registrar pontuação somente quando houver correção com critérios definidos; estimativa didática não equivale à nota Cebraspe",
+    "attempts": [],
+    "dataPolicy": "não registrar sessões fictícias; manter treinos discursivos separados do ledger de itens C/E; vincular temas às notas e registrar lacunas para revisão",
+    "assessmentContract": {
+      "assessmentStates": [
+        "nao_corrigida",
+        "corrigida",
+        "corrigida_parcialmente",
+        "nao_avaliavel"
+      ],
+      "quesitoFields": [
+        "id",
+        "requirement",
+        "observedTextEvidence",
+        "coverage",
+        "sourceRefs",
+        "maxPoints",
+        "awardedPoints"
+      ],
+      "coverageValues": [
+        "atendido",
+        "parcial",
+        "omitido",
+        "nao_avaliavel"
+      ],
+      "assessmentFields": [
+        "status",
+        "correctionDate",
+        "rubricRef",
+        "quesitos",
+        "technicalFeedback",
+        "writingFeedback",
+        "scoreEstimation",
+        "calibrationLimitations"
+      ],
+      "scoreEstimationFields": [
+        "contentPoints",
+        "languageErrorCount",
+        "effectiveLines",
+        "languagePenalty",
+        "estimatedPoints",
+        "maximumPoints"
+      ],
+      "revisionFields": [
+        "conceptualGaps",
+        "writingGaps",
+        "priorityRewrite",
+        "rewriteRef",
+        "nextReviewOn",
+        "followUpAttemptId"
+      ],
+      "rule": "Por treino real, registrar correção por quesito; maxPoints e awardedPoints podem ser null sem distribuição explícita; nota didática não é oficial. Reescrita curta não equivale a simulação completa; nunca publicar texto original sem autorização específica."
+    }
+  }
+}

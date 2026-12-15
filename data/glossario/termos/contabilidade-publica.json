@@ -1,0 +1,806 @@
+{
+  "schemaVersion": 1,
+  "subjectId": "contabilidade-publica",
+  "entries": [
+    {
+      "id": "glo-regime-orcamentario",
+      "term": "Regime orçamentário",
+      "aliases": [],
+      "definition": "É a regra que diz em qual ano uma receita ou despesa entra nas contas do orçamento. Pela Lei nº 4.320/1964, art. 35, a receita conta no ano em que o dinheiro é arrecadado; a despesa conta no ano em que é empenhada, ou seja, quando o governo registra formalmente o compromisso no orçamento.",
+      "contrast": "Essa regra organiza o orçamento, mas não determina sozinha quando um direito ou dívida aparece no patrimônio. Um imposto pode virar direito a receber antes de o dinheiro entrar. Um serviço pode ser empenhado num ano e só ser prestado no seguinte. A liquidação é a conferência de que o fornecedor cumpriu o combinado; o pagamento é a saída de dinheiro.",
+      "cebraspeTrap": "Uma despesa empenhada não é necessariamente um serviço já consumido. Também é incorreto usar a data do recebimento do dinheiro para registrar todo efeito patrimonial.",
+      "example": "O governo empenha R$ 4 mil em dezembro por manutenção que ocorrerá em janeiro. A despesa entra no orçamento de dezembro, mas o consumo do serviço pertence a janeiro. Um imposto reconhecido a receber em dezembro e pago em janeiro conta como receita orçamentária de janeiro.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-85b3a61ad09e44c1"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP: 11ª edição",
+          "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-regime-de-competencia",
+      "term": "Regime de competência",
+      "aliases": [],
+      "definition": "É a regra de registrar direitos, obrigações e mudanças no patrimônio quando o fato acontece, ainda que o dinheiro seja recebido ou pago depois. Na contabilidade pública, ajuda a mostrar o que o governo ganhou, consumiu ou passou a dever em cada período.",
+      "contrast": "O orçamento tem outro critério: receita no ano da arrecadação e despesa no ano do empenho. Pela competência, o governo pode reconhecer um imposto a receber antes da arrecadação e uma conta por serviço consumido antes de pagá-la. Uma variação patrimonial aumentativa (VPA) indica aumento no patrimônio líquido; uma diminutiva (VPD) indica diminuição.",
+      "cebraspeTrap": "A data do pagamento não determina, por si, quando houve consumo ou quando nasceu a dívida. A liquidação formal também não substitui a ocorrência do fato.",
+      "example": "A universidade usa energia em dezembro, recebe a conta em janeiro e paga em fevereiro. O custo do serviço consumido e a obrigação correspondente pertencem a dezembro, se atendidas as condições de registro. O dinheiro só sai em fevereiro.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-85b3a61ad09e44c1"
+      ],
+      "sources": [
+        {
+          "label": "MCASP: 11ª edição",
+          "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-balanco-orcamentario",
+      "term": "Balanço orçamentário",
+      "aliases": [
+        "BO"
+      ],
+      "definition": "É o relatório que compara o orçamento planejado com o que o governo realmente arrecadou e gastou ao longo do ano. Mostra a receita prevista e arrecadada; a verba autorizada para gastar, chamada dotação; e as despesas empenhadas, liquidadas e pagas.",
+      "contrast": "O Balanço Orçamentário (BO) mostra a execução do orçamento. O Balanço Financeiro (BF) acompanha entradas e saídas financeiras; o Balanço Patrimonial (BP) mostra bens, direitos e obrigações; a Demonstração das Variações Patrimoniais (DVP) mostra aumentos e diminuições do patrimônio. Empenhar é registrar o compromisso no orçamento; liquidar é conferir a entrega; pagar é transferir dinheiro. São momentos diferentes. Também traz informações sobre restos a pagar, despesas de outros exercícios ainda pendentes de pagamento.",
+      "cebraspeTrap": "Receita prevista não equivale a dinheiro arrecadado. Despesa empenhada não equivale a despesa paga. O BO também não mostra, sozinho, quanto caixa está livre.",
+      "example": "A cidade prevê arrecadar R$ 100 mil, mas recebe R$ 90 mil. Tem R$ 80 mil autorizados para gastar, empenha R$ 70 mil, confere a entrega de R$ 60 mil e paga R$ 50 mil. O BO mostra essas diferenças. Os R$ 20 mil empenhados e não pagos não representam, por si, dinheiro disponível para novos gastos.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-420d779b988c4cc8"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP: 11ª edição",
+          "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-balanco-financeiro",
+      "term": "Balanço financeiro",
+      "aliases": [
+        "BF"
+      ],
+      "definition": "É o relatório que mostra as entradas e saídas financeiras do governo durante o ano e os saldos que havia no começo e no fim. O Balanço Financeiro (BF) reúne movimentos ligados ao orçamento e outros movimentos, como dinheiro recebido de terceiros para devolução.",
+      "contrast": "Uma caução recebida, valor dado como garantia, pode aumentar o dinheiro em caixa. Já a inscrição de restos a pagar, despesa empenhada que ficou sem pagamento até o fim do ano, aparece como entrada de compensação no BF, mas não traz dinheiro novo. O Balanço Orçamentário (BO) compara previsão e execução; o Balanço Patrimonial (BP) mostra bens, direitos e dívidas. Saldo de caixa do BF não é automaticamente superávit financeiro disponível para abrir novos créditos. Também inclui registros de compensação que não são entrada real de dinheiro.",
+      "cebraspeTrap": "Uma entrada registrada no BF nem sempre é depósito de dinheiro: a inscrição de restos a pagar é compensação. O saldo final não é, por si, valor livre para gastar.",
+      "example": "O governo começa o ano com R$ 10 mil no banco, arrecada R$ 100 mil e paga R$ 40 mil. Empenhou R$ 60 mil, de modo que R$ 20 mil ficam a pagar. No BF, os R$ 20 mil aparecem como registro compensatório, sem novo depósito. Sem outras operações, o saldo final no banco é R$ 70 mil (10 + 100 − 40).",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-420d779b988c4cc8"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP: 11ª edição",
+          "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-recebimento-extraorcamentario-compensatorio",
+      "term": "Recebimento extraorçamentário compensatório",
+      "aliases": [
+        "Inscrição compensatória de restos a pagar",
+        "Ingresso extraorçamentário compensatório"
+      ],
+      "definition": "É um registro usado no Balanço Financeiro (BF) para equilibrar as contas quando o governo empenhou uma despesa, mas não a pagou até o fim do ano. Essa despesa pendente é inscrita em restos a pagar. A inscrição aparece como recebimento extraorçamentário de compensação, mas nenhum dinheiro entra por causa desse registro.",
+      "contrast": "Recebimento extraorçamentário pode significar dinheiro que entrou de verdade, como uma caução (garantia recebida para devolver depois), ou um lançamento apenas contábil, como a inscrição de restos a pagar. Os restos a pagar podem ser processados, quando a entrega já foi conferida, ou não processados, quando ainda não houve liquidação. O lançamento compensatório da inscrição não se limita aos processados. A regra está no art. 103, parágrafo único, da Lei nº 4.320/1964.",
+      "cebraspeTrap": "O nome 'recebimento' pode levar à conclusão errada de que entrou dinheiro. A inscrição de restos a pagar é compensação, mesmo quando a despesa ainda não foi liquidada.",
+      "example": "A prefeitura começa sem saldo, arrecada R$ 100, empenha R$ 60 e paga R$ 40. Os R$ 20 restantes ficam inscritos em restos a pagar. No BF, aparecem R$ 60 de despesa orçamentária e R$ 20 de recebimento compensatório, além dos R$ 100 arrecadados. O dinheiro final é R$ 60 (100 − 40), porque os R$ 20 de compensação não foram depositados.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-420d779b988c4cc8"
+      ],
+      "sources": [
+        {
+          "label": "Lei nº 4.320/1964, art. 103, parágrafo único",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        },
+        {
+          "label": "MCASP 11ª edição, Parte V, capítulo 3",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-variacao-patrimonial-aumentativa",
+      "term": "Variação patrimonial aumentativa",
+      "aliases": [
+        "VPA"
+      ],
+      "definition": "É um aumento do patrimônio líquido do governo causado por um fato que deve ser registrado naquele período. A Variação Patrimonial Aumentativa (VPA) aparece na Demonstração das Variações Patrimoniais (DVP). Pode surgir antes de o dinheiro entrar no banco, como quando nasce um direito de receber imposto.",
+      "contrast": "Receita do orçamento é contada na arrecadação; VPA segue o momento em que surge o efeito no patrimônio. Um empréstimo recebido aumenta o dinheiro em banco, mas também cria dívida: só por isso não gera VPA. Receber um imposto que já estava registrado como direito apenas troca o valor a receber por dinheiro e não cria outra VPA.",
+      "cebraspeTrap": "Receber dinheiro não basta para existir VPA. É preciso verificar se houve aumento real do patrimônio líquido, e não só troca entre contas.",
+      "example": "O governo registra R$ 1.500 de imposto que tem direito de receber. Se esse registro gera VPA, o aumento patrimonial surge naquele momento. Dois meses depois, o contribuinte paga: o dinheiro entra no banco, mas não se registra a mesma VPA de novo. Se o banco emprestar R$ 1.500 ao governo, há entrada de dinheiro e dívida do mesmo valor, sem VPA por esse simples depósito.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-bf384b8a28aa4753"
+      ],
+      "sources": [
+        {
+          "label": "MCASP: 11ª edição",
+          "url": "https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/51045_2434252/MCASP%20-%2011%C2%AA%20Edi%C3%A7%C3%A3o.pdf"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-fato-gerador",
+      "term": "Fato gerador",
+      "aliases": [],
+      "definition": "É o acontecimento que faz surgir um direito, uma obrigação ou outro efeito no patrimônio, quando a regra aplicável exige o registro. Pode ser o fato que cria o direito de cobrar um imposto ou a prestação de um serviço que o governo terá de pagar.",
+      "contrast": "Empenho é o registro formal de uma despesa no orçamento; liquidação é a conferência de que o fornecedor cumpriu o combinado; pagamento é a saída de dinheiro. Esses três momentos podem ser diferentes do fato que cria o direito ou a dívida. Um imposto pode gerar direito a receber antes da arrecadação. Um serviço prestado pode gerar dívida antes da liquidação administrativa.",
+      "cebraspeTrap": "Empenhar não prova que o serviço aconteceu. Arrecadar também não é o único momento possível para reconhecer um aumento do patrimônio.",
+      "example": "A prefeitura registra R$ 700 de imposto devido por um contribuinte quando existem as condições para reconhecer a cobrança. Ela tem um direito a receber, mesmo sem dinheiro no banco. Separadamente, empenha R$ 700 para um conserto futuro: a despesa foi comprometida no orçamento, mas a dívida pelo serviço surge quando ele é prestado.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-85b3a61ad09e44c1"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-patrimonio-publico",
+      "term": "Patrimônio público",
+      "aliases": [],
+      "definition": "É o conjunto de bens, direitos e obrigações relacionados a uma entidade pública. Inclui dinheiro, prédios, equipamentos, tributos que o governo tem direito de receber e contas ou dívidas que precisa pagar. É o que a contabilidade patrimonial acompanha para mostrar a situação do governo.",
+      "contrast": "Patrimônio público não é apenas o dinheiro no banco. Uma verba autorizada no orçamento, chamada dotação, permite realizar despesas, mas não é automaticamente um bem ou crédito patrimonial. Ativo é o que a entidade controla e tem valor ou capacidade de prestar serviços; passivo é o que ela deve; patrimônio líquido é a diferença entre esses dois conjuntos.",
+      "cebraspeTrap": "Somar valores autorizados no orçamento não permite descobrir o patrimônio líquido. Para isso, é necessário examinar bens, direitos e obrigações já existentes.",
+      "example": "Uma escola pública tem computadores de R$ 15 mil, saldo bancário de R$ 3 mil e R$ 4 mil a pagar a fornecedores por serviços recebidos. Os computadores e o saldo são ativos, a dívida é passivo e a diferença ajuda a calcular o patrimônio líquido. Autorizar nova compra de computadores não significa que a escola já os recebeu.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-85b3a61ad09e44c1"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "Lei nº 4.320/1964: contabilidade pública e demonstrações",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-ativo-patrimonial",
+      "term": "Ativo patrimonial",
+      "aliases": [],
+      "definition": "É dinheiro, bem ou direito que o governo já controla e que tem valor ou ajuda a prestar serviços. Aparece no quadro principal do Balanço Patrimonial (BP). Pode ser uma conta bancária, um prédio escolar ou um imposto que o governo já tem direito de receber.",
+      "contrast": "É diferente de uma verba apenas autorizada no orçamento: autorização para comprar não significa possuir o bem. No quadro financeiro e permanente do BP, dinheiro em banco costuma ser financeiro (F), enquanto equipamentos e impostos ainda não arrecadados costumam ser permanentes (P). O prazo de recebimento, sozinho, não decide a classificação F/P.",
+      "cebraspeTrap": "Receita prevista no orçamento não é automaticamente ativo patrimonial. Crédito que será recebido logo também não vira F apenas pelo prazo.",
+      "example": "A prefeitura tem R$ 300 no banco e R$ 900 de imposto já reconhecido a receber. Ambos são ativos patrimoniais. No quadro financeiro e permanente, o banco é F e o imposto ainda não pago pode ser P. Quando o contribuinte paga, diminui o direito a receber e aumenta o dinheiro no banco.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-85b3a61ad09e44c1"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "CFC: Normas Brasileiras de Contabilidade Aplicadas ao Setor Público",
+          "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-passivo-patrimonial",
+      "term": "Passivo patrimonial",
+      "aliases": [],
+      "definition": "É uma dívida ou outra obrigação que o governo já tem porque algo aconteceu, como um serviço que foi prestado e ainda precisa ser pago. Aparece no quadro principal do Balanço Patrimonial (BP). O serviço pode criar a obrigação antes de a administração terminar a conferência formal da despesa.",
+      "contrast": "Empenho é o compromisso registrado no orçamento. Ele pode ocorrer antes da prestação do serviço e, sozinho, não prova que existe dívida patrimonial. Depois da entrega, pode surgir a obrigação, mesmo que a liquidação, conferência administrativa, venha depois. No quadro financeiro e permanente do BP, alguns empenhos ainda sem serviço prestado podem entrar no passivo financeiro. Uma caução restituível também cria obrigação de devolver dinheiro, mas não é uma despesa comum do orçamento.",
+      "cebraspeTrap": "Dizer que toda dívida patrimonial só nasce quando se conclui a liquidação confunde uma conferência administrativa com o fato que criou a obrigação.",
+      "example": "A prefeitura empenha R$ 5 mil para manutenção em 20 de dezembro. O serviço é feito no dia 28, mas a conferência formal ocorre em janeiro. A obrigação patrimonial surge com o serviço realizado, quando preenchidas as condições contábeis. Se o prestador não tivesse feito o serviço, o empenho sozinho não criaria essa dívida.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-85b3a61ad09e44c1"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "CFC: Normas Brasileiras de Contabilidade Aplicadas ao Setor Público",
+          "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-patrimonio-liquido",
+      "term": "Patrimônio líquido",
+      "aliases": [
+        "PL"
+      ],
+      "definition": "É a diferença entre tudo que o governo possui ou tem direito de receber (ativos) e tudo que deve (passivos), em uma data. Aparece no quadro principal do Balanço Patrimonial (BP). A conta básica é: patrimônio líquido = ativos − passivos. Mostra a posição patrimonial, não o dinheiro disponível para gastar.",
+      "contrast": "Um saldo positivo de patrimônio líquido não quer dizer que há esse valor no banco: parte dos ativos pode ser prédio, veículo ou imposto a receber. Comprar equipamento por valor equivalente pode apenas trocar dinheiro por um bem, sem alterar o patrimônio líquido. O resultado patrimonial do período, apresentado na Demonstração das Variações Patrimoniais (DVP), ajuda a explicar mudanças, mas ajustes lançados diretamente no patrimônio líquido também podem alterá-lo.",
+      "cebraspeTrap": "Não confundir patrimônio líquido com saldo de caixa, sobra do orçamento ou superávit financeiro. Um pagamento ou uma compra pode alterar o caixa sem mudar o patrimônio líquido.",
+      "example": "A prefeitura tem R$ 50 mil em dinheiro e equipamentos e deve R$ 20 mil: o patrimônio líquido é R$ 30 mil. Se usar R$ 5 mil do banco para comprar um computador de mesmo valor, o dinheiro cai, mas os equipamentos aumentam em R$ 5 mil; o patrimônio líquido continua R$ 30 mil. Se consumir R$ 2 mil de serviço sem compensação, poderá cair para R$ 28 mil.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-85b3a61ad09e44c1"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-ajuste-direto-no-patrimonio-liquido",
+      "term": "Ajuste direto no patrimônio líquido",
+      "aliases": [
+        "Ajuste patrimonial",
+        "Ajuste registrado diretamente no PL"
+      ],
+      "definition": "É um registro contábil que aumenta ou diminui diretamente o patrimônio líquido do governo quando a norma aplicável manda fazer isso, sem passar pelo resultado patrimonial do ano. Patrimônio líquido é a diferença entre o que o governo tem e o que deve.",
+      "contrast": "A Demonstração das Variações Patrimoniais (DVP) mostra variações patrimoniais aumentativas (VPA) e diminutivas (VPD) que formam o resultado do período. Um ajuste lançado diretamente no patrimônio líquido não entra automaticamente nesse resultado. Correções de erros de períodos anteriores podem exigir esse tratamento, dependendo da norma. Por isso, a mudança total do patrimônio líquido pode ser diferente do resultado mostrado na DVP.",
+      "cebraspeTrap": "A banca pode somar um ajuste direto no patrimônio líquido ao resultado patrimonial. Primeiro é preciso ver onde a norma manda registrar o ajuste.",
+      "example": "O governo começa com patrimônio líquido de R$ 40 mil. Durante o ano reconhece R$ 12 mil de aumentos patrimoniais e R$ 5 mil de diminuições: o resultado é R$ 7 mil. Se também registrar ajuste direto positivo de R$ 8 mil, o patrimônio líquido termina em R$ 55 mil. O resultado do período continua sendo R$ 7 mil, não R$ 15 mil.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-85b3a61ad09e44c1",
+        "art-bf384b8a28aa4753"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: MCASP, 11ª edição, Parte V, Demonstração das Variações Patrimoniais e Balanço Patrimonial",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "Conselho Federal de Contabilidade: NBC TSP, normas de apresentação e políticas contábeis",
+          "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-balanco-patrimonial",
+      "term": "Balanço patrimonial",
+      "aliases": [
+        "BP"
+      ],
+      "definition": "É o relatório que mostra o que o governo tem, o que tem direito de receber e o que deve em determinada data. O Balanço Patrimonial (BP) apresenta no quadro principal os ativos, passivos e patrimônio líquido, que é a diferença entre ativos e passivos.",
+      "contrast": "O quadro principal responde quais bens, direitos e obrigações existem. O quadro financeiro e permanente faz outra pergunta: o recurso pode ser recebido ou a dívida paga sem nova autorização orçamentária? Por isso, caixa é financeiro (F), enquanto um imposto ainda a receber pode ser permanente (P). Um empenho de serviço ainda não prestado pode aparecer no passivo financeiro do quadro legal sem já ser uma dívida patrimonial pelo serviço. Resultado patrimonial e superávit financeiro são medidas diferentes.",
+      "cebraspeTrap": "Ativo que vence logo não é automaticamente financeiro. Passivo financeiro também não corresponde necessariamente à mesma dívida registrada no quadro principal. Traz ainda quadros que separam ativos e passivos financeiros e permanentes e ajudam a apurar superávit ou déficit financeiro.",
+      "example": "A cidade tem R$ 5 mil em banco, R$ 2 mil de imposto lançado mas não recebido e um computador de R$ 4 mil. Os três aparecem como ativos no quadro principal. No quadro legal, o banco é F, e o imposto a receber e o computador podem ser P. Se empenhar R$ 1 mil por um serviço futuro, esse compromisso pode entrar no passivo financeiro mesmo antes da prestação.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-bf384b8a28aa4753"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "Lei nº 4.320/1964: contabilidade pública e demonstrações",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-demonstracao-das-variacoes-patrimoniais",
+      "term": "Demonstração das Variações Patrimoniais",
+      "aliases": [
+        "DVP"
+      ],
+      "definition": "É o relatório que mostra o que aumentou e o que diminuiu o patrimônio do governo durante um período. A Demonstração das Variações Patrimoniais (DVP) reúne variações patrimoniais aumentativas (VPA), como certos direitos a receber reconhecidos, e diminutivas (VPD), como serviços consumidos.",
+      "contrast": "A DVP mostra o efeito dos fatos no patrimônio, mesmo que ainda não exista pagamento ou recebimento. O Balanço Orçamentário (BO) registra a execução do orçamento; o Balanço Financeiro (BF) acompanha movimentações e saldos; o Balanço Patrimonial (BP) mostra a posição numa data. Receber um imposto que já foi registrado como direito não gera novamente a mesma VPA; comprar um computador por valor equivalente também não gera automaticamente VPD pela compra. A diferença entre VPA e VPD é o resultado patrimonial.",
+      "cebraspeTrap": "Nem toda entrada de dinheiro é VPA e nem toda saída é VPD. A banca pode confundir arrecadação e pagamento com aumento e redução imediatos do patrimônio.",
+      "example": "A prefeitura reconhece R$ 10 mil de VPA por impostos e R$ 4 mil de VPD por serviços usados. O resultado patrimonial é positivo em R$ 6 mil, mesmo que parte do imposto não tenha sido recebida e parte do serviço ainda não tenha sido paga. Os pagamentos posteriores não repetem esses mesmos ganhos e gastos patrimoniais.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-bf384b8a28aa4753"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "Lei nº 4.320/1964: contabilidade pública e demonstrações",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-variacao-patrimonial-diminutiva",
+      "term": "Variação patrimonial diminutiva",
+      "aliases": [
+        "VPD"
+      ],
+      "definition": "É uma diminuição do patrimônio líquido do governo causada por consumo de serviços, desgaste de bens ou outro fato reconhecido no período. A Variação Patrimonial Diminutiva (VPD) aparece na Demonstração das Variações Patrimoniais (DVP), mesmo que não haja pagamento no mesmo momento.",
+      "contrast": "Uma despesa empenhada, comprometida no orçamento, ainda não prova que houve VPD. Comprar um computador pode apenas trocar dinheiro por um bem; pagar uma dívida que já estava registrada diminui caixa e obrigação, sem registrar o mesmo gasto patrimonial de novo. A depreciação, perda gradual do valor contábil de um equipamento pelo uso, pode gerar VPD sem saída de dinheiro naquele mês.",
+      "cebraspeTrap": "Não confundir empenho ou pagamento com consumo. Um pagamento pode não gerar nova VPD, e uma VPD pode ocorrer sem pagamento.",
+      "example": "Em dezembro, a escola usa R$ 900 de energia e registra o consumo, mesmo pagando em janeiro. Se comprar um computador de R$ 900 à vista, passa a ter o bem no lugar do dinheiro: não precisa registrar VPD integral pela simples compra. A perda de valor do computador ao longo do tempo poderá gerar VPD posterior.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-bf384b8a28aa4753"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-demonstracao-dos-fluxos-de-caixa",
+      "term": "Demonstração dos Fluxos de Caixa",
+      "aliases": [
+        "DFC"
+      ],
+      "definition": "É o relatório que mostra quanto dinheiro realmente entrou e saiu do caixa do governo ao longo de um período. A Demonstração dos Fluxos de Caixa (DFC) separa os movimentos em atividades de operação, investimento e financiamento para mostrar de onde veio o dinheiro e como foi usado.",
+      "contrast": "A DFC acompanha dinheiro de fato recebido ou pago. Uma depreciação, perda gradual do valor de equipamento, não movimenta caixa. Reconhecer imposto a receber também não põe dinheiro no banco; isso acontece na arrecadação. A Demonstração das Variações Patrimoniais (DVP) pode registrar aumento ou diminuição patrimonial sem dinheiro circulando. O Balanço Orçamentário (BO) trata das etapas do orçamento.",
+      "cebraspeTrap": "Registrar uma dívida ou depreciação não significa entrada ou saída efetiva de caixa. A DFC acompanha o movimento financeiro, não cada mudança do patrimônio.",
+      "example": "A prefeitura recebe R$ 8 mil de imposto que já tinha registrado como direito: a DFC mostra entrada de caixa, mesmo que o aumento patrimonial tenha ocorrido antes. Compra um computador à vista por R$ 3 mil: há saída de caixa. Quando o computador perde valor pelo uso, essa perda contábil não provoca outra saída de dinheiro.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-55a3dd4be04d47ce"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "CFC: Normas Brasileiras de Contabilidade Aplicadas ao Setor Público",
+          "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-notas-explicativas",
+      "term": "Notas explicativas",
+      "aliases": [],
+      "definition": "São textos que acompanham os relatórios contábeis para explicar o que os números significam. Mostram critérios usados nos cálculos, dívidas, riscos, incertezas e outras informações necessárias para entender o Balanço Patrimonial e as demais demonstrações.",
+      "contrast": "As notas ajudam a interpretar os relatórios, mas não substituem os registros obrigatórios. Uma provisão que atende aos critérios precisa aparecer como passivo; a nota explica sua origem e incertezas. Já uma perda judicial apenas possível pode aparecer como passivo contingente nas notas, sem valor lançado como dívida no quadro principal. Um risco remoto, em regra, não precisa de divulgação.",
+      "cebraspeTrap": "Informar uma dívida apenas no texto da nota não dispensa registrá-la no balanço quando os critérios de reconhecimento estão presentes.",
+      "example": "O balanço mostra provisão de R$ 80 mil por ação judicial: a nota explica por que o órgão acredita que terá de pagar e qual a incerteza sobre o valor. Outra ação, com perda apenas possível, pode ser explicada nas notas sem aumentar o passivo registrado.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-55a3dd4be04d47ce"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "CFC: Normas Brasileiras de Contabilidade Aplicadas ao Setor Público",
+          "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-conciliacao-contabil",
+      "term": "Conciliação contábil",
+      "aliases": [],
+      "definition": "É a conferência feita para verificar se registros de fontes diferentes mostram as mesmas operações e valores. Quando aparecem diferenças, a equipe investiga a origem e corrige o que for necessário. É comum comparar lançamentos contábeis com extratos bancários e outros documentos.",
+      "contrast": "Conciliar não significa apenas comparar os totais finais. É preciso examinar valores, datas, documentos e operações individuais. Duas listas podem ter o mesmo total e, ainda assim, conter pagamentos lançados na data errada ou valores trocados. A conciliação ajuda a encontrar diferenças; não substitui a análise dos fatos e documentos.",
+      "cebraspeTrap": "Totais iguais não provam registros corretos. Uma conciliação precisa verificar os movimentos que formaram esses totais.",
+      "example": "O extrato bancário mostra pagamento de R$ 500 em 31 de dezembro, mas a contabilidade registrou em 1º de janeiro. Mesmo que o saldo total pareça certo depois, a conciliação identifica a diferença de data, importante para saber a qual período o movimento pertence.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-55a3dd4be04d47ce"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-provisao-contabil",
+      "term": "Provisão contábil",
+      "aliases": [],
+      "definition": "É uma dívida ou outra obrigação que o governo já tem, mas cujo valor exato ou data de pagamento ainda são incertos. Para registrar uma provisão no Balanço Patrimonial, precisa existir obrigação atual por um fato passado, ser provável a saída de recursos e haver uma estimativa confiável do valor.",
+      "contrast": "Provisão é passivo registrado, mesmo que o pagamento ainda não tenha data certa. Passivo contingente é uma obrigação apenas possível, ou uma obrigação atual que não atende aos critérios de registro, por exemplo, porque a saída de recursos não é provável ou não há estimativa confiável. Uma dívida comum com valor e vencimento conhecidos não recebe o nome de provisão só por estar sem pagamento. Nem todo processo judicial exige uma provisão.",
+      "cebraspeTrap": "A banca pode confundir 'processo em andamento' com provisão obrigatória. O critério é a combinação entre obrigação atual, probabilidade de saída de recursos e estimativa confiável, não a simples existência da ação. Atenção à data: a NBC TSP 03 original é a referência para exercícios iniciados em 2026; a NBC TSP 03 (R1), publicada em março de 2026, passa a ser aplicada aos exercícios iniciados em 1º de janeiro de 2027, salvo prazo nacional específico. As regras são tratadas na norma de provisões e contingências do setor público.",
+      "example": "Uma prefeitura é processada por acidente. Se os fatos já criaram uma obrigação, os assessores consideram provável a perda e o valor pode ser estimado em R$ 80 mil com confiança, o governo registra uma provisão. Se a perda é apenas possível, normalmente informa o risco em nota explicativa, sem registrar os R$ 80 mil como passivo. Se a chance de perda é remota, em regra nem a divulgação é exigida.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-8f76e4a32cd14b92"
+      ],
+      "sources": [
+        {
+          "label": "CFC: NBC TSP 03, edição original, aplicável aos exercícios de 2026",
+          "url": "https://www.legisweb.com.br/legislacao/?id=330456"
+        },
+        {
+          "label": "CFC: NBC TSP 03 (R1), publicada em 17/03/2026, aplicação a partir de 01/01/2027 (salvo prazo nacional específico)",
+          "url": "https://www.legisweb.com.br/legislacao/?id=492475"
+        },
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-passivo-contingente",
+      "term": "Passivo contingente",
+      "aliases": [],
+      "definition": "É uma possível obrigação do governo que depende de um acontecimento futuro incerto para ser confirmada. Também pode ser uma obrigação já existente que ainda não pode entrar como dívida no Balanço Patrimonial porque não é provável que exija pagamento ou porque não é possível estimar o valor de forma confiável.",
+      "contrast": "Se já existe obrigação atual, a saída de recursos é provável e o valor pode ser calculado de modo confiável, o caso pode exigir provisão, que entra no passivo. Uma perda apenas possível costuma ser divulgada como passivo contingente, sem aumentar o passivo registrado. Quando a possibilidade de saída é remota, normalmente não se exige nem divulgação. A análise muda se surgirem novas provas ou decisões.",
+      "cebraspeTrap": "Divulgar um risco nas notas não significa que a entidade já reconheceu aquela dívida no balanço. Também é errado achar que todo caso judicial deve ser registrado pelo valor pedido. Atenção à data: a NBC TSP 03 original é a referência para exercícios iniciados em 2026; a NBC TSP 03 (R1), publicada em março de 2026, passa a ser aplicada aos exercícios iniciados em 1º de janeiro de 2027, salvo prazo nacional específico. Em geral, é explicada nas notas das demonstrações quando a chance de saída de recursos não é remota.",
+      "example": "Um órgão enfrenta ação de R$ 100 mil. Seus pareceres indicam perda possível, mas ainda não provável: o caso é divulgado como passivo contingente, sem registrar uma dívida de R$ 100 mil. Se uma nova decisão torna provável a perda e permite estimar o valor, deve ser reavaliado para possível reconhecimento de provisão.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-8f76e4a32cd14b92"
+      ],
+      "sources": [
+        {
+          "label": "CFC: NBC TSP 03, edição original, aplicável aos exercícios de 2026",
+          "url": "https://www.legisweb.com.br/legislacao/?id=330456"
+        },
+        {
+          "label": "CFC: NBC TSP 03 (R1), publicada em 17/03/2026, aplicação a partir de 01/01/2027 (salvo prazo nacional específico)",
+          "url": "https://www.legisweb.com.br/legislacao/?id=492475"
+        },
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-ativo-contingente",
+      "term": "Ativo contingente",
+      "aliases": [],
+      "definition": "É um possível direito de receber dinheiro ou outro benefício, ainda dependente de um acontecimento futuro incerto que o governo não controla totalmente. Por essa incerteza, não é registrado como ativo no Balanço Patrimonial enquanto o ganho não for praticamente certo.",
+      "contrast": "Um crédito tributário já reconhecido é um direito que atende aos critérios de ativo; uma indenização judicial que o órgão apenas espera ganhar pode continuar sendo ativo contingente. Para registrar o ganho como ativo, a entrada deve se tornar praticamente certa e o direito atender aos critérios de reconhecimento. Para obrigações, o critério de provisão usa saída provável: não se deve aplicar essa mesma palavra como condição suficiente para registrar ativo contingente.",
+      "cebraspeTrap": "A palavra 'provável' muda o tratamento: uma perda provável com obrigação atual e valor estimável pode exigir provisão; um ganho apenas provável não basta para registrar ativo contingente como ativo. Atenção à data: a NBC TSP 03 original é a referência para exercícios iniciados em 2026; a NBC TSP 03 (R1), publicada em março de 2026, passa a ser aplicada aos exercícios iniciados em 1º de janeiro de 2027, salvo prazo nacional específico. Quando a entrada de benefícios for provável, pode ser informado em notas, conforme a norma aplicável.",
+      "example": "A prefeitura pede indenização de R$ 40 mil e seus advogados consideram provável a vitória, mas o resultado ainda é incerto: o valor pode ser divulgado, mas não entra como ativo apenas por essa expectativa. Quando o recebimento se torna praticamente certo e os demais requisitos são atendidos, deixa de ser tratado como contingente e pode ser reconhecido.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-8f76e4a32cd14b92"
+      ],
+      "sources": [
+        {
+          "label": "CFC: NBC TSP 03, edição original, aplicável aos exercícios de 2026",
+          "url": "https://www.legisweb.com.br/legislacao/?id=330456"
+        },
+        {
+          "label": "CFC: NBC TSP 03 (R1), publicada em 17/03/2026, aplicação a partir de 01/01/2027 (salvo prazo nacional específico)",
+          "url": "https://www.legisweb.com.br/legislacao/?id=492475"
+        },
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-depreciacao",
+      "term": "Depreciação",
+      "aliases": [],
+      "definition": "É o registro da perda gradual do valor contábil de um bem que se desgasta ou perde utilidade com o tempo, como um veículo usado pela prefeitura. Essa perda é distribuída ao longo da vida útil estimada do bem, desde que esteja disponível para uso, conforme as regras contábeis aplicáveis.",
+      "contrast": "Depreciação representa consumo de um bem ao longo do tempo, sem que o governo pague novamente por ele a cada mês. Redução ao valor recuperável é outra perda: acontece quando uma avaliação mostra que o bem perdeu valor além do esperado, por exemplo, após um dano grave. Terrenos, em regra, não são depreciados. A depreciação pode gerar variação patrimonial diminutiva (VPD) na Demonstração das Variações Patrimoniais, sem saída de dinheiro.",
+      "cebraspeTrap": "Nem todo bem é depreciável e a depreciação não exige recebimento de receita ou novo pagamento. Dano inesperado não deve ser automaticamente tratado como desgaste normal.",
+      "example": "Um veículo de R$ 60 mil, sem valor residual e com vida útil estimada de cinco anos, pode ter depreciação de R$ 12 mil por ano pelo método linear, se estiver disponível para uso e esse método for adequado. A prefeitura não paga R$ 12 mil por ano ao vendedor; registra o desgaste. Se o veículo sofrer acidente grave, pode ser necessária avaliação adicional de perda.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-f58c09bd32d741e6"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "CFC: Normas Brasileiras de Contabilidade Aplicadas ao Setor Público",
+          "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-reducao-ao-valor-recuperavel",
+      "term": "Redução ao valor recuperável",
+      "aliases": [],
+      "definition": "É a perda que o governo registra quando o valor de um bem nos livros contábeis fica maior do que o valor que ele ainda consegue oferecer, segundo a forma de avaliação exigida para aquele tipo de ativo. Também se chama perda por redução ao valor recuperável, ou impairment.",
+      "contrast": "Depreciação distribui o desgaste esperado ao longo dos anos. A redução ao valor recuperável trata uma perda constatada por avaliação, como um dano ou queda relevante na capacidade de prestar serviços. Para uma escola, não basta perguntar por quanto o prédio seria vendido: seu potencial de oferecer aulas também importa. O cálculo segue regras diferentes conforme o ativo gera ou não gera caixa.",
+      "cebraspeTrap": "A banca pode apresentar perda súbita como se fosse apenas depreciação ou usar o preço de venda como único critério para um bem que presta serviço sem gerar dinheiro.",
+      "example": "Um prédio público está registrado por R$ 500 mil e sofre um dano que reduz sua capacidade de uso. A avaliação adequada conclui que seu valor recuperável é R$ 380 mil: pode ser necessário reconhecer perda de R$ 120 mil. Isso é diferente da depreciação normal pelo tempo de uso, e não exige que o prédio seja vendido.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-f58c09bd32d741e6"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Contabilidade Aplicada ao Setor Público, 11ª edição",
+          "url": "https://www.gov.br/tesouronacional/pt-br/contabilidade-e-custos/manuais/manual-de-contabilidade-aplicada-ao-setor-publico-mcasp-1"
+        },
+        {
+          "label": "CFC: Normas Brasileiras de Contabilidade Aplicadas ao Setor Público",
+          "url": "https://cfc.org.br/tecnica/normas-brasileiras-de-contabilidade/nbc-tsp-do-setor-publico/"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-custo-direto",
+      "term": "Custo direto",
+      "aliases": [],
+      "definition": "É um custo que pode ser ligado a um serviço, produto ou atividade específica sem precisar dividir o valor por estimativas. Para decidir se ele é direto, primeiro é preciso dizer de qual serviço ou atividade se quer calcular o custo: esse é o objeto de custo.",
+      "contrast": "Custo direto e indireto dependem do que está sendo medido. O salário de uma pessoa que trabalha apenas em um programa pode ser atribuído diretamente àquele programa; o salário de quem atende vários programas pode exigir divisão. Direto não significa custo variável: um gasto pode ser fixo e, ainda assim, direto para o objeto escolhido. Valor conhecido na nota fiscal não basta para torná-lo direto.",
+      "cebraspeTrap": "Uma conta com valor exato pode ser custo indireto se atender vários serviços. A classificação depende da ligação com o objeto de custo, não de o gasto ser fixo, variável, alto ou baixo.",
+      "example": "Uma escola oferece curso A e curso B. O material de R$ 500 comprado e usado apenas no curso A é custo direto desse curso. Se a escola mede o custo da instituição inteira, outros gastos podem ser diretos para a escola, mas indiretos quando o objeto é cada curso.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c8d83e57e69447b9"
+      ],
+      "sources": [
+        {
+          "label": "CFC: NBC TSP 34, Custos no Setor Público",
+          "url": "https://www.legisweb.com.br/legislacao/?id=424130"
+        },
+        {
+          "label": "Tesouro Nacional: Manual de Informações do Sistema de Custos do Governo Federal, 2ª edição (2025)",
+          "url": "https://www.tesourotransparente.gov.br/publicacoes/mic-manual-de-informacoes-do-sistema-de-custos-do-governo-federal/2025/26"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-custo-indireto",
+      "term": "Custo indireto",
+      "aliases": [],
+      "definition": "É um custo que ajuda a realizar mais de um serviço, produto ou atividade e que precisa ser distribuído entre eles por uma regra de cálculo. Essa divisão é chamada de rateio. O critério deve ter relação com o uso do recurso, como área ocupada ou tempo de atendimento, quando isso fizer sentido.",
+      "contrast": "O mesmo gasto pode ser direto para um prédio inteiro e indireto para cada atividade dentro dele. Custo indireto não é custo desconhecido: a conta de energia pode ter valor certo, mas não dizer quanto pertence a cada serviço. Também não significa necessariamente custo fixo; direto/indireto e fixo/variável respondem a perguntas diferentes.",
+      "cebraspeTrap": "Saber o valor total de uma despesa não prova que ele pertence diretamente a cada serviço. O custo pode ser indireto quando o objeto de análise muda.",
+      "example": "Uma unidade de saúde paga R$ 3 mil de energia e atende vacinação e consultas no mesmo prédio. Para medir o custo total da unidade, a energia pode ser identificada diretamente. Para calcular o custo de cada serviço, será preciso repartir os R$ 3 mil por um critério justificado, se não houver medição individual.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c8d83e57e69447b9"
+      ],
+      "sources": [
+        {
+          "label": "CFC: NBC TSP 34, Custos no Setor Público",
+          "url": "https://www.legisweb.com.br/legislacao/?id=424130"
+        },
+        {
+          "label": "Tesouro Nacional: Manual de Informações do Sistema de Custos do Governo Federal, 2ª edição (2025)",
+          "url": "https://www.tesourotransparente.gov.br/publicacoes/mic-manual-de-informacoes-do-sistema-de-custos-do-governo-federal/2025/26"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-objeto-de-custo",
+      "term": "Objeto de custo",
+      "aliases": [],
+      "definition": "É aquilo cujo custo o governo quer descobrir. Pode ser uma consulta médica, um aluno atendido, um curso, um programa, uma escola ou toda uma unidade. A escolha do objeto define quais gastos devem entrar na conta e quais precisarão ser divididos.",
+      "contrast": "Objeto de custo responde 'quanto custa isto?'. Centro de responsabilidade é a unidade ou equipe que administra recursos e responde por decisões; nem sempre é o mesmo objeto. O mesmo gasto pode ser direto ao medir a unidade inteira e indireto ao medir cada serviço. Valor empenhado no orçamento não representa automaticamente recurso consumido pelo objeto.",
+      "cebraspeTrap": "Não existe um único objeto obrigatório: a escolha depende da pergunta de gestão. Também é erro usar somente despesas empenhadas como custo final de um atendimento.",
+      "example": "Uma prefeitura quer saber quanto custa vacinar uma pessoa. O objeto é cada vacinação; entram materiais usados e outros recursos relacionados ao serviço. Se a pergunta mudar para 'quanto custa manter o posto de saúde?', o objeto passa a ser o posto e a forma de distribuir os gastos pode mudar.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-c8d83e57e69447b9"
+      ],
+      "sources": [
+        {
+          "label": "CFC: NBC TSP 34, Custos no Setor Público",
+          "url": "https://www.legisweb.com.br/legislacao/?id=424130"
+        },
+        {
+          "label": "Tesouro Nacional: Manual de Informações do Sistema de Custos do Governo Federal, 2ª edição (2025)",
+          "url": "https://www.tesourotransparente.gov.br/publicacoes/mic-manual-de-informacoes-do-sistema-de-custos-do-governo-federal/2025/26"
+        }
+      ],
+      "status": "reviewed"
+    },
+    {
+      "id": "glo-sistema-de-informacao-de-custos-sic",
+      "term": "Sistema de Informação de Custos (SIC)",
+      "aliases": [
+        "SIC"
+      ],
+      "definition": "É um sistema que reúne informações sobre recursos usados e serviços prestados pelo governo para ajudar a calcular quanto cada atividade custa. O Sistema de Informação de Custos (SIC) apoia decisões como comparar o custo de atendimentos, cursos ou unidades públicas.",
+      "contrast": "O sistema de custos não se limita à lista de despesas empenhadas no orçamento. Uma compra empenhada pode ficar em estoque e só virar custo quando o material for usado, conforme a regra aplicável. O SIC precisa relacionar recursos consumidos aos objetos de custo, isto é, aos serviços ou atividades que se deseja medir. Comparar unidades exige considerar diferenças de volume e tipo de atendimento.",
+      "cebraspeTrap": "O valor pago por materiais não é automaticamente igual ao custo dos serviços realizados naquele mês. Medir custo exige relacionar consumo e atividade, não apenas somar notas e empenhos.",
+      "example": "Uma unidade compra 1.000 doses de material, mas usa 600 no mês. Um painel de empenhos pode mostrar a compra inteira; para analisar o custo das vacinações do mês, o SIC precisa considerar o que foi efetivamente consumido e os demais recursos empregados, conforme os critérios do sistema.",
+      "subjectIds": [
+        "contabilidade-publica"
+      ],
+      "contestIds": [
+        "cgu-2026"
+      ],
+      "articleIds": [
+        "art-b67f06d5c049426d"
+      ],
+      "sources": [
+        {
+          "label": "Tesouro Nacional: Manual de Informações do Sistema de Custos do Governo Federal, 2ª edição (2025)",
+          "url": "https://www.tesourotransparente.gov.br/publicacoes/mic-manual-de-informacoes-do-sistema-de-custos-do-governo-federal/2025/26"
+        },
+        {
+          "label": "CFC: NBC TSP 34, Custos no Setor Público",
+          "url": "https://www.legisweb.com.br/legislacao/?id=424130"
+        },
+        {
+          "label": "Lei de Responsabilidade Fiscal, art. 50, § 3º",
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
+        }
+      ],
+      "status": "reviewed"
+    }
+  ]
+}
