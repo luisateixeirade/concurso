@@ -471,3 +471,20 @@ Antes de considerar este bloco revisado, a candidata deve conseguir:
 - TRT-8 — [retificação oficial do edital, publicada em 19/10/2026](https://intranet.trt8.jus.br/noticias/2026/concurso-do-trt-8-tem-edital-retificado-entenda-o-que-muda-para-os-candidatos).
 
 **Atualização do estudo:** 15/12/2026. Questões autorais; não são questões oficiais da FCC.
+
+
+## 8. Delimitação temporal e atualização institucional
+
+O edital identifica como referência o Regimento Interno atualizado em **22/06/2026**. Essa data deve ser preservada como marco de estudo, salvo retificação oficial do edital ou ato regimental posterior cuja incidência sobre o texto cobrado seja confirmada.
+
+Em 1º/12/2026, o TRT-8 divulgou uma reestruturação de unidades administrativas, com efeitos a partir dessa data. A notícia institucional descreve mudanças de organograma e de unidades, mas **não deve ser tratada, por si só, como prova de alteração dos dispositivos do Regimento Interno**. Para questões sobre composição, competências, quóruns e funcionamento dos órgãos regimentais, mantenha a leitura do texto expressamente indicado no edital e confira eventual alteração apenas em ato normativo oficial específico.
+
+| Fonte | O que demonstra | Como usar na preparação |
+|---|---|---|
+| Edital e Anexo II | Delimitação formal do conteúdo e versão do Regimento indicada | Define o recorte prioritário da prova |
+| Regimento Interno na versão indicada | Órgãos, competências, composição e funcionamento | Fonte normativa central para questões regimentais |
+| Notícia institucional de 1º/12/2026 sobre reestruturação | Mudanças administrativas e organizacionais anunciadas pelo TRT-8 | Contexto institucional; não substitui o texto normativo nem altera automaticamente o recorte do edital |
+
+**Fonte institucional complementar:** [TRT-8 — Presidência promove reestruturação administrativa, cria unidades especializadas e altera comando de secretarias (01/12/2026)](https://intranet.trt8.jus.br/index.php/noticias/2026/presidencia-promove-reestruturacao-administrativa-cria-unidades-especializadas-e).
+
+**Cuidado de prova:** a existência de uma unidade administrativa, secretaria ou assessoria não a transforma em órgão julgador. Atribuições administrativas devem ser verificadas no ato de organização correspondente; competências jurisdicionais e regimentais devem ser atribuídas ao órgão indicado no Regimento.
