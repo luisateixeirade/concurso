@@ -69,7 +69,7 @@ Além dos 40 itens específicos, o cargo 07 também exige a preparação das mat
 4. **Noções sobre Direitos das Pessoas com Deficiência**, com LBI, acessibilidade e Resolução CSJT nº 386/2024, especialmente o art. 6º.
 
 Materiais específicos:
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria e 12 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria e 10 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos e perspectiva de genero no Judiciario FCC|Direitos humanos, perspectiva de gênero e sistema interamericano — 8 questões FCC]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 10 questões FCC comentadas]].
