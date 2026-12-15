@@ -138,3 +138,56 @@ Não presumir que a redação terá o mesmo tema ou os mesmos critérios de uma 
 | Redação | Diagnóstico a realizar | Treino recorrente | — | Correção por critérios |
 
 **Nota de controle:** o cronograma deve ser recalibrado com base nos resultados reais dos simulados e no tempo disponível. O conteúdo literal do edital e eventuais retificações prevalecem sobre este plano.
+
+## Matriz de prioridade e decisões de estudo
+
+A matriz detalhada por subitem está em [[1 - Planejamento/TRT-8 2026 - Matriz de cobertura do edital - conhecimentos gerais|Matriz de cobertura do Anexo II]]. Use-a como painel de lacunas da biblioteca, não como nota de desempenho pessoal. Para os Conhecimentos Específicos, use o mapa por tópicos deste guia e a auditoria dos módulos já publicados.
+
+### Critério de priorização
+
+| Nível | Critério | Ação |
+|---|---|---|
+| P1 — imediata | Está no edital e a cobertura é parcial/pendente; norma sofreu retificação ou exige leitura literal; ou há lacuna de questões | Estudo dirigido, fonte primária e questões comentadas antes de avançar |
+| P2 — alta | Está no edital e há material-base, mas faltam distinções, aplicação ou revisão | Consolidar teoria, quadro comparativo e bateria FCC |
+| P3 — manutenção | Material específico já cobre o tópico e há questões suficientes | Recuperação ativa, caderno de erros e revisão espaçada |
+| Complementar | Não está expressamente no edital, mas ajuda a compreender um item | Estudar depois do núcleo editalício; identificar como aprofundamento |
+
+**Prioridades P1 identificadas na auditoria:** Regimento Interno (literalidade das competências e funcionamento colegiado); Resolução CSJT 368/2023; protocolos facultativos ao PIDCP e PIDESC; Carta da ONU/Estatuto da CIJ e Estatuto de Roma; dispositivos específicos da LBI e Resolução CSJT 386/2024. Para Comunicação Social, manter foco em pauta, apuração, reportagem, pesquisa/opinião pública e redação discursiva, sem abandonar os módulos já publicados.
+
+### Distribuição dos blocos
+
+A distribuição abaixo é referência flexível de tempo, não previsão de número de questões. Como a objetiva tem 40 questões específicas e 20 gerais, preservar a maior parte dos blocos para Comunicação Social, sem negligenciar as matérias gerais:
+
+| Frente | Parcela sugerida do tempo total | Como usar |
+|---|---:|---|
+| Comunicação Social — conhecimentos específicos | 50% | Teoria, questões FCC, revisão dos módulos e simulado de 40 itens |
+| Conhecimentos Gerais — Legislação e Sustentabilidade | 15% | Texto normativo, competências, quadros e questões |
+| Conhecimentos Gerais — Direitos Humanos | 10% | Tratados, sistemas de proteção, hierarquia e convencionalidade |
+| Conhecimentos Gerais — Direitos das Pessoas com Deficiência | 10% | LBI, acessibilidade, normas do Judiciário e casos práticos |
+| Constitucional e Administrativo | 10% | Revisão dirigida e questões dos pontos mapeados no edital |
+| Redação | 5% | Um texto completo por ciclo semanal; correção por critérios |
+
+Ajuste essas parcelas após simulados e conforme o tempo efetivamente disponível. Não são pesos oficiais nem substituem o edital.
+
+### Organização da biblioteca
+
+1. Documento de referência: edital nº 01/2026 e retificações; guardar a versão normativa expressamente indicada pelo edital.
+2. Planejamento: este plano, calendário diário e matriz de cobertura; atualizar status e próxima ação após cada entrega.
+3. Hubs: guia de Comunicação Social e hub de Legislação e Direitos; são portas de entrada, não duplicatas dos módulos.
+4. Módulos de teoria: um arquivo por recorte temático, com metadados articleId, articleAliases, concursoId, fontes e data de atualização.
+5. Questões e simulados: identificar claramente questões autorais; manter gabarito comentado alternativa por alternativa e registrar erros por causa.
+6. Revisão: flashcards, quadros-síntese e caderno de erros; não criar novo texto teórico quando revisão curta resolver a lacuna.
+7. Catálogo JSON: adicionar IDs apenas quando houver novo artigo; validar JSON e conferir associação ao concurso e à matéria correta.
+
+### Rotina de estudo sugerida
+
+- Bloco A — recuperação (10%): antes de ler, escrever ou explicar o que lembra do tópico.
+- Bloco B — teoria/fonte (40%): estudar o módulo e conferir a fonte primária, marcando regra, exceção, competência e prazo quando houver.
+- Bloco C — aplicação (35%): resolver questões FCC e justificar também por que os distratores estão errados.
+- Bloco D — consolidação (15%): registrar erro, criar flashcard e agendar revisão em 24 horas, 7 dias e 14 dias.
+
+Se o tempo diário for curto, reduza o número de questões, mas não elimine a correção fundamentada nem a recuperação ativa.
+
+### Primeira trilha de conteúdo já iniciada
+
+O primeiro módulo aprofundado é [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização e competências]]. A leitura começa pelos arts. 1º a 3º (sede, jurisdição, composição e órgãos) e avança para as competências regimentais, órgãos colegiados e funcionamento das sessões. A versão indicada no edital — atualizada em 22/06/2026 — é a referência temporal de estudo. A reestruturação administrativa noticiada em dezembro de 2026 não altera, por si só, o texto regimental.
