@@ -1,68 +1,327 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR" class="app-loading">
+
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#050505"><title>concursos • caderno digital</title>
-<script>
-(()=>{try{const saved=localStorage.getItem("tema-concursos");const system=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",saved||system)}catch(e){}})();
-</script>
-<link rel="stylesheet" href="./style.css?v=identidade-anterior-20261215">
-<style>
-body{font-size:17px}header,main{max-width:1000px}.page-masthead{margin-top:74px;padding-top:24px}.masthead-copy h1{cursor:default}.masthead-copy h1:hover{color:var(--text)}
-.home-intro{max-width:660px;margin:24px 0 12px;color:var(--muted);font-size:15px;line-height:1.7}
-.home-label{font:10px 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-blue);margin:0 0 14px}
-.home-section{padding:32px 0 8px}.home-section h2{font-size:2rem;color:var(--text);font-weight:500;letter-spacing:-.05em;margin:0 0 18px;text-transform:lowercase}
-.home-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid color-mix(in srgb,var(--text) 35%,transparent)}
-.home-card{display:block;padding:22px 24px 22px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 30%,transparent);text-decoration:none;color:var(--text)!important;min-height:145px}
-.home-card:nth-child(even){padding-left:24px}
-.home-card strong{display:block;font-size:1.45rem;line-height:1.15;letter-spacing:-.04em;font-weight:500;color:var(--text);text-transform:lowercase}
-.home-card p{font-size:13px;line-height:1.55;color:var(--muted);max-width:390px;margin:10px 0}
-.home-card span{font:10px 'IBM Plex Mono',monospace;color:var(--accent-blue);text-transform:uppercase;letter-spacing:.06em}
-.home-card:hover strong,.home-card:focus-visible strong{color:var(--accent-blue)}
-.home-card:focus-visible{outline:2px solid var(--accent-blue);outline-offset:4px}
-.home-footer{border-top:1px solid color-mix(in srgb,var(--text) 24%,transparent);padding:22px 0 45px;margin-top:34px;font-size:12px;color:var(--muted)}
-.home-footer a{color:var(--accent-blue)}
-#theme-toggle{cursor:pointer}
-@media(max-width:600px){.page-masthead{margin-top:48px}.home-links{grid-template-columns:1fr}.home-card,.home-card:nth-child(even){padding:19px 0;min-height:0}.home-section h2{font-size:1.7rem}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>concursos • leorruas</title>
+    <script>
+        (function () {
+            var raiz = document.documentElement;
+
+            try {
+                var temaSalvo = localStorage.getItem("tema-concursos");
+                var temaDoSistema = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
+                    ? "light"
+                    : "dark";
+                raiz.setAttribute("data-theme", temaSalvo || temaDoSistema);
+            } catch (erro) {}
+
+            window.CONCURSOS_FINALIZAR_CARREGAMENTO = function () {
+                if (!raiz.classList.contains("app-loading")) return;
+
+                if (window.CONCURSOS_LOADER_FALLBACK) {
+                    clearTimeout(window.CONCURSOS_LOADER_FALLBACK);
+                    window.CONCURSOS_LOADER_FALLBACK = null;
+                }
+
+                var loader = document.getElementById("initial-loader");
+                if (!loader) {
+                    raiz.classList.remove("app-loading");
+                    return;
+                }
+
+                loader.classList.add("is-complete");
+
+                window.setTimeout(function () {
+                    raiz.classList.remove("app-loading");
+                    loader.classList.add("is-leaving");
+
+                    window.setTimeout(function () {
+                        if (loader.parentNode) loader.parentNode.removeChild(loader);
+                    }, 220);
+                }, 180);
+            };
+
+            window.CONCURSOS_MOSTRAR_TRANSICAO = function () {
+                if (raiz.classList.contains("app-loading")) return;
+
+                var existente = document.getElementById("route-loader");
+                if (existente && existente.parentNode) existente.parentNode.removeChild(existente);
+
+                var loader = document.createElement("div");
+                loader.id = "route-loader";
+                loader.className = "app-loader";
+                loader.setAttribute("role", "status");
+                loader.setAttribute("aria-label", "Abrindo artigo");
+                loader.innerHTML = '<div class="app-loader__line" aria-hidden="true"></div>';
+                loader.dataset.startedAt = String(Date.now());
+                document.body.appendChild(loader);
+
+                window.CONCURSOS_ROUTE_LOADER_FALLBACK = window.setTimeout(function () {
+                    window.CONCURSOS_FINALIZAR_TRANSICAO();
+                }, 10000);
+            };
+
+            window.CONCURSOS_FINALIZAR_TRANSICAO = function () {
+                var loader = document.getElementById("route-loader");
+                if (!loader) return;
+
+                if (window.CONCURSOS_ROUTE_LOADER_FALLBACK) {
+                    clearTimeout(window.CONCURSOS_ROUTE_LOADER_FALLBACK);
+                    window.CONCURSOS_ROUTE_LOADER_FALLBACK = null;
+                }
+
+                var inicio = Number(loader.dataset.startedAt || Date.now());
+                var restante = Math.max(0, 260 - (Date.now() - inicio));
+
+                window.setTimeout(function () {
+                    loader.classList.add("is-complete");
+
+                    window.setTimeout(function () {
+                        loader.classList.add("is-leaving");
+
+                        window.setTimeout(function () {
+                            if (loader.parentNode) loader.parentNode.removeChild(loader);
+                        }, 220);
+                    }, 140);
+                }, restante);
+            };
+
+            window.CONCURSOS_LOADER_FALLBACK = window.setTimeout(function () {
+                window.CONCURSOS_FINALIZAR_CARREGAMENTO();
+            }, 10000);
+        }());
+    </script>
+    <style>
+        html.app-loading,
+        html.app-loading body {
+            overflow: hidden;
+        }
+
+        html.app-loading body > :not(.app-loader):not(script) {
+            visibility: hidden;
+        }
+
+        .app-loader {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #050505;
+            opacity: 1;
+        }
+
+        :root[data-theme="light"] .app-loader {
+            background: #f8fafc;
+        }
+
+        .app-loader__line {
+            width: min(200px, 44vw);
+            height: 2px;
+            background: #f59e0b;
+            transform: scaleX(0);
+            transform-origin: left center;
+            animation: concursos-loader-progress 1.8s cubic-bezier(.2, .8, .2, 1) forwards;
+            transition: transform 180ms ease-out;
+        }
+
+        :root[data-theme="light"] .app-loader__line {
+            background: #d97706;
+        }
+
+        .app-loader.is-complete .app-loader__line {
+            animation: none;
+            transform: scaleX(1);
+        }
+
+        .app-loader.is-leaving {
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 200ms ease;
+        }
+
+        @keyframes concursos-loader-progress {
+            0% { transform: scaleX(0); }
+            38% { transform: scaleX(.42); }
+            72% { transform: scaleX(.72); }
+            100% { transform: scaleX(.9); }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .app-loader__line {
+                animation: none;
+                transform: scaleX(.75);
+                transition: none;
+            }
+
+            .app-loader.is-leaving {
+                transition: none;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    <link rel="stylesheet" href="style.css?v=math-20261112">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11.15.0/dist/mermaid.min.js"></script>
 </head>
+
 <body>
-<nav class="sticky-nav visible" aria-label="Navegação principal">
-<a class="nav-logo" href="./" style="text-decoration:none">concursos • caderno digital</a>
-<div class="nav-acoes">
-<a class="nav-link-pastas" href="#trt8">trt-8</a>
-<a class="nav-link-pastas" href="#materiais">biblioteca</a>
-<button class="theme-toggle" id="theme-toggle" type="button">modo claro</button>
-</div>
-</nav>
-<header class="page-masthead">
-<div class="masthead-copy">
-<p class="home-label">caderno digital · biblioteca de estudos</p>
-<h1><span>concursos</span><small>trilhas · matérias · revisão</small></h1>
-<p>caderno digital, simulados e repositório de estudos</p>
-</div>
-<p class="home-intro">Um espaço de preparação organizado por concurso, com materiais de estudo, legislação, planejamento e exercícios. Selecione uma trilha para continuar.</p>
-</header>
-<main>
-<section class="home-section" id="trt8">
-<p class="home-label">trilha em andamento</p><h2>trt-8 · 2026</h2>
-<div class="home-links">
-<a class="home-card" href="https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Guia%20de%20estudo%20Comunicacao%20Social.md"><span>01 · conteúdo principal</span><strong>guia de estudos</strong><p>Analista Judiciário · Comunicação Social. Teoria, exemplos, questões e revisões.</p></a>
-<a class="home-card" href="https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Hub%20de%20legisla%C3%A7%C3%A3o%20e%20direitos.md"><span>02 · consulta normativa</span><strong>legislação e direitos</strong><p>Hub de consulta dos diplomas e temas previstos no edital.</p></a>
-<a class="home-card" href="https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Programa%20de%20Equidade%20de%20Ra%C3%A7a%20Genero%20e%20Diversidade%20CSJT%20368%20FCC.md"><span>03 · módulo específico</span><strong>programa de equidade</strong><p>Resolução CSJT nº 368/2023, conceitos, diretrizes e questões no padrão FCC.</p></a>
-<a class="home-card" href="https://github.com/luisateixeirade/concurso/blob/main/1%20-%20Planejamento/TRT-8%202026%20-%20Calendario%20diario%20de%20publicacoes%20ate%20a%20prova.md"><span>04 · organização</span><strong>calendário até a prova</strong><p>Plano diário de publicações e revisões até 17 de janeiro de 2027.</p></a>
-</div>
-</section>
-<section class="home-section" id="materiais">
-<p class="home-label">acervo e acompanhamento</p><h2>materiais de estudo</h2>
-<div class="home-links">
-<a class="home-card" href="https://github.com/luisateixeirade/concurso/tree/main/3%20-%20Materias"><span>05 · repositório</span><strong>biblioteca completa</strong><p>Consulte os materiais organizados por área e concurso.</p></a>
-<a class="home-card" href="https://github.com/luisateixeirade/concurso"><span>06 · código e histórico</span><strong>repositório no github</strong><p>Acesse os arquivos, versões e atualizações do projeto.</p></a>
-</div>
-</section>
-<div class="home-footer">Materiais de apoio para estudo. Confira sempre os editais e as fontes oficiais indicadas em cada conteúdo.</div>
-</main>
-<script>
-document.getElementById("theme-toggle").addEventListener("click",()=>{const root=document.documentElement;const next=root.getAttribute("data-theme")==="dark"?"light":"dark";root.setAttribute("data-theme",next);try{localStorage.setItem("tema-concursos",next)}catch(e){}document.getElementById("theme-toggle").textContent=next==="dark"?"modo claro":"modo escuro"});
-</script>
-</body></html>
+    <div id="initial-loader" class="app-loader" role="status" aria-label="Carregando conteúdo">
+        <div class="app-loader__line" aria-hidden="true"></div>
+    </div>
+    <nav class="sticky-nav" id="sticky-nav">
+        <span class="nav-logo" id="nav-logo">concursos • leorruas</span>
+        <label class="nav-search-container" for="nav-search-input">
+            <span class="sr-only">Pesquisar nas matérias</span>
+            <input type="search" id="nav-search-input" placeholder="pesquisar..." autocomplete="off">
+        </label>
+        <div class="nav-acoes">
+            <a href="#/glossario?concurso=camara-2026" class="nav-link-pastas" id="nav-link-glossario">glossário</a>
+            <a href="https://concurso-estudo.leoruas.workers.dev/flashcards.html?concurso=camara-2026" class="nav-link-pastas" id="nav-link-flashcards">flashcards</a>
+            <a href="questoes.html" class="nav-link-pastas" id="nav-link-questoes">questões</a>
+            <a href="https://concurso-estudo.leoruas.workers.dev/resultados.html" class="nav-link-pastas" id="nav-link-resultados">meus resultados</a>
+            <a href="#explorar-disciplinas" class="nav-link-pastas" id="nav-link-pastas">índice</a>
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema">modo claro</button>
+        </div>
+    </nav>
+
+    <header class="page-masthead" id="page-masthead">
+        <section class="busca-principal" aria-label="Pesquisar nas matérias">
+            <div class="busca-campo">
+                <label class="sr-only" for="main-search-input">Pesquisar por assunto ou disciplina</label>
+                <input type="search" id="main-search-input" placeholder="pesquisar nas matérias..." autocomplete="off">
+            </div>
+        </section>
+        <div class="masthead-copy">
+            <h1 id="home-title"><span>concursos</span><small>transpetro · dataprev · cgu · câmara</small></h1>
+            <p>caderno digital, simulados e repositório de estudos</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="concurso-home-bloco escondido" id="painel-concurso-home" aria-labelledby="concurso-home-titulo">
+            <h2 id="concurso-home-titulo" class="sr-only">Painel do Concurso</h2>
+            <div id="concurso-home-conteudo"></div>
+        </section>
+
+        <section class="orientacoes-iniciais" id="orientacoes-iniciais" aria-labelledby="orientacoes-iniciais-titulo">
+            <h2 id="orientacoes-iniciais-titulo" class="sr-only">Ferramentas de estudo</h2>
+            <a class="home-flashcards-entry home-glossario-entry" id="home-glossario-entry" href="#/glossario?concurso=camara-2026">
+                <span class="home-flashcards-copy"><span class="home-flashcards-label">consulta rápida</span><strong id="home-glossario-titulo">glossário</strong><span>Definições, siglas e diferenças entre conceitos próximos</span></span>
+                <span class="home-flashcards-action">consultar termos</span>
+            </a>
+            <a class="home-flashcards-entry" id="home-questoes-entry" href="questoes.html">
+                <span class="home-flashcards-copy"><span class="home-flashcards-label">treino por concurso</span><strong>resolver questões</strong><span>Escolha o concurso, a quantidade e uma ou várias matérias</span></span>
+                <span class="home-flashcards-action">montar bateria</span>
+            </a>
+            <a class="home-flashcards-entry" id="home-flashcards-entry" href="https://concurso-estudo.leoruas.workers.dev/flashcards.html?concurso=camara-2026">
+                <span class="home-flashcards-copy"><span class="home-flashcards-label">revisão ativa</span><strong>flashcards</strong><span>Pratique conceitos, diferenças e revisões dos concursos</span></span>
+                <span class="home-flashcards-action">estudar cartões</span>
+            </a>
+            <a class="home-flashcards-entry" href="https://concurso-estudo.leoruas.workers.dev/resultados.html">
+                <span class="home-flashcards-copy"><span class="home-flashcards-label">acompanhamento privado</span><strong>meus resultados</strong><span>Erros recorrentes, desempenho e artigos para revisão com login GitHub</span></span>
+                <span class="home-flashcards-action">abrir resultados</span>
+            </a>
+            <div class="pastas-container pastas-orientacao" id="orientacoes-container"></div>
+        </section>
+
+        <section class="explorar-disciplinas" id="explorar-disciplinas" aria-labelledby="disciplinas-titulo">
+            <h2 id="disciplinas-titulo">matérias...</h2>
+            <div class="pastas-container" id="pastas-container"></div>
+        </section>
+
+        <div class="resultados escondido" id="resultados">
+            <div class="cards-container"></div>
+        </div>
+
+        <section class="glossario-pagina escondido" id="glossario-pagina" aria-labelledby="glossario-titulo">
+            <nav class="glossario-breadcrumb"><a id="glossario-inicio-link" href="#/?concurso=camara-2026">início</a><span>/</span> <span id="glossario-concurso-breadcrumb">Câmara dos Deputados 2026</span> <span>/</span> glossário</nav>
+            <div class="glossario-cabecalho">
+                <p class="glossario-rotulo">referência de estudo · Cebraspe · C/E</p>
+                <h2 id="glossario-titulo">glossário</h2>
+                <p>Conceitos, siglas e distinções essenciais. Filtre por matéria ou artigo, ou organize os conceitos por artigo. Só aparecem definições revisadas.</p>
+            </div>
+            <div class="glossario-ferramentas">
+                <label for="glossario-busca" class="sr-only">Pesquisar termos do glossário</label>
+                <input id="glossario-busca" type="search" placeholder="buscar termo, sigla ou conceito..." autocomplete="off">
+                <div class="glossario-filtros">
+                    <label for="glossario-bloco" id="glossario-bloco-filtro">bloco
+                        <select id="glossario-bloco"><option value="">todos os blocos</option><option value="P1">P1</option><option value="P2">P2</option><option value="P3">P3</option></select>
+                    </label>
+                    <label for="glossario-materia">matéria
+                        <select id="glossario-materia"><option value="">todas as matérias</option></select>
+                    </label>
+                    <label for="glossario-artigo">artigo
+                        <select id="glossario-artigo"><option value="">todos os artigos</option></select>
+                    </label>
+                    <label for="glossario-organizacao">organizar
+                        <select id="glossario-organizacao"><option value="termo">por termo (A–Z)</option><option value="artigo">por artigo</option></select>
+                    </label>
+                </div>
+            </div>
+            <p id="glossario-contador" class="glossario-contador" role="status" aria-live="polite"></p>
+            <div id="glossario-letras" class="glossario-letras" role="group" aria-label="Filtrar pelo início da palavra"></div>
+            <div id="glossario-resultados" class="glossario-lista"></div>
+            <button type="button" id="glossario-voltar-topo" class="glossario-voltar-topo" aria-label="Voltar ao topo do glossário" title="Voltar ao topo"><span aria-hidden="true">↑</span></button>
+        </section>
+
+        <section class="disciplina-leitor escondido" id="disciplina-leitor" aria-live="polite">
+            <nav class="artigo-breadcrumbs" id="disciplina-breadcrumbs" aria-label="Caminho de navegação"></nav>
+            <div class="disciplina-cabecalho" id="disciplina-cabecalho"></div>
+            <div class="disciplina-acoes" id="disciplina-acoes"></div>
+            <button id="btn-voltar-disciplina" class="btn-voltar">&larr; voltar para as matérias</button>
+        </section>
+
+        <div class="leitor-artigo escondido" id="leitor-artigo">
+            <div class="artigo-layout-container">
+                <aside class="artigo-toc-sidebar" id="artigo-toc-sidebar">
+                    <div class="toc-header">
+                        <span class="toc-title">Neste artigo</span>
+                    </div>
+                    <div class="toc-filter-container" id="toc-filter-container">
+                        <input type="search" id="toc-filter-input" placeholder="filtrar seções..." autocomplete="off">
+                    </div>
+                    <nav class="toc-nav" id="toc-nav"></nav>
+                </aside>
+
+                <div class="artigo-conteudo-wrapper">
+                    <nav class="artigo-breadcrumbs" id="artigo-breadcrumbs"></nav>
+                    <h2 id="artigo-titulo"></h2>
+                    <div class="artigo-contexto" id="artigo-contexto" hidden></div>
+                    <div id="artigo-corpo" class="artigo-corpo"></div>
+                    <nav class="artigo-nav-cards" id="artigo-nav-rodape" aria-label="Navegação entre artigos"></nav>
+                    <div class="retorno-artigo">
+                        <p id="retorno-artigo-texto">quer continuar estudando?</p>
+                        <button id="btn-voltar" class="btn-voltar">&larr; voltar para a matéria</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="web/00-route-utils.js"></script>
+    <script src="web/01-core.js"></script>
+    <script src="web/02-data-home.js"></script>
+    <script src="web/02a-lazy-data.js"></script>
+    <script src="web/03-article-navigation.js?v=math-20261112"></script>
+    <script src="web/04-markdown.js?v=math-20261112"></script>
+    <script src="web/05-mermaid.js"></script>
+    <script src="web/07-service-blueprint.js"></script>
+    <script src="web/05a-search-config.js"></script>
+    <script src="web/06-search.js"></script>
+    <script src="web/06a-search-index.js"></script>
+    <script src="web/06b-section-ranking.js"></script>
+    <script src="web/08-provas.js"></script>
+    <script src="web/09-glossary.js"></script>
+    <script src="web/14-article-errors.js"></script>
+    <script src="web/16-study-nav.js"></script>
+    <script src="web/07-router-init.js"></script>
+<script src="web/16-study-nav.js" defer></script>
+  <script src="web/17-text-highlighter.js" defer></script>
+</body>
+
+</html>
