@@ -62,7 +62,7 @@ Entre os deveres destacados pela Cartilha:
 - comunicar fatos contrários ao interesse público;
 - informar possível conflito de interesses e consultar a Comissão de Ética quando houver dúvida;
 - manter sigilo de informações confidenciais e observar a LGPD e atos internos;
-- realizar reuniões com terceiros conforme as salvaguardas de registro e participação previstas no Código.
+- realizar reuniões com terceiros (como advogados, fornecedores e licitantes) com a participação de duas ou mais pessoas e registrar o encontro em ata assinada pelos participantes ou por outro meio hábil, conforme a Cartilha.
 
 ### 3.3 Vedações — art. 7º
 
@@ -75,11 +75,13 @@ A Cartilha destaca, entre as vedações:
 - cometer ou permitir assédio moral;
 - divulgar informação incorreta, inverídica ou sigilosa;
 - perseguir jurisdicionados ou servidores por motivos pessoais;
-- solicitar ou receber vantagem, presente ou benefício de pessoa interessada na atividade do servidor;
+- solicitar, sugerir, provocar ou receber, para si ou para outrem, inclusive em festividades, ajuda financeira, gratificação, comissão, doação, presente ou vantagem de pessoa física ou jurídica interessada na atividade do servidor;
 - usar recursos, instalações ou imagem institucional para atividade político-partidária ou trabalho particular;
 - compartilhar senhas ou comentar em redes sociais assuntos restritos ou sigilosos do Tribunal.
 
-A lista deve ser conferida no texto integral da Resolução TRT-8 nº 88/2012; não se deve presumir que o resumo substitua a literalidade do ato.
+**Presentes:** brindes sem valor comercial (como agendas, canetas e copos) não são considerados presentes, conforme o art. 7º, § 1º. Se um presente não puder ser recusado ou devolvido sem ônus para o servidor, deve ser doado a entidade assistencial ou filantrópica reconhecida como de utilidade pública, com o registro previsto no art. 7º, § 2º (redação dada pela Resolução TRT-8 nº 19/2022).
+
+A lista deve ser conferida no texto integral da Resolução TRT-8 nº 88/2012 e suas alterações; não se deve presumir que o resumo substitua a literalidade do ato.
 
 ## 4. Ética, integridade e compliance
 
@@ -92,6 +94,8 @@ A Cartilha do TRT-8 relaciona pilares da política institucional de integridade:
 4. regras e instrumentos de integridade;
 5. monitoramento contínuo;
 6. transparência pública.
+
+**Atenção à numeração:** a Resolução TRT-8 nº 65/2022 trata da gestão da integridade. Não confundir esse ato com a Resolução TRT-8 nº 065/2025, alterada pela nº 23/2026, que é a referência do edital para a política de prevenção e enfrentamento da violência, do assédio e da discriminação.
 
 A comunicação institucional integra esse ambiente: informações divulgadas devem ser verdadeiras, tempestivas, confiáveis e compatíveis com o dever de sigilo e a proteção de dados pessoais.
 
@@ -131,15 +135,15 @@ A respeito da abrangência do Código de Ética do TRT-8, a Cartilha institucion
 **Gabarito: C.** A Cartilha descreve abrangência que não se limita ao espaço físico e inclui diferentes vínculos. A, B, D e E restringem o alcance sem base no material institucional. A literalidade deve ser conferida no art. 2º.
 
 ### 3.
-Um fornecedor oferece presente a servidor que participa da fiscalização de contrato. À luz dos princípios e vedações do Código de Ética, a conduta adequada é
+Um fornecedor entrega um presente a servidor que participa da fiscalização de contrato. O servidor não consegue recusá-lo nem devolvê-lo sem ônus. Segundo o Código de Ética do TRT-8, a providência adequada é
 
-(A) aceitar, desde que o presente tenha pequeno valor.  
-(B) aceitar se o fornecedor não tiver processo administrativo em andamento.  
-(C) recusar a vantagem e observar os deveres de comunicação e integridade previstos no Código.  
-(D) aceitar, desde que o fato seja divulgado nas redes sociais.  
-(E) transferir o presente a outro servidor, sem registro.
+(A) manter o presente, desde que seu valor seja inferior a um salário mínimo.
+(B) doar o presente a entidade assistencial ou filantrópica reconhecida como de utilidade pública e observar o registro exigido pelo Código.
+(C) incorporar o presente ao patrimônio pessoal, comunicando o fato apenas ao superior.
+(D) leiloar o presente e destinar o valor ao servidor.
+(E) aceitar o presente se a entrega ocorrer em festividade.
 
-**Gabarito: C.** O recebimento de vantagem de pessoa interessada na atividade funcional compromete a imparcialidade e é vedado. A e B criam exceções não indicadas; D não sana a vedação; E apenas desloca o problema.
+**Gabarito: B.** O art. 7º, § 2º, prevê a doação a entidade assistencial ou filantrópica reconhecida como de utilidade pública quando o presente não puder ser recusado ou devolvido sem ônus, com o registro previsto no dispositivo. A e E criam exceções inexistentes; C contraria a destinação prevista; D inventa procedimento. O § 1º distingue brindes sem valor comercial, como agendas, canetas e copos, de presentes.
 
 ### 4.
 O dever de respeitar a hierarquia no serviço público deve ser interpretado de modo que
