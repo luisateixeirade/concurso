@@ -1,29 +1,68 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#17324d"><title>Biblioteca de estudos — Concursos</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050505"><title>concursos • caderno digital</title>
+<script>
+(()=>{try{const saved=localStorage.getItem("tema-concursos");const system=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",saved||system)}catch(e){}})();
+</script>
+<link rel="stylesheet" href="./style.css?v=identidade-anterior-20261215">
 <style>
-:root{color-scheme:light;--ink:#172b3a;--muted:#526575;--line:#dce5eb;--paper:#fff;--bg:#f3f6f8;--accent:#176b87}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-header{background:#17324d;color:#fff;padding:48px 22px}header div,main{max-width:980px;margin:auto}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 12px}header p{max-width:700px;margin:0;color:#e1edf4}
-main{padding:28px 20px 56px}.notice,.card{background:#fff;border:1px solid var(--line);border-radius:14px}.notice{border-left:4px solid var(--accent);padding:14px 18px;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}.card{padding:20px;box-shadow:0 3px 12px #1832470a}h2{font-size:1.2rem;margin:0 0 8px}.card p{color:var(--muted);margin:0 0 14px}.actions{display:flex;flex-wrap:wrap;gap:10px}
-a.button{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:9px 13px;border-radius:8px;font-weight:650}a.secondary{background:#e8f0f4;color:#17324d}
-a:focus-visible{outline:3px solid #e2a72e;outline-offset:3px}footer{max-width:980px;margin:auto;padding:0 20px 32px;color:var(--muted);font-size:.9rem}
-</style></head>
+body{font-size:17px}header,main{max-width:1000px}.page-masthead{margin-top:74px;padding-top:24px}.masthead-copy h1{cursor:default}.masthead-copy h1:hover{color:var(--text)}
+.home-intro{max-width:660px;margin:24px 0 12px;color:var(--muted);font-size:15px;line-height:1.7}
+.home-label{font:10px 'IBM Plex Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-blue);margin:0 0 14px}
+.home-section{padding:32px 0 8px}.home-section h2{font-size:2rem;color:var(--text);font-weight:500;letter-spacing:-.05em;margin:0 0 18px;text-transform:lowercase}
+.home-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid color-mix(in srgb,var(--text) 35%,transparent)}
+.home-card{display:block;padding:22px 24px 22px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 30%,transparent);text-decoration:none;color:var(--text)!important;min-height:145px}
+.home-card:nth-child(even){padding-left:24px}
+.home-card strong{display:block;font-size:1.45rem;line-height:1.15;letter-spacing:-.04em;font-weight:500;color:var(--text);text-transform:lowercase}
+.home-card p{font-size:13px;line-height:1.55;color:var(--muted);max-width:390px;margin:10px 0}
+.home-card span{font:10px 'IBM Plex Mono',monospace;color:var(--accent-blue);text-transform:uppercase;letter-spacing:.06em}
+.home-card:hover strong,.home-card:focus-visible strong{color:var(--accent-blue)}
+.home-card:focus-visible{outline:2px solid var(--accent-blue);outline-offset:4px}
+.home-footer{border-top:1px solid color-mix(in srgb,var(--text) 24%,transparent);padding:22px 0 45px;margin-top:34px;font-size:12px;color:var(--muted)}
+.home-footer a{color:var(--accent-blue)}
+#theme-toggle{cursor:pointer}
+@media(max-width:600px){.page-masthead{margin-top:48px}.home-links{grid-template-columns:1fr}.home-card,.home-card:nth-child(even){padding:19px 0;min-height:0}.home-section h2{font-size:1.7rem}}
+</style>
+</head>
 <body>
-<header><div><h1>Biblioteca de estudos</h1><p>Materiais, guias e planejamento para concursos públicos. Escolha um conteúdo para continuar seus estudos.</p></div></header>
+<nav class="sticky-nav visible" aria-label="Navegação principal">
+<a class="nav-logo" href="./" style="text-decoration:none">concursos • caderno digital</a>
+<div class="nav-acoes">
+<a class="nav-link-pastas" href="#trt8">trt-8</a>
+<a class="nav-link-pastas" href="#materiais">biblioteca</a>
+<button class="theme-toggle" id="theme-toggle" type="button">modo claro</button>
+</div>
+</nav>
+<header class="page-masthead">
+<div class="masthead-copy">
+<p class="home-label">caderno digital · biblioteca de estudos</p>
+<h1><span>concursos</span><small>trilhas · matérias · revisão</small></h1>
+<p>caderno digital, simulados e repositório de estudos</p>
+</div>
+<p class="home-intro">Um espaço de preparação organizado por concurso, com materiais de estudo, legislação, planejamento e exercícios. Selecione uma trilha para continuar.</p>
+</header>
 <main>
-<div class="notice"><strong>Portal de estudos</strong> — acesso aos materiais disponíveis no repositório. Se uma página não abrir, consulte o arquivo correspondente no GitHub.</div>
-<section class="grid" aria-label="Materiais do TRT-8">
-<article class="card"><h2>TRT-8 — Comunicação Social (2026)</h2><p>Guia de estudo direcionado ao cargo 07 — Analista Judiciário, Área Apoio Especializado, Especialidade Comunicação Social.</p><div class="actions">
-<a class="button" href="./3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Guia%20de%20estudo%20Comunicacao%20Social.html">Guia de estudos</a>
-<a class="button secondary" href="./3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Hub%20de%20legisla%C3%A7%C3%A3o%20e%20direitos.html">Legislação e direitos</a></div></article>
-<article class="card"><h2>Programa de Equidade — CSJT nº 368/2023</h2><p>Conceitos, diretrizes, governança e questões autorais no padrão FCC.</p><div class="actions"><a class="button" href="./3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Programa%20de%20Equidade%20de%20Ra%C3%A7a%20Genero%20e%20Diversidade%20CSJT%20368%20FCC.html">Abrir módulo</a></div></article>
-<article class="card"><h2>Planejamento TRT-8</h2><p>Calendário diário de publicações e matriz de cobertura do edital.</p><div class="actions">
-<a class="button" href="./1%20-%20Planejamento/TRT-8%202026%20-%20Calendario%20diario%20de%20publicacoes%20ate%20a%20prova.html">Calendário</a>
-<a class="button secondary" href="./1%20-%20Planejamento/TRT-8%202026%20-%20Matriz%20de%20cobertura%20do%20edital%20-%20conhecimentos%20gerais.html">Matriz do edital</a></div></article>
+<section class="home-section" id="trt8">
+<p class="home-label">trilha em andamento</p><h2>trt-8 · 2026</h2>
+<div class="home-links">
+<a class="home-card" href="https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Guia%20de%20estudo%20Comunicacao%20Social.md"><span>01 · conteúdo principal</span><strong>guia de estudos</strong><p>Analista Judiciário · Comunicação Social. Teoria, exemplos, questões e revisões.</p></a>
+<a class="home-card" href="https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Hub%20de%20legisla%C3%A7%C3%A3o%20e%20direitos.md"><span>02 · consulta normativa</span><strong>legislação e direitos</strong><p>Hub de consulta dos diplomas e temas previstos no edital.</p></a>
+<a class="home-card" href="https://github.com/luisateixeirade/concurso/blob/main/3%20-%20Materias/Comunicacao/TRT-8%202026%20-%20Programa%20de%20Equidade%20de%20Ra%C3%A7a%20Genero%20e%20Diversidade%20CSJT%20368%20FCC.md"><span>03 · módulo específico</span><strong>programa de equidade</strong><p>Resolução CSJT nº 368/2023, conceitos, diretrizes e questões no padrão FCC.</p></a>
+<a class="home-card" href="https://github.com/luisateixeirade/concurso/blob/main/1%20-%20Planejamento/TRT-8%202026%20-%20Calendario%20diario%20de%20publicacoes%20ate%20a%20prova.md"><span>04 · organização</span><strong>calendário até a prova</strong><p>Plano diário de publicações e revisões até 17 de janeiro de 2027.</p></a>
+</div>
 </section>
-<p style="margin-top:24px"><a href="https://github.com/luisateixeirade/concurso">Repositório no GitHub</a> · <a href="./data/catalogo-materias-por-concurso.json">Catálogo de matérias (JSON)</a></p>
-</main><footer>Confira os editais e as fontes oficiais indicadas nos materiais.</footer></body></html>
+<section class="home-section" id="materiais">
+<p class="home-label">acervo e acompanhamento</p><h2>materiais de estudo</h2>
+<div class="home-links">
+<a class="home-card" href="https://github.com/luisateixeirade/concurso/tree/main/3%20-%20Materias"><span>05 · repositório</span><strong>biblioteca completa</strong><p>Consulte os materiais organizados por área e concurso.</p></a>
+<a class="home-card" href="https://github.com/luisateixeirade/concurso"><span>06 · código e histórico</span><strong>repositório no github</strong><p>Acesse os arquivos, versões e atualizações do projeto.</p></a>
+</div>
+</section>
+<div class="home-footer">Materiais de apoio para estudo. Confira sempre os editais e as fontes oficiais indicadas em cada conteúdo.</div>
+</main>
+<script>
+document.getElementById("theme-toggle").addEventListener("click",()=>{const root=document.documentElement;const next=root.getAttribute("data-theme")==="dark"?"light":"dark";root.setAttribute("data-theme",next);try{localStorage.setItem("tema-concursos",next)}catch(e){}document.getElementById("theme-toggle").textContent=next==="dark"?"modo claro":"modo escuro"});
+</script>
+</body></html>
