@@ -79,7 +79,7 @@ A Cartilha destaca, entre as vedações:
 - usar recursos, instalações ou imagem institucional para atividade político-partidária ou trabalho particular;
 - compartilhar senhas ou comentar em redes sociais assuntos restritos ou sigilosos do Tribunal.
 
-**Presentes:** brindes sem valor comercial (como agendas, canetas e copos) não são considerados presentes, conforme o art. 7º, § 1º. Se um presente não puder ser recusado ou devolvido sem ônus para o servidor, deve ser doado a entidade assistencial ou filantrópica reconhecida como de utilidade pública, com o registro previsto no art. 7º, § 2º (redação dada pela Resolução TRT-8 nº 19/2022).
+**Presentes e vantagens:** a Cartilha destaca a vedação de solicitar, sugerir, provocar ou receber, inclusive em ocasiões festivas, ajuda financeira, gratificação, comissão, doação, presente ou vantagem de pessoa física ou jurídica interessada na atividade do servidor. Não presuma exceção apenas pelo baixo valor ou pela ocasião da entrega. Para hipóteses específicas, confira a redação integral e atualizada do art. 7º da Resolução TRT-8 nº 88/2012; este material não acrescenta exceções que não estejam confirmadas na fonte oficial consultada.
 
 A lista deve ser conferida no texto integral da Resolução TRT-8 nº 88/2012 e suas alterações; não se deve presumir que o resumo substitua a literalidade do ato.
 
@@ -135,15 +135,15 @@ A respeito da abrangência do Código de Ética do TRT-8, a Cartilha institucion
 **Gabarito: C.** A Cartilha descreve abrangência que não se limita ao espaço físico e inclui diferentes vínculos. A, B, D e E restringem o alcance sem base no material institucional. A literalidade deve ser conferida no art. 2º.
 
 ### 3.
-Um fornecedor entrega um presente a servidor que participa da fiscalização de contrato. O servidor não consegue recusá-lo nem devolvê-lo sem ônus. Segundo o Código de Ética do TRT-8, a providência adequada é
+Um fornecedor interessado em contrato fiscalizado por servidor do TRT-8 oferece a ele um presente durante uma festividade institucional. À luz das vedações do Código de Ética, a conduta adequada é
 
-(A) manter o presente, desde que seu valor seja inferior a um salário mínimo.
-(B) doar o presente a entidade assistencial ou filantrópica reconhecida como de utilidade pública e observar o registro exigido pelo Código.
-(C) incorporar o presente ao patrimônio pessoal, comunicando o fato apenas ao superior.
-(D) leiloar o presente e destinar o valor ao servidor.
-(E) aceitar o presente se a entrega ocorrer em festividade.
+(A) aceitar, desde que a entrega ocorra em data comemorativa.
+(B) aceitar se o valor for considerado pequeno pelo servidor.
+(C) recusar o presente, pois a vedação alcança vantagens oferecidas por pessoa interessada na atividade funcional, inclusive em ocasiões festivas.
+(D) aceitar, desde que o fato seja divulgado nas redes sociais.
+(E) transferir o presente a outro servidor, sem registro.
 
-**Gabarito: B.** O art. 7º, § 2º, prevê a doação a entidade assistencial ou filantrópica reconhecida como de utilidade pública quando o presente não puder ser recusado ou devolvido sem ônus, com o registro previsto no dispositivo. A e E criam exceções inexistentes; C contraria a destinação prevista; D inventa procedimento. O § 1º distingue brindes sem valor comercial, como agendas, canetas e copos, de presentes.
+**Gabarito: C.** A Cartilha de Ética e Integridade destaca a vedação de solicitar ou receber presentes ou vantagens de pessoa interessada na atividade do servidor, inclusive em ocasiões festivas. A e B criam exceções não indicadas; D não sana a vedação; E apenas desloca o problema.
 
 ### 4.
 O dever de respeitar a hierarquia no serviço público deve ser interpretado de modo que
