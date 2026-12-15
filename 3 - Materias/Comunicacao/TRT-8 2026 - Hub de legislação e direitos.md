@@ -19,7 +19,8 @@ Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07
 
 ## Trilhas e materiais
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, competências dos órgãos de direção e 12 questões autorais comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Regimento Interno do TRT-8 - organizacao e competencias FCC|Regimento Interno do TRT-8 — organização, composição, competências e 15 questões autorais comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — destinatários, princípios, direitos, deveres, vedações e 6 questões comentadas]].
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria, quadro comparativo, 12 questões FCC e flashcards]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, 10 questões FCC e flashcards]].
@@ -29,7 +30,7 @@ Hub de acompanhamento das quatro frentes priorizadas do Anexo II para o cargo 07
 
 | Frente do edital | Conteúdo | Situação |
 |---|---|---|
-| Noções de Legislação | Código de Ética TRT-8; Regimento Interno; política contra assédio/discriminação; gênero/equidade; ONU; TPI | Módulo-base criado; aprofundar leitura artigo por artigo |
+| Noções de Legislação | Código de Ética TRT-8; Regimento Interno; política contra assédio/discriminação; gênero/equidade; ONU; TPI | Módulos específicos criados; aprofundar legislação seca e normas ainda parciais |
 | Noções de Sustentabilidade | Resolução CNJ 400/2021 e alterações; PLS; indicadores; contratações sustentáveis | Módulo-base criado; aprofundar literalidade e alterações |
 | Noções de Direitos Humanos | teoria geral; DUDH; PIDCP; PIDESC; tratados e controle de convencionalidade | Módulo-base criado; ampliar protocolos e jurisprudência |
 | Noções sobre Direitos das Pessoas com Deficiência | CF; LBI; acessibilidade; prioridade; cão-guia; símbolo; normas de apoio; Res. CSJT 386/2024, art. 6º | Módulo-base criado; ampliar leitura da LBI e da resolução |
