@@ -126,3 +126,10 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 - **Código de Ética:** produzido antecipadamente módulo específico com base na compilação oficial da Resolução TRT-8 nº 088/2012, alterada pelas Resoluções nº 089/2017, 019/2022 e 010/2023; seis questões autorais. Commit `07968bb8f62e059b9c87471bb088175ea01aa6cb`.
 - **Integração:** guia de Comunicação Social, hub de Legislação e Direitos, matriz de cobertura e catálogo JSON atualizados para incluir o novo módulo.
 - **Validação pendente:** conferir os commits de integração, JSON, links internos e conclusão dos workflows; não considerar o Pages publicado até a conferência externa.
+
+
+### Registro de execução — 16/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 16/12/2026 | Auditoria de literalidade do Regimento Interno do TRT-8, com distinção entre norma vigente, PDF histórico e proposta de alteração; quadro de leitura institucional e 3 questões de controle | Novo módulo de auditoria; guia; hub de Legislação e Direitos; matriz de cobertura; calendário | `1b827423d6693bc2bd105a5ca039727765f4f4b9` (módulo) | Integração editorial registrada. A versão oficial consolidada em 22/06/2026 não foi recuperada; por isso, não foram afirmados conteúdos literais de artigos nem quóruns. Workflow e Pages ainda serão conferidos após as integrações. |
