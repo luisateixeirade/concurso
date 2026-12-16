@@ -89,11 +89,82 @@ E) a composição de outra Seção, por analogia.
 
 **Gabarito: D.** A composição normativa deve vir da fonte oficial vigente e ser cotejada com atos e informações oficiais atuais. As demais opções não asseguram atualidade nem correspondência institucional.
 
-## 6. Fontes e pendência objetiva
+## 6. Separação entre Regimento Interno, Regulamento Geral e Manual de Organização
+
+A consulta às fontes institucionais permite confirmar uma distinção importante para não estudar o documento errado:
+
+| Instrumento | O que disciplina, segundo a documentação do TRT-8 | Uso correto no estudo |
+|---|---|---|
+| **Regimento Interno** | Competências do Tribunal Pleno, do Presidente, do Vice-Presidente, do Corregedor Regional e dos Desembargadores | É o documento delimitado pelo Anexo II. Para cobrar competências regimentais, deve prevalecer a versão indicada no edital: atualização de 22/06/2026. |
+| **Regulamento Geral** | Competências e atribuições de gabinetes da Presidência, Vice-Presidência, Corregedoria e Desembargadores, além das Coordenadorias das Turmas e das Varas do Trabalho | É fonte complementar para compreender a estrutura e as unidades, mas não substitui as competências reservadas ao Regimento. |
+| **Manual de Organização** | Competências e atribuições de secretarias, assessorias, coordenadorias, divisões, núcleos e seções administrativas | Ajuda a entender a organização administrativa e os fluxos de apoio. Não deve ser usado para atribuir a uma unidade administrativa competência jurisdicional de órgão colegiado. |
+
+A distinção consta da apresentação do [Manual de Organização do TRT-8, alterado pelo Ato PRESI nº 378/2024](https://www.trt8.jus.br/sites/portal/files/roles/governanca/manual_de_organizacao_e_anexos_i_ii_e_iii_-_alteracao_ato_presi_no_378-2024.pdf) e do [Regulamento Geral aprovado pela Portaria PRESI nº 396/2024](https://www.trt8.jus.br/sites/portal/files/roles/planejamento-estrategico/estrutura-administrativa/portaria_presi_396-2024_-_regulamento_geral_-_29_de_abril_de_2024.pdf). Esses documentos explicam a divisão de matérias, mas não comprovam o texto do Regimento em 22/06/2026.
+
+### Fatos institucionais recentes que não podem ser confundidos com alteração regimental
+
+- Em **18/11/2026**, o TRT-8 noticiou que havia propostas de alteração do Regimento na pauta do Tribunal Pleno de 23/11/2026. A notícia não comprova, por si só, aprovação, publicação ou vigência de emenda regimental.
+- Em **01/12/2026**, o Tribunal divulgou reestruturação administrativa com efeitos a partir dessa data. A notícia trata de unidades administrativas e alinhamento à Resolução CSJT nº 296/2021; não demonstra alteração do Regimento nem modifica a data de corte expressamente indicada no edital.
+- Em **10/12/2026**, notícia sobre sessão da Seção Especializada II identificou a composição daquela sessão específica. A lista de participantes de uma sessão não deve ser convertida em regra geral de composição permanente ou quórum.
+
+Fontes: [notícia do Pleno de 18/11/2026](https://intranet.trt8.jus.br/noticias/2026/trt-8-realiza-sessao-ordinaria-do-tribunal-pleno-no-dia-23-de-novembro), [reestruturação administrativa de 01/12/2026](https://intranet.trt8.jus.br/noticias/2026/presidencia-promove-reestruturacao-administrativa-cria-unidades-especializadas-e) e [sessão da Seção Especializada II de 14/12/2026](https://intranet.trt8.jus.br/index.php/noticias/2026/justica-do-trabalho-realiza-sessao-ordinaria-da-secao-especializada-ii-com-15).
+
+### Questões adicionais de leitura institucional — estilo FCC
+
+**4.** De acordo com a divisão de matérias descrita nos documentos organizacionais do TRT-8, as competências do Tribunal Pleno, do Presidente, do Vice-Presidente e do Corregedor Regional devem ser procuradas prioritariamente:
+
+A) no Manual de Organização, que reúne todas as competências jurisdicionais e administrativas.  
+B) no Regulamento Geral, que substitui o Regimento Interno.  
+C) no Regimento Interno, sem prejuízo da consulta aos documentos complementares para as unidades que eles disciplinam.  
+D) em notícias institucionais, por serem mais recentes.  
+E) em pautas de sessão, que definem as competências permanentes.
+
+**Gabarito: C.**
+- **A — Incorreta.** O Manual organiza competências de unidades administrativas; não substitui o Regimento quanto aos órgãos e autoridades ali indicados.
+- **B — Incorreta.** O Regulamento Geral disciplina outras estruturas e não substitui o Regimento.
+- **C — Correta.** É a separação explicitada nos documentos institucionais do Tribunal.
+- **D — Incorreta.** Notícias informam fatos, mas não substituem atos normativos.
+- **E — Incorreta.** Pautas mostram matérias de uma sessão, não definem competências permanentes.
+
+**5.** O Manual de Organização do TRT-8 é especialmente útil para identificar:
+
+A) a competência recursal das Turmas.  
+B) as competências e atribuições de secretarias, assessorias, coordenadorias, divisões, núcleos e seções.  
+C) o quórum de julgamento do Tribunal Pleno.  
+D) as hipóteses de competência originária das Seções Especializadas.  
+E) a forma de eleição dos dirigentes do Tribunal.
+
+**Gabarito: B.**
+- **A — Incorreta.** Competência jurisdicional das Turmas deve ser conferida no Regimento.
+- **B — Correta.** Esse é o objeto declarado do Manual de Organização.
+- **C — Incorreta.** Quórum do Pleno é matéria regimental.
+- **D — Incorreta.** Competência originária das Seções é matéria do Regimento.
+- **E — Incorreta.** A eleição de dirigentes deve ser examinada na norma regimental aplicável.
+
+**6.** Uma notícia de 18/11/2026 informa que propostas de alteração regimental seriam apreciadas pelo Tribunal Pleno. Sem localizar o ato normativo aprovado e publicado, é correto afirmar que:
+
+A) a proposta já está em vigor.  
+B) toda matéria da pauta foi aprovada.  
+C) o Regimento indicado no edital foi automaticamente substituído.  
+D) a notícia comprova a existência de propostas em pauta, mas não basta para demonstrar alteração regimental vigente.  
+E) a composição e o quórum dos órgãos foram alterados.
+
+**Gabarito: D.**
+- **A — Incorreta.** Proposta não equivale a norma vigente.
+- **B — Incorreta.** A inclusão em pauta não comprova resultado de votação.
+- **C — Incorreta.** A data de corte do edital não é alterada por notícia.
+- **D — Correta.** É o limite probatório da notícia institucional.
+- **E — Incorreta.** Não há demonstração de mudança de composição ou quórum.
+
+## 7. Fontes e pendência objetiva
 
 - [Edital de referência no repositório — Anexo II e retificações](../../2%20-%20Editais/TRT-8%202026%20-%20Analista%20Judiciario%20Comunicacao%20Social.md).
 - [Portal oficial do Regimento Interno do TRT-8](https://www.trt8.jus.br/juridico/regimento-interno).
 - [PDF institucional localizado — versão de 19/09/2013, apenas para referência histórica](https://www.trt8.jus.br/sites/portal/files/roles/escola-judicial/regimento_interno.pdf).
 - [Notícia institucional de 18/11/2026 sobre proposta levada ao Pleno](https://intranet.trt8.jus.br/noticias/2026/trt-8-realiza-sessao-ordinaria-do-tribunal-pleno-no-dia-23-de-novembro).
+- [Manual de Organização — versão alterada pelo Ato PRESI nº 378/2024](https://www.trt8.jus.br/sites/portal/files/roles/governanca/manual_de_organizacao_e_anexos_i_ii_e_iii_-_alteracao_ato_presi_no_378-2024.pdf).
+- [Regulamento Geral — Portaria PRESI nº 396/2024](https://www.trt8.jus.br/sites/portal/files/roles/planejamento-estrategico/estrutura-administrativa/portaria_presi_396-2024_-_regulamento_geral_-_29_de_abril_de_2024.pdf).
+- [Notícia institucional sobre reestruturação administrativa de 01/12/2026](https://intranet.trt8.jus.br/noticias/2026/presidencia-promove-reestruturacao-administrativa-cria-unidades-especializadas-e).
+- [Notícia institucional sobre sessão da Seção Especializada II em 14/12/2026](https://intranet.trt8.jus.br/index.php/noticias/2026/justica-do-trabalho-realiza-sessao-ordinaria-da-secao-especializada-ii-com-15).
 
-**Pendência impeditiva:** obter o arquivo oficial consolidado em 22/06/2026 (ou a página oficial que identifique inequivocamente essa versão) e cotejar os arts. 23, 37, 38, 40, 41 e 43, bem como os capítulos das Seções Especializadas e Turmas. Até essa conferência, este material é uma auditoria de fonte e método, não substitui a leitura da versão regimental exigida no edital.
+**Pendência impeditiva mantida:** obter o arquivo oficial consolidado em 22/06/2026 (ou a página oficial que identifique inequivocamente essa versão) e cotejar os arts. 23, 37, 38, 40, 41 e 43, bem como os capítulos das Seções Especializadas e Turmas, inclusive composição, quóruns e sessões. O portal oficial do Regimento foi aberto, mas seu botão de download direciona ao sistema `portal-std.trt8.jus.br`, que não pôde ser recuperado nesta execução. Não foram inventados textos de artigos, competências, números ou quóruns. Até essa conferência, este material é uma auditoria de fonte e método, não substitui a leitura da versão regimental exigida no edital.
