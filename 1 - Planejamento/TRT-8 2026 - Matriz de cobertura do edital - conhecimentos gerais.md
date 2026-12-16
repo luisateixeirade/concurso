@@ -102,3 +102,8 @@ A auditoria confirma que vários temas previstos para dezembro já possuem módu
 - A retificação divulgada pelo TRT-8 em 19/10/2026 substituiu a referência à Resolução TRT-8 nº 067/2021 pela Resolução nº 065/2025, alterada pela nº 23/2026; as Resoluções CNJ nº 351/2020 e CSJT nº 360/2023 permanecem no programa.
 
 **Fontes oficiais prioritárias:** edital e retificações no portal do TRT-8/FCC; textos compilados no portal de atos do CNJ; legislação federal no Portal da Legislação/Planalto; atos do CSJT no repositório oficial da Justiça do Trabalho; tratados e status de ratificação na ONU e no depositário competente.
+
+
+### Atualização de execução — 16/12/2026: Regimento Interno
+
+Foi publicada uma auditoria de literalidade e de fonte para o Regimento Interno. A consulta localizou um PDF institucional identificado como atualizado em 19/09/2013 e uma notícia de 18/11/2026 sobre proposta de alteração regimental; nenhum desses elementos comprova a redação consolidada indicada no edital (22/06/2026). Por segurança, a cobertura permanece **pendente de fonte primária datada**, sem atribuir vigência à proposta nem transportar composição/quóruns do texto de 2013. Próxima ação: obter a consolidação oficial e conferir os arts. 23, 37, 38, 40, 41 e 43 e os capítulos das Seções Especializadas e Turmas.
