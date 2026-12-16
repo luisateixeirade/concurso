@@ -53,7 +53,7 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 
 ### Aprofundamento — Regimento Interno do TRT-8
 
-- **Regimento Interno do TRT-8:** material específico ainda em conferência. A página oficial do TRT-8 informa atualização em 05/12/2022 e o link de download direciona ao portal de regimentos, que não foi acessível na conferência. Não foi possível confirmar a versão consolidada exigida pelo edital (atualizada em 22/06/2026); por isso, não usar cópia sem validar a data e as alterações.
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Auditoria de literalidade do Regimento Interno|Auditoria de literalidade do Regimento Interno — conferência da versão de 22/06/2026, fontes localizadas, riscos de desatualização e questões de controle]]. A versão consolidada exigida pelo edital ainda não pôde ser obtida; não usar o PDF institucional de 2013 como texto vigente.
 
 ## Auditoria de cobertura do edital
 
