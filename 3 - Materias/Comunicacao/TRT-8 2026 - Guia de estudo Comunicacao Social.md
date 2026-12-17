@@ -49,7 +49,8 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 
 ### Legislação institucional — Código de Ética
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — princípios, direitos, deveres, vedações e 8 questões comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — princípios, direitos, deveres, vedações e 13 questões comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Politica de prevencao e enfrentamento do assedio e discriminacao FCC|Política de prevenção e enfrentamento da violência, do assédio e da discriminação — Resoluções TRT-8 065/2025 e 23/2026, CNJ 351/2020 e CSJT 360/2023; 8 questões FCC]].
 
 ### Aprofundamento — Regimento Interno do TRT-8
 
