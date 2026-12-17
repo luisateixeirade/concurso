@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-17
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -107,3 +107,8 @@ A auditoria confirma que vários temas previstos para dezembro já possuem módu
 ### Atualização de execução — 16/12/2026: Regimento Interno
 
 Foi publicada uma auditoria de literalidade e de fonte para o Regimento Interno. A consulta localizou um PDF institucional identificado como atualizado em 19/09/2013 e uma notícia de 18/11/2026 sobre proposta de alteração regimental; nenhum desses elementos comprova a redação consolidada indicada no edital (22/06/2026). Por segurança, a cobertura permanece **pendente de fonte primária datada**, sem atribuir vigência à proposta nem transportar composição/quóruns do texto de 2013. Próxima ação: obter a consolidação oficial e conferir os arts. 23, 37, 38, 40, 41 e 43 e os capítulos das Seções Especializadas e Turmas.
+
+
+### Atualização de 17/12/2026 — Código de Ética TRT-8
+
+**Cobertura: Alta — revisão ampliada.** O módulo existente recebeu cinco questões autorais adicionais e quadro de aplicação à Comunicação Social, com distinção entre Código de Ética institucional, Lei nº 8.112/1990, transparência, sigilo e proteção de dados. Permanece a recomendação de cotejar a literalidade da Resolução TRT-8 nº 88/2012 em versão oficial consolidada; a Cartilha institucional é fonte explicativa.
