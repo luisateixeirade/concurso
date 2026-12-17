@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Código de Ética e Integridade"
 type: "article"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-17
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -208,3 +208,109 @@ O servidor identifica possível conflito de interesses em atividade que desempen
 - [Lei nº 13.709/2018 — LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
 
 **Revisão final:** consultar o texto integral e atualizado da Resolução TRT-8 nº 88/2012. A Cartilha é material explicativo institucional e não substitui o ato normativo.
+
+
+## 8. Revisão dirigida de 17/12/2026 — aplicação à Comunicação Social
+
+A Cartilha de Ética e Integridade do TRT-8 (fonte institucional explicativa, pp. 7–22) detalha a aplicação do Código instituído pela Resolução TRT-8 nº 88/2012. Ela não substitui o texto normativo. A revisão abaixo acrescenta situações de trabalho da Comunicação Social e cinco questões inéditas às oito questões já existentes.
+
+### 8.1 Código institucional e regime estatutário
+
+| Referência | Objeto | Distinção essencial |
+|---|---|---|
+| Resolução TRT-8 nº 88/2012 | Princípios, direitos, deveres e vedações éticas institucionais | Complementa os deveres e proibições legais; não os substitui. |
+| Lei nº 8.112/1990, arts. 116 e 117 | Deveres e proibições do servidor público civil federal | Inclui zelo, lealdade, observância normativa, atendimento, comunicação de irregularidades, sigilo, moralidade e urbanidade. |
+| Resolução CNJ nº 410/2021 | Sistemas de integridade no Poder Judiciário | Integridade é sistema de prevenção, detecção e resposta, não apenas um código escrito. |
+| LGPD — Lei nº 13.709/2018 | Tratamento de dados pessoais | Transparência não equivale a divulgação indiscriminada. |
+
+A Cartilha registra que o Código contém normas materiais de conduta que não são meros desdobramentos da Lei nº 8.112/1990. A enumeração não deve ser interpretada como autorização para conduta não mencionada. Para servidores federais do Tribunal, o regime estatutário continua aplicável nos limites de seu âmbito.
+
+**Conflito de interesses:** a Cartilha orienta comunicar possível conflito à autoridade competente e consultar a Comissão de Ética em caso de dúvida. A Lei nº 12.813/2013 disciplina conflito de interesses no âmbito do Poder Executivo federal; não se deve transportar automaticamente seu âmbito subjetivo para o TRT-8, que integra o Poder Judiciário.
+
+### 8.2 Situações da Comunicação Social
+
+- **Release e nota oficial:** verificar exatidão, contexto, atualização e autorização para falar em nome do Tribunal; não inserir dado sigiloso ou pessoal apenas porque chegou à equipe.
+- **Pedido de imprensa:** distinguir informação pública, dado pessoal, informação processual sigilosa e informação restrita; encaminhar a demanda pelo fluxo competente.
+- **Redes sociais:** a Cartilha veda manifestação em nome do Tribunal sem autorização e compartilhamento de assunto restrito ou sigiloso. Perfil pessoal não transforma informação funcional em conteúdo livre.
+- **Imagem e vídeo:** observar finalidade, necessidade, segurança, autorização institucional e proteção de dados; redobrar cautela com partes, crianças e pessoas vulneráveis.
+- **Reunião com fornecedor ou parte interessada:** não aceitar vantagem; a Cartilha prevê participação de duas ou mais pessoas e registro do encontro em ata ou outro meio hábil.
+- **Correção de informação:** corrigir inexatidão tempestivamente e de forma rastreável, sem ocultar erro nem expor conteúdo protegido.
+
+### 8.3 Transparência, publicidade, sigilo e proteção de dados
+
+| Conceito | Aplicação | Equívoco |
+|---|---|---|
+| Publicidade institucional | Divulgação oficial de atos e informações publicáveis | Supor que tudo em poder do Tribunal pode ser divulgado. |
+| Transparência | Acesso a informações públicas confiáveis, relevantes e tempestivas | Confundir transparência com exposição de dados pessoais. |
+| Sigilo | Restrição de acesso ou divulgação com fundamento jurídico | Invocá-lo genericamente para ocultar informação pública. |
+| Proteção de dados | Tratamento adequado de informação sobre pessoa identificada ou identificável | Tratar todo dado pessoal como secreto ou como livremente divulgável. |
+
+A Comunicação Social deve compatibilizar interesse público, publicidade, proteção de dados, segurança da informação e restrições processuais. Quando a decisão sobre acesso depender de autoridade ou unidade competente, o profissional não deve improvisar autorização.
+
+## 9. Questões autorais adicionais — estilo FCC
+
+### 9.1
+A equipe de comunicação recebe documento de interesse público que também contém dados pessoais de partes de processo. A conduta adequada é
+
+(A) publicar o documento integral, pois transparência sempre prevalece.  
+(B) divulgar os dados, desde que o documento tenha chegado por canal oficial.  
+(C) avaliar a finalidade, separar o conteúdo publicável dos dados protegidos e observar o fluxo competente.  
+(D) descartar o documento, pois qualquer dado pessoal impede divulgação.  
+(E) publicar primeiro e corrigir somente se houver reclamação.
+
+**Gabarito: C.** A transparência exige divulgação responsável. A e B ignoram proteção de dados e sigilos; D impede a divulgação de conteúdo público que possa ser tratado adequadamente; E inverte o dever de cautela.
+
+### 9.2
+Empresa interessada na atividade funcional oferece benefício pessoal a servidor da Comunicação Social. Segundo a Cartilha do TRT-8, o servidor deve
+
+(A) aceitar se o benefício for oferecido a toda a equipe.  
+(B) aceitar se não houver contratação em curso.  
+(C) recusar a vantagem e observar os canais institucionais pertinentes.  
+(D) aceitar se declarar o benefício em rede social.  
+(E) aceitar e doar o benefício sem comunicar o fato.
+
+**Gabarito: C.** A Cartilha veda solicitar, sugerir, provocar ou receber vantagem de pessoa interessada na atividade do servidor, inclusive em festividades. As demais alternativas criam exceções não indicadas.
+
+### 9.3
+A chefia pede que o perfil oficial do Tribunal publique manifestação de apoio a candidato. Conforme as vedações descritas na Cartilha, o profissional deve
+
+(A) cumprir, pois a hierarquia afasta a responsabilidade individual.  
+(B) publicar sem logotipo institucional.  
+(C) recusar o uso do canal e da imagem institucional para finalidade político-partidária e buscar orientação pelos meios adequados.  
+(D) publicar fora do expediente.  
+(E) transferir a publicação a estagiário.
+
+**Gabarito: C.** A Cartilha veda propaganda político-partidária e uso de recursos ou imagem institucional para essa finalidade. A transforma hierarquia em obediência irrestrita; B, D e E não afastam a finalidade indevida.
+
+### 9.4
+A relação entre o Código de Ética do TRT-8 e a Lei nº 8.112/1990 é corretamente descrita em:
+
+(A) O Código substitui integralmente o regime disciplinar.  
+(B) A Lei nº 8.112/1990 só se aplica quando o Código for omisso.  
+(C) O Código estabelece padrões éticos institucionais próprios, sem prejuízo dos deveres e proibições legais e regulamentares aplicáveis.  
+(D) O Código impede responsabilização estatutária.  
+(E) As normas são idênticas e têm o mesmo âmbito subjetivo.
+
+**Gabarito: C.** O art. 1º, conforme reproduzido na Cartilha, ressalva os demais deveres e proibições legais e regulamentares. A, B e D atribuem efeito substitutivo inexistente; E ignora diferenças de objeto e alcance.
+
+### 9.5
+A Cartilha orienta comunicar possível conflito de interesses à autoridade competente e consultar a Comissão de Ética em caso de dúvida. Isso significa que o servidor deve
+
+(A) decidir sozinho que não há conflito.  
+(B) aguardar prejuízo financeiro para agir.  
+(C) tratar preventivamente a situação e utilizar os canais institucionais.  
+(D) divulgar publicamente os nomes dos envolvidos.  
+(E) transferir informalmente a tarefa a colega, sem registro.
+
+**Gabarito: C.** A orientação é preventiva. A e B postergam a gestão do risco; D pode expor dados; E não substitui comunicação e avaliação institucional.
+
+## 10. Fontes oficiais e limite documental
+
+- [Cartilha de Ética e Integridade do TRT-8 — PDF institucional, pp. 7–22](https://www.trt8.jus.br/sites/portal/files/roles/desenvolvimento-de-pessoas/2023_07_03_s95103_-_cartilha_de_etica_e_integridade_1_1_compressed_1.pdf).
+- [Comissão de Ética do TRT-8 — referência institucional à Resolução nº 88/2012](https://www.trt8.jus.br/comissao-de-etica).
+- [Lei nº 8.112/1990 — texto compilado oficial](https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm).
+- [LGPD — Lei nº 13.709/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm).
+- [Lei nº 12.813/2013 — conflito de interesses no Poder Executivo federal](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12813.htm).
+- [Resolução CNJ nº 410/2021](https://atos.cnj.jus.br/atos/detalhar/4125).
+
+**Nota de literalidade:** nesta revisão foi conferida diretamente a Cartilha institucional, que explica e reproduz dispositivos do Código. A Resolução nº 88/2012 e suas alterações ainda devem ser cotejadas em versão oficial consolidada antes de afirmar conferência literal integral.
