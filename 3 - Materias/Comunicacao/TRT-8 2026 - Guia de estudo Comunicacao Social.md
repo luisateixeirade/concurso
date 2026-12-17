@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Comunicação Social: guia de estudo"
 type: "hub"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-17
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -161,3 +161,8 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 | Redação discursiva | Pendente | Pendente | Pendente | Pendente |
 
 **Atenção:** a leitura do edital foi corrigida para incluir os três componentes de Conhecimentos Gerais que haviam sido omitidos desta ficha: Noções de Legislação, Noções de Direitos Humanos e Noções sobre Direitos das Pessoas com Deficiência. LAI e LGPD não aparecem como tópicos autônomos no programa específico transcrito para este cargo; não deslocar o estudo dos itens expressos no edital para conteúdos apenas correlatos.
+
+
+### Revisão de 17/12 — Código de Ética do TRT-8
+
+O módulo recebeu cinco questões autorais adicionais e aprofundamento aplicado à Comunicação Social: transparência, sigilo, proteção de dados, uso de redes sociais, vantagens oferecidas por interessados e relação entre o Código institucional e a Lei nº 8.112/1990. A Cartilha do TRT-8 foi utilizada como fonte explicativa, sem atribuir-lhe força normativa autônoma.
