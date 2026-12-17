@@ -17,6 +17,7 @@ Trilha do bloco de **Conhecimentos Gerais** do cargo 07. No Anexo II, **Noções
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — Resolução CNJ nº 400/2021, PLS, ONU e Tribunal Penal Internacional]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — Resolução TRT-8 nº 88/2012]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Politica de prevencao e enfrentamento do assedio e discriminacao FCC|Política de prevenção e enfrentamento da violência, do assédio e da discriminação — Resoluções TRT-8 065/2025 e 23/2026, CNJ 351/2020 e CSJT 360/2023; 8 questões FCC]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT nº 368/2023]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
 
