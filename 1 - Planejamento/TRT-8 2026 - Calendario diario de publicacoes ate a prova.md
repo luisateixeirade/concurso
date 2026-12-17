@@ -133,3 +133,10 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 16/12/2026 | Auditoria de literalidade do Regimento Interno: distinção entre Regimento, Regulamento Geral e Manual de Organização; exame de notícias recentes e 6 questões de controle | Módulo de auditoria; guia; hub de Legislação e Direitos; matriz de cobertura; catálogo | atualização do módulo após `1b827423d6693bc2bd105a5ca039727765f4f4b9` | Fontes oficiais organizacionais conferidas. A consolidação regimental de 22/06/2026 continua inacessível no sistema de download institucional; artigos, composição e quóruns não foram presumidos. A pendência normativa está expressa no módulo. |
+
+
+### Registro de execução — 17/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 17/12/2026 | Revisão aprofundada do Código de Ética do TRT-8: relação com Lei nº 8.112/1990, conflito de interesses, transparência, sigilo, proteção de dados e aplicações na Comunicação Social; 5 questões FCC adicionais | Módulo do Código de Ética; guia de estudo; matriz de cobertura; calendário | `95e3e340` no módulo; commits sequenciais de integração | Cartilha institucional oficial conferida (pp. 7–22); links normativos oficiais incluídos. O catálogo já continha `art-trt8-codigo-etica-fcc-01`, sem alteração estrutural. A consolidação integral da Resolução nº 88/2012 ainda requer cotejo direto. Pages depende dos workflows e da conferência pública. |
