@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-17
+updated: 2026-12-18
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -30,7 +30,7 @@ A classificação avalia a biblioteca do repositório, não o desempenho individ
 | Resolução CNJ nº 400/2021 — sustentabilidade | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md`; módulo de Marketing/Eventos/Sustentabilidade/IA | **Alta — teoria e questões publicadas** | Revisar o texto compilado, o PLS do TRT-8 e seus indicadores; aprofundar o recorte local e a literalidade das metas e responsabilidades. |
 | Código de Ética do TRT-8 — Res. TRT-8 nº 88/2012 | Módulo específico publicado com arts. 1º a 7º, destinatários, princípios, direitos, deveres, vedações e 8 questões | **Alta — módulo publicado** | Revisar a versão oficial integral e conferir eventual atualização posterior à Cartilha institucional. |
 | Regimento Interno do TRT-8, atualizado em 22/06/2026 | Módulo de organização e composição, quadro das competências do Tribunal Pleno, Presidência, Vice-Presidência e Corregedoria Regional, exemplos aplicados à Comunicação Social e 15 questões autorais comentadas | **Pendente — fonte primária necessária** | Localizar a versão consolidada indicada no edital (atualizada em 22/06/2026). A página oficial informa atualização em 05/12/2022, mas o link de download direciona ao portal de regimentos, que não foi acessível na conferência. Não foi possível confirmar a versão consolidada exigida pelo edital (22/06/2026); não usar cópia sem validar data e alterações. |
-| Política local de prevenção à violência, assédio e discriminação — Res. TRT-8 nº 065/2025, alterada pela nº 23/2026 | Módulo comparativo publicado; norma local identificada oficialmente, mas inteiro teor atualizado ainda não recuperado | **Parcial** | Conteúdo CNJ/CSJT aprofundado com fontes primárias. Completar o cotejo literal local assim que o inteiro teor oficial da Res. 065/2025 e da alteração nº 23/2026 estiver acessível. Não usar a antiga Res. 067/2021 como vigente. |
+| Política local de prevenção à violência, assédio e discriminação — Res. TRT-8 nº 065/2025, alterada pela nº 23/2026 | Módulo comparativo atualizado em 18/12, com 10 questões; norma local identificada oficialmente, mas inteiro teor atualizado ainda não recuperado | **Parcial — CNJ/CSJT aprofundados; norma local pendente** | Revisão de 18/12 acrescenta cotejo da Res. CNJ 671/2026 e da republicação da Res. CSJT 360/2023 com as alterações da Res. 455/2026, além de 2 questões. Completar o cotejo literal local assim que o inteiro teor oficial da Res. TRT-8 065/2025 e da alteração nº 23/2026 estiver acessível. Não usar a antiga Res. 067/2021 como vigente. |
 | Resolução CNJ nº 351/2020 | Módulo institucional atualizado com a Res. CNJ nº 671/2026 | **Alta** | Revisar texto compilado, âmbito subjetivo, notícia de assédio, acolhimento e proteção contra retaliação. |
 | Resolução CSJT nº 360/2023 | Módulo institucional | **Média** | Aprofundar dispositivos e articulação com a política local e a Res. CNJ 351/2020; não presumir que os três atos têm redação idêntica. |
 | Resolução CNJ nº 492/2023 — perspectiva de gênero e Comitê de Incentivo à Participação Institucional Feminina | Módulo de Direitos Humanos e perspectiva de gênero | **Média** | O Protocolo para Julgamento com Perspectiva de Gênero está tratado; individualizar a estrutura, finalidade e atribuições do Comitê de Incentivo à Participação Institucional Feminina, conforme a literalidade do ato. |
@@ -117,3 +117,8 @@ Foi publicada uma auditoria de literalidade e de fonte para o Regimento Interno.
 ### Atualização de 17/12/2026 — política de prevenção e enfrentamento
 
 Foi publicado módulo comparativo sobre a Resolução CNJ nº 351/2020 (texto compilado após a Res. nº 671/2026) e a Resolução CSJT nº 360/2023 (republicada em 8/9/2026, considerada a Res. CSJT nº 455/2026). A norma local do TRT-8 foi identificada conforme a retificação oficial, mas sua conferência literal permanece parcial até a obtenção do inteiro teor oficial atualizado.
+
+
+### Registro de execução — 18/12/2026
+
+A revisão da política de prevenção e enfrentamento do assédio e da discriminação foi aprofundada sem duplicar o módulo já publicado. Foram conferidos o texto oficial da Resolução CNJ nº 671/2026 e a republicação da Resolução CSJT nº 360/2023 no DEJT de 8/9/2026, em cumprimento à Resolução CSJT nº 455/2026. O módulo recebeu distinção específica entre notícia formal/informal no regime CNJ e confidencialidade/consentimento/vedação ao anonimato no regime CSJT, além de duas questões autorais. **Pendência:** inteiro teor atualizado das Resoluções TRT-8 nº 065/2025 e nº 23/2026 não localizado em fonte primária acessível.
