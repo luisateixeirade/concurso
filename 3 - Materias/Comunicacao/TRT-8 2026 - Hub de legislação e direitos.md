@@ -27,7 +27,7 @@ Hub de apoio a três disciplinas de Conhecimentos Gerais priorizadas: Noções d
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Auditoria de literalidade do Regimento Interno|Auditoria de literalidade do Regimento Interno — fontes, data de corte do edital e questões de controle]]. A consolidação de 22/06/2026 permanece pendente de obtenção; o PDF institucional de 2013 localizado não serve como substituto.
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Codigo de Etica dos Servidores do TRT-8 FCC|Código de Ética dos Servidores do TRT-8 — destinatários, princípios, direitos, deveres, vedações e 13 questões comentadas]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Politica de prevencao e enfrentamento do assedio e discriminacao FCC|Política de prevenção e enfrentamento da violência, do assédio e da discriminação — Resoluções TRT-8 065/2025 e 23/2026, CNJ 351/2020 e CSJT 360/2023; 8 questões FCC]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Politica de prevencao e enfrentamento do assedio e discriminacao FCC|Política de prevenção e enfrentamento da violência, do assédio e da discriminação — Resoluções TRT-8 065/2025 e 23/2026, CNJ 351/2020 (alterada pela 671/2026) e CSJT 360/2023 (republicada com alterações da 455/2026); 10 questões FCC]].
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|Noções de Legislação e Sustentabilidade — teoria, quadro comparativo e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, quadro comparativo e 8 questões FCC comentadas]].
