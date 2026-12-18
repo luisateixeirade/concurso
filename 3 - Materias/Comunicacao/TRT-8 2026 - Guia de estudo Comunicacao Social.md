@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Comunicação Social: guia de estudo"
 type: "hub"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-17
+updated: 2026-12-18
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -167,3 +167,8 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 ### Revisão de 17/12 — Código de Ética do TRT-8
 
 O módulo recebeu cinco questões autorais adicionais e aprofundamento aplicado à Comunicação Social: transparência, sigilo, proteção de dados, uso de redes sociais, vantagens oferecidas por interessados e relação entre o Código institucional e a Lei nº 8.112/1990. A Cartilha do TRT-8 foi utilizada como fonte explicativa, sem atribuir-lhe força normativa autônoma.
+
+
+### Atualização de legislação — 18/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Politica de prevencao e enfrentamento do assedio e discriminacao FCC|Política de prevenção e enfrentamento da violência, do assédio e da discriminação — revisão normativa de 18/12/2026, com 10 questões autorais comentadas]]. A Resolução CNJ nº 671/2026 e a republicação da Resolução CSJT nº 360/2023 com as alterações da Resolução nº 455/2026 foram cotejadas. O inteiro teor atualizado das Resoluções TRT-8 nº 065/2025 e nº 23/2026 continua pendente de localização em fonte primária.
