@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-18
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -147,3 +147,10 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 17/12/2026 | Revisão do Código de Ética concluída; antecipação do módulo sobre prevenção e enfrentamento da violência, do assédio e da discriminação | Código de Ética; novo módulo da política; guia; hub geral; hub de Legislação; matriz; catálogo | módulo `8a163e9`; commits sequenciais de integração | 8 questões novas; CNJ 351 compilada após Res. 671/2026; CSJT 360 republicada em 8/9/2026 e alteração Res. 455/2026 conferidas em fontes oficiais. Inteiro teor local TRT-8 065/2025 + 23/2026 permanece pendente de fonte primária. |
+
+
+### Registro de execução — 18/12/2026
+
+| Data | Entrega | Arquivos | Resultado | Pendência |
+|---|---|---|---|---|
+| 18/12/2026 | Revisão final da política de prevenção e enfrentamento da violência, do assédio e da discriminação | `3 - Materias/Comunicacao/TRT-8 2026 - Politica de prevencao e enfrentamento do assedio e discriminacao FCC.md`; guia; hub; matriz | Cotejo atualizado da Res. CNJ 351/2020 com a Res. 671/2026 e da Res. CSJT 360/2023 republicada em 8/9/2026 com alterações da Res. 455/2026. Acrescentadas questões 9 e 10; metadados `articleId` e `articleAliases` preservados. | Inteiro teor oficial consolidado das Resoluções TRT-8 065/2025 e 23/2026 ainda não localizado. A publicação no Pages depende do workflow e da conferência pública. |
