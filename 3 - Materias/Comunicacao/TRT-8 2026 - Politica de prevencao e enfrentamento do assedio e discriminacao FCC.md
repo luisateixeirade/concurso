@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Política de prevenção e enfrentamento da violência, d
 type: "article"
 status: "ativo"
 created: 2026-12-17
-updated: 2026-12-17
+updated: 2026-12-18
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -274,3 +274,47 @@ Uma campanha institucional do TRT-8 pretende divulgar informações sobre preven
 6. [Notícia oficial do TRT-8 sobre a retificação do edital, publicada em 19/10/2026](https://intranet.trt8.jus.br/noticias/2026/concurso-do-trt-8-tem-edital-retificado-entenda-o-que-muda-para-os-candidatos). Confirma a substituição da Resolução TRT-8 nº 067/2021 pela nº 065/2025, alterada pela nº 23/2026, e a permanência das Resoluções CNJ nº 351/2020 e CSJT nº 360/2023 no conteúdo programático.
 
 **Pendência de fonte primária local:** obter o inteiro teor oficial consolidado da Resolução TRT-8 nº 065/2025 com a alteração da nº 23/2026. Até lá, estudar a identificação e a atualização da norma local confirmadas pelo próprio TRT-8, sem atribuir a ela dispositivos reproduzidos apenas em fontes secundárias.
+
+
+## 10. Atualização normativa conferida em 18/12/2026
+
+A conferência desta data confirmou dois pontos relevantes para a prova:
+
+1. **Resolução CNJ nº 671/2026:** o registro oficial do CNJ confirma que a Resolução nº 351/2020 passou a abranger expressamente estagiários, aprendizes, voluntários, terceirizados e prestadores de serviços, independentemente do vínculo; define notícia de assédio ou discriminação como comunicação formal ou informal apresentada por qualquer pessoa; disciplina o acolhimento inicial quando vítima e pessoa noticiada estão em instâncias distintas; e reforça a vedação à retaliação, inclusive com exemplos de atos e regra sobre o ônus da Administração diante de indícios objetivos.
+2. **Resolução CSJT nº 360/2023:** a republicação no DEJT de 8/9/2026, em cumprimento à Resolução CSJT nº 455/2026, inclui o art. 17-A e seus parágrafos. Nos procedimentos disciplinares que apurem infrações contra a dignidade sexual ou violência contra a mulher, exige proteção da integridade física e psicológica da vítima e veda condutas que possam causar revitimização. O § 2º exemplifica manifestações sobre elementos alheios aos fatos, referências à vida sexual pregressa ou ao modo de vida da vítima e linguagem ou materiais ofensivos à dignidade da vítima ou testemunhas.
+
+### Distinção importante: confidencialidade e anonimato
+
+A republicação da Resolução CSJT nº 360/2023 também deve ser lida com atenção ao art. 14: o texto prevê confidencialidade e consentimento expresso para registro ou encaminhamento formal do relato, nos termos ali disciplinados, e veda o anonimato. Isso não contradiz a definição de notícia da Resolução CNJ nº 351/2020 como comunicação formal ou informal por qualquer pessoa: são atos distintos, com âmbitos e regras próprios. Não se deve transportar automaticamente a regra de um ato para o outro.
+
+### Questão 9 — autoral, estilo FCC
+
+À luz da Resolução CSJT nº 360/2023, com a redação decorrente da Resolução CSJT nº 455/2026, nos procedimentos administrativos disciplinares que apurem infrações contra a dignidade sexual ou violência contra a mulher,
+
+(A) admite-se explorar a vida sexual pregressa da vítima sempre que a defesa considerar o tema relevante, sem controle da autoridade responsável.  
+(B) a autoridade responsável deve assegurar a integridade física e psicológica da vítima, sendo vedadas condutas que possam implicar revitimização.  
+(C) a proteção contra revitimização impede a produção de prova pertinente e o exercício do contraditório.  
+(D) a vedação alcança somente manifestações feitas pela autoridade julgadora, não abrangendo partes, procuradores e demais participantes dos atos instrutórios.  
+(E) a norma determina publicidade irrestrita dos atos para garantir transparência.
+
+**Gabarito: B.** O art. 17-A atribui à autoridade responsável o dever de assegurar o cumprimento da proteção e veda práticas revitimizantes. A alternativa A contraria a vedação expressa a referências à vida sexual pregressa ou ao modo de vida da vítima; C confunde proteção com supressão do contraditório; D restringe indevidamente o dever, que alcança os participantes dos atos instrutórios; E ignora a proteção da intimidade e a disciplina de sigilo.
+
+### Questão 10 — autoral, estilo FCC
+
+Sobre a Resolução CNJ nº 351/2020 e a Resolução CSJT nº 360/2023, consideradas suas atualizações, é correto afirmar:
+
+(A) a comunicação informal nunca pode ser considerada notícia de assédio no âmbito da política do CNJ.  
+(B) a vedação ao anonimato prevista na disciplina da Resolução CSJT nº 360/2023 deve ser automaticamente transposta, sem distinção, para todo e qualquer conceito de notícia previsto na Resolução CNJ nº 351/2020.  
+(C) a Resolução CNJ nº 351/2020 admite notícia formal ou informal apresentada por qualquer pessoa, enquanto a Resolução CSJT nº 360/2023 contém disciplina própria sobre confidencialidade, consentimento para registro/encaminhamento formal e vedação ao anonimato.  
+(D) o recebimento de notícia informal equivale à comprovação da infração e autoriza aplicação imediata de penalidade.  
+(E) as duas resoluções possuem redação idêntica e devem ser tratadas como um único ato normativo.
+
+**Gabarito: C.** A alternativa distingue corretamente os âmbitos e os textos normativos. A contraria o art. 2º, XIII, da Resolução CNJ nº 351/2020, incluído pela Resolução nº 671/2026; B mistura regimes distintos sem interpretação sistemática; D confunde notícia com prova e responsabilização; E ignora que CNJ e CSJT editaram atos próprios, com redações e campos de aplicação específicos.
+
+## 11. Registro de conferência e pendências
+
+- **Data da conferência:** 18/12/2026.
+- **Fonte primária confirmada:** Resolução CNJ nº 671/2026 no portal oficial de atos do CNJ.
+- **Fonte oficial de publicação confirmada:** republicação da Resolução CSJT nº 360/2023 no DEJT de 8/9/2026, com as alterações da Resolução CSJT nº 455/2026; a cópia consultada foi localizada em base documental de tribunal regional, que reproduz o caderno oficial do DEJT.
+- **Norma local:** notícia institucional do TRT-8 de 19/10/2026 confirma a substituição da Resolução nº 067/2021 pela nº 065/2025, alterada pela nº 23/2026. O inteiro teor atualizado das duas resoluções locais ainda não foi localizado em fonte primária acessível. A lacuna permanece aberta e não foi preenchida com suposição.
+- **Próxima ação:** retomar a busca pelo inteiro teor local e, enquanto indisponível, manter separadas as regras confirmadas do CNJ, do CSJT e a informação institucional do TRT-8.
