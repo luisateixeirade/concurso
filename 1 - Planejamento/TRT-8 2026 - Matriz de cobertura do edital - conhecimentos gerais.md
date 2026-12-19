@@ -42,9 +42,9 @@ A classificação avalia a biblioteca do repositório, não o desempenho individ
 
 | Subitem do Anexo II | Materiais existentes | Cobertura | Lacuna/ação editorial |
 |---|---|---|---|
-| Resolução CNJ nº 400/2021 e alterações | Módulo-base e módulo do PLS institucional | **Alta** | Conferência final do texto compilado e das alterações; criar bateria de questões literais e situacionais. |
-| Plano de Logística Sustentável, indicadores e metas | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md`; notícia institucional sobre Portaria PRESI nº 999/2026 | **Alta — metas locais incorporadas** | Revisar metas de energia, água, resíduos e contratações; distinguir metas previstas de resultados alcançados. |
-| Sustentabilidade aplicada à gestão e à comunicação pública | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md` e módulo de Marketing/Eventos/Sustentabilidade/IA | **Alta — base publicada** | Aprofundar o PLS local, metas e indicadores específicos do TRT-8; manter a distinção entre norma e boa prática. |
+| Resolução CNJ nº 400/2021 e alterações | Módulo-base de Legislação e Sustentabilidade, atualizado em 19/12/2026 | **Alta — teoria, texto compilado e 16 questões** | Revisar distinções entre Res. 550/2024, 594/2024 e 641/2025; treinar literalidade do Anexo. |
+| Plano de Logística Sustentável, indicadores e metas | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md`; Portaria PRESI nº 999/2026 e notícia institucional de 27/11/2026 | **Alta — aprofundado em 19/12/2026** | Revisar governança, períodos-base, prazos do PLS-Jud, unidades de medida e metas locais; distinguir metas de resultados. |
+| Sustentabilidade aplicada à gestão e à comunicação pública | Módulo de Legislação e Sustentabilidade e módulo de Marketing/Eventos/Sustentabilidade/IA | **Alta — base e aplicações publicadas** | Aplicar indicadores e evidências à comunicação institucional; evitar greenwashing e inferência causal sem dados. |
 
 ## 3. Noções de Direitos Humanos
 
