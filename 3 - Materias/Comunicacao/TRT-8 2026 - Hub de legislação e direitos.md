@@ -33,12 +33,14 @@ Hub de apoio a três disciplinas de Conhecimentos Gerais priorizadas: Noções d
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, quadro comparativo e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 8 questões FCC comentadas]].
 
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Justiça Carbono Zero escopos e comunicação institucional FCC|Justiça Carbono Zero: escopos, Plano de Descarbonização e comunicação institucional — 6 questões FCC comentadas]].
+
 ## Matriz de cobertura
 
 | Frente do edital | Conteúdo | Situação |
 |---|---|---|
 | Noções de Legislação | Código de Ética TRT-8; Regimento Interno; política contra assédio/discriminação; gênero/equidade; ONU; TPI | Código de Ética, ONU/TPI e sustentabilidade publicados; Regimento Interno e política local de assédio seguem em conferência específica |
-| Noções de Sustentabilidade | Resolução CNJ 400/2021, alterações; PLS; indicadores; governança; Justiça Carbono Zero; contratações sustentáveis | Módulo aprofundado em 19/12/2026: prazos, indicadores, Portaria PRESI 999/2026 e 16 questões comentadas |
+| Noções de Sustentabilidade | Resolução CNJ 400/2021, alterações; PLS; indicadores; governança; Justiça Carbono Zero; contratações sustentáveis | Módulo aprofundado em 19/12/2026: prazos, indicadores, Portaria PRESI 999/2026 e 16 questões comentadas; complemento Justiça Carbono Zero com escopos, plano de descarbonização e comunicação responsável |
 | Noções de Direitos Humanos | teoria geral; DUDH; PIDCP; PIDESC; tratados e controle de convencionalidade | Módulo específico publicado, com protocolos facultativos; aprofundar jurisprudência |
 | Noções sobre Direitos das Pessoas com Deficiência | CF; LBI; acessibilidade; prioridade; cão-guia; símbolo; normas de apoio; Res. CSJT 386/2024, art. 6º | Módulo específico publicado; ampliar leitura literal das leis e acessibilidade digital |
 
