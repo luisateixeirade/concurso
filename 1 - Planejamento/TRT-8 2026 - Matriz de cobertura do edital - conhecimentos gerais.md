@@ -122,3 +122,8 @@ Foi publicado módulo comparativo sobre a Resolução CNJ nº 351/2020 (texto co
 ### Registro de execução — 18/12/2026
 
 A revisão da política de prevenção e enfrentamento do assédio e da discriminação foi aprofundada sem duplicar o módulo já publicado. Foram conferidos o texto oficial da Resolução CNJ nº 671/2026 e a republicação da Resolução CSJT nº 360/2023 no DEJT de 8/9/2026, em cumprimento à Resolução CSJT nº 455/2026. O módulo recebeu distinção específica entre notícia formal/informal no regime CNJ e confidencialidade/consentimento/vedação ao anonimato no regime CSJT, além de duas questões autorais. **Pendência:** inteiro teor atualizado das Resoluções TRT-8 nº 065/2025 e nº 23/2026 não localizado em fonte primária acessível.
+
+
+### Complemento de 19/12/2026 — Justiça Carbono Zero
+
+Foi publicado material complementar, sem repetir a teoria geral do PLS, sobre os três pilares do Programa Justiça Carbono Zero, escopos 1, 2 e 3, Plano de Descarbonização, prazos do biênio 2025–2026 e comunicação institucional baseada em evidências. O módulo contém seis questões autorais comentadas. As metas locais do TRT-8 são apresentadas como metas, não como resultados comprovados. Fontes: Resolução CNJ nº 594/2024, texto compilado da Resolução nº 400/2021 e notícia institucional do PLS local.
