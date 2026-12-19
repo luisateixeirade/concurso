@@ -154,3 +154,10 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Data | Entrega | Arquivos | Resultado | Pendência |
 |---|---|---|---|---|
 | 18/12/2026 | Revisão final da política de prevenção e enfrentamento da violência, do assédio e da discriminação | `3 - Materias/Comunicacao/TRT-8 2026 - Politica de prevencao e enfrentamento do assedio e discriminacao FCC.md`; guia; hub; matriz | Cotejo atualizado da Res. CNJ 351/2020 com a Res. 671/2026 e da Res. CSJT 360/2023 republicada em 8/9/2026 com alterações da Res. 455/2026. Acrescentadas questões 9 e 10; metadados `articleId` e `articleAliases` preservados. | Inteiro teor oficial consolidado das Resoluções TRT-8 065/2025 e 23/2026 ainda não localizado. A publicação no Pages depende do workflow e da conferência pública. |
+
+
+### Registro de execução — 19/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 19/12/2026 | Aprofundamento da Resolução CNJ nº 400/2021: governança do PLS, indicadores, período-base, prazos do PLS-Jud, alterações das Resoluções nº 550/2024, 594/2024 e 641/2025; atualização do recorte local do TRT-8 e oito questões autorais adicionais | Módulo Noções de Legislação e Sustentabilidade; guia; matriz de cobertura; hub; calendário. O catálogo já contém o articleId do módulo. | módulo e commits de integração registrados no histórico do repositório | Texto compilado oficial do CNJ e notícia oficial do TRT-8 conferidos. JSON e articleId existentes preservados; pendente validar commits, links internos e Pages após os workflows. |
