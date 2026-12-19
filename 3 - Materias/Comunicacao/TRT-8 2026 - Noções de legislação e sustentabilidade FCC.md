@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções de Legislação e Sustentabilidade"
 type: "article"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-19
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -195,6 +195,165 @@ A Resolução CNJ nº 641/2025 alterou a Resolução nº 400/2021, entre outros 
 (E) substituir o PLS por campanhas anuais de conscientização.
 
 **Gabarito: D.** A alteração reforça adequação às contratações públicas, inovação e desenvolvimento sustentável. As demais alternativas descrevem revogações ou restrições que não correspondem ao ato.
+
+
+## 2.5 Leitura operacional do PLS: estrutura, governança e ciclo de gestão
+
+O PLS não é apenas uma lista de boas intenções. A Resolução CNJ nº 400/2021 exige que a política seja traduzida em planejamento, indicadores, metas e ações, com acompanhamento e divulgação dos resultados. Para a prova, convém separar quatro camadas:
+
+1. **Governança:** define quem coordena, quem executa, quem fornece dados e quem acompanha. A unidade socioambiental ou estrutura equivalente articula as áreas responsáveis; a alta administração assegura integração com o planejamento institucional.
+2. **Planejamento:** o PLS conecta diagnóstico, objetivos, indicadores, metas, planos de ação, responsáveis e prazos.
+3. **Execução:** unidades administrativas implementam as medidas — por exemplo, gestão de energia, água, resíduos, compras, obras, transporte, telefonia e qualidade de vida.
+4. **Monitoramento e transparência:** dados são apurados na periodicidade prevista, analisados em relação às metas e divulgados de modo que permitam controle e correção de rumos.
+
+A responsabilidade não fica concentrada exclusivamente na unidade de sustentabilidade: a coordenação pode ser centralizada, mas a execução e a produção de dados são transversais. Uma campanha da Comunicação Social, por si só, não substitui o dever da unidade responsável de comprovar os indicadores.
+
+### 2.6 Indicadores, período-base e prazos do PLS-Jud
+
+O Anexo da Resolução CNJ nº 400/2021 define indicadores com unidade de medida, periodicidade e forma de alimentação. O texto compilado estabelece que os dados mensais sejam informados até o dia 30 do mês subsequente e os anuais até 28 de fevereiro do ano seguinte. O período-base é o intervalo de aferição, mensal ou anual conforme o indicador.
+
+A lista de indicadores do Anexo não é exaustiva: o órgão pode complementá-la conforme sua realidade, sem deixar de observar os temas mínimos da política. Também é essencial distinguir indicador preenchido diretamente de indicador calculado automaticamente pelo PLS-Jud.
+
+| Tema | Exemplo de indicador/medida | Periodicidade típica no Anexo | Cuidado de interpretação |
+|---|---|---|---|
+| Papel e impressão | resmas consumidas; impressões per capita | Mensal/anual, conforme indicador | Distinguir consumo próprio e consumo em contrato de impressão |
+| Energia elétrica | kWh consumidos; consumo por m²; gasto | Mensal | Gasto e consumo são grandezas diferentes |
+| Água e esgoto | m³ consumidos; consumo por m²; gasto | Mensal | Não confundir volume consumido com despesa |
+| Resíduos | massa destinada à reciclagem ou destinação adequada | Mensal/anual, conforme resíduo | Quantidade gerada e quantidade destinada não são equivalentes |
+| Aquisições e contratações | contratos com critérios de sustentabilidade / total | Anual | O percentual depende da classificação conforme critérios sustentáveis |
+| Qualidade de vida e capacitação | ações e participantes | Anual | Ação e participação têm regras próprias de contabilização |
+| Justiça Carbono Zero | inventário, redução e compensação de GEE | Anual | Emissões devem ser expressas e comparadas por metodologia consistente |
+| Novas tecnologias | redução de custos após adoção de tecnologia ou processo | Anual | A economia deve ser calculada comparando custos antes e depois |
+
+**Atenção a pegadinhas:** o Anexo define “despesas realizadas” pelo regime de competência, considerando o valor bruto e o fato gerador no período-base; “ação” é contabilizada unitariamente, ainda que tenha várias ocorrências; e a participação de uma pessoa em uma mesma ação é contada uma única vez para o indicador. O período-base não é necessariamente o ano civil para todos os indicadores.
+
+### 2.7 Alterações normativas: o que cada resolução acrescentou
+
+| Ato | Efeito relevante sobre a Resolução CNJ nº 400/2021 |
+|---|---|
+| Resolução CNJ nº 550/2024 | Reforçou a integração com a proteção dos direitos intergeracionais ao meio ambiente e com normativos de diversidade, inclusão e equidade; ajustou indicadores e revogou dispositivos anteriores. |
+| Resolução CNJ nº 594/2024 | Instituiu o Programa Justiça Carbono Zero; incluiu a descarbonização e a meta de neutralidade de carbono até 2030; determinou inventário, redução e compensação das emissões. |
+| Resolução CNJ nº 641/2025 | Adequou a política à Lei nº 14.133/2021, incentivou inovação e incluiu no Anexo o tema “Novas Tecnologias”, com indicador de redução de custos decorrentes da adoção de novas tecnologias ou processos. |
+
+A Resolução nº 594/2024 organiza o Justiça Carbono Zero em três pilares: **inventário de emissões de GEE, redução de emissões e compensação de emissões**. O Plano de Descarbonização deve prever medidas, projetos, cronograma e metas parciais e finais. A neutralidade não se demonstra apenas pela compra de créditos: exige mensuração e ações de redução, com tratamento das emissões remanescentes.
+
+### 2.8 PLS do TRT-8: governança local e metas divulgadas
+
+A Portaria PRESI nº 999, de 23/11/2026, atualizou o PLS do TRT-8 para o ciclo 2021–2026 e substituiu integralmente o anexo da Portaria PRESI nº 699/2021, considerada a alteração anterior da Portaria PRESI nº 293/2025. A notícia oficial do Tribunal, publicada em 27/11/2026, informa que o Comitê de Patrimônio, Logística e Sustentabilidade (CPLS) participou da revisão, com participação das unidades responsáveis pelos indicadores e planos de ação; o desempenho será avaliado anualmente.
+
+| Tema local divulgado | Meta divulgada para 2026 | Como comunicar corretamente |
+|---|---:|---|
+| Energia elétrica | até 3 milhões de kWh | Informar que se trata de meta, não de resultado já atingido |
+| Água | no máximo 12 mil m³ | Indicar período, unidade e referência de comparação |
+| Destinação adequada de resíduos | ampliar 10% ao ano, com base em 2025 | Explicar o ano-base e o que foi classificado como destinação adequada |
+| Obras e reformas | 100% das despesas por contratações com critérios de sustentabilidade | Não confundir despesas com número de contratos ou com impacto ambiental efetivamente medido |
+
+A notícia institucional também destaca critérios de sustentabilidade nas contratações, obras, reformas, limpeza e vigilância, além de incentivo a ferramentas virtuais de comunicação e redução de despesas com telefonia. Para fins de prova, os valores são metas divulgadas no plano atualizado; não devem ser convertidos em resultados sem relatório de execução que os comprove.
+
+### 2.9 Comunicação pública, prestação de contas e prevenção de greenwashing
+
+A Comunicação Social pode apoiar a execução do PLS ao traduzir indicadores para diferentes públicos, dar visibilidade às ações, promover engajamento e prestar contas. Não deve, porém, substituir evidências por slogans.
+
+Uma notícia institucional tecnicamente correta deve:
+- identificar a fonte dos dados e a unidade responsável;
+- informar período-base e método de comparação;
+- distinguir objetivo, meta, ação, produto e resultado;
+- contextualizar fatores externos que possam influenciar o indicador;
+- informar limitações ou dados ainda não consolidados;
+- evitar expressões absolutas como “impacto zero” ou “100% sustentável” sem demonstração metodológica.
+
+**Exemplo:** se a unidade informa que o consumo de energia caiu, a Comunicação Social deve confirmar os períodos comparados, a unidade (kWh), a abrangência dos prédios e se a redução decorreu de mudança operacional, menor ocupação, alteração climática ou outra variável. Atribuir o resultado exclusivamente a uma campanha sem evidência é inferência causal indevida.
+
+## 5. Questões autorais adicionais — estilo FCC (PLS, indicadores e governança)
+
+### 9.
+De acordo com a Resolução CNJ nº 400/2021 e seu Anexo, os dados do PLS-Jud devem observar, quanto ao prazo de alimentação,
+
+(A) exclusivamente o encerramento do exercício financeiro, sem periodicidade mensal.  
+(B) o dia 30 do mês subsequente para dados mensais e 28 de fevereiro do ano seguinte para dados anuais.  
+(C) o quinto dia útil de cada mês, tanto para indicadores mensais quanto anuais.  
+(D) o último dia do próprio período-base, independentemente da natureza do indicador.  
+(E) prazo livremente definido por cada unidade, sem parâmetro nacional.
+
+**Gabarito: B.** O Anexo prevê dados mensais até o dia 30 do mês subsequente e dados anuais até 28 de fevereiro do ano seguinte. A e D ignoram as periodicidades; C cria prazo não previsto; E desconsidera o padrão do PLS-Jud.
+
+### 10.
+Para fins de contabilização no PLS, uma ação institucional de ginástica laboral realizada em várias sessões ao longo do ano deve ser computada
+
+(A) como uma ação por sessão realizada.  
+(B) apenas se houver divulgação pela Comunicação Social.  
+(C) como uma única ação anual, independentemente da quantidade de ocorrências.  
+(D) como uma ação por participante, ainda que seja a mesma atividade.  
+(E) como indicador de redução de emissões de GEE, necessariamente.
+
+**Gabarito: C.** O Anexo considera a ação de forma unitária, mesmo que tenha várias ocorrências. A e D multiplicam indevidamente o registro; B condiciona a contagem a requisito inexistente; E confunde qualidade de vida com redução de emissões.
+
+### 11.
+Na apuração das despesas realizadas para as variáveis de gastos do PLS, a Resolução CNJ nº 400/2021 adota
+
+(A) o regime de caixa, considerando apenas valores efetivamente pagos.  
+(B) o valor líquido após dedução de tributos e descontos, sempre.  
+(C) o regime de competência, considerando o fato gerador ocorrido no período-base e o valor bruto da despesa.  
+(D) a data de emissão do relatório anual, independentemente do fato gerador.  
+(E) exclusivamente a data de liquidação orçamentária.
+
+**Gabarito: C.** O conceito do Anexo utiliza o regime de competência e o valor bruto, mesmo que a despesa ainda não tenha sido liquidada. A e E substituem o critério normativo; B inventa deduções; D desconsidera o período-base.
+
+### 12.
+A respeito da governança do Plano de Logística Sustentável, é correto afirmar que
+
+(A) a unidade socioambiental deve executar isoladamente todas as medidas e produzir todos os dados, sem participação das demais áreas.  
+(B) a Comunicação Social é responsável por certificar os indicadores, ainda que não detenha os dados de origem.  
+(C) a coordenação do PLS exige articulação entre a estrutura responsável pela sustentabilidade e as unidades que executam ações e fornecem dados, com acompanhamento institucional.  
+(D) o PLS é instrumento exclusivamente de comunicação e não se relaciona com planejamento ou contratações.  
+(E) o acompanhamento pode ser dispensado quando o Tribunal publica campanhas anuais.
+
+**Gabarito: C.** A execução é transversal: diferentes unidades detêm informações e realizam ações, enquanto a governança articula planejamento e monitoramento. A concentra indevidamente toda a execução; B atribui certificação sem base; D reduz o PLS; E elimina o controle de resultados.
+
+### 13.
+A Resolução CNJ nº 594/2024 instituiu o Programa Justiça Carbono Zero, estruturado em
+
+(A) inventário, redução e compensação das emissões de gases de efeito estufa.  
+(B) publicidade, educação ambiental e aquisição de créditos, exclusivamente.  
+(C) neutralização imediata de todas as emissões, dispensado o inventário.  
+(D) substituição do PLS por um plano anual de comunicação climática.  
+(E) compensação obrigatória antes de qualquer medida de redução.
+
+**Gabarito: A.** Os três pilares são inventário, redução e compensação. B exclui o inventário e a redução; C dispensa a mensuração; D substitui indevidamente o PLS; E inverte a lógica de gestão das emissões.
+
+### 14.
+A Resolução CNJ nº 641/2025 incluiu no Anexo da Resolução nº 400/2021 o tema “Novas Tecnologias”, com indicador relacionado
+
+(A) ao número de publicações em redes sociais sobre inovação.  
+(B) à quantidade de equipamentos comprados, independentemente de resultado.  
+(C) à redução de custos decorrente da adoção de novas tecnologias ou processos, apurada anualmente.  
+(D) à substituição de todos os serviços presenciais por atendimento digital.  
+(E) à avaliação subjetiva da satisfação dos usuários, sem referência de custos.
+
+**Gabarito: C.** O indicador RDC mede o percentual de economia após implementação de nova tecnologia ou processo, comparando custos anteriores e posteriores, com periodicidade anual. A, B e E não correspondem ao indicador; D inventa obrigação de digitalização total.
+
+### 15.
+A unidade de Comunicação Social recebe dados segundo os quais a destinação adequada de resíduos cresceu 10% em relação ao ano anterior. Antes de divulgar o dado, deve
+
+(A) apresentá-lo como resultado definitivo de toda a política ambiental, sem mencionar o recorte.  
+(B) confirmar o período, o ano-base, a metodologia e o conceito de destinação adequada, distinguindo meta e resultado.  
+(C) omitir a fonte para tornar a notícia mais fluida.  
+(D) atribuir o crescimento exclusivamente à campanha de comunicação.  
+(E) substituir o indicador quantitativo por depoimentos de participantes.
+
+**Gabarito: B.** A divulgação responsável exige contexto metodológico e fonte. A generaliza um indicador; C reduz transparência; D atribui causalidade sem prova; E troca mensuração por evidência anedótica.
+
+### 16.
+A notícia institucional informa que o PLS do TRT-8 prevê consumo de energia elétrica de até 3 milhões de kWh em 2026. Essa informação deve ser classificada como
+
+(A) resultado efetivamente alcançado, pois consta de notícia oficial.  
+(B) indicador de emissões de escopo 3, necessariamente.  
+(C) meta divulgada no plano, cuja realização depende de apuração dos dados do período.  
+(D) compensação de emissões, por se referir à energia elétrica.  
+(E) comprovação de neutralidade de carbono do Tribunal.
+
+**Gabarito: C.** A publicação de uma meta não demonstra seu cumprimento. A confunde previsão e resultado; B atribui classificação de escopo sem dados; D confunde consumo energético com compensação; E extrapola o alcance da informação.
+
 
 ## 6. Fontes oficiais para revisão
 
