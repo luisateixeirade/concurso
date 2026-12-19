@@ -26,6 +26,10 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 - Prova discursiva: redação.
 - Duração total: 4h30.
 
+## Aprofundamento — Justiça Carbono Zero
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Justiça Carbono Zero escopos e comunicação institucional FCC|Justiça Carbono Zero: escopos, Plano de Descarbonização e comunicação institucional — 6 questões FCC comentadas]].
+
 ## Atualização prioritária — sustentabilidade institucional
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Noções de legislação e sustentabilidade FCC|PLS do TRT-8, Resoluções CNJ 400/2021, 550/2024, 594/2024 e 641/2025 — governança, indicadores, prazos e 16 questões FCC comentadas]].
