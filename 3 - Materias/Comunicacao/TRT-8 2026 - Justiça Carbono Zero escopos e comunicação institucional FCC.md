@@ -179,3 +179,67 @@ A respeito da governança do Programa Justiça Carbono Zero, assinale a alternat
 - [TRT-8 — atualização do Plano de Logística Sustentável, notícia de 27/11/2026](https://intranet.trt8.jus.br/noticias/2026/trt-8-atualiza-plano-de-logistica-sustentavel-e-reforca-compromisso-com-a-preservacao).
 
 **Nota de precisão:** as metas locais citadas na notícia do TRT-8 são metas previstas no PLS. Este material não afirma que foram cumpridas nem substitui o relatório oficial de desempenho. A versão vigente dos atos normativos prevalece sobre qualquer resumo.
+
+
+## 10. Conferência aplicada de 20/12/2026: evidência, governança e comunicação
+
+Na conferência das fontes oficiais em 20/12/2026, a Resolução CNJ nº 594/2024 continuava identificada no portal de atos do CNJ como vigente. O texto determina inventário anual pela metodologia do Programa Brasileiro GHG Protocol; exige, no mínimo, escopos 1 e 2 e deslocamentos aéreos a serviço no escopo 3; permite incorporação progressiva das demais emissões indiretas; e prevê publicação do relatório após a conclusão de cada inventário e revisão do Plano de Descarbonização.
+
+A notícia oficial do TRT-8, publicada em 27/11/2026, informa que a Portaria PRESI nº 999/2026 aprovou revisão do PLS 2021–2026, substituindo integralmente o anexo da Portaria PRESI nº 699/2021 e considerando as alterações da Portaria PRESI nº 293/2025. A notícia descreve metas locais de energia, água, resíduos e contratações sustentáveis. Ela é evidência da divulgação institucional da revisão e do conteúdo resumido, mas não substitui o inteiro teor da Portaria nem demonstra o cumprimento das metas.
+
+### Fluxo mínimo de validação editorial de informação ambiental
+
+1. **Origem:** identificar a unidade técnica que produziu o dado e obter o documento de suporte.
+2. **Natureza:** classificar a informação como compromisso, meta, ação executada, dado preliminar ou resultado consolidado.
+3. **Escopo:** delimitar unidades, prédios, atividades, período e escopos de GEE abrangidos.
+4. **Método:** confirmar linha de base, unidade de medida, metodologia e possibilidade de comparação.
+5. **Causalidade:** não atribuir uma redução a campanha, projeto ou decisão isolada sem avaliação que sustente o nexo.
+6. **Aprovação:** submeter números e afirmações técnicas à unidade responsável antes da publicação.
+7. **Transparência:** informar fonte, período e limitações relevantes, sem transformar estimativas em resultados.
+
+| Documento recebido | Formulação editorial segura |
+|---|---|
+| Plano aprovado com meta para 2026 | “O PLS estabelece a meta de...” |
+| Ordem de serviço/registro de instalação | “O Tribunal implementou...” — limitada à ação documentada |
+| Planilha preliminar sem validação | “Dados preliminares indicam...” — se a divulgação for autorizada e o caráter preliminar for explícito |
+| Relatório final com método e período | “O relatório apurou...” — identificando período, unidade e escopo |
+| Ausência de relatório de execução | Não afirmar que a meta foi cumprida ou que houve redução efetiva |
+
+### Questões autorais adicionais — conferência aplicada
+
+#### 7.
+A Comunicação Social recebe uma planilha com redução de consumo de energia em um prédio do Tribunal. O documento não informa se houve alteração na ocupação do prédio nem apresenta comparação com o período-base. Para divulgar a redução como resultado institucional, a providência mais adequada é
+
+(A) publicar o percentual imediatamente, pois a planilha foi encaminhada por uma unidade administrativa.  
+(B) atribuir a redução à campanha de conscientização mais recente.  
+(C) solicitar validação da unidade responsável, identificar período, linha de base, abrangência e fatores que possam afetar a comparação, e só então redigir a notícia.  
+(D) apresentar o dado como neutralidade de carbono, porque energia é um dos fatores do inventário.  
+(E) substituir o percentual por uma frase genérica sobre compromisso ambiental.
+
+**Gabarito: C.** A divulgação de resultado exige validação e contexto metodológico. A presume que o envio da planilha basta; B atribui causalidade sem evidência; D confunde consumo de energia com neutralidade de carbono; E elimina informação verificável sem resolver a lacuna.
+
+#### 8.
+A Portaria que aprova o PLS estabelece uma meta de redução de consumo para determinado exercício. Ao final do período, ainda não foi localizado relatório de desempenho. A notícia institucional deve
+
+(A) afirmar que a meta foi alcançada, porque foi formalmente aprovada.  
+(B) tratar a meta como compromisso previsto no plano e registrar que o resultado depende de apuração oficial.  
+(C) converter a meta em resultado estimado sem indicar a estimativa.  
+(D) divulgar o percentual como redução efetiva, desde que a meta tenha sido anunciada publicamente.  
+(E) omitir a existência da meta até que haja resultado.
+
+**Gabarito: B.** Meta e resultado são categorias distintas. A, C e D convertem planejamento em desempenho sem evidência; E é desnecessária, pois a meta pode ser divulgada com sua natureza corretamente identificada.
+
+#### 9.
+Em relação ao Plano de Descarbonização previsto na Resolução CNJ nº 594/2024, é correto afirmar que ele deve
+
+(A) restringir-se à compensação das emissões por aquisição de créditos.  
+(B) conter o planejamento das medidas de inventário, redução e compensação, incluindo ações, projetos, cronograma e objetivos parciais e finais.  
+(C) substituir o Plano de Logística Sustentável e seus indicadores.  
+(D) ser elaborado exclusivamente pela Comunicação Social, por se tratar de programa de sensibilização.  
+(E) dispensar atualização após a conclusão do inventário.
+
+**Gabarito: B.** O § 1º do art. 3º exige planejamento integrado dos três pilares, com ações, projetos, cronograma e objetivos. A omite inventário e redução; C confunde instrumentos; D atribui competência técnica inadequada; E contraria a necessidade de revisão do plano após a conclusão de inventário.
+
+**Fontes conferidas em 20/12/2026:** [Resolução CNJ nº 594/2024](https://atos.cnj.jus.br/atos/detalhar/5845); [Resolução CNJ nº 400/2021, texto compilado](https://atos.cnj.jus.br/atos/detalhar/3986); [notícia institucional do TRT-8 sobre a revisão do PLS, publicada em 27/11/2026](https://intranet.trt8.jus.br/noticias/2026/trt-8-atualiza-plano-de-logistica-sustentavel-e-reforca-compromisso-com-a-preservacao).
+
+**Limite documental mantido:** a notícia institucional identifica a Portaria PRESI nº 999/2026 e resume metas, mas o inteiro teor da Portaria e do anexo revisado não foi obtido nesta conferência. Não afirmar cumprimento das metas sem relatório de desempenho.
