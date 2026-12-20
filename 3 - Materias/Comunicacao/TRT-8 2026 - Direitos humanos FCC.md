@@ -13,6 +13,8 @@ concursoId: "trt8-2026-comunicacao-social"
 
 Material de Conhecimentos Gerais para o cargo 07. O foco é o conteúdo do Anexo II: evolução e fundamentos, fontes e características, interpretação, tratados em face da Constituição, controle de convencionalidade, Declaração Universal dos Direitos Humanos (DUDH), Pacto Internacional sobre Direitos Civis e Políticos (PIDCP) e protocolos facultativos, e Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais (PIDESC) e seu protocolo facultativo.
 
+**Aprofundamento específico:** consulte também [[3 - Materias/Comunicacao/TRT-8 2026 - Fundamentos e caracteristicas dos direitos humanos eficacia e deveres estatais FCC|Fundamentos, características, dimensões, eficácia vertical e horizontal e deveres estatais — 8 questões FCC comentadas]].
+
 ## 1. Fundamentos, características e dimensões
 
 Direitos humanos são direitos reconhecidos no plano internacional, relacionados à dignidade humana e à proteção de todas as pessoas. Direitos fundamentais são os direitos positivados no ordenamento constitucional de determinado Estado. As categorias se relacionam, mas não são expressões rigorosamente idênticas.
