@@ -176,3 +176,8 @@ O módulo recebeu cinco questões autorais adicionais e aprofundamento aplicado 
 ### Atualização de legislação — 18/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Politica de prevencao e enfrentamento do assedio e discriminacao FCC|Política de prevenção e enfrentamento da violência, do assédio e da discriminação — revisão normativa de 18/12/2026, com 10 questões autorais comentadas]]. A Resolução CNJ nº 671/2026 e a republicação da Resolução CSJT nº 360/2023 com as alterações da Resolução nº 455/2026 foram cotejadas. O inteiro teor atualizado das Resoluções TRT-8 nº 065/2025 e nº 23/2026 continua pendente de localização em fonte primária.
+
+
+### 20/12/2026 — Justiça Carbono Zero: conferência aplicada
+
+O módulo [[3 - Materias/Comunicacao/TRT-8 2026 - Justiça Carbono Zero escopos e comunicação institucional FCC|Justiça Carbono Zero: escopos, Plano de Descarbonização e comunicação institucional]] recebeu revisão aplicada de evidências, governança e divulgação responsável, com três novas questões autorais comentadas (nove no total). A conferência confirmou a vigência indicada da Resolução CNJ nº 594/2024 e a notícia institucional de 27/11/2026 sobre a revisão do PLS do TRT-8 pela Portaria PRESI nº 999/2026. As metas locais continuam classificadas como metas; não há afirmação de cumprimento sem relatório de desempenho.
