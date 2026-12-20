@@ -181,3 +181,7 @@ O módulo recebeu cinco questões autorais adicionais e aprofundamento aplicado 
 ### 20/12/2026 — Justiça Carbono Zero: conferência aplicada
 
 O módulo [[3 - Materias/Comunicacao/TRT-8 2026 - Justiça Carbono Zero escopos e comunicação institucional FCC|Justiça Carbono Zero: escopos, Plano de Descarbonização e comunicação institucional]] recebeu revisão aplicada de evidências, governança e divulgação responsável, com três novas questões autorais comentadas (nove no total). A conferência confirmou a vigência indicada da Resolução CNJ nº 594/2024 e a notícia institucional de 27/11/2026 sobre a revisão do PLS do TRT-8 pela Portaria PRESI nº 999/2026. As metas locais continuam classificadas como metas; não há afirmação de cumprimento sem relatório de desempenho.
+
+### 20/12/2026 — Aprofundamento de Direitos Humanos
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Fundamentos e caracteristicas dos direitos humanos eficacia e deveres estatais FCC|Fundamentos, características, dimensões, eficácia vertical e horizontal e deveres estatais — 8 questões FCC comentadas]]. O módulo aprofunda universalidade, indivisibilidade, interdependência, historicidade, dimensões, deveres de respeitar/proteger/realizar e incidência dos direitos fundamentais nas relações públicas e privadas.
