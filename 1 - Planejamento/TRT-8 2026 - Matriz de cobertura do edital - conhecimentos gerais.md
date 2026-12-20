@@ -127,3 +127,8 @@ A revisão da política de prevenção e enfrentamento do assédio e da discrimi
 ### Complemento de 19/12/2026 — Justiça Carbono Zero
 
 Foi publicado material complementar, sem repetir a teoria geral do PLS, sobre os três pilares do Programa Justiça Carbono Zero, escopos 1, 2 e 3, Plano de Descarbonização, prazos do biênio 2025–2026 e comunicação institucional baseada em evidências. O módulo contém seis questões autorais comentadas. As metas locais do TRT-8 são apresentadas como metas, não como resultados comprovados. Fontes: Resolução CNJ nº 594/2024, texto compilado da Resolução nº 400/2021 e notícia institucional do PLS local.
+
+
+### Atualização de execução — 20/12/2026: Justiça Carbono Zero
+
+**Cobertura: Alta — aprofundamento aplicado.** O módulo existente foi revisado com fluxo de validação editorial de dados ambientais, distinção entre meta, ação executada e resultado consolidado, e três questões autorais adicionais (nove no total). Confirmada no portal do CNJ a situação vigente da Resolução nº 594/2024. A notícia institucional do TRT-8 de 27/11/2026 confirma a revisão do PLS pela Portaria PRESI nº 999/2026 e divulga metas locais; o cumprimento dessas metas permanece **não comprovado nesta auditoria**, pois não foi localizado relatório oficial de desempenho nem o inteiro teor do anexo da Portaria.
