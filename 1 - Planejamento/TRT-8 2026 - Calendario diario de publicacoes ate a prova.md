@@ -168,3 +168,10 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Data prevista | Entrega/tema | Arquivos | Resultado | Pendências |
 |---|---|---|---|---|
 | 20/12/2026 | Justiça Carbono Zero: escopos 1, 2 e 3, Plano de Descarbonização, cronograma normativo e comunicação institucional responsável | Novo módulo específico; guia; hub de Legislação e Direitos; matriz de cobertura; catálogo JSON | Material complementar com seis questões autorais e justificativas das cinco alternativas; integração ao guia, hub e catálogo; fontes primárias do CNJ e notícia institucional do TRT-8. | Em 20/12, verificar novas atualizações e confirmar os dados locais de execução apenas em relatório oficial; não afirmar cumprimento de metas sem evidência. |
+
+
+### Registro de execução — 20/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 20/12/2026 | Conferência aplicada de Justiça Carbono Zero: validação editorial de dados ambientais, distinção entre metas e resultados, governança e revisão de comunicação institucional | Módulo Justiça Carbono Zero; guia; matriz de cobertura. O hub já continha o link e o catálogo já continha o identificador do artigo. | módulo, guia, matriz e calendário atualizados em commits sequenciais; SHA final registrado no histórico do GitHub | Resolução CNJ nº 594/2024 e texto compilado da Resolução nº 400/2021 conferidos no portal oficial; notícia TRT-8 de 27/11/2026 sobre Portaria PRESI nº 999/2026 conferida. Acrescentadas 3 questões comentadas (9 no módulo). JSON, articleId e articleAliases existentes preservados. Pendente: inteiro teor da Portaria/anexo e relatório de desempenho do PLS; não afirmar cumprimento de metas. Pages depende do workflow final e da conferência pública. |
