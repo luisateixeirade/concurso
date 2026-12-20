@@ -16,6 +16,7 @@ Trilha do bloco de **Conhecimentos Gerais** para o cargo 07 — Analista Judici�
 ## Material de estudo
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, tratados internacionais, controle de convencionalidade e questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Fundamentos e caracteristicas dos direitos humanos eficacia e deveres estatais FCC|Fundamentos, características, dimensões, eficácia vertical e horizontal e deveres estatais — 8 questões FCC comentadas]]
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
 
 ## Conteúdo programático
@@ -25,3 +26,8 @@ Evolução histórica e fundamentos filosóficos; fontes, classificação, princ
 ## Revisão dirigida
 
 Distinguir declaração de tratado; obrigações imediatas de realização progressiva; controle de convencionalidade de controle de constitucionalidade; e os mecanismos dos Pactos e de seus protocolos. Conferir sempre o status de ratificação e as reservas brasileiras nas fontes oficiais.
+
+
+## Revisão de fundamentos — 20/12/2026
+
+O módulo complementar aprofunda as características e dimensões dos direitos humanos, a diferença entre indivisibilidade e interdependência, os deveres estatais de respeitar, proteger e realizar e a eficácia vertical e horizontal dos direitos fundamentais. A classificação doutrinária em dimensões não cria hierarquia nem substituição entre categorias.
