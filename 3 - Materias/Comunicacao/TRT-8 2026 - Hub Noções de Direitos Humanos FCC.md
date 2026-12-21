@@ -38,3 +38,8 @@ O módulo complementar aprofunda as características e dimensões dos direitos h
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Fundamentos e caracteristicas dos direitos humanos eficacia e deveres estatais FCC|Roteiro de recuperação ativa, cartões de revisão e questões autorais 9 a 12 — revisão de 21/12/2026]].
 - Priorizar as distinções: universalidade × indivisibilidade; indivisibilidade × interdependência; respeitar × proteger × realizar; eficácia vertical × horizontal; obrigação imediata × realização progressiva.
+
+
+## DUDH, PIDCP, PIDESC e protocolos facultativos — 22/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC|Quadro comparativo dos instrumentos, mecanismos de monitoramento, situação do Brasil e 8 questões FCC comentadas]].
