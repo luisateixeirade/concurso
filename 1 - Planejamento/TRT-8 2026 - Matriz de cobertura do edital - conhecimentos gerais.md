@@ -132,3 +132,8 @@ Foi publicado material complementar, sem repetir a teoria geral do PLS, sobre os
 ### Atualização de execução — 20/12/2026: Justiça Carbono Zero
 
 **Cobertura: Alta — aprofundamento aplicado.** O módulo existente foi revisado com fluxo de validação editorial de dados ambientais, distinção entre meta, ação executada e resultado consolidado, e três questões autorais adicionais (nove no total). Confirmada no portal do CNJ a situação vigente da Resolução nº 594/2024. A notícia institucional do TRT-8 de 27/11/2026 confirma a revisão do PLS pela Portaria PRESI nº 999/2026 e divulga metas locais; o cumprimento dessas metas permanece **não comprovado nesta auditoria**, pois não foi localizado relatório oficial de desempenho nem o inteiro teor do anexo da Portaria.
+
+
+### Atualização de execução — 21/12/2026: revisão ativa de Direitos Humanos
+
+**Cobertura: Alta — revisão aplicada do módulo de fundamentos.** O material existente foi preservado e ampliado com roteiro de recuperação ativa, seis cartões de revisão e quatro questões autorais inéditas, com comentários individualizados de todas as alternativas. Foram conferidas referências institucionais do OHCHR sobre características e obrigações imediatas/progressivas e a orientação do STF no RE 201.819/RJ sobre eficácia horizontal. A revisão não encerra o eixo: permanecem as entregas específicas de DUDH, PIDCP, PIDESC, protocolos facultativos, sistema interamericano e controle de convencionalidade previstas para 22 a 24/12.
