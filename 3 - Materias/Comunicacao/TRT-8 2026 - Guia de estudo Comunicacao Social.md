@@ -148,7 +148,7 @@ Materiais da Transpetro, Câmara, Dataprev e outros concursos podem servir como 
 
 | Eixo do edital | Auditoria de materiais | Lacunas | Questões FCC | Revisão |
 |---|---|---|---|---|
-| Noções de Legislação e Sustentabilidade | Módulo atualizado em 19/12/2026: texto compilado, governança, periodicidade, indicadores, Res. 550/2024, 594/2024 e 641/2025, PLS local e 16 questões FCC comentadas | conferir Regimento Interno na versão do edital | 8 questões autorais | Em revisão |
+| Noções de Legislação e Sustentabilidade | Módulo atualizado em 19/12/2026: texto compilado, governança, periodicidade, indicadores, Res. 550/2024, 594/2024 e 641/2025, PLS local e 16 questões FCC comentadas | conferir Regimento Interno na versão do edital | 12 questões autorais | Revisão ativa concluída em 21/12; aprofundamentos de tratados e protocolos seguem no calendário |
 | Noções de Direitos Humanos | Módulo TRT-8 publicado, com PIDCP, PIDESC e protocolos facultativos | aprofundar jurisprudência de convencionalidade | 8 questões autorais | Em revisão |
 | Noções sobre Direitos das Pessoas com Deficiência | Módulo TRT-8 publicado, com LBI, leis específicas e Res. CSJT 386/2024, art. 6º | aprofundar acessibilidade digital/comunicacional e literalidade das normas | 8 questões autorais | Em revisão |
 | Direito Constitucional | Módulo TRT-8 de eficácia e controle + biblioteca-base selecionada no catálogo | Revisar remédios constitucionais, direitos sociais, nacionalidade, direitos políticos e competências federativas | 8 questões novas + questões da biblioteca | Em revisão |
