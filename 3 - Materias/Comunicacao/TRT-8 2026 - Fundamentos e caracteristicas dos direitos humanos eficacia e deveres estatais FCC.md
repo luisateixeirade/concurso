@@ -326,3 +326,114 @@ A respeito da universalidade dos direitos humanos e da diversidade cultural, é 
 - [OHCHR — Frequently Asked Questions on a Human Rights-Based Approach to Development Cooperation](https://www.ohchr.org/Documents/Publications/FAQen.pdf).
 
 **Nota de precisão:** a Constituição e os tratados são fontes normativas primárias. Os materiais do OHCHR e a jurisprudência do STF são referências institucionais de interpretação e compreensão. A classificação em dimensões e a distinção entre eficácia direta e indireta são construções doutrinárias; não devem ser apresentadas como se fossem expressões literais de um único dispositivo legal.
+
+
+
+## 10. Revisão ativa — 21/12/2026
+
+Esta seção foi criada para a revisão prevista no calendário. O objetivo não é reler passivamente o módulo, mas recuperar os conceitos sem consulta, identificar confusões e testar a aplicação em situações institucionais.
+
+### 10.1 Roteiro de recuperação ativa (25 minutos)
+
+1. **Sem consultar o texto — 5 minutos:** escreva uma definição própria para universalidade, indivisibilidade, interdependência e historicidade. Depois confira se não confundiu titularidade universal com unidade do conjunto de direitos.
+2. **Quadro de distinções — 5 minutos:** compare indivisibilidade/interdependência; eficácia vertical/horizontal; respeitar/proteger/realizar; obrigação imediata/realização progressiva.
+3. **Aplicação — 5 minutos:** diante de uma barreira de acessibilidade em serviço público, identifique quais direitos se relacionam e quais deveres estatais podem estar envolvidos.
+4. **Questões — 8 minutos:** resolva as quatro questões abaixo sem consultar o gabarito. Marque também o grau de certeza: alto, médio ou chute.
+5. **Correção — 2 minutos:** registre o erro por conceito, interpretação do enunciado ou desatenção. Refaça apenas os itens errados após intervalo.
+
+### 10.2 Cartões de recuperação
+
+| Pergunta | Resposta que deve ser recuperada |
+|---|---|
+| Universalidade e indivisibilidade são sinônimos? | Não. Universalidade diz respeito à titularidade de todas as pessoas; indivisibilidade afasta a hierarquia entre categorias de direitos. |
+| Interdependência significa identidade entre direitos? | Não. Significa que a fruição de um direito pode depender da proteção de outros. |
+| O dever de proteger alcança violações por particulares? | Sim. Pode exigir prevenção e resposta estatal, conforme o direito, o risco, as competências e as obrigações aplicáveis. |
+| Realização progressiva elimina deveres imediatos do PIDESC? | Não. Permanecem, entre outros, deveres de adotar medidas e de garantir o exercício sem discriminação. |
+| Eficácia horizontal torna toda empresa órgão público? | Não. Significa que direitos fundamentais também podem incidir nas relações privadas. |
+| Dimensões dos direitos humanos estabelecem hierarquia? | Não. São classificação didática; não indicam substituição nem superioridade de uma dimensão. |
+
+### 10.3 Questões inéditas de revisão — estilo FCC
+
+As questões abaixo são autorais, elaboradas para a revisão de 21/12/2026. Não são questões oficiais da FCC.
+
+**Questão 9**
+
+Em determinada unidade judiciária, a ausência de recursos de comunicação acessível impede que uma pessoa com deficiência acompanhe adequadamente informações sobre um serviço. A situação evidencia, de modo mais direto, que
+
+(A) a universalidade dos direitos humanos exige a eliminação de toda diferença entre as pessoas.  
+(B) a interdependência permite compreender que a fruição do acesso à Justiça e do direito à informação pode depender de medidas de acessibilidade.  
+(C) a indivisibilidade torna todos os direitos juridicamente idênticos.  
+(D) a historicidade autoriza afastar direitos reconhecidos em tratados quando houver dificuldade administrativa.  
+(E) a eficácia horizontal impede que o Poder Público adote medidas de acessibilidade.
+
+**Gabarito: B.**
+
+- **A — Incorreta.** Universalidade significa titularidade de todas as pessoas, não apagamento das diferenças nem tratamento uniforme que ignore necessidades específicas.
+- **B — Correta.** A acessibilidade pode ser condição concreta para o exercício do acesso à Justiça, da informação e da igualdade.
+- **C — Incorreta.** Indivisibilidade não significa identidade de conteúdo ou regime jurídico entre direitos.
+- **D — Incorreta.** Historicidade descreve desenvolvimento histórico; não autoriza descumprimento arbitrário de obrigações.
+- **E — Incorreta.** Eficácia horizontal trata da incidência nas relações privadas e não afasta deveres do Estado.
+
+**Questão 10**
+
+Uma autoridade pública deixa de adotar providências diante de risco conhecido de discriminação praticada por empresa contratada, embora disponha de competência e instrumentos legais para agir. A omissão pode relacionar-se, em tese, ao dever estatal de
+
+(A) proteger, que envolve medidas razoáveis para prevenir violações por terceiros e responder a elas.  
+(B) respeitar, exclusivamente, porque todo ato de particular é imputado diretamente ao Estado.  
+(C) realizar, apenas, pois o dever de proteção não alcança relações privadas.  
+(D) neutralidade, que proíbe o Estado de interferir em qualquer relação entre particulares.  
+(E) progressividade, que autoriza aguardar indefinidamente a solução espontânea do problema.
+
+**Gabarito: A.**
+
+- **A — Correta.** O dever de proteger abrange medidas estatais de prevenção e resposta a violações por terceiros, consideradas as competências e circunstâncias.
+- **B — Incorreta.** O dever de respeitar exige abstenção estatal de violar direitos; não torna automaticamente imputável ao Estado todo ato privado.
+- **C — Incorreta.** O dever de proteção pode alcançar violações praticadas por particulares.
+- **D — Incorreta.** Não existe neutralidade que autorize omissão diante de dever legal de proteção.
+- **E — Incorreta.** A realização progressiva não autoriza inércia indefinida nem elimina obrigações imediatas.
+
+**Questão 11**
+
+À luz do art. 2º, § 1º, do PIDESC e da interpretação do Comitê de Direitos Econômicos, Sociais e Culturais, a realização progressiva dos direitos previstos no Pacto
+
+(A) afasta a obrigação de adotar medidas concretas enquanto não houver disponibilidade integral de recursos.  
+(B) permite discriminação temporária na implementação de políticas sociais.  
+(C) convive com obrigações de efeito imediato, entre elas a garantia de exercício dos direitos sem discriminação.  
+(D) transforma os direitos econômicos, sociais e culturais em recomendações sem força jurídica.  
+(E) impede o controle judicial de qualquer medida estatal relacionada a direitos sociais.
+
+**Gabarito: C.**
+
+- **A — Incorreta.** O Pacto exige medidas deliberadas, concretas e orientadas à realização dos direitos, com o máximo de recursos disponíveis.
+- **B — Incorreta.** A não discriminação é obrigação imediata.
+- **C — Correta.** Progressividade não elimina deveres imediatos, como a adoção de medidas e a não discriminação.
+- **D — Incorreta.** O PIDESC é tratado vinculante para os Estados Partes.
+- **E — Incorreta.** A progressividade não cria imunidade geral ao controle jurídico das ações e omissões estatais.
+
+**Questão 12**
+
+No julgamento de conflito entre associação privada e um de seus integrantes, a invocação da autonomia privada
+
+(A) afasta necessariamente a aplicação dos direitos fundamentais.  
+(B) prevalece em qualquer circunstância, por decorrer da liberdade de associação.  
+(C) não impede a incidência dos direitos fundamentais, que podem limitar o exercício da autonomia privada.  
+(D) transforma a associação em pessoa jurídica de direito público.  
+(E) impede o Poder Judiciário de examinar a controvérsia.
+
+**Gabarito: C.**
+
+- **A — Incorreta.** O STF reconhece a incidência dos direitos fundamentais nas relações privadas.
+- **B — Incorreta.** A autonomia privada não é absoluta e deve respeitar direitos fundamentais.
+- **C — Correta.** É a orientação afirmada pelo STF, entre outros precedentes, no RE 201.819/RJ.
+- **D — Incorreta.** A incidência de direitos fundamentais não altera a natureza jurídica da associação.
+- **E — Incorreta.** O Judiciário pode examinar a controvérsia e ponderar os direitos envolvidos.
+
+### 10.4 Fontes de conferência para esta revisão
+
+- [OHCHR — What are Human Rights?](https://bangkok.ohchr.org/what-are-human-rights): universalidade, inalienabilidade, indivisibilidade e interdependência.
+- [OHCHR — Human Rights Indicators](https://www.ohchr.org/Documents/Publications/Human_rights_indicators_en.pdf): características dos direitos humanos e distinção entre obrigações imediatas e progressivas.
+- [Comitê DESC — Comentário Geral nº 3](https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=Qt4oCT%2FKEZOJcKU6mEBofty6gTl%2B49szF3vPCQJhnKZevAbxjQTfB%2BZDrzCC8S3y7jCovmkMgqOPXuXXt9m%2FkA%3D%3D): natureza das obrigações dos Estados Partes.
+- [STF — RE 201.819/RJ e eficácia horizontal dos direitos fundamentais](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=5&abrirBase=CF): incidência dos direitos fundamentais nas relações privadas.
+- [PIDESC — texto oficial, art. 2º](https://2covenants.ohchr.org/About-ICESCR.html).
+
+**Registro de estudo:** anotar em caderno próprio os números das questões erradas, a distinção conceitual que causou o erro e a data da segunda tentativa. O número de acertos deste conjunto não deve ser tratado como medida global de domínio do edital.
