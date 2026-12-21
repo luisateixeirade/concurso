@@ -182,3 +182,10 @@ O repositório já possui materiais gerais de Comunicação Social. Eles poderã
 | Ética e legislação profissional | [ ] | [ ] | [ ] | [ ] |
 | Inteligência artificial na comunicação | [ ] | [ ] | [ ] | [ ] |
 | Redação discursiva | [ ] | [ ] | [ ] | [ ] |
+
+
+## Atualização de convocação — 21/12/2026
+
+A notícia oficial do TRT-8 publicada em 17/12/2026 informa que o **Edital de Convocação nº 004/2026** foi publicado em 10/12/2026. Para os cargos de Analista Judiciário, as provas objetiva e discursiva estão confirmadas para 17/01/2027, no período da manhã, com abertura dos portões às 8h e fechamento às 8h30, e duração total de 4h30. A notícia informa os locais de aplicação em Belém, Santarém, Marabá e Macapá. O edital de convocação individual e as instruções da FCC prevalecem para endereço, sala e demais orientações específicas.
+
+Fonte oficial: [TRT-8 — Mais de 59 mil candidatos estão inscritos no concurso (17/12/2026)](https://intranet.trt8.jus.br/index.php/noticias/2026/mais-de-59-mil-candidatos-estao-inscritos-no-concurso-publico-da-justica-do-trabalho).
