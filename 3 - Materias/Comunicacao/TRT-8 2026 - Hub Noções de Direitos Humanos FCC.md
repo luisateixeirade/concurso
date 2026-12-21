@@ -16,7 +16,7 @@ Trilha do bloco de **Conhecimentos Gerais** para o cargo 07 — Analista Judici�
 ## Material de estudo
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria, tratados internacionais, controle de convencionalidade e questões FCC comentadas]].
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Fundamentos e caracteristicas dos direitos humanos eficacia e deveres estatais FCC|Fundamentos, características, dimensões, eficácia vertical e horizontal e deveres estatais — 8 questões FCC comentadas]]
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Fundamentos e caracteristicas dos direitos humanos eficacia e deveres estatais FCC|Fundamentos, características, dimensões, eficácia vertical e horizontal e deveres estatais — 12 questões FCC comentadas]]
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
 
 ## Conteúdo programático
