@@ -153,7 +153,7 @@ O Protocolo Facultativo ao PIDESC, adotado em 2008 e em vigor internacional desd
 
 A existência do Protocolo não significa que todo Estado Parte do PIDESC esteja automaticamente sujeito a esses procedimentos. É necessária vinculação específica ao Protocolo.
 
-**Situação do Brasil:** na consulta à Coleção de Tratados da ONU em 21/12/2026, o Brasil consta como Parte do PIDESC, mas não aparece como Estado Parte do Protocolo Facultativo ao PIDESC. Não atribua ao Brasil, portanto, sujeição aos procedimentos desse Protocolo sem atualização oficial posterior. O Pacto continua vinculante para o Brasil por força do Decreto nº 591/1992.
+**Situação do Brasil:** na consulta realizada em 21/12/2026 à Coleção de Tratados da ONU, o Brasil consta como Parte do PIDESC, mas não aparece na lista de Estados Partes do Protocolo Facultativo ao PIDESC. A página do depositário consultada indicava situação atualizada em 17/12/2026. Não atribua ao Brasil, portanto, sujeição aos procedimentos desse Protocolo sem atualização oficial posterior. O PIDESC continua vinculante para o Brasil por força do Decreto nº 591/1992.
 
 ## 8. Mecanismos de monitoramento: comparação
 
@@ -379,4 +379,4 @@ Resolva as oito questões sem consultar o texto. Para cada erro, registre:
 - [Comitê de Direitos Humanos — documentos e observações gerais](https://www.ohchr.org/en/treaty-bodies/ccpr).
 - [Comitê de Direitos Econômicos, Sociais e Culturais — documentos e observações gerais](https://www.ohchr.org/en/treaty-bodies/cescr).
 
-**Data de conferência do status dos tratados:** 21/12/2026. Como a participação em protocolos pode mudar, confira novamente a Coleção de Tratados da ONU antes da prova.
+**Data da consulta às fontes:** 21/12/2026. Para o Protocolo Facultativo ao PIDESC, a página da Coleção de Tratados da ONU informava status em 17/12/2026. Como a participação em protocolos pode mudar, confira novamente a Coleção de Tratados da ONU antes da prova.
