@@ -26,6 +26,10 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 - Prova discursiva: redação.
 - Duração total: 4h30.
 
+## Direitos Humanos — DUDH, PIDCP e PIDESC
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC|DUDH, PIDCP, PIDESC e protocolos facultativos — quadro comparativo e 8 questões FCC comentadas]].
+
 ## Aprofundamento — Justiça Carbono Zero
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Justiça Carbono Zero escopos e comunicação institucional FCC|Justiça Carbono Zero: escopos, Plano de Descarbonização e comunicação institucional — 6 questões FCC comentadas]].
