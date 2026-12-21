@@ -137,3 +137,8 @@ Foi publicado material complementar, sem repetir a teoria geral do PLS, sobre os
 ### Atualização de execução — 21/12/2026: revisão ativa de Direitos Humanos
 
 **Cobertura: Alta — revisão aplicada do módulo de fundamentos.** O material existente foi preservado e ampliado com roteiro de recuperação ativa, seis cartões de revisão e quatro questões autorais inéditas, com comentários individualizados de todas as alternativas. Foram conferidas referências institucionais do OHCHR sobre características e obrigações imediatas/progressivas e a orientação do STF no RE 201.819/RJ sobre eficácia horizontal. A revisão não encerra o eixo: permanecem as entregas específicas de DUDH, PIDCP, PIDESC, protocolos facultativos, sistema interamericano e controle de convencionalidade previstas para 22 a 24/12.
+
+
+### Atualização de execução — 21/12/2026: DUDH, PIDCP, PIDESC e protocolos facultativos
+
+**Cobertura: Alta — módulo comparativo publicado antecipadamente para a entrega de 22/12.** Novo material autônomo diferencia a natureza da DUDH e dos dois Pactos, compara direitos protegidos, deveres e mecanismos de monitoramento e examina o Primeiro e o Segundo Protocolos Facultativos ao PIDCP e o Protocolo Facultativo ao PIDESC. Inclui oito questões autorais com justificativas de todas as alternativas. O status de participação do Brasil foi conferido na Coleção de Tratados da ONU em 21/12/2026; a situação do Protocolo Facultativo ao PIDESC foi descrita sem atribuir ao Brasil vinculação que a fonte depositária não registra.
