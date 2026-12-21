@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-18
+updated: 2026-12-21
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -196,4 +196,4 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 
 | Data prevista | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
-| 22/12/2026 | DUDH, PIDCP, PIDESC e protocolos facultativos: natureza jurídica, direitos protegidos, obrigações, derrogações, mecanismos de monitoramento e situação do Brasil; oito questões autorais comentadas | `3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC.md`; guia; Hub Noções de Direitos Humanos; matriz; catálogo JSON | `fe9923f247c036329a25ee2f544c2cbaa22ace4e` no módulo; commits de integração sequenciais | Fontes oficiais brasileiras e Coleção de Tratados da ONU consultadas em 21/12/2026. JSON e articleId/aliases serão validados após integração; confirmar Actions e Pages separadamente. |
+| 22/12/2026 | DUDH, PIDCP, PIDESC e protocolos facultativos: natureza jurídica, direitos protegidos, obrigações, derrogações, mecanismos de monitoramento e situação do Brasil; oito questões autorais comentadas | `3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC.md`; guia; Hub Noções de Direitos Humanos; matriz; catálogo JSON | `fe9923f247c036329a25ee2f544c2cbaa22ace4e` no módulo; commits de integração sequenciais | Fontes oficiais brasileiras e Coleção de Tratados da ONU consultadas em 21/12/2026. JSON válido; `articleId` único no arquivo e no catálogo; `articleAliases` corresponde ao caminho; oito questões identificadas; links presentes no guia e no hub; matriz atualizada. Confirmar Actions e Pages separadamente. |
