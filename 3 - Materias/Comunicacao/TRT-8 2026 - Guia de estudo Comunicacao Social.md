@@ -185,3 +185,9 @@ O módulo [[3 - Materias/Comunicacao/TRT-8 2026 - Justiça Carbono Zero escopos 
 ### 20/12/2026 — Aprofundamento de Direitos Humanos
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Fundamentos e caracteristicas dos direitos humanos eficacia e deveres estatais FCC|Fundamentos, características, dimensões, eficácia vertical e horizontal e deveres estatais — 8 questões FCC comentadas]]. O módulo aprofunda universalidade, indivisibilidade, interdependência, historicidade, dimensões, deveres de respeitar/proteger/realizar e incidência dos direitos fundamentais nas relações públicas e privadas.
+
+
+
+### 21/12/2026 — Revisão ativa de fundamentos de Direitos Humanos
+
+Foi executada a revisão prevista no calendário sobre o módulo de fundamentos, características, eficácia vertical e horizontal e deveres estatais. O material recebeu roteiro de recuperação ativa de 25 minutos, seis cartões de revisão e quatro questões autorais inéditas (questões 9 a 12), com comentários de todas as alternativas. Fontes de conferência: OHCHR, Comentário Geral nº 3 do Comitê DESC e STF, RE 201.819/RJ. A revisão não substitui o estudo dos tratados e protocolos previstos no Anexo II, que seguem nas entregas de 22 a 24/12.
