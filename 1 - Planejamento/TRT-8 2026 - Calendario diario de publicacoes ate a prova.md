@@ -182,3 +182,11 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 20/12/2026 | Fundamentos, características, dimensões, eficácia vertical e horizontal e deveres estatais em Direitos Humanos; quadro comparativo, exemplos aplicados à Justiça do Trabalho e 8 questões autorais com comentários de todas as alternativas | Novo módulo; guia; hub geral; hub de Direitos Humanos; módulo-base de Direitos Humanos; catálogo JSON | `12eef0965fb53ef8af3016c8aac4d548e1a7ab44` no novo módulo; commits de integração registrados no histórico | Produção antecipada para 21/12. Conferir JSON, IDs/aliases, links e Actions; manter status do Pages separado do commit. |
+
+
+
+### Registro de execução — 21/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 21/12/2026 | Revisão ativa de fundamentos de Direitos Humanos: roteiro de recuperação ativa, seis cartões de revisão e quatro questões autorais inéditas (questões 9 a 12), com comentários de todas as alternativas | Módulo Fundamentos e características dos Direitos Humanos; guia; Hub Noções de Direitos Humanos; matriz; calendário. O catálogo já continha o articleId e não exigiu nova entrada. | Commits sequenciais registrados no histórico da branch main | Conferidas referências OHCHR sobre universalidade, indivisibilidade, interdependência e obrigações imediatas/progressivas; Comentário Geral nº 3 do Comitê DESC; STF, RE 201.819/RJ. articleId/articleAliases preservados. Pendente: validação final dos links relativos e confirmação da publicação pública do Pages após os workflows. |
