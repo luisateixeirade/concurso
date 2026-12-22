@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Analista Judiciário — Comunicação Social"
 type: "edital-referencia"
 status: "edital_publicado"
 created: 2026-12-14
-updated: 2026-12-15
+updated: 2026-12-22
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -38,6 +38,11 @@ O edital original e suas retificações prevalecem sobre este resumo. Conferir a
 - Aplicação prevista para 17/01/2027, no período da manhã para Analista Judiciário.
 
 **Atenção:** para o código 07, a prova discursiva é redação, não estudo de caso. O estudo de caso é previsto para outros cargos indicados no edital.
+
+**Atualização da convocação — conferência em 22/12/2026:** o TRT-8 informou em notícia oficial publicada em 17/12/2026 que o Edital de Convocação nº 004/2026 foi publicado em 10/12/2026. Para Analistas, a prova será realizada em 17/01/2027, pela manhã, com abertura dos portões às 8h, fechamento às 8h30 e duração de 4h30. A notícia informa aplicação em Belém/PA, Marabá/PA, Santarém/PA e Macapá/AP. O local individual de prova deve ser conferido no cartão/convocação disponibilizado pela FCC; não se deve inferir a cidade da candidata a partir desta síntese.
+
+- [Notícia oficial do TRT-8, publicada em 17/12/2026 — convocação e horários](https://intranet.trt8.jus.br/noticias/2026/mais-de-59-mil-candidatos-estao-inscritos-no-concurso-publico-da-justica-do-trabalho).
+- [Retificação oficial do edital, publicada em 19/10/2026](https://intranet.trt8.jus.br/noticias/2026/concurso-do-trt-8-tem-edital-retificado-entenda-o-que-muda-para-os-candidatos).
 
 ## Atribuições do cargo — síntese do Anexo I
 
