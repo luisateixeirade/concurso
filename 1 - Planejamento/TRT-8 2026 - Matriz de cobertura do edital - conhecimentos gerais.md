@@ -147,3 +147,8 @@ Foi publicado material complementar, sem repetir a teoria geral do PLS, sobre os
 ### Atualização de execução — 22/12/2026: DUDH, PIDCP, PIDESC e protocolos facultativos
 
 **Cobertura: Alta — revisão de literalidade e status depositário conferidos.** O módulo já publicado foi revisado sem duplicar teoria nem questões: acrescentados seis cartões de recuperação e esclarecimento da reserva brasileira ao art. 2º do Segundo Protocolo Facultativo ao PIDCP, incluindo a objeção registrada pela Finlândia. A Coleção de Tratados da ONU, consultada em 22/12/2026, confirma que o Brasil não consta como Parte do Protocolo Facultativo ao PIDESC. Mantêm-se oito questões autorais. Fontes brasileiras: Decretos nº 591/1992, 592/1992 e 11.777/2023; fonte depositária: Coleção de Tratados da ONU.
+
+
+### Atualização da revisão — 22/12/2026
+
+O caderno [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDESC 22-12 FCC|Revisão ativa DUDH/PIDCP/PIDESC]] foi acrescentado como instrumento de recuperação ativa, sem alterar a classificação de cobertura substantiva dos tratados. Contém dez cartões de memória e oito questões inéditas. A consulta depositária atualizou o registro de participação do Brasil: dois Protocolos Facultativos ao PIDCP (com reserva brasileira ao art. 2º do Segundo Protocolo e objeção da Finlândia); ausência do Brasil como Parte do Protocolo Facultativo ao PIDESC em 22/12/2026.
