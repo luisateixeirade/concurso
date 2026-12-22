@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-21
+updated: 2026-12-22
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -197,3 +197,10 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | Data prevista | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 22/12/2026 | DUDH, PIDCP, PIDESC e protocolos facultativos: natureza jurídica, direitos protegidos, obrigações, derrogações, mecanismos de monitoramento e situação do Brasil; oito questões autorais comentadas | `3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC.md`; guia; Hub Noções de Direitos Humanos; matriz; catálogo JSON | `24472166a1deae70d0a79d3ec2754b75a831187a` no módulo após precisão da data de referência do depositário; commits de integração sequenciais | Fontes oficiais brasileiras e Coleção de Tratados da ONU consultadas em 21/12/2026. JSON válido; `articleId` único no arquivo e no catálogo; `articleAliases` corresponde ao caminho; oito questões identificadas; links presentes no guia e no hub; matriz atualizada. O edital de referência também recebeu nota sobre o Edital de Convocação nº 004/2026 e os horários informados pelo TRT-8 em 17/12. Confirmar Actions e Pages separadamente. |
+
+
+### Registro de execução — 22/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 22/12/2026 | Revisão de literalidade e recuperação ativa de DUDH, PIDCP, PIDESC e protocolos facultativos; seis cartões de recuperação e conferência da situação depositária do Brasil | Módulo DUDH/PIDCP/PIDESC; guia de estudo; Hub Noções de Direitos Humanos; matriz de cobertura. O catálogo já continha o articleId e não exigiu alteração. | Commits sequenciais registrados no histórico da branch main. | Confirmados na Coleção de Tratados da ONU: adesão brasileira aos dois Protocolos Facultativos ao PIDCP em 25/09/2009; reserva brasileira ao art. 2º do Segundo Protocolo e objeção da Finlândia; Brasil não consta como Parte do Protocolo Facultativo ao PIDESC no status de 22/12/2026. Decreto nº 11.777/2023 e Decretos nº 591/1992 e 592/1992 conferidos no Planalto. articleId e articleAliases preservados; total de oito questões mantido; catálogo sem duplicação. Conferir Actions e a abertura pública do Pages após o commit final. |
