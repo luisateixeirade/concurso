@@ -5,7 +5,7 @@ title: "TRT-8 2026 — DUDH, PIDCP, PIDESC e protocolos facultativos"
 type: "article"
 status: "ativo"
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-22
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -380,3 +380,38 @@ Resolva as oito questões sem consultar o texto. Para cada erro, registre:
 - [Comitê de Direitos Econômicos, Sociais e Culturais — documentos e observações gerais](https://www.ohchr.org/en/treaty-bodies/cescr).
 
 **Data da consulta às fontes:** 21/12/2026. Para o Protocolo Facultativo ao PIDESC, a página da Coleção de Tratados da ONU informava status em 17/12/2026. Como a participação em protocolos pode mudar, confira novamente a Coleção de Tratados da ONU antes da prova.
+
+
+## Revisão de literalidade e recuperação ativa — 22/12/2026
+
+Esta revisão não substitui o estudo integral nem acrescenta questões ao total de oito já existente. Seu objetivo é testar a recuperação sem consulta e corrigir a leitura de pontos em que a nomenclatura dos instrumentos costuma induzir erro.
+
+### Cartões de recuperação (tente responder antes de ler a resposta)
+
+1. **A DUDH é tratado?** Não. É declaração adotada pela Assembleia Geral da ONU em 1948. Não depende de ratificação; sua relevância jurídica inclui função interpretativa e a possível expressão de normas costumeiras, que deve ser avaliada norma a norma.
+2. **O PIDCP permite derrogação em emergência?** O art. 4º admite medidas estritamente exigidas por emergência pública que ameace a existência da nação, oficialmente proclamada, com comunicação internacional e respeito às demais condições. Os direitos enumerados no art. 4º, § 2º, não podem ser objeto dessa derrogação.
+3. **O Primeiro Protocolo Facultativo ao PIDCP faz o quê?** Permite comunicações individuais ao Comitê de Direitos Humanos contra Estado que seja parte tanto do PIDCP quanto do Protocolo, observados os requisitos de admissibilidade.
+4. **O Segundo Protocolo Facultativo ao PIDCP faz o quê?** Estabelece o compromisso de abolir a pena de morte, com a reserva estrita prevista no art. 2º para crime militar de gravidade extrema cometido em tempo de guerra.
+5. **O PIDESC torna todos os direitos imediatamente realizáveis em sua plenitude?** Não. O art. 2º, § 1º, prevê realização progressiva até o máximo dos recursos disponíveis, mas há deveres imediatos, especialmente adotar medidas e assegurar o exercício sem discriminação.
+6. **O Brasil é parte do Protocolo Facultativo ao PIDESC?** Não constava como Parte na Coleção de Tratados da ONU consultada em 22/12/2026. O Brasil é Parte do PIDESC; isso não significa adesão automática ao Protocolo Facultativo.
+
+### Auditoria de status dos tratados — consulta em 22/12/2026
+
+| Instrumento | Situação confirmada na fonte depositária | Consequência para a revisão |
+|---|---|---|
+| Primeiro Protocolo Facultativo ao PIDCP | A Coleção de Tratados registra a adesão do Brasil em 25/09/2009. | O mecanismo de comunicações individuais pode ser estudado em relação ao Brasil, respeitados os requisitos do Protocolo. |
+| Segundo Protocolo Facultativo ao PIDCP | A Coleção de Tratados registra a adesão do Brasil em 25/09/2009. | O Decreto nº 11.777/2023 promulga o instrumento com reserva ao art. 2º. A Coleção registra a reserva brasileira e também a objeção da Finlândia; não simplificar a controvérsia como se a reserva tivesse efeito incontroverso perante todos os Estados. |
+| Protocolo Facultativo ao PIDESC | Status da ONU em 22/12/2026: 31 Estados Partes; o Brasil não aparece na lista de participantes. | Não atribuir ao Comitê DESC competência para receber comunicação individual contra o Brasil com fundamento nesse Protocolo. O PIDESC permanece vinculante para o Brasil pelo Decreto nº 591/1992. |
+
+**Precisão sobre a reserva brasileira ao Segundo Protocolo:** o Decreto nº 11.777/2023 promulga o Segundo Protocolo com reserva ao art. 2º, nos limites ali previstos. A Coleção de Tratados da ONU registra a objeção da Finlândia, que questiona o atendimento aos requisitos do art. 2º, § 2º. Em prova, diferencie: (i) o teor da reserva formulada pelo Brasil; (ii) o registro depositário da objeção; e (iii) o alcance jurídico da objeção nas relações entre os Estados. Não transforme a reserva em autorização geral de pena de morte.
+
+### Fontes oficiais atualizadas
+
+- [Coleção de Tratados da ONU — Primeiro Protocolo Facultativo ao PIDCP](https://treaties.un.org/Pages/ViewDetails.aspx?chapter=4&clang=_en&mtdsg_no=IV-5&src=TREATY) — adesão brasileira em 25/09/2009; situação consultada em 20/12/2026.
+- [Coleção de Tratados da ONU — Segundo Protocolo Facultativo ao PIDCP](https://treaties.un.org/Pages/ViewDetails.aspx?chapter=+4&clang=_en&mtdsg_no=IV-12&src=TREATY) — adesão brasileira e reserva ao art. 2º; objeção da Finlândia; situação consultada em 20/12/2026.
+- [Coleção de Tratados da ONU — Protocolo Facultativo ao PIDESC](https://treaties.un.org/Pages/ShowMTDSGDetails.aspx?chapter=4&lang=en&mtdsg_no=IV-3-a&src=UNTSONLINE) — status em 22/12/2026, sem registro do Brasil como Parte.
+- [Decreto nº 11.777/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11777.htm) — promulgação dos dois Protocolos Facultativos ao PIDCP e reserva ao art. 2º do Segundo Protocolo.
+- [Decreto nº 592/1992](https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0592.htm) — PIDCP.
+- [Decreto nº 591/1992](https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0591.htm) — PIDESC.
+
+**Data de conferência desta revisão:** 22/12/2026. O status de participação em tratados pode mudar; a Coleção de Tratados da ONU é a referência depositária para nova conferência antes da prova.
