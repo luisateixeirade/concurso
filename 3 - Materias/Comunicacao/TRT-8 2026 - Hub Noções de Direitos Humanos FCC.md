@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções de Direitos Humanos"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-22
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -43,3 +43,8 @@ O módulo complementar aprofunda as características e dimensões dos direitos h
 ## DUDH, PIDCP, PIDESC e protocolos facultativos — 22/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC|Quadro comparativo dos instrumentos, mecanismos de monitoramento, situação do Brasil e 8 questões FCC comentadas]].
+
+
+## Revisão de literalidade — 22/12/2026
+
+O módulo comparativo recebeu seis cartões de recuperação e conferência atualizada dos status depositários dos Protocolos Facultativos. Atenção especial: o Brasil é Parte dos dois Protocolos Facultativos ao PIDCP; no Segundo, há reserva ao art. 2º e objeção da Finlândia. O Brasil não consta como Parte do Protocolo Facultativo ao PIDESC na consulta à ONU de 22/12/2026. O módulo mantém oito questões autorais, sem duplicação.
