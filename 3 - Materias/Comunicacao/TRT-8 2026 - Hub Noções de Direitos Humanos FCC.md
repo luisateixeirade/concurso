@@ -48,3 +48,8 @@ O módulo complementar aprofunda as características e dimensões dos direitos h
 ## Revisão de literalidade — 22/12/2026
 
 O módulo comparativo recebeu seis cartões de recuperação e conferência atualizada dos status depositários dos Protocolos Facultativos. Atenção especial: o Brasil é Parte dos dois Protocolos Facultativos ao PIDCP; no Segundo, há reserva ao art. 2º e objeção da Finlândia. O Brasil não consta como Parte do Protocolo Facultativo ao PIDESC na consulta à ONU de 22/12/2026. O módulo mantém oito questões autorais, sem duplicação.
+
+
+## Revisão ativa e questões inéditas — 22/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDESC 22-12 FCC|Caderno de recuperação ativa: 10 cartões, distinções de literalidade e 8 questões novas com justificativas de todas as alternativas]].
