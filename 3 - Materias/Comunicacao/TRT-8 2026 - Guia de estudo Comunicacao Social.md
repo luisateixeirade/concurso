@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Comunicação Social: guia de estudo"
 type: "hub"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-18
+updated: 2026-12-22
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -28,7 +28,7 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 
 ## Direitos Humanos — DUDH, PIDCP e PIDESC
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC|DUDH, PIDCP, PIDESC e protocolos facultativos — quadro comparativo e 8 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC|DUDH, PIDCP, PIDESC e protocolos facultativos — quadro comparativo, 8 questões FCC e revisão de literalidade de 22/12]].
 
 ## Aprofundamento — Justiça Carbono Zero
 
@@ -195,3 +195,8 @@ O módulo [[3 - Materias/Comunicacao/TRT-8 2026 - Justiça Carbono Zero escopos 
 ### 21/12/2026 — Revisão ativa de fundamentos de Direitos Humanos
 
 Foi executada a revisão prevista no calendário sobre o módulo de fundamentos, características, eficácia vertical e horizontal e deveres estatais. O material recebeu roteiro de recuperação ativa de 25 minutos, seis cartões de revisão e quatro questões autorais inéditas (questões 9 a 12), com comentários de todas as alternativas. Fontes de conferência: OHCHR, Comentário Geral nº 3 do Comitê DESC e STF, RE 201.819/RJ. A revisão não substitui o estudo dos tratados e protocolos previstos no Anexo II, que seguem nas entregas de 22 a 24/12.
+
+
+### Revisão de literalidade — Direitos Humanos (22/12/2026)
+
+O módulo DUDH/PIDCP/PIDESC foi conferido novamente com a Coleção de Tratados da ONU e os decretos brasileiros. Foram acrescentados seis cartões de recuperação e uma nota técnica sobre a reserva brasileira ao art. 2º do Segundo Protocolo Facultativo ao PIDCP, incluindo a objeção registrada pela Finlândia. A consulta de 22/12/2026 confirma que o Brasil não consta como Parte do Protocolo Facultativo ao PIDESC. O total de questões do módulo permanece oito.
