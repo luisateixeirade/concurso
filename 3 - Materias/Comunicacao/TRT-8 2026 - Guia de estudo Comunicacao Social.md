@@ -28,6 +28,10 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 
 ## Direitos Humanos — DUDH, PIDCP e PIDESC
 
+## Revisão ativa — 22/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDESC 22-12 FCC|Caderno de revisão ativa: 10 cartões de memória, distinções de literalidade e 8 questões inéditas comentadas]]. O caderno complementa o módulo principal sem repetir as oito questões anteriores.
+
 - [[3 - Materias/Comunicacao/TRT-8 2026 - DUDH PIDCP PIDESC e protocolos facultativos FCC|DUDH, PIDCP, PIDESC e protocolos facultativos — quadro comparativo, 8 questões FCC e revisão de literalidade de 22/12]].
 
 ## Aprofundamento — Justiça Carbono Zero
