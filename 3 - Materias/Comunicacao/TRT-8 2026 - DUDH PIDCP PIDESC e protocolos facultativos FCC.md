@@ -415,3 +415,8 @@ Esta revisão não substitui o estudo integral nem acrescenta questões ao total
 - [Decreto nº 591/1992](https://www.planalto.gov.br/ccivil_03/decreto/1990-1994/d0591.htm) — PIDESC.
 
 **Data de conferência desta revisão:** 22/12/2026. O status de participação em tratados pode mudar; a Coleção de Tratados da ONU é a referência depositária para nova conferência antes da prova.
+
+
+## Caderno complementar de recuperação ativa — 22/12/2026
+
+Para revisar sem repetir a exposição teórica, consulte [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDESC 22-12 FCC|o caderno de revisão ativa, com dez cartões de memória e oito questões novas comentadas]].
