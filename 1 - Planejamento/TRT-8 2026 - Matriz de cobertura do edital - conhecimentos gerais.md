@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-18
+updated: 2026-12-22
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -142,3 +142,8 @@ Foi publicado material complementar, sem repetir a teoria geral do PLS, sobre os
 ### Atualização de execução — 21/12/2026: DUDH, PIDCP, PIDESC e protocolos facultativos
 
 **Cobertura: Alta — módulo comparativo publicado antecipadamente para a entrega de 22/12.** Novo material autônomo diferencia a natureza da DUDH e dos dois Pactos, compara direitos protegidos, deveres e mecanismos de monitoramento e examina o Primeiro e o Segundo Protocolos Facultativos ao PIDCP e o Protocolo Facultativo ao PIDESC. Inclui oito questões autorais com justificativas de todas as alternativas. O status de participação do Brasil foi conferido na Coleção de Tratados da ONU em 21/12/2026; a situação do Protocolo Facultativo ao PIDESC foi descrita sem atribuir ao Brasil vinculação que a fonte depositária não registra.
+
+
+### Atualização de execução — 22/12/2026: DUDH, PIDCP, PIDESC e protocolos facultativos
+
+**Cobertura: Alta — revisão de literalidade e status depositário conferidos.** O módulo já publicado foi revisado sem duplicar teoria nem questões: acrescentados seis cartões de recuperação e esclarecimento da reserva brasileira ao art. 2º do Segundo Protocolo Facultativo ao PIDCP, incluindo a objeção registrada pela Finlândia. A Coleção de Tratados da ONU, consultada em 22/12/2026, confirma que o Brasil não consta como Parte do Protocolo Facultativo ao PIDESC. Mantêm-se oito questões autorais. Fontes brasileiras: Decretos nº 591/1992, 592/1992 e 11.777/2023; fonte depositária: Coleção de Tratados da ONU.
