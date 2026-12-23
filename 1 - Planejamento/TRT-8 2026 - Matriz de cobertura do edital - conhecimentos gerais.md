@@ -152,3 +152,10 @@ Foi publicado material complementar, sem repetir a teoria geral do PLS, sobre os
 ### Atualização da revisão — 22/12/2026
 
 O caderno [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDESC 22-12 FCC|Revisão ativa DUDH/PIDCP/PIDESC]] foi acrescentado como instrumento de recuperação ativa, sem alterar a classificação de cobertura substantiva dos tratados. Contém dez cartões de memória e oito questões inéditas. A consulta depositária atualizou o registro de participação do Brasil: dois Protocolos Facultativos ao PIDCP (com reserva brasileira ao art. 2º do Segundo Protocolo e objeção da Finlândia); ausência do Brasil como Parte do Protocolo Facultativo ao PIDESC em 22/12/2026.
+
+
+## Atualização de cobertura — 23/12/2026 — Sistema Interamericano
+
+| Subitem do Anexo II | Material integrado | Cobertura | Próxima ação |
+|---|---|---|---|
+| Sistema Interamericano de Direitos Humanos: OEA, CIDH, Corte IDH, admissibilidade, competências e efeitos das decisões | `3 - Materias/Comunicacao/TRT-8 2026 - Sistema Interamericano de Direitos Humanos CIDH e Corte IDH FCC.md` | **Alta — módulo específico e oito questões autorais comentadas** | Revisar arts. 33 a 69 da Convenção Americana e resolver questões sem consulta; aprofundar controle de convencionalidade na entrega de 24/12. |
