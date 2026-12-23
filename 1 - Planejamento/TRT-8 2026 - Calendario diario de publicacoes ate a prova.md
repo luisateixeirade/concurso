@@ -209,3 +209,10 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 ### Complemento da execução — 22/12/2026
 
 Foi criado um caderno autônomo de recuperação ativa, complementar ao módulo comparativo já existente: [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDESC 22-12 FCC|Revisão ativa DUDH, PIDCP e PIDESC — dez cartões e oito questões inéditas]]. 10 cartões de memória, quadro de distinções que costumam gerar confusão e oito questões autorais inéditas de cinco alternativas, com comentários individuais. O novo artigo foi integrado ao guia, ao Hub Noções de Direitos Humanos e ao catálogo JSON. A revisão mantém a nomenclatura técnica dos instrumentos e não substitui DUDH, PIDCP, PIDESC ou Protocolos por paráfrases. A situação do Brasil foi conferida na Coleção de Tratados da ONU em 22/12/2026, com referência explícita à reserva do art. 2º do Segundo Protocolo Facultativo ao PIDCP e à objeção da Finlândia. 
+
+
+### Registro de execução — 23/12/2026
+
+| Data | Tema | Arquivos | Commit(s) | Validações e pendências |
+|---|---|---|---|---|
+| 23/12/2026 | Sistema Interamericano de Direitos Humanos: OEA, CIDH, Corte IDH, admissibilidade, competências, medidas urgentes, reparações e efeitos das decisões | Novo módulo; guia; hub de Direitos Humanos; matriz; catálogo JSON; calendário | Novo módulo: `ca4661d`; integrações registradas após validação | Oito questões autorais de cinco alternativas com comentários de todas as opções; IDs/aliases conferidos; JSON validado; workflows e Pages aguardam verificação. Próxima entrega: tratados no Brasil, hierarquia e controle de convencionalidade (24/12). |
