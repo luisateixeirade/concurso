@@ -53,3 +53,8 @@ O módulo comparativo recebeu seis cartões de recuperação e conferência atua
 ## Revisão ativa e questões inéditas — 22/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDESC 22-12 FCC|Caderno de recuperação ativa: 10 cartões, distinções de literalidade e 8 questões novas com justificativas de todas as alternativas]].
+
+
+## Sistema Interamericano de Direitos Humanos — 23/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Sistema Interamericano de Direitos Humanos CIDH e Corte IDH FCC|OEA, Comissão Interamericana e Corte IDH — fluxo de petição, admissibilidade, competências e oito questões FCC comentadas]].
