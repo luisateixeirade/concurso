@@ -204,3 +204,8 @@ Foi executada a revisão prevista no calendário sobre o módulo de fundamentos,
 ### Revisão de literalidade — Direitos Humanos (22/12/2026)
 
 O módulo DUDH/PIDCP/PIDESC foi conferido novamente com a Coleção de Tratados da ONU e os decretos brasileiros. Foram acrescentados seis cartões de recuperação e uma nota técnica sobre a reserva brasileira ao art. 2º do Segundo Protocolo Facultativo ao PIDCP, incluindo a objeção registrada pela Finlândia. A consulta de 22/12/2026 confirma que o Brasil não consta como Parte do Protocolo Facultativo ao PIDESC. O total de questões do módulo permanece oito.
+
+
+## Sistema Interamericano de Direitos Humanos — 23/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Sistema Interamericano de Direitos Humanos CIDH e Corte IDH FCC|Sistema Interamericano: OEA, CIDH e Corte IDH, admissibilidade, competências, medidas urgentes, reparações e oito questões FCC comentadas]].
