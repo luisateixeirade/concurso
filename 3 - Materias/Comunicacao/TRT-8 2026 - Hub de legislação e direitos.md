@@ -35,6 +35,8 @@ Hub de apoio a três disciplinas de Conhecimentos Gerais priorizadas: Noções d
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Justiça Carbono Zero escopos e comunicação institucional FCC|Justiça Carbono Zero: escopos, Plano de Descarbonização e comunicação institucional — 6 questões FCC comentadas]].
 
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Tratados de direitos humanos incorporacao hierarquia e controle de convencionalidade FCC|Tratados internacionais de direitos humanos no Brasil — incorporação, hierarquia e controle de convencionalidade; seis questões FCC comentadas]].
+
 ## Matriz de cobertura
 
 | Frente do edital | Conteúdo | Situação |
