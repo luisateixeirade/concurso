@@ -57,3 +57,8 @@ A retificação oficial do edital substituiu a referência à Resolução TRT8 n
 3. Caderno de erros com registro do artigo e da distinção confundida.
 4. Revisão espaçada em 24 horas, 7 dias e 14 dias.
 5. Simulado completo na semana anterior à prova: 20 questões de Conhecimentos Gerais, 40 de Conhecimentos Específicos e redação, duração total de 4h30; a distribuição interna por disciplina será identificada como escolha pedagógica quando o edital não a fixar.
+
+
+### Revisão integrada — 25/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada Legislacao Sustentabilidade Direitos Humanos 25-12 FCC|Caderno de revisão integrada de Noções de Legislação, Sustentabilidade e Direitos Humanos: 20 flashcards e 10 questões autorais mistas, com comentários de todas as alternativas]]. Revisão curta de recuperação ativa; não substitui os módulos normativos completos.
