@@ -9,6 +9,8 @@ updated: 2026-12-22
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Tratados de direitos humanos incorporacao hierarquia e controle de convencionalidade FCC|Tratados internacionais de direitos humanos no Brasil — incorporação, hierarquia e controle de convencionalidade; seis questões FCC comentadas]].
+
 # Noções de Direitos Humanos — TRT-8 2026
 
 Trilha do bloco de **Conhecimentos Gerais** para o cargo 07 — Analista Judiciário, Comunicação Social. A organização segue a denominação própria do Anexo II.
