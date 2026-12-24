@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-22
+updated: 2026-12-25
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -45,7 +45,7 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | **22/12 (ter.)** | Direitos Humanos | DUDH, PIDCP e PIDESC: natureza, estrutura, direitos protegidos e mecanismos de monitoramento. | **Produção antecipada em 21/12:** módulo comparativo dos instrumentos, protocolos facultativos e situação do Brasil, com oito questões. Em 22/12: revisão de literalidade e recuperação ativa. |
 | **23/12 (qua.)** | Direitos Humanos | Sistema interamericano: OEA, Comissão e Corte IDH, admissibilidade, competência e efeitos das decisões. | Fluxo de petição e quadro CIDH x Corte IDH + 8 questões. |
 | **24/12 (qui.)** | Direitos Humanos | Tratados no Brasil, hierarquia, incorporação, controle de convencionalidade e diálogo entre sistemas. | **Concluído:** módulo autônomo com esquema hierárquico, etapas de incorporação, casos aplicados, controle difuso/concentrado e seis questões autorais comentadas. |
-| **25/12 (sex.)** | Revisão | Caderno de revisão de Legislação, Sustentabilidade e Direitos Humanos: erros típicos, flashcards e questões de recuperação ativa. | 20 flashcards + 10 questões mistas inéditas; conteúdo curto, sem matéria nova extensa. |
+| **25/12 (sex.)** | Revisão | Caderno de revisão de Legislação, Sustentabilidade e Direitos Humanos: erros típicos, flashcards e questões de recuperação ativa. | **Concluído:** 20 flashcards + 10 questões mistas inéditas, com justificativas de todas as alternativas; revisão curta, sem matéria nova extensa. |
 | **26/12 (sáb.)** | PcD | LBI: conceito de deficiência, avaliação biopsicossocial, igualdade, discriminação, barreiras e capacidade legal. | Quadro de conceitos e artigos essenciais + 8 questões. |
 | **27/12 (dom.)** | PcD | Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário. | Comparativo dos institutos + casos práticos + 8 questões. |
 | **28/12 (seg.)** | PcD | Acessibilidade comunicacional e digital: Libras, legendas, audiodescrição, texto alternativo, linguagem simples e comunicação aumentativa e alternativa. | Checklist de publicação acessível + 8 questões. |
@@ -223,3 +223,10 @@ Foi criado um caderno autônomo de recuperação ativa, complementar ao módulo 
 | Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 24/12/2026 | Tratados internacionais de direitos humanos no Brasil: incorporação, hierarquia, supralegalidade, equivalência constitucional e controle de convencionalidade; seis questões FCC autorais | Módulo específico; guia; hub geral de Legislação e Direitos; hub de Direitos Humanos; matriz; calendário; catálogo JSON | Módulo: `6fbf9dc93a90a00027cbc14bc707e433db7413eb`; integrações em commits subsequentes | Constituição e Decreto nº 6.949/2009 conferidos no Planalto; tesauro e jurisprudência do STF consultados. JSON, IDs, aliases e links internos serão validados após integração. Pages depende de Actions e conferência pública independente. |
+
+
+### Registro de execução — 25/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 25/12/2026 | Revisão integrada de Noções de Legislação, Sustentabilidade e Direitos Humanos | 3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada Legislacao Sustentabilidade Direitos Humanos 25-12 FCC.md; guia; hubs de Legislação e Direitos Humanos; catálogo JSON; calendário | Novo módulo e commits sequenciais de integração | 20 flashcards e 10 questões mistas autorais de cinco alternativas; comentários individualizados das alternativas; JSON parseado; articleId único; links internos integrados. Próxima entrega: LBI em 26/12. |
