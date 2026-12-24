@@ -26,6 +26,10 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 - Prova discursiva: redação.
 - Duração total: 4h30.
 
+## Tratados internacionais e controle de convencionalidade — 24/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Tratados de direitos humanos incorporacao hierarquia e controle de convencionalidade FCC|Tratados internacionais de direitos humanos no Brasil — incorporação, hierarquia e controle de convencionalidade; seis questões FCC comentadas]].
+
 ## Direitos Humanos — DUDH, PIDCP e PIDESC
 
 ## Revisão ativa — 22/12/2026
