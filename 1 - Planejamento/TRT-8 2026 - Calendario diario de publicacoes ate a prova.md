@@ -44,7 +44,7 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | **21/12 (seg.)** | Direitos Humanos | Revisão aplicada do módulo de fundamentos: recuperar conceitos, resolver questões sem consulta e registrar erros. | Revisão ativa do material publicado antecipadamente em 20/12; 8 questões no módulo. |
 | **22/12 (ter.)** | Direitos Humanos | DUDH, PIDCP e PIDESC: natureza, estrutura, direitos protegidos e mecanismos de monitoramento. | **Produção antecipada em 21/12:** módulo comparativo dos instrumentos, protocolos facultativos e situação do Brasil, com oito questões. Em 22/12: revisão de literalidade e recuperação ativa. |
 | **23/12 (qua.)** | Direitos Humanos | Sistema interamericano: OEA, Comissão e Corte IDH, admissibilidade, competência e efeitos das decisões. | Fluxo de petição e quadro CIDH x Corte IDH + 8 questões. |
-| **24/12 (qui.)** | Direitos Humanos | Tratados no Brasil, hierarquia, incorporação, controle de convencionalidade e diálogo entre sistemas. | Esquema hierárquico + casos hipotéticos + 6 questões. |
+| **24/12 (qui.)** | Direitos Humanos | Tratados no Brasil, hierarquia, incorporação, controle de convencionalidade e diálogo entre sistemas. | **Concluído:** módulo autônomo com esquema hierárquico, etapas de incorporação, casos aplicados, controle difuso/concentrado e seis questões autorais comentadas. |
 | **25/12 (sex.)** | Revisão | Caderno de revisão de Legislação, Sustentabilidade e Direitos Humanos: erros típicos, flashcards e questões de recuperação ativa. | 20 flashcards + 10 questões mistas inéditas; conteúdo curto, sem matéria nova extensa. |
 | **26/12 (sáb.)** | PcD | LBI: conceito de deficiência, avaliação biopsicossocial, igualdade, discriminação, barreiras e capacidade legal. | Quadro de conceitos e artigos essenciais + 8 questões. |
 | **27/12 (dom.)** | PcD | Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário. | Comparativo dos institutos + casos práticos + 8 questões. |
@@ -216,3 +216,10 @@ Foi criado um caderno autônomo de recuperação ativa, complementar ao módulo 
 | Data | Tema | Arquivos | Commit(s) | Validações e pendências |
 |---|---|---|---|---|
 | 23/12/2026 | Sistema Interamericano de Direitos Humanos: OEA, CIDH, Corte IDH, admissibilidade, competências, medidas urgentes, reparações e efeitos das decisões | Novo módulo; guia; hub de Direitos Humanos; matriz; catálogo JSON; calendário | Novo módulo: `ca4661d`; integrações registradas após validação | Oito questões autorais de cinco alternativas com comentários de todas as opções; IDs/aliases conferidos; JSON validado; workflows e Pages aguardam verificação. Próxima entrega: tratados no Brasil, hierarquia e controle de convencionalidade (24/12). |
+
+
+### Registro de execução — 24/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 24/12/2026 | Tratados internacionais de direitos humanos no Brasil: incorporação, hierarquia, supralegalidade, equivalência constitucional e controle de convencionalidade; seis questões FCC autorais | Módulo específico; guia; hub geral de Legislação e Direitos; hub de Direitos Humanos; matriz; calendário; catálogo JSON | Módulo: `6fbf9dc93a90a00027cbc14bc707e433db7413eb`; integrações em commits subsequentes | Constituição e Decreto nº 6.949/2009 conferidos no Planalto; tesauro e jurisprudência do STF consultados. JSON, IDs, aliases e links internos serão validados após integração. Pages depende de Actions e conferência pública independente. |
