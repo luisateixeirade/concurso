@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções de Legislação"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-25
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -35,3 +35,8 @@ Estudar a Resolução CNJ nº 400/2021; o Código de Ética do TRT-8; o Regiment
 - Resolução CNJ nº 492/2023: individualizar o Comitê de Incentivo à Participação Institucional Feminina e suas atribuições.
 
 A publicação de um artigo ou sua vinculação ao índice não significa que a unidade foi estudada ou dominada.
+
+
+### Revisão integrada — 25/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada Legislacao Sustentabilidade Direitos Humanos 25-12 FCC|Caderno de revisão integrada de Noções de Legislação, Sustentabilidade e Direitos Humanos: 20 flashcards e 10 questões autorais mistas, com comentários de todas as alternativas]]. Revisão curta de recuperação ativa; não substitui os módulos normativos completos.
