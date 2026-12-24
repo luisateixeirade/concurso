@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções de Direitos Humanos"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-22
+updated: 2026-12-25
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -60,3 +60,8 @@ O módulo comparativo recebeu seis cartões de recuperação e conferência atua
 ## Sistema Interamericano de Direitos Humanos — 23/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Sistema Interamericano de Direitos Humanos CIDH e Corte IDH FCC|OEA, Comissão Interamericana e Corte IDH — fluxo de petição, admissibilidade, competências e oito questões FCC comentadas]].
+
+
+### Revisão integrada — 25/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada Legislacao Sustentabilidade Direitos Humanos 25-12 FCC|Caderno de revisão integrada de Noções de Legislação, Sustentabilidade e Direitos Humanos: 20 flashcards e 10 questões autorais mistas, com comentários de todas as alternativas]]. Revisão curta de recuperação ativa; não substitui os módulos normativos completos.
