@@ -49,8 +49,8 @@ Este caderno é uma revisão curta dos módulos específicos já publicados. Nã
 
 ### Sustentabilidade no Poder Judiciário
 
-**7. Quais são as quatro dimensões integradas da sustentabilidade consideradas na Resolução CNJ nº 400/2021?**  
-**Resposta:** ambiental, econômica, social e institucional, articuladas com inclusão, diversidade, integridade e inovação no texto vigente. Não reduza sustentabilidade a reciclagem ou consumo de papel.
+**7. Quais dimensões e diretrizes aparecem na Resolução CNJ nº 400/2021 e na referência à Agenda 2030?**  
+**Resposta:** atenção à distinção textual: o considerando da Resolução nº 400/2021 que remete à Agenda 2030 menciona as dimensões econômica, social, ambiental e institucional. Já o art. 2º, na redação vigente após a Resolução nº 641/2025, descreve ações ambientalmente corretas, economicamente viáveis, socialmente justas e inclusivas, culturalmente diversas e inovadoras, pautadas na integridade. Não misture a enumeração do considerando com os eixos operacionais do art. 2º. Não reduza sustentabilidade a reciclagem ou consumo de papel.
 
 **8. O que é o Plano de Logística Sustentável (PLS)?**  
 **Resposta:** instrumento de governança e planejamento que organiza objetivos, indicadores, metas, ações e responsabilidades para incorporar sustentabilidade à gestão do órgão. Não é apenas campanha ambiental.
