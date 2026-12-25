@@ -38,6 +38,10 @@ A classificação avalia a biblioteca do repositório, não o desempenho individ
 | Carta das Nações Unidas e Estatuto da Corte Internacional de Justiça — Decreto nº 19.841/1945 | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md` | **Alta — teoria e questões publicadas** | Revisar propósitos, princípios, órgãos da ONU e competência da CIJ. |
 | Estatuto de Roma e Decreto nº 4.388/2002 — Tribunal Penal Internacional | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md` | **Alta — teoria e questões publicadas** | Revisar crimes sob jurisdição, complementaridade e admissibilidade. |
 
+### Atualização de cobertura — LBI e legislação correlata (25/12/2026)
+
+A cobertura-base da Lei nº 13.146/2015 já estava alta. Para evitar repetição, foi acrescentado módulo de atualização sobre a Lei nº 15.249/2025 (necessidades complexas de comunicação e CAA de baixa tecnologia), Lei nº 14.768/2023 (deficiência auditiva, inclusive unilateral total), Lei nº 14.624/2023 (cordão de girassóis, uso opcional) e Lei nº 14.724/2023 (exame médico-pericial por telemedicina ou análise documental, nos termos regulamentares). **Cobertura atualizada: alta — módulo-base + complemento de literalidade e seis questões.** Próxima lacuna: aprofundar desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário em 27/12.
+
 ## 2. Noções de Sustentabilidade
 
 | Subitem do Anexo II | Materiais existentes | Cobertura | Lacuna/ação editorial |
