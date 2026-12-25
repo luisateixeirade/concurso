@@ -46,7 +46,7 @@ Sempre que ajudar a compreensão, prefira explicações claras e acessíveis, se
 | **23/12 (qua.)** | Direitos Humanos | Sistema interamericano: OEA, Comissão e Corte IDH, admissibilidade, competência e efeitos das decisões. | Fluxo de petição e quadro CIDH x Corte IDH + 8 questões. |
 | **24/12 (qui.)** | Direitos Humanos | Tratados no Brasil, hierarquia, incorporação, controle de convencionalidade e diálogo entre sistemas. | **Concluído:** módulo autônomo com esquema hierárquico, etapas de incorporação, casos aplicados, controle difuso/concentrado e seis questões autorais comentadas. |
 | **25/12 (sex.)** | Revisão | Caderno de revisão de Legislação, Sustentabilidade e Direitos Humanos: erros típicos, flashcards e questões de recuperação ativa. | **Concluído:** 20 flashcards + 10 questões mistas inéditas, com justificativas de todas as alternativas; revisão curta, sem matéria nova extensa. |
-| **26/12 (sáb.)** | PcD | LBI: conceito de deficiência, avaliação biopsicossocial, igualdade, discriminação, barreiras e capacidade legal. | Quadro de conceitos e artigos essenciais + 8 questões. |
+| **26/12 (sáb.)** | PcD | LBI: conceito de deficiência, avaliação biopsicossocial, igualdade, discriminação, barreiras e capacidade legal. | **Produção antecipada em 25/12:** módulo-base já existente (8 questões) complementado por atualização das Leis nº 15.249/2025, 14.768/2023, 14.624/2023 e 14.724/2023, com quadro de literalidade e 6 questões inéditas. Em 26/12: revisão ativa do módulo-base e do complemento. |
 | **27/12 (dom.)** | PcD | Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário. | Comparativo dos institutos + casos práticos + 8 questões. |
 | **28/12 (seg.)** | PcD | Acessibilidade comunicacional e digital: Libras, legendas, audiodescrição, texto alternativo, linguagem simples e comunicação aumentativa e alternativa. | Checklist de publicação acessível + 8 questões. |
 | **29/12 (ter.)** | PcD | Normas do Judiciário: Res. CNJ 401/2021 compilada e Res. CSJT 386/2024; inclusão, participação e acessibilidade no trabalho. | Quadro CNJ x CSJT + aplicação ao TRT-8 + 8 questões. |
@@ -235,3 +235,10 @@ Foi criado um caderno autônomo de recuperação ativa, complementar ao módulo 
 ### Complemento de auditoria — 25/12/2026
 
 A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou necessidade de precisão no flashcard 7 do caderno integrado: distinguir as quatro dimensões da Agenda 2030 mencionadas no considerando (econômica, social, ambiental e institucional) das diretrizes operacionais do art. 2º na redação vigente (ações ambientalmente corretas, economicamente viáveis, socialmente justas e inclusivas, culturalmente diversas e inovadoras, pautadas na integridade). Correção registrada no módulo em `0b5d424ccfa685d472c2a51bf35f57b8cd58a8ba`. Fonte: [texto compilado oficial da Resolução CNJ nº 400/2021](https://atos.cnj.jus.br/atos/detalhar/3986), consulta em 25/12/2026.
+
+
+### Registro de execução — 25/12/2026 (produção antecipada da entrega de PcD de 26/12)
+
+| Data prevista | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 26/12/2026 | Atualizações da LBI e legislação correlata: necessidades complexas de comunicação e CAA de baixa tecnologia (Lei nº 15.249/2025), deficiência auditiva (Lei nº 14.768/2023), cordão de girassóis (Lei nº 14.624/2023) e exame médico-pericial (Lei nº 14.724/2023); seis questões FCC | Módulo complementar; guia; hub PcD; hub geral; matriz; catálogo JSON; calendário | Módulo: `e08904f`; commits sequenciais de integração | Fontes primárias do Planalto consultadas em 25/12/2026. Módulo-base preservado; complemento classificado como atualização útil, sem afirmar inclusão automática de toda norma posterior no edital. Próxima entrega de 27/12: acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário. |
