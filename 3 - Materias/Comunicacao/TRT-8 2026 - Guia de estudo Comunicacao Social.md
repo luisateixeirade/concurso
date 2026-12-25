@@ -91,6 +91,7 @@ Materiais específicos:
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos humanos FCC|Noções de Direitos Humanos — teoria e 8 questões FCC comentadas]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — teoria e 8 questões FCC comentadas]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Atualizações da LBI: comunicação complexa, deficiência auditiva, cordão de girassóis e avaliação — 6 questões FCC]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|LBI, acessibilidade e direitos das pessoas com deficiência — teoria e questões comentadas]].
 
 **Atenção à retificação:** a política local contra violência, assédio e discriminação deve ser estudada pela Resolução TRT8 nº 065/2025, alterada pela Resolução nº 23/2026, e não pela antiga referência à Resolução nº 067/2021.
