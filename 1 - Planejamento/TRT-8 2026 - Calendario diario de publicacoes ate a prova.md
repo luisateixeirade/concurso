@@ -230,3 +230,8 @@ Foi criado um caderno autônomo de recuperação ativa, complementar ao módulo 
 | Data | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 25/12/2026 | Revisão integrada de Noções de Legislação, Sustentabilidade e Direitos Humanos | 3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada Legislacao Sustentabilidade Direitos Humanos 25-12 FCC.md; guia; hubs de Legislação e Direitos Humanos; catálogo JSON; calendário | Novo módulo e commits sequenciais de integração | 20 flashcards e 10 questões mistas autorais de cinco alternativas; comentários individualizados das alternativas; JSON parseado; articleId único; links internos integrados. Próxima entrega: LBI em 26/12. |
+
+
+### Complemento de auditoria — 25/12/2026
+
+A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou necessidade de precisão no flashcard 7 do caderno integrado: distinguir as quatro dimensões da Agenda 2030 mencionadas no considerando (econômica, social, ambiental e institucional) das diretrizes operacionais do art. 2º na redação vigente (ações ambientalmente corretas, economicamente viáveis, socialmente justas e inclusivas, culturalmente diversas e inovadoras, pautadas na integridade). Correção registrada no módulo em `0b5d424ccfa685d472c2a51bf35f57b8cd58a8ba`. Fonte: [texto compilado oficial da Resolução CNJ nº 400/2021](https://atos.cnj.jus.br/atos/detalhar/3986), consulta em 25/12/2026.
