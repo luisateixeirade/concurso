@@ -16,6 +16,7 @@ Trilha do bloco de **Conhecimentos Gerais** para o cargo 07. A denominação da 
 ## Material de estudo
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — Convenção, Constituição, LBI e legislação de acessibilidade]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Atualizações da LBI (2023–2025): comunicação complexa, CAA, deficiência auditiva e símbolos — 6 questões FCC]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
 
 ## Conteúdo programático
