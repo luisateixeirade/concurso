@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções sobre Direitos das Pessoas com Deficiência"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-25
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
