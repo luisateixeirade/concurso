@@ -22,6 +22,7 @@ Hub de apoio a três disciplinas de Conhecimentos Gerais priorizadas: Noções d
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Legislação FCC|Índice específico — Noções de Legislação]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Direitos Humanos FCC|Índice específico — Noções de Direitos Humanos]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções sobre Direitos das Pessoas com Deficiência FCC|Índice específico — direitos das pessoas com deficiência]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Atualizações da LBI de 2023–2025 — comunicação acessível e direitos das pessoas com deficiência]].
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023, quadro comparativo e 8 questões comentadas]].
 
