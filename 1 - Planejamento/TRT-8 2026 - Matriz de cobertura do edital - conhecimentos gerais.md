@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-22
+updated: 2026-12-26
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -37,6 +37,10 @@ A classificação avalia a biblioteca do repositório, não o desempenho individ
 | Resolução CSJT nº 368/2023 — Programa de Equidade de Raça, Gênero e Diversidade na Justiça do Trabalho | Novo módulo específico com arts. 1º a 5º e 10 a 12, conceitos, princípios, diretrizes, governança e 8 questões comentadas | **Alta — aprofundado, com conferência final dos arts. 6º a 9º** | Revisar a literalidade da estrutura/composição dos colegiados dos arts. 6º a 9º diretamente no PDF oficial; comparar com a Res. CNJ 492/2023 e revisar antes da prova. |
 | Carta das Nações Unidas e Estatuto da Corte Internacional de Justiça — Decreto nº 19.841/1945 | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md` | **Alta — teoria e questões publicadas** | Revisar propósitos, princípios, órgãos da ONU e competência da CIJ. |
 | Estatuto de Roma e Decreto nº 4.388/2002 — Tribunal Penal Internacional | `TRT-8 2026 - Noções de legislação e sustentabilidade FCC.md` | **Alta — teoria e questões publicadas** | Revisar crimes sob jurisdição, complementaridade e admissibilidade. |
+
+### Atualização de cobertura — LBI e legislação correlata (26/12/2026)
+
+A revisão ativa do módulo-base foi concluída com roteiro de recuperação, seis cartões e quatro questões adicionais (12 questões no módulo-base). A conferência do texto compilado da LBI identificou também a alteração do art. 18, § 4º, V, pela Lei nº 15.280/2025, relativa ao atendimento psicológico à pessoa com deficiência, familiares e atendentes pessoais, especialmente em caso de vitimização em crime contra a dignidade sexual. O complemento foi atualizado; não foi criado artigo duplicado. A cobertura permanece **alta**, com revisão de literalidade concluída e aprofundamentos de acessibilidade comunicacional/digital ainda programados para 27 e 28/12.
 
 ### Atualização de cobertura — LBI e legislação correlata (25/12/2026)
 
