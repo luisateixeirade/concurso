@@ -17,6 +17,7 @@ Trilha do bloco de **Conhecimentos Gerais** para o cargo 07. A denominação da 
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Noções sobre Direitos das Pessoas com Deficiência — Convenção, Constituição, LBI e legislação de acessibilidade]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Atualizações da LBI (2023–2025): comunicação complexa, CAA, deficiência auditiva e símbolos — 6 questões FCC]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md|Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário — quadro comparativo e 8 questões FCC]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
 
 ## Conteúdo programático
@@ -31,3 +32,8 @@ Comparar acessibilidade, desenho universal, adaptação razoável, tecnologia as
 ## Revisão ativa — 26/12/2026
 
 A revisão do módulo-base acrescentou roteiro de recuperação ativa, seis cartões e quatro questões autorais adicionais (12 questões no módulo-base). A folha complementar recebeu nota sobre a Lei nº 15.280/2025, que alterou o art. 18, § 4º, V, da LBI. A atualização não cria novo artigo nem duplica a entrada do catálogo.
+
+
+## Aprofundamento — 27/12/2026
+
+O novo módulo distingue acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário, com aplicação a serviços e comunicação institucional do TRT-8.
