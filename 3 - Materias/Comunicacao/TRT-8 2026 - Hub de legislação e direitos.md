@@ -23,6 +23,7 @@ Hub de apoio a três disciplinas de Conhecimentos Gerais priorizadas: Noções d
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções de Direitos Humanos FCC|Índice específico — Noções de Direitos Humanos]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub Noções sobre Direitos das Pessoas com Deficiência FCC|Índice específico — direitos das pessoas com deficiência]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Atualizações da LBI de 2023–2025 — comunicação acessível e direitos das pessoas com deficiência]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md|Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário — quadro comparativo e 8 questões FCC]].
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023, quadro comparativo e 8 questões comentadas]].
 
@@ -63,3 +64,8 @@ A retificação oficial do edital substituiu a referência à Resolução TRT8 n
 ### Revisão integrada — 25/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada Legislacao Sustentabilidade Direitos Humanos 25-12 FCC|Caderno de revisão integrada de Noções de Legislação, Sustentabilidade e Direitos Humanos: 20 flashcards e 10 questões autorais mistas, com comentários de todas as alternativas]]. Revisão curta de recuperação ativa; não substitui os módulos normativos completos.
+
+
+### Aprofundamento PcD — 27/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md|Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário — quadro comparativo e 8 questões FCC]]. O material complementa o módulo-base sem duplicar as definições e questões já existentes.
