@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções sobre Direitos das Pessoas com Deficiência"
 type: "article"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-26
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -222,7 +222,77 @@ A prioridade de atendimento à pessoa com deficiência deve ser compreendida com
 
 **Gabarito: C.** A prioridade inclui atendimento e recursos adequados. A exagera seu alcance; B ignora acessibilidade; D inventa obrigação geral de atendimento remoto; E restringe indevidamente os destinatários.
 
-## 9. Fontes oficiais
+## 9. Revisão ativa e atualização de literalidade — 26/12/2026
+
+### Roteiro de recuperação ativa (30–35 minutos)
+
+1. **Sem consulta — 5 min:** escreva a definição do art. 2º da LBI e enumere os quatro elementos da avaliação biopsicossocial.
+2. **Distinções — 5 min:** explique, em uma frase cada, acessibilidade, desenho universal, tecnologia assistiva, barreira e adaptação razoável.
+3. **Direitos — 5 min:** recupere o conteúdo dos arts. 4º, 6º e 9º: não discriminação, capacidade civil e atendimento prioritário.
+4. **Atualizações — 7 min:** compare as Leis nº 15.249/2025, 15.280/2025, 14.768/2023, 14.624/2023 e 14.724/2023.
+5. **Aplicação — 5 min:** descreva como tornar acessível uma notícia do TRT-8 para pessoa surda, pessoa cega e pessoa com necessidades complexas de comunicação.
+6. **Correção — 3 a 8 min:** confira os dispositivos legais e classifique cada erro como desconhecimento, confusão de conceitos, leitura apressada ou extrapolação da norma.
+
+### Cartões de recuperação
+
+| Pergunta | Resposta que deve ser recuperada |
+|---|---|
+| A deficiência, por si só, retira a capacidade civil? | Não. O art. 6º afirma que a deficiência não afeta a plena capacidade civil. Curatela é extraordinária e delimitada; não equivale à incapacidade geral. |
+| Quais dimensões a avaliação biopsicossocial considera? | Impedimentos nas funções e estruturas do corpo; fatores socioambientais, psicológicos e pessoais; limitação no desempenho de atividades; restrição de participação. |
+| O que distingue desenho universal de adaptação razoável? | Desenho universal orienta a concepção geral para uso pelo maior número de pessoas; adaptação razoável é ajuste necessário e adequado em caso concreto, sem ônus desproporcional e indevido. |
+| A recusa de adaptação razoável pode ser discriminação? | Sim. O art. 4º, § 1º, inclui a recusa de adaptações razoáveis e de tecnologias assistivas na definição de discriminação em razão da deficiência. |
+| O cordão de girassóis é obrigatório? | Não. O uso é opcional; a ausência não prejudica direitos. Seu uso não impede solicitação de documento comprobatório quando cabível, nos termos do art. 2º-A. |
+| A Lei nº 15.249/2025 limita a CAA a dispositivos eletrônicos? | Não. Prevê expressamente pranchas de baixa tecnologia com pictogramas, contextualizadas. |
+
+### Atualização legislativa adicional: Lei nº 15.280/2025
+
+A conferência do texto compilado da LBI revelou alteração que não estava individualizada no complemento de 25/12. A Lei nº 15.280, de 5/12/2025, alterou o art. 18, § 4º, V, da LBI para assegurar **atendimento psicológico, inclusive para familiares e atendentes pessoais, especialmente em caso de vitimização em crime contra a dignidade sexual**.
+
+A alteração deve ser lida com precisão: não é uma redefinição geral de pessoa com deficiência nem uma regra de acessibilidade digital. Trata de assistência psicológica no âmbito das ações e serviços de saúde pública previstos no art. 18. Foi acrescentada à folha de atualização legislativa como conferência do texto vigente, sem reclassificá-la artificialmente como tópico autônomo do edital.
+
+### Questões autorais adicionais — estilo FCC
+
+**9.** Nos termos da LBI, a recusa de adaptação razoável e de fornecimento de tecnologia assistiva
+
+(A) somente caracteriza discriminação se houver intenção expressa de excluir a pessoa.  
+(B) pode configurar discriminação em razão da deficiência, pois a lei considera o propósito ou o efeito da distinção, restrição ou exclusão.  
+(C) é legítima sempre que a instituição oferecer atendimento presencial.  
+(D) constitui questão exclusivamente contratual, sem relação com direitos fundamentais.  
+(E) depende de prévia declaração judicial de incapacidade.
+
+**Gabarito: B.** O art. 4º, § 1º, alcança ação ou omissão com propósito ou efeito discriminatório e inclui expressamente a recusa de adaptação razoável e de tecnologia assistiva. A erra ao exigir intenção; C supõe que uma modalidade de atendimento elimina todas as barreiras; D ignora o regime legal antidiscriminatório; E confunde deficiência com capacidade civil.
+
+**10.** De acordo com a Lei nº 15.280/2025, a alteração promovida no art. 18, § 4º, V, da LBI assegura
+
+(A) atendimento psicológico apenas à pessoa com deficiência, excluídos familiares e atendentes pessoais.  
+(B) atendimento psicológico à pessoa com deficiência, inclusive a familiares e atendentes pessoais, especialmente em caso de vitimização em crime contra a dignidade sexual.  
+(C) atendimento psicológico exclusivamente por telemedicina.  
+(D) avaliação biopsicossocial obrigatoriamente realizada por profissional de psicologia.  
+(E) substituição de todos os serviços de habilitação e reabilitação por atendimento psicológico.
+
+**Gabarito: B.** A Lei nº 15.280/2025 deu essa redação ao inciso V do § 4º do art. 18. A exclui destinatários expressamente incluídos; C inventa exclusividade de modalidade; D confunde assistência psicológica com composição da avaliação biopsicossocial; E amplia indevidamente o alcance da alteração.
+
+**11.** A respeito da avaliação biopsicossocial prevista no art. 2º da LBI, assinale a alternativa correta.
+
+(A) Considera apenas impedimentos nas funções e estruturas do corpo.  
+(B) É necessariamente realizada por um único profissional médico.  
+(C) Considera impedimentos, fatores socioambientais, psicológicos e pessoais, limitação no desempenho de atividades e restrição de participação, por equipe multiprofissional e interdisciplinar, quando necessária.  
+(D) Tem por finalidade presumir incapacidade civil.  
+(E) Pode desconsiderar barreiras quando houver diagnóstico clínico.
+
+**Gabarito: C.** A alternativa reúne o caput e o § 1º do art. 2º. A reduz os fatores; B contraria a equipe multiprofissional e interdisciplinar; D contraria o art. 6º; E abandona o modelo biopsicossocial e a interação com barreiras.
+
+**12.** Uma equipe de comunicação do Tribunal publica vídeo com áudio, mas sem legendas, transcrição ou recurso de Libras, e considera que o arquivo é acessível porque pode ser reproduzido em qualquer celular. À luz da LBI, a conclusão é
+
+(A) correta, pois compatibilidade técnica com aparelhos móveis equivale a acessibilidade comunicacional.  
+(B) correta, desde que o vídeo tenha duração inferior a um minuto.  
+(C) incorreta, pois a comunicação acessível exige considerar diferentes formas de expressão e recebimento de mensagens e as barreiras que possam impedir o acesso à informação.  
+(D) incorreta apenas se houver solicitação formal de pessoa com deficiência.  
+(E) correta quando o conteúdo for de interesse institucional, ainda que não seja essencial.
+
+**Gabarito: C.** Os arts. 3º, IV e V, e 9º, V, abrangem barreiras nas comunicações e na informação e recursos de comunicação acessíveis. A confunde compatibilidade de aparelho com acessibilidade; B inventa critério temporal; D condiciona indevidamente a acessibilidade a pedido; E cria exceção sem base legal.
+
+## 10. Fontes oficiais
 
 - [Convenção sobre os Direitos das Pessoas com Deficiência — Decreto nº 6.949/2009](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6949.htm)
 - [Decreto Legislativo nº 186/2008](https://www.planalto.gov.br/ccivil_03/congresso/dlg/dlg-186-2008.htm)
