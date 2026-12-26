@@ -227,3 +227,10 @@ O módulo DUDH/PIDCP/PIDESC foi conferido novamente com a Coleção de Tratados 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Complemento de atualizações da LBI — incluída conferência da Lei nº 15.280/2025, que alterou o art. 18, § 4º, V]].
 
 A revisão trabalhou os arts. 2º, 3º, 4º, 6º e 9º da LBI e as distinções entre acessibilidade, desenho universal, adaptação razoável, barreiras e tecnologia assistiva. Não foi criada entrada nova no catálogo: os dois módulos já estavam vinculados à disciplina de Noções sobre direitos das pessoas com deficiência.
+
+
+### 27/12/2026 — Acessibilidade e atendimento prioritário
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md|Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário — quadro comparativo e 8 questões FCC]].
+
+O estudo parte das definições da LBI e articula desenho universal como regra geral, adaptação razoável como resposta individualizada, tecnologia assistiva como conjunto amplo de recursos e serviços e atendimento prioritário como garantia acompanhada de meios efetivos de acesso. A aplicação considera portais, formulários, audiências, atendimento e publicações institucionais.
