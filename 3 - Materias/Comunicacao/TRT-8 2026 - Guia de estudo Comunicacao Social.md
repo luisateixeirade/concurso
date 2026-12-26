@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Comunicação Social: guia de estudo"
 type: "hub"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-25
+updated: 2026-12-26
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -219,3 +219,11 @@ O módulo DUDH/PIDCP/PIDESC foi conferido novamente com a Coleção de Tratados 
 ### Revisão integrada — 25/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada Legislacao Sustentabilidade Direitos Humanos 25-12 FCC|Caderno de revisão integrada de Noções de Legislação, Sustentabilidade e Direitos Humanos: 20 flashcards e 10 questões autorais mistas, com comentários de todas as alternativas]]. Revisão curta de recuperação ativa; não substitui os módulos normativos completos.
+
+
+### 26/12/2026 — Revisão ativa da LBI e atualização legislativa
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos das pessoas com deficiência FCC|Módulo-base da LBI — roteiro de recuperação ativa, seis cartões e quatro questões adicionais (12 questões no total)]].
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Complemento de atualizações da LBI — incluída conferência da Lei nº 15.280/2025, que alterou o art. 18, § 4º, V]].
+
+A revisão trabalhou os arts. 2º, 3º, 4º, 6º e 9º da LBI e as distinções entre acessibilidade, desenho universal, adaptação razoável, barreiras e tecnologia assistiva. Não foi criada entrada nova no catálogo: os dois módulos já estavam vinculados à disciplina de Noções sobre direitos das pessoas com deficiência.
