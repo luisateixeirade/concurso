@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-25
+updated: 2026-12-26
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -242,3 +242,10 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 | Data prevista | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 26/12/2026 | Atualizações da LBI e legislação correlata: necessidades complexas de comunicação e CAA de baixa tecnologia (Lei nº 15.249/2025), deficiência auditiva (Lei nº 14.768/2023), cordão de girassóis (Lei nº 14.624/2023) e exame médico-pericial (Lei nº 14.724/2023); seis questões FCC | Módulo complementar; guia; hub PcD; hub geral; matriz; catálogo JSON; calendário | Módulo: `e08904f`; commits sequenciais de integração | Fontes primárias do Planalto consultadas em 25/12/2026. Módulo-base preservado; complemento classificado como atualização útil, sem afirmar inclusão automática de toda norma posterior no edital. Próxima entrega de 27/12: acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário. |
+
+
+### Registro de execução — 26/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit(s) | Validações e pendências |
+|---|---|---|---|---|
+| 26/12/2026 | Revisão ativa da LBI e legislação correlata; atualização do texto compilado com a Lei nº 15.280/2025 | Módulo-base de Direitos das Pessoas com Deficiência; complemento de atualizações da LBI; hub PcD; guia; matriz; calendário. Catálogo conferido, sem nova entrada. | Atualizações em commits sequenciais de 26/12/2026 | Roteiro de recuperação, seis cartões e quatro questões adicionais no módulo-base (12 no total); nota sobre art. 18, § 4º, V, incluída no complemento. Conferidos texto compilado da Lei nº 13.146/2015, Leis nº 15.249/2025 e 15.280/2025, leis de 2023 e Res. CNJ nº 401/2021. JSON/IDs/aliases e links a validar após os commits; Pages depende de Actions e confirmação pública. Próxima entrega: acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário (27/12). |
