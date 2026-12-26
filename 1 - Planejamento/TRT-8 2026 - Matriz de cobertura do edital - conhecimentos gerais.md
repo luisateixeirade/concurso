@@ -172,3 +172,12 @@ O caderno [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDES
 ### Atualização de execução — 24/12/2026: tratados internacionais de direitos humanos
 
 **Cobertura: Alta — módulo específico publicado.** Novo material sobre arts. 4º, II; 5º, §§ 1º a 3º; 49, I; e 84, VIII, da Constituição; etapas usuais de celebração e incorporação; distinção entre aprovação congressual, ratificação, promulgação e publicação; hierarquia dos tratados; RE 466.343/SP; controle de constitucionalidade e controle de convencionalidade. Inclui seis questões autorais de cinco alternativas, com comentários de todas as alternativas. Fontes oficiais consultadas em 24/12/2026: Constituição compilada no Planalto, Decreto nº 6.949/2009 e materiais jurisprudenciais/tesauro do STF. O status da matriz não representa desempenho individual.
+
+
+### Atualização de cobertura — 27/12/2026 — acessibilidade e atendimento prioritário
+
+| Subitem do Anexo II | Material integrado | Cobertura | Próxima ação |
+|---|---|---|---|
+| LBI: acessibilidade, barreiras, desenho universal, adaptação razoável e tecnologia assistiva; Leis nº 10.098/2000 e 10.048/2000; Decreto nº 5.296/2004 | `3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md` | **Alta — quadro comparativo, aplicações ao TRT-8 e oito questões autorais comentadas** | Revisar os arts. 3º, 4º, 9º, 55, 63 e 74 da LBI e os arts. 1º e parágrafo único da Lei nº 10.048/2000; aprofundar acessibilidade comunicacional/digital na entrega de 28/12. |
+
+O novo módulo diferencia condição de acessibilidade, regra geral de concepção (desenho universal), ajuste individual (adaptação razoável), recursos e serviços de apoio (tecnologia assistiva) e preferência legal de atendimento. Não substitui a auditoria técnica de acessibilidade de sistemas nem antecipa o estudo específico das Resoluções CNJ nº 401/2021 e CSJT nº 386/2024, reservado a 29/12.
