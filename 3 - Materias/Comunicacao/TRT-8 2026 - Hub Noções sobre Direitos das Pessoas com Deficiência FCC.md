@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções sobre Direitos das Pessoas com Deficiência"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-25
+updated: 2026-12-26
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -26,3 +26,8 @@ Resolução CSJT nº 386/2024, art. 6º; inclusão, direitos e garantias legais 
 ## Revisão dirigida
 
 Comparar acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva, barreiras e atendimento prioritário. Não confundir cão-guia com animal de apoio emocional nem símbolo de identificação com avaliação individual da deficiência.
+
+
+## Revisão ativa — 26/12/2026
+
+A revisão do módulo-base acrescentou roteiro de recuperação ativa, seis cartões e quatro questões autorais adicionais (12 questões no módulo-base). A folha complementar recebeu nota sobre a Lei nº 15.280/2025, que alterou o art. 18, § 4º, V, da LBI. A atualização não cria novo artigo nem duplica a entrada do catálogo.
