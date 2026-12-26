@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Atualizações da LBI: comunicação complexa, deficiênc
 type: "article"
 status: "ativo"
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -159,6 +159,14 @@ O § 3º do art. 2º da LBI, incluído pela Lei nº 14.724/2023, estabelece que
 (E) a telemedicina substitui automaticamente todos os instrumentos de avaliação da deficiência.
 
 **Gabarito: B.** O dispositivo delimita a possibilidade ao exame médico-pericial componente da avaliação e remete a situações e requisitos regulamentares. A amplia o alcance; C elimina fatores previstos no § 1º; D contradiz a estrutura legal da avaliação; E cria substituição automática inexistente.
+
+## Atualização complementar conferida em 26/12/2026 — Lei nº 15.280/2025
+
+A Lei nº 15.280, de 5 de dezembro de 2025, também alterou a LBI. Seu art. 5º deu nova redação ao inciso V do § 4º do art. 18 para prever atendimento psicológico à pessoa com deficiência, inclusive a seus familiares e atendentes pessoais, especialmente em caso de vitimização em crime contra a dignidade sexual.
+
+**Delimitação:** a alteração integra o capítulo do direito à saúde e o conjunto de ações e serviços de saúde pública do art. 18. Não altera a definição geral de deficiência do art. 2º, não modifica o caráter opcional do cordão de girassóis e não transforma o exame médico-pericial por telemedicina em avaliação biopsicossocial integralmente remota.
+
+A Lei nº 15.280/2025 foi publicada no DOU de 8/12/2025 e já consta da redação compilada da LBI consultada em 26/12/2026. Fonte primária: [Lei nº 15.280/2025 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15280.htm).
 
 ## 8. Fontes normativas primárias
 
