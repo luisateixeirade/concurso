@@ -181,3 +181,12 @@ O caderno [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao ativa DUDH PIDCP PIDES
 | LBI: acessibilidade, barreiras, desenho universal, adaptação razoável e tecnologia assistiva; Leis nº 10.098/2000 e 10.048/2000; Decreto nº 5.296/2004 | `3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md` | **Alta — quadro comparativo, aplicações ao TRT-8 e oito questões autorais comentadas** | Revisar os arts. 3º, 4º, 9º, 55, 63 e 74 da LBI e os arts. 1º e parágrafo único da Lei nº 10.048/2000; aprofundar acessibilidade comunicacional/digital na entrega de 28/12. |
 
 O novo módulo diferencia condição de acessibilidade, regra geral de concepção (desenho universal), ajuste individual (adaptação razoável), recursos e serviços de apoio (tecnologia assistiva) e preferência legal de atendimento. Não substitui a auditoria técnica de acessibilidade de sistemas nem antecipa o estudo específico das Resoluções CNJ nº 401/2021 e CSJT nº 386/2024, reservado a 29/12.
+
+
+### Atualização de cobertura — 28/12/2026 — acessibilidade comunicacional e digital
+
+| Subitem do Anexo II | Material integrado | Cobertura | Próxima ação |
+|---|---|---|---|
+| Lei nº 13.146/2015, especialmente arts. 63 a 73-A; Lei nº 10.098/2000; Decreto nº 5.296/2004; acessibilidade em comunicação e informação | `3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade comunicacional e digital checklist de publicacao FCC.md` | **Alta — checklist editorial e digital, distinções entre recursos, quatro princípios WCAG e oito questões autorais comentadas** | Revisar a literalidade dos arts. 63, 67, 68, 70, 71, 73 e 73-A; na entrega de 29/12, estudar Resolução CNJ nº 401/2021 e Resolução CSJT nº 386/2024 em quadro comparativo. |
+
+O módulo é aprofundamento aplicado às atribuições de Comunicação Social; eMAG e WCAG são referências técnicas e não foram apresentados como substitutos da legislação ou como itens autônomos do Anexo II.
