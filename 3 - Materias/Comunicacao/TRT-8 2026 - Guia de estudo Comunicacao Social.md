@@ -234,3 +234,8 @@ A revisão trabalhou os arts. 2º, 3º, 4º, 6º e 9º da LBI e as distinções 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md|Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário — quadro comparativo e 8 questões FCC]].
 
 O estudo parte das definições da LBI e articula desenho universal como regra geral, adaptação razoável como resposta individualizada, tecnologia assistiva como conjunto amplo de recursos e serviços e atendimento prioritário como garantia acompanhada de meios efetivos de acesso. A aplicação considera portais, formulários, audiências, atendimento e publicações institucionais.
+
+
+### 28/12/2026 — Acessibilidade comunicacional e digital
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade comunicacional e digital checklist de publicacao FCC|Acessibilidade comunicacional e digital — checklist de publicação, eMAG, WCAG 2.2 e 8 questões FCC]]. O módulo converte os arts. 63 a 73-A da LBI em controles para notícias, redes sociais, vídeos, transmissões, documentos, formulários e serviços digitais. Diferencia texto alternativo, legenda, transcrição, Libras, audiodescrição e CAA; apresenta os quatro princípios das WCAG e checklist editorial e técnico. Inclui oito questões autorais comentadas. WCAG e eMAG são tratados como referências técnicas, sem confundi-los com texto legal.
