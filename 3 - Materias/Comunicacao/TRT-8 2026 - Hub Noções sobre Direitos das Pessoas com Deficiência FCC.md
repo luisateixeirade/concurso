@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções sobre Direitos das Pessoas com Deficiência"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-26
+updated: 2026-12-27
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -19,6 +19,8 @@ Trilha do bloco de **Conhecimentos Gerais** para o cargo 07. A denominação da 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Atualizações da LBI (2023–2025): comunicação complexa, CAA, deficiência auditiva e símbolos — 6 questões FCC]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md|Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário — quadro comparativo e 8 questões FCC]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Hub de legislação e direitos|Hub geral de Conhecimentos Gerais: legislação e direitos]].
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade comunicacional e digital checklist de publicacao FCC|Acessibilidade comunicacional e digital — checklist de publicação, eMAG, WCAG 2.2 e 8 questões FCC]].
 
 ## Conteúdo programático
 
