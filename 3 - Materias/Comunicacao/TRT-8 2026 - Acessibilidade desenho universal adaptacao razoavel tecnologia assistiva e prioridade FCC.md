@@ -227,3 +227,39 @@ Uma unidade judiciária planeja reformular seu sistema de agendamento. A medida 
 - [Resolução CNJ nº 401/2021 — diretrizes de acessibilidade e inclusão no Poder Judiciário, texto compilado](https://atos.cnj.jus.br/atos/detalhar/3987).
 
 **Nota de escopo:** a Resolução CNJ nº 401/2021 está indicada aqui como referência institucional complementar. O estudo específico de seus dispositivos e da Resolução CSJT nº 386/2024 permanece reservado à entrega de 29/12, conforme o calendário.
+
+
+## 11. Revisão ativa de 27/12/2026 — recuperação sem consulta
+
+**Objetivo:** consolidar a literalidade dos arts. 3º, 4º, 9º, 55, 63 e 74 da Lei nº 13.146/2015. Esta seção é uma atividade de revisão do módulo, não uma nova exposição teórica nem um segundo conjunto de questões.
+
+### 11.1 Roteiro de 25 minutos
+
+1. **5 minutos — evocação livre:** sem consultar o texto, escreva a definição legal de acessibilidade, desenho universal, tecnologia assistiva, barreira e adaptação razoável.
+2. **5 minutos — distinções:** explique por que desenho universal é regra geral e adaptação razoável é resposta necessária no caso concreto; indique a relação entre ambos no art. 55, §§ 1º e 2º.
+3. **5 minutos — literalidade:** recupere os principais componentes da prioridade do art. 9º e a obrigação do art. 63 relativa aos sítios eletrônicos.
+4. **7 minutos — questões:** resolva as oito questões da seção 8 sem consultar o gabarito nem os comentários. Registre o tempo e a confiança em cada resposta.
+5. **3 minutos — correção:** classifique cada erro como confusão conceitual, esquecimento de dispositivo, leitura apressada ou extrapolação de requisito não previsto na lei.
+
+### 11.2 Perguntas de recuperação
+
+| Pergunta sem consulta | Ponto que a resposta deve conter |
+|---|---|
+| Acessibilidade se limita ao espaço físico? | Não. Inclui informação, comunicação, sistemas, tecnologias, serviços e instalações, com segurança e autonomia. |
+| Qual é a regra geral do art. 55? | Desenho universal desde a concepção e implantação dos projetos abrangidos. |
+| Quando entra a adaptação razoável na lógica do art. 55? | Quando comprovadamente o desenho universal não puder ser empreendido; o ajuste deve ser necessário e adequado, sem ônus desproporcional e indevido. |
+| Tecnologia assistiva significa apenas equipamento eletrônico? | Não. Abrange produtos, recursos, metodologias, estratégias, práticas e serviços. |
+| A recusa de adaptação razoável pode ter consequência discriminatória? | Sim. A recusa integra a definição de discriminação em razão da deficiência do art. 4º, § 1º. |
+| O que o art. 9º acrescenta à preferência na fila? | Recursos humanos e tecnológicos, informação e comunicação acessíveis, proteção e socorro, entre outros direitos previstos no dispositivo. |
+| O art. 63 alcança sítios eletrônicos? | Sim. Torna obrigatória a acessibilidade dos sítios de empresas com sede ou representação comercial no País e de órgãos de governo, conforme seu texto. |
+| Acessibilidade, tecnologia assistiva e adaptação razoável são sinônimos? | Não. São institutos relacionados, mas com funções jurídicas distintas. |
+
+### 11.3 Folha de resultado
+
+| Questões | Acertos | Erros por conceito | Erros por literalidade | Erros por distração |
+|---|---:|---:|---:|---:|
+| 1 a 8 | ____/8 | ____ | ____ | ____ |
+
+**Regra de retomada:** revisar imediatamente cada dispositivo associado a erro; refazer as questões erradas após intervalo de 24 horas e repetir a recuperação livre em 72 horas. Não contabilizar acerto obtido por eliminação aleatória como domínio consolidado.
+
+**Registro da execução:** 27/12/2026 — revisão ativa do módulo publicado em 26/12; oito questões existentes utilizadas sem duplicação. A classificação de cobertura permanece alta quanto à existência de material, sem representar avaliação do desempenho individual.
