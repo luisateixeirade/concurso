@@ -25,6 +25,8 @@ Hub de apoio a três disciplinas de Conhecimentos Gerais priorizadas: Noções d
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Atualizacoes da LBI comunicacao complexa deficiencia auditiva e simbolos FCC|Atualizações da LBI de 2023–2025 — comunicação acessível e direitos das pessoas com deficiência]].
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md|Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário — quadro comparativo e 8 questões FCC]].
 
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade comunicacional e digital checklist de publicacao FCC|Acessibilidade comunicacional e digital — checklist de publicação, eMAG, WCAG 2.2 e 8 questões FCC]].
+
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Programa de Equidade de Raça Genero e Diversidade CSJT 368 FCC|Programa de Equidade de Raça, Gênero e Diversidade — Resolução CSJT 368/2023, quadro comparativo e 8 questões comentadas]].
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Auditoria de literalidade do Regimento Interno|Auditoria de literalidade do Regimento Interno — fontes, data de corte do edital e questões de controle]]. A consolidação de 22/06/2026 permanece pendente de obtenção; o PDF institucional de 2013 localizado não serve como substituto.
