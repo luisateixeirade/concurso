@@ -256,3 +256,10 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 | Data | Entrega/tema | Arquivos | Commit(s) | Validações e pendências |
 |---|---|---|---|---|
 | 27/12/2026 | Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário | Novo módulo; hub PcD; hub geral; guia; matriz; calendário; catálogo JSON. | Módulo: `69916dc`; integrações em commits sequenciais de 26/12. | Oito questões autorais com justificativas; distinções conceituais e exemplos aplicados a serviços e comunicação do TRT-8. JSON, identidade e links conferidos após a integração; publicação no Pages depende do workflow e da conferência pública. Próxima entrega: checklist de acessibilidade comunicacional e digital em 28/12. |
+
+
+### Registro de execução — 27/12/2026 (produção antecipada da entrega de 28/12)
+
+| Data prevista | Entrega/tema | Arquivos | Commit(s) | Validações e pendências |
+|---|---|---|---|---|
+| 28/12/2026 | Acessibilidade comunicacional e digital: LBI arts. 63 a 73-A, texto alternativo, legendas, transcrição, Libras, audiodescrição, documentos, formulários, eMAG e WCAG 2.2 | Novo módulo; hub PcD; hub geral; guia; matriz; calendário; catálogo JSON | Módulo: `69acdf88d7b1df5c8b366d26cb0c50e15207a8d2`; integrações sequenciais registradas no histórico | Checklist editorial e de serviço digital, quadro de recursos, quatro princípios WCAG e oito questões autorais com justificativas de todas as alternativas. JSON/IDs/aliases e links serão conferidos após integração; Pages depende do workflow e da verificação pública. Próxima entrega: Resolução CNJ nº 401/2021 e Resolução CSJT nº 386/2024 (29/12). |
