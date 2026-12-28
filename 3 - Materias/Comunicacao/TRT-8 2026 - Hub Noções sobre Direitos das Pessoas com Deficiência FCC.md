@@ -43,3 +43,7 @@ O novo módulo distingue acessibilidade, desenho universal, adaptação razoáve
 ## Execução — 28/12/2026: acessibilidade comunicacional e digital
 
 O módulo específico de acessibilidade comunicacional e digital foi complementado com fluxo de produção e aceite editorial acessível, dois casos práticos (notícia/transmissão e campanha preventiva) e matriz de evidências para texto, imagens, audiovisual, documentos, formulários e testes. Permanecem oito questões autorais comentadas, sem duplicação. A entrega é aprofundamento aplicado à Comunicação Social; eMAG e WCAG são referências técnicas, não substitutos da legislação.
+
+## Entrega — 29/12/2026: Resoluções CNJ nº 401/2021 e CSJT nº 386/2024
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Quadro comparativo CNJ x CSJT, art. 6º da Resolução CSJT nº 386/2024, aplicações à Comunicação Social e oito questões FCC]]. O módulo diferencia o âmbito geral do CNJ e a política específica da Justiça do Trabalho; destaca os quinze incisos do art. 6º, em especial campanhas anticapacitistas com participação ativa de pessoas com deficiência (inciso II) e capacitação periódica e obrigatória da área de comunicação (inciso VII).
