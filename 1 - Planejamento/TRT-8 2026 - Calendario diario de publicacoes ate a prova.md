@@ -269,3 +269,9 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 | Data | Entrega | Arquivos integrados | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 28/12/2026 | Acessibilidade comunicacional e digital: fluxo de produção e aceite editorial acessível, dois casos aplicados ao TRT-8 e matriz de evidências; preservadas as oito questões do módulo | Módulo de acessibilidade comunicacional e digital; guia de estudo; hub de PcD; matriz de cobertura; catálogo JSON conferido sem alteração | Commits registrados no histórico da branch main | Metadados e aliases preservados; identificador já existente no catálogo uma única vez; links do guia/hub conferidos; JSON válido. Pages e workflows conferidos após os commits; registrar separadamente a confirmação pública.
+
+### Registro de execução — 28/12/2026 (produção antecipada da entrega de 29/12)
+
+| Data prevista | Entrega/tema | Arquivos | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 29/12/2026 | Resoluções CNJ nº 401/2021 compilada e CSJT nº 386/2024: âmbito, princípios, governança, acessibilidade digital e comunicacional, participação, campanhas anticapacitistas e capacitação da comunicação | Novo módulo; hub PcD; hub geral; guia; matriz; catálogo JSON; calendário | Módulo: `ffbd8338f25a424ea72f1419e0db9abf2bd44481`; integrações sequenciais após validação | Quadro comparativo, quinze incisos do art. 6º da CSJT 386/2024 e oito questões comentadas. Corrigida a matriz: o art. 6º da CSJT 386 tem quinze incisos; os seis itens de capacidade civil são do art. 6º da LBI. JSON, ID/alias e links em conferência. Próxima lacuna: direitos específicos e atualização legislativa da LBI (30/12). |
