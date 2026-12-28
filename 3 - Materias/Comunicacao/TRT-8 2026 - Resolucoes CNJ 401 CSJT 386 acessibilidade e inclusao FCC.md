@@ -295,7 +295,7 @@ A política de acessibilidade e inclusão da Justiça do Trabalho deve ser compr
 
 - [Resolução CNJ nº 401/2021 — texto compilado e histórico de alterações](https://atos.cnj.jus.br/atos/detalhar/3987), consultada em 28/12/2026.
 - [Resolução CNJ nº 537/2023](https://atos.cnj.jus.br/atos/detalhar/5385).
-- [Resolução CNJ nº 549/2024](https://atos.cnj.jus.br/atos/detalhar/549), referência de alteração da Resolução 401/2021.
+- Resolução CNJ nº 549/2024 (alteração registrada no histórico oficial da Resolução CNJ nº 401/2021), referência de alteração da Resolução 401/2021.
 - [Resolução CNJ nº 561/2024](https://atos.cnj.jus.br/atos/detalhar/5582).
 - [Resolução CSJT nº 386/2024 — cópia institucional disponibilizada pelo TRT da 3ª Região](https://portal.trt3.jus.br/internet/institucional/gestao-sustentavel/download/resolucao-386-acessibilidade-e-inclusao-das-pessoas-com-deficiencia-2024-1.pdf), cotejada em 28/12/2026.
 - [Lei nº 13.146/2015 — LBI, texto compilado](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm).
