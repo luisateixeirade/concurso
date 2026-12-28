@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Acessibilidade comunicacional e digital: checklist de pub
 type: "article"
 status: "ativo"
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -248,3 +248,36 @@ Uma campanha educativa do TRT-8 sobre prevenção ao assédio é publicada apena
 - [Resolução CNJ nº 401/2021 — texto compilado](https://atos.cnj.jus.br/atos/detalhar/3987), para aprofundamento institucional na entrega seguinte.
 
 **Nota de escopo:** WCAG e eMAG são referências técnicas de implementação e avaliação; não se deve atribuir a cada recomendação técnica, isoladamente, a natureza de comando literal da LBI. A obrigação legal decorre da legislação aplicável; as diretrizes ajudam a concretizar a acessibilidade e a aferir sua qualidade.
+
+## 9. Fluxo de produção e aceite editorial acessível
+
+A acessibilidade deve entrar na pauta e no briefing, não ser tratada como correção cosmética depois da publicação. Para uma notícia, campanha ou transmissão institucional, adote o seguinte fluxo:
+
+1. **Planejamento:** identificar público, finalidade, canal, formatos e barreiras previsíveis; definir desde o início os recursos necessários (texto alternativo, legendas, Libras, audiodescrição, transcrição ou CAA, conforme o conteúdo).
+2. **Produção:** redigir o texto com hierarquia de títulos; preparar alternativas textuais; construir gráficos com dados também disponíveis em texto; prever legendagem e descrição audiovisual no roteiro.
+3. **Edição:** conferir fidelidade das legendas, nomes próprios, siglas e termos jurídicos; validar se o texto alternativo transmite a função informativa da imagem; verificar contraste, ordem de leitura e links.
+4. **Teste:** navegar apenas por teclado; testar foco, formulários e controles; verificar leitura por tecnologia assistiva; realizar avaliação humana, preferencialmente com participação de pessoas com deficiência.
+5. **Publicação e manutenção:** disponibilizar os formatos acessíveis junto ao conteúdo principal; corrigir versões e arquivos derivados; manter os recursos disponíveis quando a notícia for republicada ou reutilizada.
+
+### Casos aplicados à Comunicação Social do TRT-8
+
+**Caso A — notícia sobre julgamento transmitido ao vivo.** A página apresenta título, resumo, vídeo, fotografia do colegiado e link para a íntegra. O aceite editorial deve verificar: título e estrutura semântica; texto alternativo funcional para a fotografia; legenda sincronizada e revisada no vídeo; janela de Libras e audiodescrição quando aplicáveis ao formato e às exigências incidentes; transcrição ou resumo textual que permita localizar informações essenciais; link com destino identificável. A legenda não substitui Libras, e a audiodescrição não substitui texto alternativo da fotografia.
+
+**Caso B — campanha sobre prevenção ao assédio em redes sociais.** Um card contém todo o texto dentro da imagem. A equipe deve publicar também o conteúdo em texto na legenda ou em página acessível, redigir alternativa textual adequada, assegurar contraste e não depender exclusivamente de cor ou ícones. Como se trata de campanha preventiva, deve-se observar o art. 73-A da LBI. Se o material for audiovisual, planejar legendas e os demais recursos pertinentes antes da gravação e edição.
+
+### Matriz mínima de aceite
+
+| Verificação | Evidência de conclusão | Não conformidade típica |
+|---|---|---|
+| Texto e navegação | Títulos hierárquicos, links descritivos, foco visível e operação por teclado | “Clique aqui” sem contexto; foco invisível |
+| Imagens e gráficos | Texto alternativo funcional e dados essenciais em texto | Infográfico com informação apenas visual |
+| Vídeo e áudio | Legenda revisada, transcrição e recursos audiovisuais previstos | Legenda automática sem revisão; janela de Libras encoberta |
+| Documento | Estrutura semântica e ordem de leitura testada | PDF composto apenas por imagens |
+| Formulário | Rótulos programáticos e erros explicados em texto | Campo identificado só por cor |
+| Testes | Registro de avaliação automática e humana | Declarar conformidade apenas por ferramenta automática |
+
+**Regra de decisão:** uma peça só deve ser liberada quando a informação essencial estiver disponível por mais de uma via perceptiva, os controles puderem ser operados e o conteúdo puder ser interpretado pelas tecnologias assistivas relevantes. A combinação concreta depende do conteúdo e do canal; não existe um recurso único que resolva todas as barreiras.
+
+## Atualização de execução — 28/12/2026
+
+O módulo foi complementado com fluxo de produção e aceite editorial, dois casos aplicados à comunicação institucional do TRT-8 e matriz mínima de evidências. Foram preservadas as oito questões autorais já existentes; não houve duplicação de exercícios. A conferência normativa confirmou a redação vigente dos arts. 62-A, 63, 67, 68 e 73-A da LBI, bem como a referência técnica eMAG 3.1 e a distinção entre eMAG e WCAG.
