@@ -78,7 +78,7 @@ A cobertura-base da Lei nº 13.146/2015 já estava alta. Para evitar repetição
 | Lei nº 10.048/2000 e Decreto nº 5.296/2004 — atendimento prioritário | `TRT-8 2026 - Direitos das pessoas com deficiência FCC.md` | **Alta — módulo publicado** | Revisar destinatários, recursos de atendimento e hipóteses de extensão ao acompanhante, sem confundir prioridade com exclusividade. |
 | Lei nº 8.160/1991 — símbolo de identificação de pessoas com deficiência auditiva | `TRT-8 2026 - Direitos das pessoas com deficiência FCC.md` | **Média — módulo publicado** | Conferir a literalidade da lei e a finalidade do símbolo. |
 | Lei nº 7.853/1989 e Decreto nº 3.298/1999 — apoio e integração social | `TRT-8 2026 - Direitos das pessoas com deficiência FCC.md` | **Média — módulo publicado** | Revisar a redação vigente e os dispositivos remanescentes após a LBI; sinalizar alterações e revogações. |
-| Resolução CSJT nº 386/2024, art. 6º | `TRT-8 2026 - Direitos das pessoas com deficiência FCC.md` | **Alta — módulo publicado** | Revisar literalmente os seis incisos do art. 6º e sua aplicação à autonomia e capacidade civil no âmbito da Justiça do Trabalho. |
+| Resolução CSJT nº 386/2024, art. 6º | `TRT-8 2026 - Direitos das pessoas com deficiência FCC.md` | **Alta — módulo publicado** | Revisar literalmente os quinze incisos do art. 6º da Resolução CSJT nº 386/2024, especialmente II e VII; não confundir com os seis incisos do art. 6º da LBI sobre capacidade civil. |
 
 ## 5. Síntese de prioridades editoriais
 
@@ -194,3 +194,11 @@ O módulo é aprofundamento aplicado às atribuições de Comunicação Social; 
 ### Atualização de execução — 28/12/2026 — acessibilidade comunicacional e digital
 
 **Cobertura: Alta — aprofundamento aplicado à Comunicação Social.** O módulo existente foi complementado com fluxo de produção e aceite editorial acessível, dois casos aplicados à publicação de notícia/transmissão e campanha preventiva, e matriz mínima de evidências para texto, imagens, audiovisual, documentos, formulários e testes. Mantidas as oito questões autorais existentes. A conferência oficial da LBI confirmou os arts. 62-A, 63, 67, 68 e 73-A; eMAG 3.1 e WCAG 2.2 foram tratados como referências técnicas, sem lhes atribuir natureza de lei. Próxima entrega: cotejo da Resolução CNJ nº 401/2021 compilada com a Resolução CSJT nº 386/2024, art. 6º, em 29/12.
+
+### Atualização de cobertura — 29/12/2026 — Resoluções CNJ 401/2021 e CSJT 386/2024
+
+| Subitem do Anexo II | Material integrado | Cobertura | Próxima ação |
+|---|---|---|---|
+| Resolução CSJT nº 386/2024, art. 6º; inclusão e acessibilidade no Judiciário | `3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC.md` | **Alta — quadro CNJ x CSJT, quinze incisos do art. 6º, aplicação à Comunicação Social e oito questões autorais comentadas** | Revisar especialmente os incisos II e VII; resolver questões sem consulta e retomar a literalidade dos dispositivos. |
+
+**Correção de precisão:** o art. 6º da Resolução CSJT nº 386/2024 possui quinze incisos. Os seis incisos que enumeram direitos de capacidade civil pertencem ao art. 6º da LBI. A matriz foi corrigida para evitar confusão entre os dois dispositivos.
