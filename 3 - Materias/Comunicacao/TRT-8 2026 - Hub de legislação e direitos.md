@@ -71,3 +71,6 @@ A retificação oficial do edital substituiu a referência à Resolução TRT8 n
 ### Aprofundamento PcD — 27/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade desenho universal adaptacao razoavel tecnologia assistiva e prioridade FCC.md|Acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário — quadro comparativo e 8 questões FCC]]. O material complementa o módulo-base sem duplicar as definições e questões já existentes.
+
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Resoluções CNJ nº 401/2021 e CSJT nº 386/2024 — acessibilidade e inclusão, quadro comparativo e oito questões FCC]]. Aprofundamento específico da política judiciária e trabalhista, com foco no art. 6º da Resolução CSJT nº 386/2024.
