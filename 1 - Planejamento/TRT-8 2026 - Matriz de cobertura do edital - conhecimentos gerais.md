@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-28
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -190,3 +190,7 @@ O novo módulo diferencia condição de acessibilidade, regra geral de concepç�
 | Lei nº 13.146/2015, especialmente arts. 63 a 73-A; Lei nº 10.098/2000; Decreto nº 5.296/2004; acessibilidade em comunicação e informação | `3 - Materias/Comunicacao/TRT-8 2026 - Acessibilidade comunicacional e digital checklist de publicacao FCC.md` | **Alta — checklist editorial e digital, distinções entre recursos, quatro princípios WCAG e oito questões autorais comentadas** | Revisar a literalidade dos arts. 63, 67, 68, 70, 71, 73 e 73-A; na entrega de 29/12, estudar Resolução CNJ nº 401/2021 e Resolução CSJT nº 386/2024 em quadro comparativo. |
 
 O módulo é aprofundamento aplicado às atribuições de Comunicação Social; eMAG e WCAG são referências técnicas e não foram apresentados como substitutos da legislação ou como itens autônomos do Anexo II.
+
+### Atualização de execução — 28/12/2026 — acessibilidade comunicacional e digital
+
+**Cobertura: Alta — aprofundamento aplicado à Comunicação Social.** O módulo existente foi complementado com fluxo de produção e aceite editorial acessível, dois casos aplicados à publicação de notícia/transmissão e campanha preventiva, e matriz mínima de evidências para texto, imagens, audiovisual, documentos, formulários e testes. Mantidas as oito questões autorais existentes. A conferência oficial da LBI confirmou os arts. 62-A, 63, 67, 68 e 73-A; eMAG 3.1 e WCAG 2.2 foram tratados como referências técnicas, sem lhes atribuir natureza de lei. Próxima entrega: cotejo da Resolução CNJ nº 401/2021 compilada com a Resolução CSJT nº 386/2024, art. 6º, em 29/12.
