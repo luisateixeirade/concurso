@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-26
+updated: 2026-12-28
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -263,3 +263,9 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 | Data prevista | Entrega/tema | Arquivos | Commit(s) | Validações e pendências |
 |---|---|---|---|---|
 | 28/12/2026 | Acessibilidade comunicacional e digital: LBI arts. 63 a 73-A, texto alternativo, legendas, transcrição, Libras, audiodescrição, documentos, formulários, eMAG e WCAG 2.2 | Novo módulo; hub PcD; hub geral; guia; matriz; calendário; catálogo JSON | Módulo: `69acdf88d7b1df5c8b366d26cb0c50e15207a8d2`; integrações sequenciais registradas no histórico | Checklist editorial e de serviço digital, quadro de recursos, quatro princípios WCAG e oito questões autorais com justificativas de todas as alternativas. JSON/IDs/aliases e links serão conferidos após integração; Pages depende do workflow e da verificação pública. Próxima entrega: Resolução CNJ nº 401/2021 e Resolução CSJT nº 386/2024 (29/12). |
+
+### Registro de execução — 28/12/2026
+
+| Data | Entrega | Arquivos integrados | Commit | Validação e pendências |
+|---|---|---|---|---|
+| 28/12/2026 | Acessibilidade comunicacional e digital: fluxo de produção e aceite editorial acessível, dois casos aplicados ao TRT-8 e matriz de evidências; preservadas as oito questões do módulo | Módulo de acessibilidade comunicacional e digital; guia de estudo; hub de PcD; matriz de cobertura; catálogo JSON conferido sem alteração | Commits registrados no histórico da branch main | Metadados e aliases preservados; identificador já existente no catálogo uma única vez; links do guia/hub conferidos; JSON válido. Pages e workflows conferidos após os commits; registrar separadamente a confirmação pública.
