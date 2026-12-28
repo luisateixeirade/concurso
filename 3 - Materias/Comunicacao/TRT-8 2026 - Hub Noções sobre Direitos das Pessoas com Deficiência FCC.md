@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções sobre Direitos das Pessoas com Deficiência"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-27
+updated: 2026-12-28
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -39,3 +39,7 @@ A revisão do módulo-base acrescentou roteiro de recuperação ativa, seis cart
 ## Aprofundamento — 27/12/2026
 
 O novo módulo distingue acessibilidade, desenho universal, adaptação razoável, tecnologia assistiva e atendimento prioritário, com aplicação a serviços e comunicação institucional do TRT-8.
+
+## Execução — 28/12/2026: acessibilidade comunicacional e digital
+
+O módulo específico de acessibilidade comunicacional e digital foi complementado com fluxo de produção e aceite editorial acessível, dois casos práticos (notícia/transmissão e campanha preventiva) e matriz de evidências para texto, imagens, audiovisual, documentos, formulários e testes. Permanecem oito questões autorais comentadas, sem duplicação. A entrega é aprofundamento aplicado à Comunicação Social; eMAG e WCAG são referências técnicas, não substitutos da legislação.
