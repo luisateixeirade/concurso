@@ -202,3 +202,6 @@ O módulo é aprofundamento aplicado às atribuições de Comunicação Social; 
 | Resolução CSJT nº 386/2024, art. 6º; inclusão e acessibilidade no Judiciário | `3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC.md` | **Alta — quadro CNJ x CSJT, quinze incisos do art. 6º, aplicação à Comunicação Social e oito questões autorais comentadas** | Revisar especialmente os incisos II e VII; resolver questões sem consulta e retomar a literalidade dos dispositivos. |
 
 **Correção de precisão:** o art. 6º da Resolução CSJT nº 386/2024 possui quinze incisos. Os seis incisos que enumeram direitos de capacidade civil pertencem ao art. 6º da LBI. A matriz foi corrigida para evitar confusão entre os dois dispositivos.
+
+
+**Material específico integrado:** [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Resoluções CNJ nº 401/2021 e CSJT nº 386/2024 — quinze incisos do art. 6º e oito questões FCC]].
