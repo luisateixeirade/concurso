@@ -248,3 +248,8 @@ O estudo parte das definições da LBI e articula desenho universal como regra g
 ### 29/12/2026 — Normas de acessibilidade do Poder Judiciário e da Justiça do Trabalho
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Resoluções CNJ nº 401/2021 e CSJT nº 386/2024 — quadro comparativo, aplicação à Comunicação Social e oito questões FCC]]. Estudo dirigido da redação compilada da Resolução CNJ nº 401/2021 e dos quinze incisos do art. 6º da Resolução CSJT nº 386/2024. Ênfase nos deveres de campanha periódica anticapacitista com participação ativa de pessoas com deficiência (inciso II) e capacitação periódica e obrigatória dos profissionais de comunicação (inciso VII).
+
+
+### Acessibilidade e inclusão — Resoluções CNJ nº 401/2021 e CSJT nº 386/2024
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Resoluções CNJ nº 401/2021 e CSJT nº 386/2024 — quadro comparativo, literalidade do art. 6º, aplicação à Comunicação Social e 11 questões FCC comentadas]].
