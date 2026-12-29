@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Resoluções CNJ nº 401/2021 e CSJT nº 386/2024: acessi
 type: "article"
 status: "ativo"
 created: 2026-12-28
-updated: 2026-12-28
+updated: 2026-12-29
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -351,3 +351,58 @@ A versão oficial foi localizada no repositório institucional **JusLaboris, man
 - [JusLaboris/TST — Resolução n. 386/CSJT, de 30 de agosto de 2024 (registro oficial e PDF)](https://juslaboris.tst.jus.br/handle/20.500.12178/237755). Registro bibliográfico: DEJT, caderno administrativo do CSJT, n. 4051, p. 1–7, 4 set. 2024. Conferidos especialmente arts. 1º a 7º e 11 a 17.
 - [CNJ — Resolução nº 401/2021, texto compilado](https://atos.cnj.jus.br/atos/detalhar/3987). O cadastro oficial registra as alterações pelas Resoluções nº 537/2023, 549/2024 e 561/2024.
 - [CNJ — Resolução nº 549/2024](https://atos.cnj.jus.br/atos/detalhar/5498), que introduziu o art. 4º-A na Resolução nº 401/2021, vedando cláusula de barreira para candidatos com deficiência nos concursos do Poder Judiciário, nos termos do próprio dispositivo e de sua regra de vigência.
+
+
+## 9. Atualização superveniente: Resolução CSJT nº 472, de 17/12/2026
+
+**Alerta de atualização normativa identificado em 29/12/2026.** Em notícia institucional publicada em 28/12/2026, o próprio TRT-8 informou que a Resolução CSJT nº 472, de 17/12/2026, altera a Resolução CSJT nº 386/2024. Segundo a comunicação oficial do Tribunal, a nova norma:
+
+- veda que servidores com deficiência sejam submetidos, durante o estágio probatório, a avaliação de compatibilidade entre a deficiência e as atribuições do cargo para o qual já foram aprovados e nomeados;
+- exige critérios equitativos e não discriminatórios nos procedimentos de avaliação de desempenho e de estágio probatório;
+- determina que, na avaliação, sejam consideradas as especificidades da condição, as barreiras existentes no ambiente de trabalho, as adaptações razoáveis implementadas e os recursos de acessibilidade disponibilizados.
+
+**Cuidado com a fonte e a literalidade:** na consulta de 29/12/2026, foi localizada a notícia oficial do TRT-8 sobre a Resolução CSJT nº 472/2026, mas não foi recuperado o inteiro teor da resolução no repositório primário do CSJT/JusLaboris. Assim, os pontos acima são apresentados como síntese fiel da notícia institucional, não como transcrição de artigos. Antes de atribuir números de artigos, parágrafos ou redação literal, conferir a publicação oficial e a republicação consolidada da Resolução CSJT nº 386/2024. A notícia informa que a norma entra em vigor na data de sua publicação e que o texto da Resolução nº 386/2024 será republicado com as novas regras consolidadas.
+
+### Aplicação ao TRT-8 e à gestão de pessoas
+
+A avaliação de desempenho não pode transformar a deficiência em presunção de incapacidade para o cargo. A análise deve observar as condições reais de trabalho e os apoios efetivamente oferecidos. Exemplo: se um servidor com deficiência visual utiliza leitor de tela e recebe documentos em formato acessível, a avaliação deve considerar as entregas e os critérios funcionais em condições equitativas; não pode reabrir, sob o rótulo de “compatibilidade”, a aptidão para o cargo já reconhecida no ingresso.
+
+Para a Comunicação Social, a mudança exige cuidado na cobertura de avaliações funcionais e na produção de campanhas: evitar narrativas capacitistas que associem deficiência a inaptidão; explicar barreiras e adaptações sem expor dados pessoais; e não divulgar casos individuais sem base legal e necessidade institucional.
+
+### Questões suplementares autorais — atualização de 29/12/2026
+
+**12.** Conforme a síntese da Resolução CSJT nº 472/2026 divulgada oficialmente pelo TRT-8 em 28/12/2026, a medida central relativa ao estágio probatório de servidores com deficiência é:
+
+(A) permitir avaliação especial de compatibilidade sempre que a chefia considerar necessário.  
+(B) vedar a avaliação de compatibilidade entre a deficiência e as atribuições do cargo durante o estágio probatório, para quem já foi aprovado e nomeado.  
+(C) dispensar servidores com deficiência de toda e qualquer avaliação de desempenho.  
+(D) substituir a avaliação de desempenho por laudo médico anual obrigatório.  
+(E) autorizar a exoneração automática quando houver barreira no ambiente de trabalho.
+
+**Gabarito: B.** A notícia institucional do TRT-8 descreve a vedação à avaliação de compatibilidade durante o estágio probatório. A não corresponde à vedação divulgada; C cria dispensa geral de avaliação que não foi anunciada; D inventa exigência de laudo anual; E contraria a orientação de considerar e remover barreiras e oferecer adaptações.
+
+**13.** Na avaliação de desempenho de servidor com deficiência, a orientação divulgada pelo TRT-8 exige considerar:
+
+(A) apenas a produtividade numérica, sem examinar as condições de acessibilidade.  
+(B) a deficiência isoladamente, como fator suficiente para reduzir a nota.  
+(C) as especificidades da condição, as barreiras do ambiente, as adaptações razoáveis implementadas e os recursos de acessibilidade disponibilizados.  
+(D) somente o diagnóstico médico, sem considerar a atividade efetivamente exercida.  
+(E) a opinião informal da equipe, dispensados critérios equitativos.
+
+**Gabarito: C.** Esses quatro elementos foram expressamente destacados na notícia institucional. A e D ignoram o contexto e as condições de trabalho; B transforma a deficiência em critério discriminatório; E afasta os critérios equitativos e não discriminatórios.
+
+**14.** Ao comunicar a atualização normativa, a unidade de Comunicação Social do TRT deve:
+
+(A) afirmar que a resolução extinguiu toda avaliação de desempenho de servidores com deficiência.  
+(B) divulgar nomes e diagnósticos dos servidores alcançados para demonstrar transparência.  
+(C) atribuir à Resolução CSJT nº 472/2026 dispositivos e números de artigos ainda não conferidos no texto oficial.  
+(D) explicar a vedação específica à avaliação de compatibilidade e os critérios equitativos informados pelo Tribunal, identificando a notícia institucional como fonte e aguardando o inteiro teor para citações literais.  
+(E) apresentar a medida como benefício discricionário, sujeito à conveniência de cada chefia.
+
+**Gabarito: D.** A alternativa respeita a fonte efetivamente consultada e evita extrapolar a literalidade. A amplia indevidamente o alcance da norma; B expõe dados pessoais sensíveis sem necessidade; C atribui conteúdo não conferido; E transforma garantia de não discriminação em favor discricionário.
+
+### Fonte institucional da atualização
+
+- [TRT-8 — “CSJT proíbe avaliação de compatibilidade da deficiência durante estágio probatório de servidores”, publicada em 28/12/2026](https://intranet.trt8.jus.br/noticias/2026/csjt-proibe-avaliacao-de-compatibilidade-da-deficiencia-durante-estagio-probatorio-de).
+
+**Status de conferência:** atualização identificada e incorporada como nota de atualização normativa; pendente localizar e cotejar o inteiro teor da Resolução CSJT nº 472/2026 e a republicação consolidada da Resolução nº 386/2024 no canal primário do CSJT/JusLaboris.
