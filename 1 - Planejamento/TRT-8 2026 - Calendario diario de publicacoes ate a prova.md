@@ -275,3 +275,10 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 | Data prevista | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 29/12/2026 | Resoluções CNJ nº 401/2021 compilada e CSJT nº 386/2024: âmbito, princípios, governança, acessibilidade digital e comunicacional, participação, campanhas anticapacitistas e capacitação da comunicação | [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|módulo CNJ 401/CSJT 386]]; hub PcD; hub geral; guia; matriz; catálogo JSON; calendário | Módulo: `ffbd8338f25a424ea72f1419e0db9abf2bd44481`; integrações sequenciais após validação | Quadro comparativo, quinze incisos do art. 6º da CSJT 386/2024 e oito questões comentadas. Corrigida a matriz: o art. 6º da CSJT 386 tem quinze incisos; os seis itens de capacidade civil são do art. 6º da LBI. JSON, ID/alias e links em conferência. Próxima lacuna: direitos específicos e atualização legislativa da LBI (30/12). |
+
+
+### Registro de execução — 29/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit(s) | Validações e pendências |
+|---|---|---|---|---|
+| 29/12/2026 | Resoluções CNJ nº 401/2021 (texto compilado) e CSJT nº 386/2024: cotejo de âmbito, dimensões, diretrizes, art. 6º e deveres da Comunicação Social | Módulo de resoluções; guia; matriz; hub PcD já continha o link; catálogo JSON conferido sem alteração; calendário | Módulo: b2c20523582e572db35c724a26250c5969064ce5; guia: 91712477f6a4cb0bed9746fe2d68e7b0f1131445; matriz: 35502cff9fcebc6093d21d1758cc9e362e1c983e | Fonte primária CSJT localizada no JusLaboris/TST; arts. 3º, 5º, 6º e 7º conferidos; acrescentadas três questões (11 no total); ID e alias preservados; catálogo já contém ID único; JSON e links internos em validação final; Actions/Pages a confirmar. Próxima lacuna do calendário: direitos específicos e atualização legislativa da LBI (30/12). |
