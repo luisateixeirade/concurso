@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Comunicação Social: guia de estudo"
 type: "hub"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-28
+updated: 2026-12-29
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -253,3 +253,8 @@ O estudo parte das definições da LBI e articula desenho universal como regra g
 ### Acessibilidade e inclusão — Resoluções CNJ nº 401/2021 e CSJT nº 386/2024
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Resoluções CNJ nº 401/2021 e CSJT nº 386/2024 — quadro comparativo, literalidade do art. 6º, aplicação à Comunicação Social e 11 questões FCC comentadas]].
+
+
+### Atualização normativa superveniente — 29/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Resoluções CNJ nº 401/2021 e CSJT nº 386/2024 — complemento com a atualização divulgada sobre a Resolução CSJT nº 472/2026 e três questões adicionais]]. A notícia oficial do TRT-8, publicada em 28/12/2026, informa a vedação à avaliação de compatibilidade entre deficiência e atribuições do cargo durante o estágio probatório de servidor já aprovado e nomeado, além de critérios equitativos e não discriminatórios. O inteiro teor da Resolução nº 472/2026 e a republicação consolidada da nº 386/2024 permanecem pendentes de conferência primária; não memorizar números de artigos com base apenas na notícia.
