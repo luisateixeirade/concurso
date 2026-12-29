@@ -301,3 +301,53 @@ A política de acessibilidade e inclusão da Justiça do Trabalho deve ser compr
 - [Lei nº 13.146/2015 — LBI, texto compilado](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm).
 
 **Nota de precisão:** a Resolução CNJ nº 401/2021 consta no cadastro oficial como alterada pelas Resoluções nº 537/2023, nº 549/2024 e nº 561/2024. A Resolução CSJT nº 386/2024 foi conferida pelo inteiro teor do ato reproduzido em documento institucional da Justiça do Trabalho. Não atribuir a uma cópia de tribunal diferente do CSJT a condição de publicação originária; utilizar o texto para estudo e preferir o repositório oficial do CSJT quando disponível.
+
+
+## 8. Conferência da fonte oficial e pontos de literalidade — 29/12/2026
+
+A versão oficial foi localizada no repositório institucional **JusLaboris, mantido pelo Tribunal Superior do Trabalho**, sob o identificador persistente https://hdl.handle.net/20.500.12178/237755. O registro identifica a Resolução n. 386/CSJT, de 30 de agosto de 2024, publicada no Diário Eletrônico da Justiça do Trabalho, caderno administrativo do CSJT, n. 4051, p. 1–7, em 4 de setembro de 2024. Esta referência primária substitui a cópia hospedada por outro TRT como fonte principal de consulta; a cópia institucional do TRT-3 pode permanecer apenas como espelho de conferência.
+
+**Leitura de literalidade que evita confusão:**
+
+- O art. 3º, VII, da Resolução CSJT nº 386/2024 enumera seis dimensões de acessibilidade: gestão; arquitetônica e urbanística; comunicacional; serviços; tecnológica; e atitudinal.
+- O art. 5º contém 27 diretrizes. Entre elas, o inciso XI trata de comunicação acessível em eventos, vídeos institucionais, atendimento ao público e prestação jurisdicional; o inciso XII determina linguagem simples em todas as manifestações públicas da Justiça do Trabalho, incluída a prestação jurisdicional; o inciso XX trata de acessibilidade digital e comunicacional em sistemas e portais, com validações prévias por usuários de leitores de tela; e o inciso XXI trata da acessibilidade de documentos digitais institucionais e da descrição de imagens e gráficos.
+- O art. 6º contém quinze incisos. O inciso II atribui às unidades de comunicação social campanhas e ações periódicas de conscientização, com participação ativa de pessoas com deficiência. O inciso VII prevê capacitação periódica e obrigatória de profissionais de comunicação, entre outras áreas. Não confundir esses deveres com o inciso V, que trata da capacitação de membros das comissões permanentes, nem com o inciso VI, relativo à capacitação contínua de profissionais das unidades de acessibilidade e inclusão.
+- O art. 7º, I, prevê reserva de 10% dos cargos para pessoas com deficiência nos concursos públicos para magistrados(as) e servidores(as) da Justiça do Trabalho. O art. 7º, IV, prevê reserva mínima de 5% das vagas em contratos de prestação de serviços contínuos com dedicação exclusiva de mão de obra. São hipóteses distintas e não se deve transportar automaticamente os percentuais para outros regimes ou editais.
+
+### Questões suplementares — literalidade e aplicação
+
+**9.** Uma campanha institucional de enfrentamento ao capacitismo será executada pela unidade de comunicação social de um TRT. Conforme o art. 6º da Resolução CSJT nº 386/2024, a providência compatível com a política é:
+
+(A) delegar a campanha exclusivamente à Comissão Permanente de Acessibilidade e Inclusão, sem participação da área de comunicação.  
+(B) realizar a campanha apenas quando houver denúncia individual formalizada.  
+(C) promover ações periódicas de conscientização, com participação ativa de pessoas com deficiência.  
+(D) restringir a campanha ao público interno e dispensar formatos acessíveis.  
+(E) substituir a campanha por uma capacitação eventual dos gestores.
+
+**Gabarito: C.** O inciso II exige campanhas e outras ações de conscientização de forma periódica, pelas unidades de comunicação social, com participação ativa de pessoas com deficiência. A exclui indevidamente a unidade expressamente mencionada; B transforma ação periódica em resposta eventual; D restringe o alcance e ignora acessibilidade; E confunde campanha com capacitação e elimina a periodicidade.
+
+**10.** No planejamento de formação institucional, a equipe de Comunicação Social deve observar que a Resolução CSJT nº 386/2024:
+
+(A) prevê capacitação periódica e obrigatória dos profissionais da área de comunicação, no art. 6º, VII.  
+(B) exige capacitação somente de servidores que tenham deficiência.  
+(C) atribui a capacitação exclusivamente aos membros da Comissão Permanente de Acessibilidade e Inclusão.  
+(D) prevê capacitação facultativa, a critério de cada chefia.  
+(E) limita a formação a profissionais de tecnologia da informação.
+
+**Gabarito: A.** O inciso VII nomeia expressamente a área de comunicação e estabelece capacitação periódica e obrigatória. B restringe indevidamente os destinatários; C confunde o inciso VII com o inciso V; D contraria o caráter obrigatório; E exclui as demais áreas expressamente listadas.
+
+**11.** A Resolução CSJT nº 386/2024 diferencia as reservas previstas no art. 7º. Assinale a alternativa correta.
+
+(A) O percentual de 10% refere-se às vagas em contratos contínuos com dedicação exclusiva de mão de obra.  
+(B) O percentual mínimo de 5% refere-se aos cargos em concursos públicos para magistrados e servidores.  
+(C) O percentual de 10% refere-se à reserva de cargos nos concursos públicos para magistrados e servidores; o mínimo de 5% refere-se às vagas em contratos de prestação de serviços contínuos com dedicação exclusiva de mão de obra.  
+(D) Os percentuais são intercambiáveis e podem ser aplicados a qualquer contratação pública.  
+(E) A resolução não prevê percentuais, limitando-se a recomendar ações de conscientização.
+
+**Gabarito: C.** O art. 7º, I, estabelece reserva de 10% dos cargos nos concursos públicos para magistrados e servidores; o inciso IV estabelece reserva mínima de 5% das vagas nos contratos de prestação de serviços contínuos com dedicação exclusiva de mão de obra. A e B invertem as hipóteses; D generaliza percentuais sem base normativa; E ignora o texto expresso.
+
+## Fonte primária prioritária — atualização de 29/12/2026
+
+- [JusLaboris/TST — Resolução n. 386/CSJT, de 30 de agosto de 2024 (registro oficial e PDF)](https://juslaboris.tst.jus.br/handle/20.500.12178/237755). Registro bibliográfico: DEJT, caderno administrativo do CSJT, n. 4051, p. 1–7, 4 set. 2024. Conferidos especialmente arts. 1º a 7º e 11 a 17.
+- [CNJ — Resolução nº 401/2021, texto compilado](https://atos.cnj.jus.br/atos/detalhar/3987). O cadastro oficial registra as alterações pelas Resoluções nº 537/2023, 549/2024 e 561/2024.
+- [CNJ — Resolução nº 549/2024](https://atos.cnj.jus.br/atos/detalhar/5498), que introduziu o art. 4º-A na Resolução nº 401/2021, vedando cláusula de barreira para candidatos com deficiência nos concursos do Poder Judiciário, nos termos do próprio dispositivo e de sua regra de vigência.
