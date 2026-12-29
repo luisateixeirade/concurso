@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-28
+updated: 2026-12-29
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -282,3 +282,10 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 | Data | Entrega/tema | Arquivos | Commit(s) | Validações e pendências |
 |---|---|---|---|---|
 | 29/12/2026 | Resoluções CNJ nº 401/2021 (texto compilado) e CSJT nº 386/2024: cotejo de âmbito, dimensões, diretrizes, art. 6º e deveres da Comunicação Social | Módulo de resoluções; guia; matriz; hub PcD já continha o link; catálogo JSON conferido sem alteração; calendário | Módulo: b2c20523582e572db35c724a26250c5969064ce5; guia: 91712477f6a4cb0bed9746fe2d68e7b0f1131445; matriz: 35502cff9fcebc6093d21d1758cc9e362e1c983e | Fonte primária CSJT localizada no JusLaboris/TST; arts. 3º, 5º, 6º e 7º conferidos; acrescentadas três questões (11 no total); ID e alias preservados; catálogo já contém ID único; JSON e links internos em validação final; Actions/Pages a confirmar. Próxima lacuna do calendário: direitos específicos e atualização legislativa da LBI (30/12). |
+
+
+### Registro complementar — atualização normativa identificada em 29/12/2026
+
+| Data | Atualização | Arquivos | Commit | Validação e pendência |
+|---|---|---|---|---|
+| 29/12/2026 | Resolução CSJT nº 472, de 17/12/2026, altera a Resolução CSJT nº 386/2024: vedação à avaliação de compatibilidade da deficiência com atribuições do cargo durante estágio probatório de servidor já aprovado e nomeado; critérios equitativos e não discriminatórios de avaliação | Módulo CNJ 401/CSJT 386; guia; matriz; calendário; catálogo existente preservado | Módulo: `744814e823ca4c012ebd380c73ff73096dd36d61`; integrações sequenciais | Acrescentadas três questões autorais (módulo passa a 14). Fonte disponível nesta conferência: notícia institucional do TRT-8, publicada em 28/12/2026. O inteiro teor da Resolução CSJT nº 472/2026 e a republicação consolidada da nº 386/2024 ainda precisam ser localizados no canal primário antes de afirmar literalidade. Próxima entrega editorial: atualização legislativa e direitos específicos da LBI (30/12). |
