@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-28
+updated: 2026-12-29
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -210,3 +210,8 @@ O módulo é aprofundamento aplicado às atribuições de Comunicação Social; 
 ### Auditoria normativa — 29/12/2026: fonte oficial da Resolução CSJT nº 386/2024
 
 O módulo foi complementado com o registro primário do JusLaboris/TST (Resolução n. 386/CSJT, de 30/08/2024; DEJT, caderno administrativo do CSJT, n. 4051, p. 1–7, 04/09/2024). Foram conferidos os arts. 3º, VII (seis dimensões), 5º, XI, XII, XX e XXI (comunicação, linguagem simples, validação de sistemas e documentos digitais), 6º, II e VII (campanhas com participação ativa e capacitação periódica obrigatória da Comunicação Social) e 7º, I e IV (reservas de 10% em concursos e mínimo de 5% em contratos contínuos com dedicação exclusiva, hipóteses distintas). O módulo passou a conter onze questões autorais comentadas. A Resolução CNJ nº 401/2021 foi cotejada com o cadastro compilado do CNJ, que registra alterações pelas Resoluções nº 537/2023, 549/2024 e 561/2024.
+
+
+### Atualização superveniente — Resolução CSJT nº 472/2026 (29/12/2026)
+
+A notícia institucional do TRT-8 publicada em 28/12/2026 informa que a Resolução CSJT nº 472, de 17/12/2026, altera a Resolução CSJT nº 386/2024. A síntese divulgada aponta vedação à avaliação de compatibilidade entre deficiência e atribuições do cargo durante o estágio probatório de servidor já aprovado e nomeado e exige critérios equitativos e não discriminatórios, considerando especificidades da condição, barreiras, adaptações razoáveis e recursos de acessibilidade. **Classificação:** atualização normativa superveniente pertinente ao tema do edital; não confundir com novo subitem autônomo. **Pendência:** conferir o inteiro teor da Resolução nº 472/2026 e a republicação consolidada da nº 386/2024 em fonte primária do CSJT/JusLaboris antes de registrar números de artigos ou literalidade.
