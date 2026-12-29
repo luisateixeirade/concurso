@@ -205,3 +205,8 @@ O módulo é aprofundamento aplicado às atribuições de Comunicação Social; 
 
 
 **Material específico integrado:** [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Resoluções CNJ nº 401/2021 e CSJT nº 386/2024 — quinze incisos do art. 6º e oito questões FCC]].
+
+
+### Auditoria normativa — 29/12/2026: fonte oficial da Resolução CSJT nº 386/2024
+
+O módulo foi complementado com o registro primário do JusLaboris/TST (Resolução n. 386/CSJT, de 30/08/2024; DEJT, caderno administrativo do CSJT, n. 4051, p. 1–7, 04/09/2024). Foram conferidos os arts. 3º, VII (seis dimensões), 5º, XI, XII, XX e XXI (comunicação, linguagem simples, validação de sistemas e documentos digitais), 6º, II e VII (campanhas com participação ativa e capacitação periódica obrigatória da Comunicação Social) e 7º, I e IV (reservas de 10% em concursos e mínimo de 5% em contratos contínuos com dedicação exclusiva, hipóteses distintas). O módulo passou a conter onze questões autorais comentadas. A Resolução CNJ nº 401/2021 foi cotejada com o cadastro compilado do CNJ, que registra alterações pelas Resoluções nº 537/2023, 549/2024 e 561/2024.
