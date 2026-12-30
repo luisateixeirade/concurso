@@ -30,6 +30,10 @@ Como preferência editorial, use explicações claras e acessíveis quando isso 
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Tratados de direitos humanos incorporacao hierarquia e controle de convencionalidade FCC|Tratados internacionais de direitos humanos no Brasil — incorporação, hierarquia e controle de convencionalidade; seis questões FCC comentadas]].
 
+
+### Direitos das Pessoas com Deficiência — legislação específica (30/12/2026)
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos específicos e legislação correlata PcD FCC|Direitos específicos e legislação correlata: Leis nº 10.098/2000, 10.048/2000, 11.126/2005, 8.160/1991 e 7.853/1989; Decretos nº 5.296/2004, 5.904/2006 e 3.298/1999 — seis questões FCC]].
 ## Direitos Humanos — DUDH, PIDCP e PIDESC
 
 ## Revisão ativa — 22/12/2026
