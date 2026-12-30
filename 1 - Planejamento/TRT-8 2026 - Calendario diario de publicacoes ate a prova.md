@@ -289,3 +289,11 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 | Data | Atualização | Arquivos | Commit | Validação e pendência |
 |---|---|---|---|---|
 | 29/12/2026 | Resolução CSJT nº 472, de 17/12/2026, altera a Resolução CSJT nº 386/2024: vedação à avaliação de compatibilidade da deficiência com atribuições do cargo durante estágio probatório de servidor já aprovado e nomeado; critérios equitativos e não discriminatórios de avaliação | Módulo CNJ 401/CSJT 386; guia; matriz; calendário; catálogo existente preservado | Módulo: `744814e823ca4c012ebd380c73ff73096dd36d61`; integrações sequenciais | Acrescentadas três questões autorais (módulo passa a 14). Fonte disponível nesta conferência: notícia institucional do TRT-8, publicada em 28/12/2026. O inteiro teor da Resolução CSJT nº 472/2026 e a republicação consolidada da nº 386/2024 ainda precisam ser localizados no canal primário antes de afirmar literalidade. Próxima entrega editorial: atualização legislativa e direitos específicos da LBI (30/12). |
+
+
+### Registro de execução — 30/12/2026
+
+| Data | Entrega/tema | Arquivos | Commit(s) | Validação e pendências |
+|---|---|---|---|---|
+| 30/12/2026 | Direitos específicos e legislação correlata de PcD: Leis nº 10.098/2000, 10.048/2000, 11.126/2005, 8.160/1991 e 7.853/1989; Decretos nº 5.296/2004, 5.904/2006 e 3.298/1999; atualização da Lei nº 7.853/1989 pela Lei nº 15.155/2025 | Novo módulo complementar; guia; hub PcD; matriz; catálogo JSON; calendário | Módulo: `da37032a4565110a9fff0782d333e4a2cc77d641`; commits de integração sequenciais | Seis questões autorais de cinco alternativas, comentários de todas as opções; fontes primárias do Planalto conferidas em 30/12; JSON e identidade em validação; Actions/Pages a confirmar. Próxima entrega: revisão integrada de 20 questões em 31/12. |
+
