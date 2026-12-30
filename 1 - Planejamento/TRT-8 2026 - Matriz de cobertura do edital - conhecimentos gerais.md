@@ -195,6 +195,13 @@ O módulo é aprofundamento aplicado às atribuições de Comunicação Social; 
 
 **Cobertura: Alta — aprofundamento aplicado à Comunicação Social.** O módulo existente foi complementado com fluxo de produção e aceite editorial acessível, dois casos aplicados à publicação de notícia/transmissão e campanha preventiva, e matriz mínima de evidências para texto, imagens, audiovisual, documentos, formulários e testes. Mantidas as oito questões autorais existentes. A conferência oficial da LBI confirmou os arts. 62-A, 63, 67, 68 e 73-A; eMAG 3.1 e WCAG 2.2 foram tratados como referências técnicas, sem lhes atribuir natureza de lei. Próxima entrega: cotejo da Resolução CNJ nº 401/2021 compilada com a Resolução CSJT nº 386/2024, art. 6º, em 29/12.
 
+
+### Atualização de cobertura — 30/12/2026 — legislação específica de PcD
+
+| Subitem do Anexo II | Material integrado | Cobertura | Próxima ação |
+|---|---|---|---|
+| Leis nº 10.098/2000, 11.126/2005, 8.160/1991, 7.853/1989; Lei nº 10.048/2000; Decretos nº 5.296/2004 e 3.298/1999 | `3 - Materias/Comunicacao/TRT-8 2026 - Direitos específicos e legislação correlata PcD FCC.md` | **Alta — quadro normativo, atualização da Lei nº 7.853/1989 pela Lei nº 15.155/2025 e seis questões comentadas** | Revisar a redação vigente e distinguir regra expressa, alteração posterior e dispositivo histórico interpretado em conformidade com a LBI. |
+
 ### Atualização de cobertura — 29/12/2026 — Resoluções CNJ 401/2021 e CSJT 386/2024
 
 | Subitem do Anexo II | Material integrado | Cobertura | Próxima ação |
