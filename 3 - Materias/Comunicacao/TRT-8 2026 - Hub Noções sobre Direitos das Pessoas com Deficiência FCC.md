@@ -9,6 +9,8 @@ updated: 2026-12-28
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos específicos e legislação correlata PcD FCC|Direitos específicos e legislação correlata — cão-guia, símbolo, acessibilidade, prioridade e atualização da Lei nº 7.853/1989; 6 questões FCC]].
 # Noções sobre Direitos das Pessoas com Deficiência — TRT-8 2026
 
 Trilha do bloco de **Conhecimentos Gerais** para o cargo 07. A denominação da disciplina é mantida conforme o Anexo II.
