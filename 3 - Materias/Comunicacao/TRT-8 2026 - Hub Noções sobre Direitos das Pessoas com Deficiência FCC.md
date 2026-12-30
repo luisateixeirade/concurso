@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções sobre Direitos das Pessoas com Deficiência"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-28
+updated: 2026-12-30
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -49,3 +49,8 @@ O módulo específico de acessibilidade comunicacional e digital foi complementa
 ## Entrega — 29/12/2026: Resoluções CNJ nº 401/2021 e CSJT nº 386/2024
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Resolucoes CNJ 401 CSJT 386 acessibilidade e inclusao FCC|Quadro comparativo CNJ x CSJT, art. 6º da Resolução CSJT nº 386/2024, aplicações à Comunicação Social e oito questões FCC]]. O módulo diferencia o âmbito geral do CNJ e a política específica da Justiça do Trabalho; destaca os quinze incisos do art. 6º, em especial campanhas anticapacitistas com participação ativa de pessoas com deficiência (inciso II) e capacitação periódica e obrigatória da área de comunicação (inciso VII).
+
+
+### Revisão integrada dos quatro eixos — 31/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|Revisão integrada dos quatro eixos prioritários — 20 questões autorais FCC, cinco por eixo, com justificativas completas]].
