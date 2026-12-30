@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-29
+updated: 2026-12-30
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -222,3 +222,8 @@ O módulo foi complementado com o registro primário do JusLaboris/TST (Resoluç
 ### Atualização superveniente — Resolução CSJT nº 472/2026 (29/12/2026)
 
 A notícia institucional do TRT-8 publicada em 28/12/2026 informa que a Resolução CSJT nº 472, de 17/12/2026, altera a Resolução CSJT nº 386/2024. A síntese divulgada aponta vedação à avaliação de compatibilidade entre deficiência e atribuições do cargo durante o estágio probatório de servidor já aprovado e nomeado e exige critérios equitativos e não discriminatórios, considerando especificidades da condição, barreiras, adaptações razoáveis e recursos de acessibilidade. **Classificação:** atualização normativa superveniente pertinente ao tema do edital; não confundir com novo subitem autônomo. **Pendência:** conferir o inteiro teor da Resolução nº 472/2026 e a republicação consolidada da nº 386/2024 em fonte primária do CSJT/JusLaboris antes de registrar números de artigos ou literalidade.
+
+
+## Revisão integrada — 31/12/2026
+
+Caderno de 20 questões autorais, cinco por eixo prioritário: Legislação, Sustentabilidade, Direitos Humanos e Direitos das Pessoas com Deficiência. A distribuição é pedagógica, não uma previsão de distribuição oficial da FCC. - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|Revisão integrada dos quatro eixos prioritários — 20 questões autorais FCC, cinco por eixo, com justificativas completas]].
