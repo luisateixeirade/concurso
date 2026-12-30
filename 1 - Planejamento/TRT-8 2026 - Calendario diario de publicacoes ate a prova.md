@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-29
+updated: 2026-12-30
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -297,3 +297,10 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 |---|---|---|---|---|
 | 30/12/2026 | Direitos específicos e legislação correlata de PcD: Leis nº 10.098/2000, 10.048/2000, 11.126/2005, 8.160/1991 e 7.853/1989; Decretos nº 5.296/2004, 5.904/2006 e 3.298/1999; atualização da Lei nº 7.853/1989 pela Lei nº 15.155/2025 | [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos específicos e legislação correlata PcD FCC|módulo de legislação específica PcD]]; guia; hub PcD; matriz; catálogo JSON; calendário | Módulo: `da37032a4565110a9fff0782d333e4a2cc77d641`; commits de integração sequenciais | Seis questões autorais de cinco alternativas, comentários de todas as opções; fontes primárias do Planalto conferidas em 30/12; JSON e identidade em validação; Actions/Pages a confirmar. Próxima entrega: revisão integrada de 20 questões em 31/12. |
 
+
+
+### Registro de execução — 30/12/2026 (produção antecipada da revisão de 31/12)
+
+| Data prevista | Entrega/tema | Arquivos | Commit(s) | Validação e pendências |
+|---|---|---|---|---|
+| 31/12/2026 | Revisão integrada dos quatro eixos prioritários: 20 questões autorais, cinco por eixo, com gabarito e justificativas de todas as alternativas | [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|caderno de revisão integrada]]; guia; hubs de Legislação, Direitos Humanos e PcD; hub geral; matriz; catálogo JSON | Material: `d68b67249498068fcbdf762468677669ad7b1ee9`; integrações sequenciais nesta execução | Conteúdo classificado como revisão; distribuição por eixo identificada como pedagógica, sem atribuição à FCC. Conferir JSON, IDs/aliases, links, Actions e página pública após integração. Próxima entrega: 30 flashcards e folha de síntese em 01/01/2027. |
