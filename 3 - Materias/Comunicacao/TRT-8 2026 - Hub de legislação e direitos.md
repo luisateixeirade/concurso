@@ -78,3 +78,8 @@ A retificação oficial do edital substituiu a referência à Resolução TRT8 n
 ### Complemento de PcD — 30/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Direitos específicos e legislação correlata PcD FCC|Direitos específicos e legislação correlata de PcD — seis questões FCC comentadas]].
+
+
+### Revisão integrada — 31/12/2026
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|Revisão integrada dos quatro eixos prioritários — 20 questões autorais FCC, cinco por eixo, com justificativas completas]].
