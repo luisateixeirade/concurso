@@ -227,3 +227,8 @@ A notícia institucional do TRT-8 publicada em 28/12/2026 informa que a Resoluç
 ## Revisão integrada — 31/12/2026
 
 Caderno de 20 questões autorais, cinco por eixo prioritário: Legislação, Sustentabilidade, Direitos Humanos e Direitos das Pessoas com Deficiência. A distribuição é pedagógica, não uma previsão de distribuição oficial da FCC. - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|Revisão integrada dos quatro eixos prioritários — 20 questões autorais FCC, cinco por eixo, com justificativas completas]].
+
+
+### Atualização superveniente — Lei nº 15.619/2026 (30/12/2026)
+
+A Lei nº 15.619, de 29/12/2026, publicada no DOU de 30/12/2026, acrescentou o art. 10-A à LBI. O dispositivo determina investigação imediata do desaparecimento da pessoa com deficiência após notificação aos órgãos competentes e prevê comunicação a portos, aeroportos, Polícia Rodoviária e transportadoras interestaduais e internacionais; o parágrafo único prevê repasse da notificação às empresas de telefonia móvel, para alerta imediato e gratuito aos usuários da região. **Classificação:** atualização normativa superveniente pertinente ao eixo de PcD, sem presumir inclusão como subitem novo no Anexo II. O caderno de revisão de 31/12 foi ajustado com questão autoral específica. Fonte primária: [Lei nº 15.619/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm).
