@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Calendário diário de publicações até a prova"
 type: "planejamento"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-30
+updated: 2026-12-31
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -309,3 +309,8 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 ### Complemento da execução de 31/12/2026 — atualização legislativa publicada em 30/12
 
 O caderno de 20 questões foi atualizado após conferência da Lei nº 15.619/2026, publicada no DOU de 30/12/2026. A questão 20 passou a cobrar o art. 10-A incluído na LBI: investigação imediata do desaparecimento da pessoa com deficiência após notificação e alerta imediato e gratuito aos usuários da região por meio das empresas de telefonia móvel, além das comunicações institucionais previstas na lei. A alteração foi feita no mesmo artigo, preservando o identificador do módulo e sem criar duplicação no catálogo. Classificação: atualização normativa superveniente, não novo subitem do edital.
+
+
+### Execução de 31/12/2026 — preparação da revisão de 01/01/2027
+
+A revisão integrada de 31/12 foi conferida na branch principal e a questão 20 foi atualizada com o art. 10-A da LBI, incluído pela Lei nº 15.619/2026 (publicada no DOU de 30/12/2026). Para 01/01, foi criado o caderno [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]]: 30 flashcards e folha de síntese, distribuídos em 8 cartões de Legislação, 7 de Sustentabilidade, 7 de Direitos Humanos e 8 de PcD. Classificação: revisão; a Lei nº 15.619/2026 permanece identificada como atualização superveniente, sem presumir novo item do edital. Commits da integração registrados no histórico da main. Próxima entrega: Direito Constitucional — eficácia das normas, princípios fundamentais, direitos e garantias e remédios constitucionais (02/01).
