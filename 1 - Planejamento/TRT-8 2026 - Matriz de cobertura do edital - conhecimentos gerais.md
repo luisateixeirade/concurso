@@ -3,7 +3,7 @@ title: "TRT-8 2026 — Matriz de cobertura do edital: Conhecimentos Gerais"
 type: "auditoria-edital"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-30
+updated: 2026-12-31
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -232,3 +232,8 @@ Caderno de 20 questões autorais, cinco por eixo prioritário: Legislação, Sus
 ### Atualização superveniente — Lei nº 15.619/2026 (30/12/2026)
 
 A Lei nº 15.619, de 29/12/2026, publicada no DOU de 30/12/2026, acrescentou o art. 10-A à LBI. O dispositivo determina investigação imediata do desaparecimento da pessoa com deficiência após notificação aos órgãos competentes e prevê comunicação a portos, aeroportos, Polícia Rodoviária e transportadoras interestaduais e internacionais; o parágrafo único prevê repasse da notificação às empresas de telefonia móvel, para alerta imediato e gratuito aos usuários da região. **Classificação:** atualização normativa superveniente pertinente ao eixo de PcD, sem presumir inclusão como subitem novo no Anexo II. O caderno de revisão de 31/12 foi ajustado com questão autoral específica. Fonte primária: [Lei nº 15.619/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm).
+
+
+### Revisão integrada — 01/01/2027
+
+[[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]]. Material de recuperação ativa: 30 cartões e folha de síntese, cobrindo quatro eixos prioritários. A revisão não altera a classificação de cobertura substantiva dos subitens do Anexo II. Lei nº 15.619/2026 anotada como atualização superveniente pertinente a PcD, sem inclusão presumida no edital.
