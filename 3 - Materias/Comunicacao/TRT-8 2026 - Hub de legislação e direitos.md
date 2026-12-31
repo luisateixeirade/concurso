@@ -83,3 +83,8 @@ A retificação oficial do edital substituiu a referência à Resolução TRT8 n
 ### Revisão integrada — 31/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|Revisão integrada dos quatro eixos prioritários — 20 questões autorais FCC, cinco por eixo, com justificativas completas]].
+
+
+### Revisão de 1º/01/2027 — quatro eixos prioritários
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]].
