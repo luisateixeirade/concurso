@@ -267,3 +267,8 @@ O estudo parte das definições da LBI e articula desenho universal como regra g
 ## Revisão integrada dos quatro eixos prioritários — 31/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|Revisão integrada dos quatro eixos prioritários — 20 questões autorais FCC, cinco por eixo, com justificativas completas]].
+
+
+### Atualização normativa superveniente — Lei nº 15.619/2026 (30/12/2026)
+
+O caderno de revisão integrada de 31/12 foi atualizado com a Lei nº 15.619, de 29/12/2026, publicada no DOU de 30/12/2026. A norma acrescentou o art. 10-A à Lei nº 13.146/2015 (LBI), prevendo investigação imediata do desaparecimento de pessoa com deficiência após notificação, comunicação a órgãos e transportadores indicados e alerta imediato e gratuito por telefonia móvel aos usuários da região. A questão 20 do caderno foi substituída para cobrar o texto primário. Trata-se de atualização superveniente ao edital, registrada como complemento e não como novo subitem do Anexo II. Fonte: [Lei nº 15.619/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm).
