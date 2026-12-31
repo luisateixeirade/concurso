@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Comunicação Social: guia de estudo"
 type: "hub"
 status: "ativo"
 created: 2026-12-14
-updated: 2026-12-30
+updated: 2026-12-31
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -272,3 +272,8 @@ O estudo parte das definições da LBI e articula desenho universal como regra g
 ### Atualização normativa superveniente — Lei nº 15.619/2026 (30/12/2026)
 
 O caderno de revisão integrada de 31/12 foi atualizado com a Lei nº 15.619, de 29/12/2026, publicada no DOU de 30/12/2026. A norma acrescentou o art. 10-A à Lei nº 13.146/2015 (LBI), prevendo investigação imediata do desaparecimento de pessoa com deficiência após notificação, comunicação a órgãos e transportadores indicados e alerta imediato e gratuito por telefonia móvel aos usuários da região. A questão 20 do caderno foi substituída para cobrar o texto primário. Trata-se de atualização superveniente ao edital, registrada como complemento e não como novo subitem do Anexo II. Fonte: [Lei nº 15.619/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm).
+
+
+## Revisão de 1º/01/2027 — recuperação dos quatro eixos prioritários
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]]. Trinta cartões de recuperação e folha de síntese; inclui atualização superveniente da Lei nº 15.619/2026 sem tratá-la como novo subitem do Anexo II.
