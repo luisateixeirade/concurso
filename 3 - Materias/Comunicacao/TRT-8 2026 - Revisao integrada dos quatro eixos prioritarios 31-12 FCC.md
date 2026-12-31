@@ -369,23 +369,23 @@ E) considerar que tais recursos dispensam a participação da própria pessoa na
 - **D — Errada:** o alcance legal não se limita à escola.
 - **E — Errada:** a comunicação deve respeitar autonomia, preferências e necessidades individuais.
 
-### 20. Política de acessibilidade na Justiça do Trabalho
+### 20. Alerta imediato em caso de desaparecimento de pessoa com deficiência
 
-Considerando a Resolução CSJT nº 386/2024 e a atualização noticiada pelo TRT-8 em 28/12/2026 sobre a Resolução CSJT nº 472/2026, é correto afirmar que:
+A Lei nº 15.619/2026, publicada no Diário Oficial da União de 30/12/2026, acrescentou o art. 10-A à Lei Brasileira de Inclusão. Segundo o novo dispositivo:
 
-A) campanhas de enfrentamento ao capacitismo dispensam participação de pessoas com deficiência.
-B) a avaliação de desempenho de servidor com deficiência deve presumir incompatibilidade entre a condição e as atribuições do cargo.
-C) a política prevê ações de conscientização e capacitação; a atualização de 2026 veda avaliação de compatibilidade da deficiência com as atribuições do cargo durante o estágio probatório do servidor já aprovado e nomeado e exige critérios equitativos e não discriminatórios.
-D) acessibilidade é responsabilidade exclusiva da unidade de saúde.
-E) adaptações razoáveis podem ser ignoradas na avaliação de desempenho.
+A) a investigação somente começa depois de autorização judicial e não envolve empresas de telefonia móvel.
+B) a investigação deve ser realizada imediatamente após a notificação aos órgãos competentes; a comunicação alcança portos, aeroportos, Polícia Rodoviária e transportadoras interestaduais e internacionais, e a notificação também é repassada às empresas de telefonia móvel para alerta imediato e gratuito aos usuários da região.
+C) o alerta é facultativo e pode ser cobrado dos usuários que estejam na região do desaparecimento.
+D) a regra se aplica apenas a crianças e adolescentes, não alcançando pessoas com deficiência.
+E) a divulgação dos dados pode ocorrer sem coordenação pública, validação ou observância da legislação aplicável.
 
-**Gabarito: C.**
+**Gabarito: B.**
 
-- **A — Errada:** a política prevê participação ativa das pessoas com deficiência nas campanhas.
-- **B — Errada:** a atualização afasta essa avaliação de compatibilidade no estágio probatório.
-- **C — Correta:** sintetiza a política e a atualização institucional divulgada pelo TRT-8. A literalidade da Resolução nº 472/2026 deve ser conferida no ato primário quando disponibilizado.
-- **D — Errada:** acessibilidade é dever institucional transversal.
-- **E — Errada:** barreiras, adaptações e recursos de acessibilidade devem ser considerados nos procedimentos de avaliação, conforme a atualização divulgada.
+- **A — Errada:** o art. 10-A determina investigação imediata após notificação; não condiciona o início a autorização judicial.
+- **B — Correta:** sintetiza o caput e o parágrafo único do art. 10-A, incluídos pela Lei nº 15.619/2026.
+- **C — Errada:** o texto prevê alerta imediato e gratuito aos usuários da região.
+- **D — Errada:** o art. 10-A foi inserido expressamente na Lei Brasileira de Inclusão.
+- **E — Errada:** a Lei nº 15.619/2026 também alterou a Lei nº 13.812/2019 e prevê coordenação por autoridade a ser definida pelo Poder Executivo, além de regras sobre autorização e padronização dos alertas.
 
 ## Mapa de erros
 
@@ -412,7 +412,7 @@ Consultadas em 30/12/2026:
 - [Carta das Nações Unidas — Decreto nº 19.841/1945](https://www.planalto.gov.br/ccivil_03/decreto/1930-1949/d19841.htm).
 - [Estatuto de Roma — Decreto nº 4.388/2002](https://www.planalto.gov.br/ccivil_03/decreto/2002/d4388.htm).
 - [Convenção Americana sobre Direitos Humanos — Decreto nº 678/1992](https://www.planalto.gov.br/ccivil_03/decreto/d0678.htm).
-- [Resolução CSJT nº 472/2026 — notícia oficial do TRT-8 de 28/12/2026](https://intranet.trt8.jus.br/noticias/2026/csjt-proibe-avaliacao-de-compatibilidade-da-deficiencia-durante-estagio-probatorio-de).
+- [Lei nº 15.619/2026 — Alerta Pri e inclusão do art. 10-A na LBI](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm).
 
-**Nota de precisão:** a Resolução CSJT nº 472/2026 é atualização superveniente ao edital. O caderno a utiliza como atualização institucional, sem presumir que todo seu conteúdo tenha sido expressamente acrescentado ao Anexo II. A notícia oficial informa a alteração e os efeitos centrais, mas o inteiro teor da resolução ainda deve ser conferido na fonte primária.
+**Atualização normativa superveniente — Lei nº 15.619/2026 (publicada em 30/12/2026):** a lei acrescentou o art. 10-A à LBI e instituiu o fluxo de investigação imediata e alerta gratuito em caso de desaparecimento de pessoa com deficiência. É atualização posterior ao edital e deve ser identificada como tal, sem afirmar que constituiu novo subitem do Anexo II. A questão 20 foi ajustada para cobrar o texto legal primário. A notícia institucional sobre a Resolução CSJT nº 472/2026 permanece como informação contextual, mas não é usada como substituta do inteiro teor normativo.
 
