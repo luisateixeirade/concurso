@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Noções sobre Direitos das Pessoas com Deficiência"
 type: "hub"
 status: "ativo"
 created: 2026-12-15
-updated: 2026-12-30
+updated: 2026-12-31
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -54,3 +54,8 @@ O módulo específico de acessibilidade comunicacional e digital foi complementa
 ### Revisão integrada dos quatro eixos — 31/12/2026
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|Revisão integrada dos quatro eixos prioritários — 20 questões autorais FCC, cinco por eixo, com justificativas completas]].
+
+
+### Revisão de 1º/01/2027
+
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]] — cartões 23 a 30: direitos das pessoas com deficiência e atualização legislativa superveniente.
