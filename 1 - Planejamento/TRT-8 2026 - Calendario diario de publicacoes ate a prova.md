@@ -304,3 +304,8 @@ A conferência do texto compilado da Resolução CNJ nº 400/2021 identificou ne
 | Data prevista | Entrega/tema | Arquivos | Commit(s) | Validação e pendências |
 |---|---|---|---|---|
 | 31/12/2026 | Revisão integrada dos quatro eixos prioritários: 20 questões autorais, cinco por eixo, com gabarito e justificativas de todas as alternativas | [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|caderno de revisão integrada]]; guia; hubs de Legislação, Direitos Humanos e PcD; hub geral; matriz; catálogo JSON | Material: `d68b67249498068fcbdf762468677669ad7b1ee9`; integrações sequenciais nesta execução | Conteúdo classificado como revisão; distribuição por eixo identificada como pedagógica, sem atribuição à FCC. Conferir JSON, IDs/aliases, links, Actions e página pública após integração. Próxima entrega: 30 flashcards e folha de síntese em 01/01/2027. |
+
+
+### Complemento da execução de 31/12/2026 — atualização legislativa publicada em 30/12
+
+O caderno de 20 questões foi atualizado após conferência da Lei nº 15.619/2026, publicada no DOU de 30/12/2026. A questão 20 passou a cobrar o art. 10-A incluído na LBI: investigação imediata do desaparecimento da pessoa com deficiência após notificação e alerta imediato e gratuito aos usuários da região por meio das empresas de telefonia móvel, além das comunicações institucionais previstas na lei. A alteração foi feita no mesmo artigo, preservando o identificador do módulo e sem criar duplicação no catálogo. Classificação: atualização normativa superveniente, não novo subitem do edital.
