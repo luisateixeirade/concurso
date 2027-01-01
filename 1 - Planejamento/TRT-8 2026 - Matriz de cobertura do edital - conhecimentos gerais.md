@@ -237,3 +237,9 @@ A Lei nº 15.619, de 29/12/2026, publicada no DOU de 30/12/2026, acrescentou o a
 ### Revisão integrada — 01/01/2027
 
 [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]]. Material de recuperação ativa: 30 cartões e folha de síntese, cobrindo quatro eixos prioritários. A revisão não altera a classificação de cobertura substantiva dos subitens do Anexo II. Lei nº 15.619/2026 anotada como atualização superveniente pertinente a PcD, sem inclusão presumida no edital.
+
+### Atualização — Direito Constitucional (02/01/2027)
+
+| Subitem do Anexo II | Material integrado | Cobertura/ação |
+|---|---|---|
+| Eficácia e aplicabilidade das normas; princípios fundamentais; direitos e garantias; remédios constitucionais | [[3 - Materias/Direito Constitucional/TRT-8 2026 - Revisao aplicada eficacia principios direitos e remedios constitucionais FCC|Revisão aplicada com quadro comparativo e dez questões FCC comentadas]]; notas canônicas de princípios fundamentais e direitos e garantias; módulo de eficácia e controle | **Alta — revisão integrada**. Resolver as dez questões sem consulta e registrar erros. A revisão não substitui a leitura das notas canônicas nem amplia o Anexo II. Próxima entrega: direitos sociais, nacionalidade, direitos políticos, partidos e organização político-administrativa (03/01).
