@@ -276,4 +276,4 @@ O caderno de revisão integrada de 31/12 foi atualizado com a Lei nº 15.619, de
 
 ## Revisão de 1º/01/2027 — recuperação dos quatro eixos prioritários
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]]. Trinta cartões de recuperação e folha de síntese; inclui atualização superveniente da Lei nº 15.619/2026 sem tratá-la como novo subitem do Anexo II.
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]]. Trinta cartões de recuperação e folha de síntese; inclui as atualizações supervenientes das Leis nº 15.602/2026 (oferta do cordão de girassóis pelo SUS, preservada a opcionalidade de uso) e nº 15.619/2026 (Alerta Pri e art. 10-A da LBI), sem tratá-las como novos subitens do Anexo II.
