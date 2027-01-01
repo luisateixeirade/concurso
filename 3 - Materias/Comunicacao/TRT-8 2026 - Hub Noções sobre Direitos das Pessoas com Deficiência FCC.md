@@ -56,6 +56,12 @@ O módulo específico de acessibilidade comunicacional e digital foi complementa
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao integrada dos quatro eixos prioritarios 31-12 FCC|Revisão integrada dos quatro eixos prioritários — 20 questões autorais FCC, cinco por eixo, com justificativas completas]].
 
 
+### Atualização legislativa superveniente — Lei nº 15.602/2026
+
+A Lei nº 15.602/2026 alterou o art. 18, § 4º, XI, da LBI para incluir a oferta do cordão de fita com desenhos de girassóis pelo SUS, conforme normas do Ministério da Saúde. A alteração não tornou obrigatório o uso do símbolo pela pessoa: permanece vigente o art. 2º-A, § 1º, da LBI, que estabelece a opcionalidade.
+
 ### Revisão de 1º/01/2027
 
-- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]] — cartões 23 a 30: direitos das pessoas com deficiência e atualização legislativa superveniente.
+- [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]] — cartões 23 a 30: direitos das pessoas com deficiência e atualizações legislativas supervenientes, inclusive Leis nº 15.602/2026 e 15.619/2026.
+
+Fonte primária: [Lei nº 15.602/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15602.htm).
