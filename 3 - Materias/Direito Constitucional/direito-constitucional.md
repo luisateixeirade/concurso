@@ -120,3 +120,7 @@ Mapeamento de tópicos e organização das notas de Direito Constitucional para 
 - **Acompanhamento**: registro individual de estudos mantido no cofre privado
 *Última atualização: 2026-10-06*
 
+## Trilha específica TRT-8 — revisão de 02/01/2027
+
+- [[TRT-8 2026 - Eficacia das normas e controle de constitucionalidade FCC|Eficácia das normas constitucionais e controle de constitucionalidade — teoria-base]].
+- [[TRT-8 2026 - Revisao aplicada eficacia principios direitos e remedios constitucionais FCC|Revisão aplicada de eficácia, princípios fundamentais, direitos e remédios constitucionais — 10 questões FCC comentadas]].
