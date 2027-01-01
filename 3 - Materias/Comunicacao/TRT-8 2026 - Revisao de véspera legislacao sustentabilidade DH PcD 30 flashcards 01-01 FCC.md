@@ -117,8 +117,8 @@ Acrescentou à LBI regras sobre sistemas de comunicação aumentativa e alternat
 **28. O que acrescentou o art. 10-A à LBI, incluído pela Lei nº 15.619/2026?**  
 Determinou que a investigação do desaparecimento de pessoa com deficiência seja realizada imediatamente após a notificação aos órgãos competentes. Prevê comunicação a portos, aeroportos, Polícia Rodoviária e companhias de transporte interestaduais e internacionais; o parágrafo único prevê repasse da notificação às empresas de telefonia móvel, para alerta imediato e gratuito aos usuários da região. A lei foi publicada no DOU de 30/12/2026 e entrou em vigor na publicação.
 
-**29. O cordão de girassóis é requisito para exercer direitos da pessoa com deficiência?**  
-Não. É símbolo nacional de identificação de deficiências ocultas, instituído pela Lei nº 14.624/2023. Seu uso é opcional e não substitui documento comprobatório quando a legislação ou o serviço exigir comprovação da condição para finalidade específica.
+**29. O uso do cordão de girassóis é obrigatório? O que mudou com a Lei nº 15.602/2026?**  
+Não. O art. 2º-A, § 1º, da LBI mantém o uso do símbolo como opcional, e sua ausência não prejudica o exercício de direitos e garantias. A Lei nº 15.602/2026, publicada no DOU de 29/12/2026, alterou o art. 18, § 4º, XI, da LBI para incluir a oferta do cordão pelo SUS entre as ações e serviços de saúde ali previstos, conforme as normas vigentes do Ministério da Saúde. Portanto, é obrigatório prever a oferta pelo SUS, mas não é obrigatório que a pessoa use o cordão. A utilização do símbolo também não dispensa documento comprobatório quando solicitado, nos termos do art. 2º-A, § 2º.
 
 **30. O que a notícia institucional do TRT-8 informou sobre a Resolução CSJT nº 472/2026?**  
 A notícia de 28/12/2026 informou que a resolução altera a Resolução CSJT nº 386/2024, vedando avaliação de compatibilidade entre deficiência e atribuições do cargo durante o estágio probatório de servidor já aprovado e nomeado e exigindo critérios equitativos e não discriminatórios, com consideração das barreiras, adaptações razoáveis e recursos de acessibilidade. Para cobrança de literalidade, conferir o inteiro teor primário e a republicação consolidada antes de atribuir numeração de artigos.
@@ -141,6 +141,7 @@ A notícia de 28/12/2026 informou que a resolução altera a Resolução CSJT n�
 ## Atualizações supervenientes: como tratar
 
 - **Lei nº 15.619/2026:** fonte primária disponível no Planalto e publicação no DOU de 30/12/2026. O art. 10-A foi acrescido à LBI. É complemento útil, não novo subitem presumido do edital.
+- **Lei nº 15.602/2026:** promulgada em 28/12/2026 e publicada no DOU de 29/12/2026. Alterou o art. 18, § 4º, XI, da LBI para incluir o cordão de fita com desenhos de girassóis na oferta de itens pelo SUS, conforme normas do Ministério da Saúde. Não revogou a opcionalidade de uso prevista no art. 2º-A, § 1º.
 - **Resolução CSJT nº 472/2026:** notícia institucional do TRT-8 de 28/12/2026 descreve a alteração da Resolução nº 386/2024. A literalidade deve ser confirmada no texto primário consolidado antes de memorizar número de artigo.
 
 ## Fontes oficiais para conferência
@@ -148,6 +149,7 @@ A notícia de 28/12/2026 informou que a resolução altera a Resolução CSJT n�
 - [Edital e retificações — TRT-8/FCC](https://www.trt8.jus.br/).
 - [Lei nº 13.146/2015 — LBI, texto compilado](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm).
 - [Lei nº 15.619/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15619.htm).
+- [Lei nº 15.602/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15602.htm).
 - [Resolução CNJ nº 400/2021 — atos do CNJ](https://atos.cnj.jus.br/atos/detalhar/3986).
 - [Resolução CNJ nº 401/2021 — atos do CNJ](https://atos.cnj.jus.br/atos/detalhar/3987).
 - [Carta das Nações Unidas — ONU](https://www.un.org/en/about-us/un-charter).
