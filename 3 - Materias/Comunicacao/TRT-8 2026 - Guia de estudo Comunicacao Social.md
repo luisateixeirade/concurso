@@ -277,3 +277,8 @@ O caderno de revisão integrada de 31/12 foi atualizado com a Lei nº 15.619, de
 ## Revisão de 1º/01/2027 — recuperação dos quatro eixos prioritários
 
 - [[3 - Materias/Comunicacao/TRT-8 2026 - Revisao de véspera legislacao sustentabilidade DH PcD 30 flashcards 01-01 FCC.md|Revisão de 1º de janeiro — 30 flashcards e folha de síntese dos quatro eixos prioritários]]. Trinta cartões de recuperação e folha de síntese; inclui as atualizações supervenientes das Leis nº 15.602/2026 (oferta do cordão de girassóis pelo SUS, preservada a opcionalidade de uso) e nº 15.619/2026 (Alerta Pri e art. 10-A da LBI), sem tratá-las como novos subitens do Anexo II.
+
+
+### Atualização superveniente — Lei nº 15.602/2026 (01/01/2027)
+
+A revisão de 1º/01 foi corrigida para distinguir a opcionalidade de uso do cordão de girassóis (LBI, art. 2º-A, § 1º) da inclusão de sua oferta pelo SUS no art. 18, § 4º, XI, promovida pela Lei nº 15.602/2026, publicada no DOU de 29/12/2026. A alteração não torna obrigatório o uso do símbolo pela pessoa com deficiência. Fonte primária: [Lei nº 15.602/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15602.htm).
