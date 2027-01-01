@@ -282,3 +282,7 @@ O caderno de revisão integrada de 31/12 foi atualizado com a Lei nº 15.619, de
 ### Atualização superveniente — Lei nº 15.602/2026 (01/01/2027)
 
 A revisão de 1º/01 foi corrigida para distinguir a opcionalidade de uso do cordão de girassóis (LBI, art. 2º-A, § 1º) da inclusão de sua oferta pelo SUS no art. 18, § 4º, XI, promovida pela Lei nº 15.602/2026, publicada no DOU de 29/12/2026. A alteração não torna obrigatório o uso do símbolo pela pessoa com deficiência. Fonte primária: [Lei nº 15.602/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15602.htm).
+
+## Direito Constitucional — revisão aplicada de 02/01/2027
+
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Revisao aplicada eficacia principios direitos e remedios constitucionais FCC|Revisão aplicada: eficácia das normas, princípios fundamentais, direitos e remédios constitucionais — dez questões autorais FCC comentadas]].
