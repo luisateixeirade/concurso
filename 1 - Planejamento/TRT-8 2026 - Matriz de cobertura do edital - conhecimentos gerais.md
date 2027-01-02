@@ -243,3 +243,8 @@ A Lei nº 15.619, de 29/12/2026, publicada no DOU de 30/12/2026, acrescentou o a
 | Subitem do Anexo II | Material integrado | Cobertura/ação |
 |---|---|---|
 | Eficácia e aplicabilidade das normas; princípios fundamentais; direitos e garantias; remédios constitucionais | [[3 - Materias/Direito Constitucional/TRT-8 2026 - Revisao aplicada eficacia principios direitos e remedios constitucionais FCC|Revisão aplicada com quadro comparativo e dez questões FCC comentadas]]; notas canônicas de princípios fundamentais e direitos e garantias; módulo de eficácia e controle | **Alta — revisão integrada**. Resolver as dez questões sem consulta e registrar erros. A revisão não substitui a leitura das notas canônicas nem amplia o Anexo II. Próxima entrega: direitos sociais, nacionalidade, direitos políticos, partidos e organização político-administrativa (03/01).
+
+
+### Atualização normativa — Direito Constitucional (02/01/2027)
+
+A revisão integrada de eficácia das normas, princípios fundamentais, direitos e garantias e remédios constitucionais foi conferida. O artigo contém dez questões autorais de cinco alternativas, com justificativas de todas as alternativas. Foi acrescentada nota de atualização superveniente das ECs nº 142/2026 e nº 143/2026, promulgadas após o Edital nº 01/2026. A nota identifica alterações nos arts. 5º, 17 e 37 e registra expressamente que a atualização do texto constitucional não amplia automaticamente o conteúdo programático do Anexo II. **Cobertura:** Alta — revisão integrada; manter leitura das notas canônicas e do edital.
