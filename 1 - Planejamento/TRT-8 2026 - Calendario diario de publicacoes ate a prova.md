@@ -320,3 +320,10 @@ A revisão integrada de 31/12 foi conferida na branch principal e a questão 20 
 | Data prevista | Entrega/tema | Arquivos | Commit | Validação e pendências |
 |---|---|---|---|---|
 | 02/01/2027 | Direito Constitucional: eficácia das normas, princípios fundamentais, direitos e garantias e remédios constitucionais | [[3 - Materias/Direito Constitucional/TRT-8 2026 - Revisao aplicada eficacia principios direitos e remedios constitucionais FCC|revisão aplicada e dez questões FCC]]; guia; hub de Direito Constitucional; matriz; catálogo JSON | Material: e0ab77295a8c50730e58c4eb956dabb4ae89e466; integrações sequenciais | Quadro comparativo, exemplos aplicados ao TRT-8 e dez questões autorais com justificativas das cinco alternativas. Conteúdo classificado como revisão/aprofundamento dirigido, sem duplicar as notas canônicas. JSON, IDs/aliases, links, Actions e Pages a validar após integração. Próxima entrega: direitos sociais, nacionalidade, direitos políticos, partidos e organização político-administrativa (03/01).
+
+
+### Registro de execução — 02/01/2027
+
+| Data | Entrega | Arquivos | Commits | Validação e pendências |
+|---|---|---|---|---|
+| 02/01/2027 | Revisão aplicada de Direito Constitucional: eficácia e aplicabilidade, princípios fundamentais, direitos e garantias e remédios constitucionais; nota de atualização superveniente das ECs nº 142/2026 e nº 143/2026 | Módulo de revisão constitucional; guia de estudo; matriz de cobertura; calendário | Módulo: `d2556ec7`; commits sequenciais de integração | Dez questões e comentários preservados; articleId/articleAliases preservados; atualização das ECs classificada como superveniente ao edital; workflow anterior do Pages concluído com sucesso; nova publicação depende da execução dos commits desta atualização e conferência pública. |
