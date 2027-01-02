@@ -286,3 +286,9 @@ A revisão de 1º/01 foi corrigida para distinguir a opcionalidade de uso do cor
 ## Direito Constitucional — revisão aplicada de 02/01/2027
 
 - [[3 - Materias/Direito Constitucional/TRT-8 2026 - Revisao aplicada eficacia principios direitos e remedios constitucionais FCC|Revisão aplicada: eficácia das normas, princípios fundamentais, direitos e remédios constitucionais — dez questões autorais FCC comentadas]].
+
+
+### Atualização constitucional superveniente — 02/01/2027
+
+- [[3 - Materias/Direito Constitucional/TRT-8 2026 - Revisao aplicada eficacia principios direitos e remedios constitucionais FCC|Revisão aplicada de Direito Constitucional — dez questões FCC e nota de atualização das ECs nº 142/2026 e nº 143/2026]].
+- A nota distingue o texto constitucional vigente do conteúdo delimitado pelo Edital nº 01/2026. As emendas posteriores ao edital são registradas para atualização jurídica, sem presumir ampliação automática do Anexo II. Fontes primárias: EC nº 142/2026 e EC nº 143/2026, no Planalto.
