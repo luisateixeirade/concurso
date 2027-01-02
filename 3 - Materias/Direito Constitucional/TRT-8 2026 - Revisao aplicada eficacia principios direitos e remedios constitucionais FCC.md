@@ -5,7 +5,7 @@ title: "TRT-8 2026 — Revisão aplicada: eficácia das normas, princípios fund
 type: "article"
 status: "ativo"
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 concursoId: "trt8-2026-comunicacao-social"
 ---
 
@@ -207,3 +207,19 @@ E) habeas data, porque a moralidade administrativa é dado pessoal.
 - Lei nº 13.300/2016 (mandado de injunção): https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm
 
 Consulta das fontes normativas: 01/01/2027.
+
+
+## Nota de atualização constitucional superveniente — EC nº 142/2026 e EC nº 143/2026
+
+**Controle de corte temporal:** as Emendas Constitucionais nº 142, de 3/12/2026, e nº 143, de 11/12/2026, foram promulgadas depois do Edital nº 01/2026. Esta nota registra o texto constitucional vigente na data desta revisão, mas **não presume que as alterações tenham sido incorporadas ao conteúdo programático original**. Para a prova, o Anexo II e as retificações formais continuam sendo o parâmetro de delimitação.
+
+| Emenda | Alterações relevantes para localizar no texto constitucional | Cuidado de estudo |
+|---|---|---|
+| EC nº 142/2026 | Entre outras mudanças, acrescentou os incisos LXXX e LXXXI ao art. 5º, relativos à tutela judicial efetiva das vítimas de infração penal e à orientação constitucional da pena; alterou dispositivos sobre competências e segurança pública. | Não confundir os novos incisos com os remédios constitucionais clássicos. Não tratar a emenda inteira como matéria expressamente acrescentada ao edital. |
+| EC nº 143/2026 | Acrescentou o § 10 ao art. 17, sobre financiamento de campanhas nos termos da lei, e o inciso X-A ao art. 37, sobre divulgação individualizada e discriminada de valores percebidos por agentes públicos em portais de transparência. | O art. 37 integra o regime constitucional da Administração Pública, mas a alteração posterior ao edital deve ser identificada como atualização superveniente, não como ampliação automática do programa. |
+
+**Aplicação à comunicação pública do TRT-8:** a nova redação do art. 37, X-A, reforça a necessidade de distinguir transparência remuneratória de divulgação indiscriminada de dados pessoais. A comunicação institucional deve observar o texto constitucional e a legislação de proteção de dados, sem criar exceções nem ocultar informações cuja divulgação seja legalmente exigida.
+
+**Fontes primárias:** [EC nº 142/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm); [EC nº 143/2026 — Planalto](https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm); [Constituição Federal — texto compilado](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm). Consulta: 02/01/2027.
+
+Esta nota é complemento de atualização legislativa e não acrescenta questões ao conjunto de dez questões autorais já previsto para a entrega de 02/01.
